@@ -1,0 +1,79 @@
+---
+description: 脚本文件需要包含完整的使用文档
+globs: scripts/*
+alwaysApply: false
+---
+
+# 脚本文档规范
+
+所有位于 `scripts/` 目录下的脚本必须在文件开头包含完整的使用说明注释。
+
+## Shell/Bash 脚本格式
+
+```bash
+#!/bin/bash
+#
+# 脚本简短描述（一行）
+#
+# 详细描述:
+#   说明脚本的功能、用途等
+#
+# 使用方式:
+#   # 基本用法
+#   ./scripts/xxx.sh [参数]
+#
+#   # 带选项的用法
+#   ./scripts/xxx.sh --option value
+#
+# 参数说明:
+#   $1    第一个参数说明
+#   --opt 选项说明，默认值
+#
+# 示例:
+#   ./scripts/xxx.sh input.txt output.txt
+#   ./scripts/xxx.sh --verbose --output result.txt
+#
+```
+
+## JavaScript/TypeScript 脚本格式
+
+```javascript
+#!/usr/bin/env node
+/**
+ * 脚本简短描述（一行）
+ *
+ * 详细描述:
+ * 说明脚本的功能、用途等
+ *
+ * 使用方式:
+ * ---------
+ * # 基本用法
+ * node scripts/xxx.js [参数]
+ *
+ * # 使用 npm script
+ * npm run script-name
+ *
+ * 参数说明:
+ * ---------
+ * --param1    参数1说明，默认值
+ * --param2    参数2说明，默认值
+ *
+ * 示例:
+ * ---------
+ * node scripts/xxx.js --input data.json --output result.json
+ */
+```
+
+## 必须包含的部分
+
+1. **shebang 行**: 指定解释器（如 `#!/bin/bash` 或 `#!/usr/bin/env node`）
+2. **简短描述**: 一句话说明脚本用途
+3. **使用方式**: 至少 2-3 个命令行示例
+4. **参数说明**: 列出所有参数及其默认值
+5. **示例**: 给出实际使用示例
+
+## 原因
+
+- 让其他开发者快速理解如何使用脚本
+- 避免需要阅读代码才能知道参数
+- 方便复制粘贴命令直接运行
