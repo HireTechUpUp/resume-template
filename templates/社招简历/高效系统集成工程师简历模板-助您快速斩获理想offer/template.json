@@ -1,0 +1,92 @@
+{
+  "id": "3300",
+  "title": "高效系统集成工程师简历模板：助您快速斩获理想Offer",
+  "description": "本系统集成简历模板专为系统集成工程师设计，突出项目管理、技术整合和解决方案能力。通过清晰的模块划分和重点突出，帮助求职者有效展示核心竞争力，适用于各经验水平的系统集成专业人士，助力您在竞争激烈的市场中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-gaoxiao-xitong-jicheng-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "专业排版，突出技术栈与项目经验",
+    "强调解决方案设计与实施能力",
+    "可定制化模块，灵活适应不同岗位需求",
+    "兼容主流ATS系统，提高简历通过率",
+    "简洁大气，阅读体验佳"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "系统集成工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3300.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工",
+        "issuer": "某互联网公司",
+        "description": "因工作表现出色获得年度优秀员工称号"
+      }
+    ],
+    "basics": {
+      "name": "UP简历",
+      "email": "example@mail.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "具有3年软件开发经验的工程师，熟练掌握前端和后端技术栈，有丰富的项目开发经验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "主修计算机科学与技术专业，掌握扎实的计算机基础知识和编程技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "前端工程师",
+        "endDate": "至今",
+        "startDate": "2022-07",
+        "description": "负责公司核心产品的前端开发，使用React技术栈完成多个重要功能模块。",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "CCNA网络工程师认证",
+        "issuer": "Cisco",
+        "description": "通过思科网络工程师认证考试"
+      }
+    ]
+  }
+}

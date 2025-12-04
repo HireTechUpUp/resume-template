@@ -1,0 +1,138 @@
+{
+  "id": "879",
+  "title": "AI绘画师/AI美术师简历模板：释放你的创意，打造未来艺术！",
+  "description": "本AI绘画师/AI美术师简历模板专为AIGC领域创作者设计，融合了艺术与技术，突出你的AI绘画技能、创意作品集和项目经验。模板版式现代、视觉冲击力强，助力你在快速发展的AI艺术领域脱颖而出，获得心仪的AI绘画、AI美术相关职位。适用于有志于在AIGC内容创作、AI人工智能行业发展的设计师、艺术家和技术爱好者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-ai-huihuashi-meishushi-jianli-muban-preview.jpg",
+  "category": "AIGC创作者",
+  "features": [
+    "突出AI绘画作品集展示",
+    "强化AIGC项目经验描述",
+    "艺术与科技融合设计风格",
+    "适配AI美术、数字艺术等新兴岗位",
+    "简洁专业，易于HR快速识别核心能力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AI绘画师/AI美术师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/879.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "中国美术学院优秀毕业设计",
+        "issuer": "中国美术学院",
+        "description": "凭借“AI辅助虚拟场景概念设计”项目获得此荣誉。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级奖学金",
+        "issuer": "中国美术学院",
+        "description": "因学业成绩优异获得此奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "NovelAI",
+          "ControlNet",
+          "Prompt Engineering"
+        ],
+        "category": "AI绘画工具"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe Lightroom"
+        ],
+        "category": "图像处理软件"
+      },
+      {
+        "items": [
+          "Blender",
+          "Unreal Engine (基础)",
+          "After Effects",
+          "Premiere"
+        ],
+        "category": "三维与视频"
+      },
+      {
+        "items": [
+          "概念设计",
+          "视觉传达",
+          "艺术理论",
+          "色彩理论",
+          "构图"
+        ],
+        "category": "设计与艺术"
+      }
+    ],
+    "summary": "作为一名充满激情的AI绘画师/AI美术师，我深谙Stable Diffusion、Midjourney等主流AI绘画工具，并能熟练运用Photoshop、Blender等传统设计软件进行后期精修。我致力于探索AI技术在艺术创作中的无限可能，通过创新思维和精湛技艺，将概念转化为令人惊叹的视觉作品。我渴望在富有挑战性的环境中，将AI艺术与商业需求完美结合，为项目注入独特的艺术生命力。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修数字艺术、交互设计、动画制作等课程，深入理解艺术理论与实践。</li><li>熟练掌握<strong>Photoshop</strong>、<strong>Illustrator</strong>、<strong>After Effects</strong>、<strong>Premiere</strong>等设计软件。</li><li>参与多个数字媒体艺术项目，多次获得学院级奖项，奠定扎实的艺术与技术融合基础。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "AI数字肖像创作项目",
+        "endDate": "2024-01",
+        "startDate": "2023-11",
+        "description": "<ul><li>主导并完成了<strong>AI数字肖像定制服务</strong>项目，利用<strong>Stable Diffusion</strong>和<strong>ControlNet</strong>技术，根据用户提供的照片生成风格化肖像。</li><li>通过优化Prompt Engineering和模型微调，成功将肖像生成质量提升<strong>30%</strong>，用户满意度达到<strong>95%</strong>以上。</li><li>运用<strong>Photoshop</strong>进行后期细节调整和画面增强，确保最终作品的艺术性和商业可用性，累计完成<strong>50+</strong>幅高质量定制肖像。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "AI艺术社区内容贡献者",
+        "endDate": "2024-03",
+        "startDate": "2023-07",
+        "description": "<ul><li>作为活跃贡献者，在<strong>Midjourney</strong>、<strong>NovelAI</strong>等AI艺术社区分享创作经验、Prompt技巧和作品，获得社区成员广泛认可。</li><li>定期参与线上AI艺术挑战赛，多次获得优秀作品奖，如“未来城市”主题作品获得<strong>Top 10%</strong>。</li><li>积累了丰富的AI艺术创作和交流经验，拓展了对不同艺术风格和技术应用的理解。</li></ul>",
+        "organization": "线上社区"
+      },
+      {
+        "type": "project",
+        "title": "虚拟场景概念设计",
+        "endDate": "2023-05",
+        "startDate": "2022-09",
+        "description": "<ul><li>在毕业设计中，探索了<strong>AI辅助虚拟场景概念设计</strong>，结合<strong>Unreal Engine</strong>和<strong>Blender</strong>进行场景搭建与渲染。</li><li>利用<strong>Midjourney</strong>快速生成多样的场景概念图，将设计周期缩短了<strong>20%</strong>。</li><li>负责从概念到最终效果图的全流程制作，最终作品获得校级优秀毕业设计称号。</li></ul>",
+        "organization": "毕业设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Adobe Photoshop 国际认证",
+        "issuer": "Adobe",
+        "description": "证明在Photoshop软件操作和图像处理方面的专业能力。"
+      },
+      {
+        "date": "2023-10",
+        "name": "AI绘画高级研修班结业证书",
+        "issuer": "AI艺术学院",
+        "description": "完成AI绘画工具与技术（Stable Diffusion, Midjourney等）高级课程的学习。"
+      }
+    ]
+  }
+}

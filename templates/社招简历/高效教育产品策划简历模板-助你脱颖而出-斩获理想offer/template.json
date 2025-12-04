@@ -1,0 +1,154 @@
+{
+  "id": "1412",
+  "title": "高效教育产品策划简历模板：助你脱颖而出，斩获理想Offer",
+  "description": "这款教育产品策划简历模板专为求职教育产品策划岗位的专业人士设计。模板布局清晰，重点突出项目经验、产品设计能力和教育行业洞察力。内容结构优化，易于HR快速捕捉核心竞争力，助您在众多求职者中脱颖而出，成功进入心仪的教育科技公司或在线教育平台。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-jiaoyu-chanpin-cehua-jianli-muban-preview.jpg",
+  "category": "产品类",
+  "features": [
+    "突出教育产品策划核心能力",
+    "优化项目经验展示，量化成果",
+    "强调教育行业洞察与用户研究",
+    "专业排版，提升简历阅读体验",
+    "适应不同经验水平的求职者"
+  ],
+  "tags": [
+    "产品经理",
+    "教育行业",
+    "产品经理简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "教育产品策划",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1412.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀产品经理",
+        "issuer": "学而思网校",
+        "description": "表彰在产品创新和业务增长方面的突出贡献。"
+      },
+      {
+        "date": "2019-06",
+        "title": "产品创新奖",
+        "issuer": "新东方在线",
+        "description": "表彰在“口语陪练”模块迭代中的创新设计。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "原型设计",
+          "PRD撰写",
+          "产品迭代"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Google Analytics",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "可用性测试",
+          "问卷调研",
+          "竞品分析"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "跨部门协作",
+          "里程碑管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "学习科学",
+          "学习路径设计",
+          "AI教育应用",
+          "课程体系搭建"
+        ],
+        "category": "教育技术"
+      }
+    ],
+    "summary": "资深教育产品策划，拥有8年教育行业产品设计与管理经验，精通K12及成人教育产品生命周期管理。擅长用户需求分析、市场趋势洞察及跨部门协作，主导多款教育产品从0到1的孵化与迭代，实现用户增长与商业目标。致力于运用创新思维和数据驱动方法，打造卓越的学习体验和高效的教育解决方案。",
+    "education": [
+      {
+        "major": "教育技术学",
+        "degree": "硕士",
+        "school": "北京师范大学",
+        "endDate": "2015-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：教育产品设计与开发、学习科学、教育心理学、数据分析与教育评估</li><li>参与多项教育信息化课题研究，发表核心期刊论文<strong>1篇</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级教育产品经理",
+        "endDate": "2024-05",
+        "startDate": "2020-08",
+        "description": "<ul><li>主导K12在线教育产品线规划与迭代，负责小学语文学科产品全生命周期管理，覆盖用户规模超过<strong>500万</strong>。</li><li>通过深度用户调研、竞品分析及数据分析，识别用户痛点，设计并上线了<strong>3个</strong>核心功能模块，用户满意度提升<strong>15%</strong>。</li><li>负责产品需求文档（PRD）撰写，原型设计及用户体验优化，协调研发、教研、运营团队，确保产品高质量交付。</li><li>引入A/B测试机制，对核心功能进行迭代优化，将某核心模块的用户留存率提升了<strong>8%</strong>，付费转化率提升了<strong>5%</strong>。</li><li>成功孵化并上线“智能批改与反馈”系统，上线<strong>3个月</strong>内，用户活跃度提升<strong>12%</strong>，教师批改效率提升<strong>20%</strong>。</li></ul>",
+        "organization": "学而思网校"
+      },
+      {
+        "type": "work",
+        "title": "教育产品经理",
+        "endDate": "2020-07",
+        "startDate": "2015-08",
+        "description": "<ul><li>负责成人英语培训产品线，参与用户需求调研、市场分析，协助完成产品规划与设计。</li><li>独立负责“口语陪练”模块的产品迭代，通过优化练习流程和引入AI评分机制，用户参与度提升<strong>10%</strong>。</li><li>撰写产品需求文档，与技术团队紧密协作，确保产品功能按时上线并符合预期。</li><li>定期进行数据分析，监测产品表现，根据用户反馈和数据指标持续优化产品功能和用户体验。</li><li>组织用户访谈和可用性测试，收集用户反馈，为产品优化提供数据支撑，累计完成<strong>50+</strong>次用户访谈。</li></ul>",
+        "organization": "新东方在线"
+      },
+      {
+        "type": "project",
+        "title": "AI智能学习路径规划系统",
+        "endDate": "2023-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心产品负责人，主导<strong>AI智能学习路径规划系统</strong>的设计与开发，旨在根据学生的学习数据、知识掌握情况，个性化推荐学习内容和路径。</li><li>负责系统架构设计、核心算法逻辑梳理及用户交互流程设计，协调算法、数据、研发团队共同推进项目。</li><li>通过引入机器学习模型，实现了学习路径的动态调整和内容推荐的精准匹配，系统上线后，学生学习效率平均提升<strong>15%</strong>，个性化学习体验满意度达<strong>90%</strong>。</li><li>项目上线后，用户学习时长平均增加<strong>10%</strong>，知识点巩固率提升<strong>8%</strong>。</li></ul>",
+        "organization": "学而思网校（公司内部项目）"
+      },
+      {
+        "type": "project",
+        "title": "少儿编程启蒙课程设计",
+        "endDate": "2019-12",
+        "startDate": "2018-09",
+        "description": "<ul><li>参与少儿编程启蒙课程体系的产品化设计，将线下课程内容转化为适合线上学习的互动产品。</li><li>负责课程内容结构化、游戏化学习模块设计，以及用户激励体系的搭建。</li><li>通过引入Scratch编程工具和趣味性项目，课程完课率达到<strong>85%</strong>，用户续报率达到<strong>70%</strong>。</li><li>协同教研团队，将编程概念通过动画、小游戏等形式呈现，大幅提升了低龄儿童的学习兴趣。</li></ul>",
+        "organization": "新东方在线（公司内部项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理核心知识体系和实践方法。"
+      },
+      {
+        "date": "2017-11",
+        "name": "用户体验设计（UX Design）认证",
+        "issuer": "Coursera",
+        "description": "深入学习用户体验设计原则、方法和工具。"
+      }
+    ]
+  }
+}

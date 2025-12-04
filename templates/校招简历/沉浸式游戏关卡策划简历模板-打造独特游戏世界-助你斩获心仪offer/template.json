@@ -1,0 +1,135 @@
+{
+  "id": "1151",
+  "title": "沉浸式游戏关卡策划简历模板：打造独特游戏世界，助你斩获心仪Offer",
+  "description": "本模板专为游戏关卡策划职位设计，深度契合游戏行业招聘需求。模板内容结构清晰，突出项目经验、关卡设计理念、逻辑思维能力和团队协作精神。无论是资深策划还是潜力新人，都能通过此模板有效展示其在游戏世界构建、玩法创新、用户体验优化等方面的专业技能与独特创意，助力求职者在众多竞争者中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-youxi-guanka-cehua-jianli-muban-preview.jpg",
+  "category": "游戏行业",
+  "features": [
+    "突出项目经验与核心贡献",
+    "强化关卡设计理念与创新思维展示",
+    "专业术语与行业关键词优化",
+    "适应不同经验水平的灵活结构",
+    "可定制化设计，彰显个人创意"
+  ],
+  "tags": [
+    "技术开发",
+    "游戏行业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏关卡策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1151.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学业成绩和综合表现方面突出的毕业生。"
+      },
+      {
+        "date": "2021-11",
+        "title": "独立游戏设计大赛一等奖",
+        "issuer": "中国独立游戏联盟",
+        "description": "凭借独立游戏《迷失之境》获得，表彰其创新设计和完成度。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unreal Engine 4/5",
+          "Unity3D",
+          "关卡编辑器"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "流程设计",
+          "难度曲线",
+          "玩家动线",
+          "叙事融合"
+        ],
+        "category": "关卡设计"
+      },
+      {
+        "items": [
+          "Blueprint",
+          "C#",
+          "Python"
+        ],
+        "category": "脚本与语言"
+      },
+      {
+        "items": [
+          "Figma",
+          "Photoshop",
+          "Axure RP"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户行为分析",
+          "A/B测试",
+          "Excel"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "资深游戏关卡策划，拥有丰富的动作RPG和开放世界游戏设计经验。精通关卡流程设计、难度曲线调优与玩家体验优化，擅长使用UE4/Unity等引擎进行场景搭建与玩法实现。曾主导设计多款成功游戏的核心关卡，有效提升用户留存率和游戏时长，致力于通过创新设计为玩家带来沉浸式游戏体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修游戏设计原理、人机交互、虚拟现实技术等课程，深入理解游戏开发全流程。</li><li>参与多项游戏开发项目，熟练掌握游戏引擎与脚本语言应用。</li><li>获得“优秀毕业生”称号，GPA排名前<strong>10%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级关卡策划",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>主导《幻境纪元》（动作RPG）核心章节的关卡设计与迭代，包括<strong>3</strong>个大型主线关卡和<strong>5</strong>个支线副本，确保流程顺畅与叙事衔接。</li><li>负责玩家动线、资源分布、怪物配置与AI行为的精细化设计，通过<strong>A/B测试</strong>和数据分析，将关卡平均通关时长提升<strong>15%</strong>，玩家死亡率降低<strong>8%</strong>。</li><li>与程序、美术团队紧密协作，使用<strong>UE4</strong>引擎进行关卡场景搭建、逻辑实现与性能优化，确保设计意图的<strong>100%</strong>还原。</li><li>引入“动态难度调整”机制，根据玩家表现实时调整关卡挑战，有效提升了<strong>用户留存率3%</strong>和<strong>付费转化率1%</strong>。</li><li>参与新项目《星海漫游者》（开放世界MMORPG）的早期概念设计，负责探索新颖的地图结构与任务引导机制。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "internship",
+        "title": "关卡策划实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助《九州奇遇记》项目组进行<strong>2</strong>个新副本的关卡制作，包括地形设计、机关设置和基础数值配置。</li><li>参与用户测试与反馈收集，整理并分析玩家行为数据，提出<strong>10+</strong>条优化建议，其中<strong>5</strong>条被采纳并成功实装。</li><li>熟练运用<strong>Unity3D</strong>引擎进行场景编辑和简单脚本编写，协助美术团队进行资源导入与调试。</li><li>负责游戏内教程关卡的初步设计，确保新玩家上手流程的友好性与引导性。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏项目：《迷失之境》",
+        "endDate": "2021-12",
+        "startDate": "2021-01",
+        "description": "<ul><li>独立设计并开发一款<strong>2D</strong>平台跳跃解谜游戏，担任核心策划和主要开发者。</li><li>负责所有关卡的设计、地图编辑器开发、谜题机制与难度曲线的平衡。</li><li>使用<strong>Unity</strong>和<strong>C#</strong>实现游戏逻辑，完成<strong>5</strong>个风格各异的关卡，并发布到独立游戏平台。</li><li>游戏上线后获得<strong>1000+</strong>下载量，玩家平均游戏时长达到<strong>20分钟</strong>，好评率达<strong>90%</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-01",
+        "name": "Unity中级认证开发者",
+        "issuer": "Unity官方",
+        "description": "证明具备使用Unity引擎进行复杂游戏开发的能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "911",
+  "title": "软件测试工程师高效简历模板：细致严谨，逻辑清晰，助您斩获心仪Offer",
+  "description": "本模板专为软件测试工程师量身定制，突出求职者细致严谨的工作态度和清晰的逻辑分析能力。通过优化排版和内容结构，帮助测试工程师有效展示项目经验、测试技能和缺陷管理能力，适用于寻求职业发展或跳槽的测试专业人才，提升简历筛选通过率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-ruanjian-ceshi-gongchengshi-gaoxiao-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出细致严谨和逻辑思维能力",
+    "优化项目经验展示，强调测试成果",
+    "清晰罗列测试技能与工具掌握情况",
+    "适应不同经验级别测试工程师需求",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "软件测试工程师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/911.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级奖学金",
+        "issuer": "北京科技大学",
+        "description": "因学业成绩优异和综合表现突出获得。"
+      },
+      {
+        "date": "2023-06",
+        "title": "优秀毕业生",
+        "issuer": "北京科技大学",
+        "description": "因大学期间学业、科研及社会实践综合表现突出获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "功能测试",
+          "性能测试",
+          "兼容性测试",
+          "接口测试",
+          "自动化测试"
+        ],
+        "category": "测试方法与工具"
+      },
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "禅道",
+          "缺陷跟踪",
+          "测试用例设计"
+        ],
+        "category": "测试管理与缺陷管理"
+      },
+      {
+        "items": [
+          "Selenium WebDriver",
+          "Appium",
+          "Pytest",
+          "Requests"
+        ],
+        "category": "自动化测试框架"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "SQL",
+          "Shell"
+        ],
+        "category": "编程语言与脚本"
+      },
+      {
+        "items": [
+          "HTTP/HTTPS",
+          "TCP/IP",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "网络与数据库"
+      },
+      {
+        "items": [
+          "Postman",
+          "JMeter",
+          "Fiddler",
+          "Charles"
+        ],
+        "category": "其他工具"
+      }
+    ],
+    "summary": "作为一名细致严谨、逻辑清晰的软件测试工程师，我专注于通过全面的测试策略和工具应用，确保产品质量和用户体验。我具备扎实的测试理论基础，熟练掌握多种测试方法和工具，并在实际项目中展现出卓越的问题定位与解决能力。期待运用我的专业技能和对质量的执着，为团队带来价值，推动产品持续优化与创新。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京科技大学",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、数据库原理、Web开发技术等。</li><li>核心项目：参与<strong>“智能家居控制系统”</strong>设计与开发，负责模块测试与性能优化，提升系统稳定性<strong>10%</strong>。</li><li>获得<strong>“优秀毕业生”</strong>称号，并多次荣获<strong>“校级奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "软件测试工程师",
+        "endDate": "2024-06",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责核心电商平台<strong>Web端</strong>及<strong>App端</strong>的功能测试、性能测试、兼容性测试，确保产品迭代质量，平均缺陷发现率提升<strong>15%</strong>。</li><li>独立负责<strong>“订单管理系统”</strong>和<strong>“支付模块”</strong>的测试用例设计、执行与缺陷跟踪，累计提交并验证缺陷超过<strong>200</strong>个，推动关键模块稳定性提升<strong>20%</strong>。</li><li>熟练运用<strong>Jira</strong>、<strong>TestLink</strong>进行测试管理，通过自动化测试脚本（基于<strong>Selenium</strong>和<strong>Appium</strong>）提升测试效率<strong>25%</strong>，减少重复性工作。</li><li>参与接口测试（使用<strong>Postman</strong>/<strong>JMeter</strong>），确保前后端数据交互的准确性和稳定性，有效降低线上接口故障率<strong>10%</strong>。</li><li>与开发、产品团队紧密协作，参与需求评审，从测试角度提出优化建议，优化方案采纳率达<strong>80%</strong>，有效预防潜在风险。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台测试项目",
+        "endDate": "2022-07",
+        "startDate": "2022-03",
+        "description": "<ul><li>针对一个开源在线教育平台，独立设计并执行了全面的测试计划，包括注册登录、课程选购、在线学习、作业提交等核心模块。</li><li>使用<strong>Python</strong>编写部分自动化测试脚本，覆盖<strong>60%</strong>的核心业务流程，有效提升回归测试效率。</li><li>通过<strong>Fiddler</strong>和<strong>Charles</strong>抓包分析，定位并提交了<strong>30+</strong>个接口相关缺陷，提升数据传输的准确性。</li><li>编写详细的测试报告，提供优化建议，涵盖功能、性能、兼容性等多个维度，为平台优化提供了有力数据支持。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "软件协会核心成员",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>组织并参与<strong>10+</strong>场技术分享会，涵盖软件测试、Web开发等主题，累计服务学生超过<strong>500</strong>人次。</li><li>负责协会内部项目<strong>“知识共享平台”</strong>的需求分析与测试工作，协助团队提升项目交付质量。</li><li>协助指导新生学习基础编程知识和软件测试入门，培养团队协作能力和问题解决能力。</li></ul>",
+        "organization": "北京科技大学软件协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "软件测试工程师（中级）",
+        "issuer": "中国计算机技术职业资格考试",
+        "description": "证明在软件测试领域的专业知识和实践技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "310",
+  "title": "【免费】应届毕业生专属简历模板：助你斩获心仪Offer！",
+  "description": "这款免费的应届毕业生简历模板专为初入职场的你量身定制。简洁大方的设计，突出个人教育背景、实习经历和项目成果，帮助毕业生清晰展示自身优势和潜力。模板结构清晰，内容排版合理，助你轻松应对校招和社招，快速吸引HR目光，迈出职业生涯的第一步。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-ying-jie-bi-ye-sheng-zhuan-shu-jian-li-muban-mian-fei-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "免费下载使用，无额外费用",
+    "专为应届生优化，突出学业和实践经历",
+    "简洁专业设计，符合主流招聘审美",
+    "易于编辑和内容填充，快速生成简历"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "计算机类",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "毕业生个人",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/310.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "校级三等奖学金",
+        "issuer": "北京大学",
+        "description": "表彰在学业成绩和综合表现方面的突出成就。"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀学生干部",
+        "issuer": "北京大学学生会",
+        "description": "表彰在学生会工作中积极奉献，表现突出的学生干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Spring Boot",
+          "Express.js",
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "Git",
+          "VS Code",
+          "Docker",
+          "Linux"
+        ],
+        "category": "开发工具与平台"
+      }
+    ],
+    "summary": "作为一名充满活力和求知欲的应届毕业生，我具备扎实的专业基础和快速学习能力。在校期间，我积极参与各类项目和社团活动，不仅提升了团队协作和沟通能力，更培养了解决实际问题的实践能力。我渴望在贵公司寻找一个能够充分发挥潜能、持续学习和成长的机会，为团队贡献我的热情和才华。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>等，成绩优异。</li><li>积极参与学院组织的各类学术讲座和技术沙龙，拓宽专业视野。</li><li>在校期间多次获得<strong>校级奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责基于用户行为数据和内容特征，设计并实现一套<strong>智能推荐系统原型</strong>，旨在提升用户体验和内容消费效率。</li><li>独立完成数据预处理、特征工程和模型选择（如<strong>协同过滤</strong>、<strong>矩阵分解</strong>等）工作，利用Python和相关库进行开发。</li><li>通过A/B测试验证，系统推荐准确度提升了<strong>15%</strong>，用户点击率提高了<strong>8%</strong>。</li></ul>",
+        "organization": "课程项目"
+      },
+      {
+        "type": "project",
+        "title": "Web在线协作文档平台开发",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>主导开发了一个<strong>Web在线协作文档平台</strong>，支持多人实时编辑和版本控制。</li><li>前端采用<strong>Vue.js</strong>和<strong>Element UI</strong>，后端使用<strong>Node.js</strong>和<strong>Express</strong>框架，数据库为<strong>MongoDB</strong>。</li><li>实现了文档的创建、编辑、共享、历史版本回溯等核心功能，并优化了并发操作的性能，响应时间缩短了<strong>20%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部干事",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责校学生会官方网站的日常维护与功能迭代，确保网站稳定运行，用户满意度提升<strong>10%</strong>。</li><li>参与组织并执行了<strong>3场</strong>大型校园技术交流活动，吸引了超过<strong>500名</strong>学生参与。</li><li>协助制作活动宣传材料和技术支持，提升了团队协作和项目管理能力。</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "具备熟练的英语阅读、写作和听力能力。"
+      },
+      {
+        "date": "2023-11",
+        "name": "计算机技术与软件专业技术资格（水平）证书-软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计和开发方面的专业知识和技能。"
+      }
+    ]
+  }
+}

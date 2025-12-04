@@ -1,0 +1,167 @@
+{
+  "id": "2015",
+  "title": "AIGC前端应用工程师简历模板：AI时代职业新选择，助力技术人才脱颖而出",
+  "description": "本模板专为AIGC前端应用工程师量身定制，突出AI技术与前端开发融合的复合能力。设计简洁现代，重点强调项目经验、技术栈和AIGC相关成果，助力求职者在AI时代脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-aigc-qianduan-yingyong-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出AI与前端融合能力",
+    "优化项目经验展示模块",
+    "强调技术栈与AIGC工具应用",
+    "现代化设计风格，专业度高",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI助手开发",
+    "程序员简历",
+    "前端工程师"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "AIGC前端应用工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2015.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀研究生",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究和综合表现方面的突出贡献"
+      },
+      {
+        "date": "2022-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "基于学业成绩和科研表现"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在校期间的优秀表现和贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "Next.js",
+          "Nuxt.js"
+        ],
+        "category": "前端框架"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "LLM API集成",
+          "模型部署",
+          "TensorFlow.js",
+          "PyTorch"
+        ],
+        "category": "AIGC与AI集成"
+      },
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "Webpack",
+          "Vite",
+          "Git"
+        ],
+        "category": "Web技术"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "响应式设计",
+          "用户体验优化"
+        ],
+        "category": "UI/UX设计"
+      }
+    ],
+    "summary": "作为一名专注于AIGC前端应用开发的工程师，我具备扎实的Web前端技术功底，精通React/Vue等主流框架，并对AI技术在前端的集成应用有深刻理解和实践经验。我擅长将复杂的设计转化为高性能、用户友好的交互界面，并热衷于探索AIGC前沿技术，致力于通过技术创新提升用户体验和产品价值。期待在AIGC领域发挥我的专业优势，推动前端技术与人工智能的深度融合。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>人工智能</strong>、<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>自然语言处理</strong>、<strong>计算机视觉</strong>、<strong>高级Web开发</strong>、<strong>人机交互</strong>。</li><li>参与多项科研项目，深入学习AI模型部署与优化，以及前端框架在AI产品中的应用。</li><li>获得<strong>“优秀研究生”</strong>称号，并荣获<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>Web前端开发</strong>、<strong>Java程序设计</strong>。</li><li>积极参与ACM程序设计竞赛，培养了扎实的编程基础和问题解决能力。</li><li>荣获<strong>“校级优秀毕业生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端开发工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>主导构建并优化公司核心<strong>AIGC产品</strong>的前端架构，基于<strong>React</strong>和<strong>TypeScript</strong>提升开发效率和代码质量，使得项目迭代周期缩短<strong>20%</strong>。</li><li>负责集成<strong>大型语言模型（LLM）API</strong>，实现文本生成、图像生成等AI功能在前端的顺畅交互，用户反馈满意度提升<strong>15%</strong>。</li><li>设计并开发<strong>AIGC模型参数配置界面</strong>和<strong>实时预览功能</strong>，大幅降低模型调试门槛，提升研发团队工作效率<strong>30%</strong>。</li><li>与AI算法团队紧密协作，共同优化<strong>模型推理性能</strong>和<strong>前端渲染效率</strong>，确保复杂AIGC内容的高效展示。</li><li>积极探索<strong>WebRTC</strong>、<strong>WebGL</strong>等前沿技术在AIGC应用中的潜力，为产品创新提供技术支持。</li></ul>",
+        "organization": "某知名AI科技公司"
+      },
+      {
+        "type": "internship",
+        "title": "前端开发实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>抖音短视频推荐系统</strong>前端优化，运用<strong>Vue.js</strong>和<strong>Webpack</strong>提升页面加载速度和用户体验，使得首屏加载时间缩短<strong>10%</strong>。</li><li>负责开发并维护内部<strong>数据可视化平台</strong>模块，将复杂数据转化为直观图表，为运营决策提供数据支持。</li><li>协助团队完成<strong>组件库</strong>的开发与维护，编写高质量的组件文档，提升团队开发效率。</li><li>参与代码评审和技术分享，学习并实践了<strong>敏捷开发</strong>流程和<strong>DevOps</strong>理念。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能代码生成助手（AIGC项目）",
+        "endDate": "2023-02",
+        "startDate": "2022-10",
+        "description": "<ul><li>基于<strong>GPT模型API</strong>，利用<strong>React</strong>和<strong>Node.js</strong>开发了一款<strong>智能代码生成助手Web应用</strong>。</li><li>实现了代码片段生成、代码补全、错误检查等功能，通过优化前端交互逻辑，用户平均代码生成效率提升<strong>25%</strong>。</li><li>设计并实现了<strong>代码语法高亮</strong>和<strong>实时预览</strong>功能，提升用户体验。</li><li>项目在GitHub上获得<strong>100+ Star</strong>，并收到多项用户改进建议。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "多模态情感识别系统（课程项目）",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>与团队合作开发了基于<strong>视频、音频、文本</strong>的多模态情感识别系统，前端部分采用<strong>Vue3 + Element Plus</strong>构建用户界面。</li><li>负责<strong>实时数据流处理</strong>和<strong>可视化展示</strong>，将后端识别结果以图表形式直观呈现，准确率达到<strong>85%</strong>。</li><li>优化前端性能，确保在处理大量实时数据时界面的流畅性和响应速度。</li></ul>",
+        "organization": "清华大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "高级前端开发工程师认证",
+        "issuer": "中国软件协会",
+        "description": "证明具备高级Web前端开发能力"
+      },
+      {
+        "date": "2022-07",
+        "name": "机器学习工程师认证",
+        "issuer": "Google",
+        "description": "证明在机器学习领域的专业知识和实践技能"
+      }
+    ]
+  }
+}

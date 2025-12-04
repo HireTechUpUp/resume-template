@@ -1,0 +1,165 @@
+{
+  "id": "1493",
+  "title": "MLOps产品经理简历模板：AI时代产品人求职利器",
+  "description": "专为MLOps产品经理量身定制的简历模板，突出您在机器学习项目全生命周期管理、AI产品规划与落地、跨职能团队协作方面的核心能力与项目经验。模板结构清晰，重点突出，助您在AI时代脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-mlops-chanpinjingli-jianli-muban-ai-shidai-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对MLOps产品经理岗位量身定制，突出AI项目经验",
+    "清晰展示机器学习模型生命周期管理能力",
+    "强调跨职能团队协作和沟通能力",
+    "可灵活调整模块，适应不同经验层次",
+    "专业排版设计，提升简历可读性"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理",
+    "产品经理简历"
+  ],
+  "primaryTag": "产品经理",
+  "position": "MLOps产品经理",
+  "experience": "未指定",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1493.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在MLOps平台建设中作出的突出贡献。"
+      },
+      {
+        "date": "2020-08",
+        "title": "年度创新奖",
+        "issuer": "百度",
+        "description": "表彰在AI开放平台产品创新方面的卓越成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "产品路线图",
+          "用户故事"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "模型部署",
+          "模型监控",
+          "特征工程",
+          "模型版本管理",
+          "CI/CD"
+        ],
+        "category": "MLOps"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "数据分析",
+          "AI伦理",
+          "数据治理"
+        ],
+        "category": "数据与AI"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨团队协作",
+          "风险管理",
+          "进度控制"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "技术栈"
+      }
+    ],
+    "summary": "资深MLOps产品经理，在AI产品生命周期管理、模型部署与监控、数据治理及平台化建设方面拥有超过<strong>5年</strong>的实战经验。擅长将复杂的机器学习技术转化为可落地的产品解决方案，驱动业务增长。主导并优化多项AI平台项目，成功提升<strong>模型迭代效率30%</strong>，降低<strong>运维成本20%</strong>。致力于利用技术赋能业务，实现智能化转型。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：机器学习、深度学习、数据挖掘、分布式系统、云计算</li><li>参与国家级科研项目<strong>“基于深度学习的图像识别系统”</strong>，负责模型训练与优化部分</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2015-07",
+        "startDate": "2011-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程</li><li>参与校级<strong>“智能推荐系统”</strong>项目，负责前端界面设计与部分后端逻辑实现</li><li>多次获得<strong>“校级三好学生”</strong>荣誉</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "MLOps产品经理",
+        "endDate": "2024-06",
+        "startDate": "2021-03",
+        "description": "<ul><li>负责公司级AI中台的MLOps平台规划与产品设计，支撑<strong>50+项</strong>核心AI业务的模型全生命周期管理，覆盖从数据准备、特征工程、模型训练、部署到监控的全链路。</li><li>主导设计并落地自动化模型部署与灰度发布系统，将模型上线周期从<strong>天缩短至小时级</strong>，提升<strong>模型迭代效率30%</strong>。</li><li>构建统一的模型监控与预警体系，实现模型性能、数据漂移、异常行为的实时监测，平均故障发现时间缩短<strong>40%</strong>，有效降低线上风险。</li><li>推动AI模型治理与版本管理体系建设，规范模型资产，提升模型可追溯性与复用性，累计管理模型资产超<strong>200个</strong>。</li><li>协调数据科学家、算法工程师、研发团队，收集需求，撰写产品文档（PRD），确保产品功能按时高质量交付。</li><li>成功引入A/B测试框架，优化模型迭代策略，累计为业务带来<strong>数千万级</strong>的收益增长。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2021-02",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责百度智能云AI开放平台的<strong>机器学习服务（BML）</strong>产品规划与运营，服务外部开发者及企业客户，累计用户数增长<strong>100%</strong>。</li><li>深入分析用户痛点，设计并优化<strong>数据标注、模型训练、推理服务</strong>等核心模块，提升用户体验和平台易用性<strong>25%</strong>。</li><li>结合行业趋势和技术发展，挖掘潜在市场需求，成功孵化<strong>3个</strong>AI行业解决方案，为公司带来<strong>千万级</strong>新增营收。</li><li>协同市场、销售团队，制定产品推广策略，参与客户交流和技术分享，提升产品市场占有率。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统优化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>**项目背景：** 针对现有推荐系统模型迭代效率低、线上性能不稳定问题，目标是构建一套高效、稳定的MLOps流程。</li><li>**个人角色：** 项目负责人，负责整体MLOps流程设计与实施。</li><li>**项目价值：** 提升推荐模型上线效率和稳定性，优化用户体验。</li><li>**项目执行：** <ul><li>设计并实施了<strong>CI/CD流水线</strong>，实现推荐模型从训练到部署的自动化，将模型上线时间从<strong>2天缩短至4小时</strong>。</li><li>引入<strong>模型性能监控</strong>工具，实时追踪推荐模型的CTR、转化率等核心指标，并在指标异常时自动触发告警。</li><li>优化特征平台，确保推荐模型特征的一致性和可用性，减少了<strong>20%</strong>的特征工程时间。</li><li>通过A/B测试验证新模型效果，最终使得核心推荐指标（如用户点击率）提升了<strong>5%</strong>。</li></ul></li></ul>",
+        "organization": "字节跳动 (内部项目)"
+      },
+      {
+        "type": "project",
+        "title": "AI模型安全与合规平台建设",
+        "endDate": "2020-12",
+        "startDate": "2020-05",
+        "description": "<ul><li>**项目背景：** 随着AI应用的普及，模型安全与数据合规性成为重要挑战。</li><li>**个人角色：** 核心产品经理，负责平台功能定义与模块设计。</li><li>**项目价值：** 建立健全的AI模型安全与合规体系，降低法律和伦理风险。</li><li>**项目执行：** <ul><li>调研业界AI安全与合规标准，设计了<strong>模型可解释性（XAI）</strong>、<strong>对抗攻击防御</strong>、<strong>数据隐私保护</strong>等功能模块。</li><li>与法律、伦理团队紧密合作，将合规性要求融入产品功能设计，确保平台满足GDPR、CCPA等法规要求。</li><li>推动平台上线后，成功识别并修复了<strong>10+</strong>潜在模型偏见问题，提升了模型的公平性。</li><li>为公司AI产品提供了统一的安全与合规评估标准，降低了<strong>15%</strong>的合规风险。</li></ul></li></ul>",
+        "organization": "百度 (内部项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "PMP 认证项目管理专业人士",
+        "issuer": "PMI",
+        "description": ""
+      },
+      {
+        "date": "2022-09",
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services",
+        "description": ""
+      }
+    ]
+  }
+}

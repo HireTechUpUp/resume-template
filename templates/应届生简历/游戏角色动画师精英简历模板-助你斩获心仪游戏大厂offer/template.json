@@ -1,0 +1,143 @@
+{
+  "id": "1078",
+  "title": "游戏角色动画师精英简历模板：助你斩获心仪游戏大厂Offer",
+  "description": "专为游戏角色动画师量身定制的专业简历模板。此模板突出动画作品集链接、项目经验和技术栈，采用吸睛的视觉设计，帮助你在众多求职者中脱颖而出，直击游戏大厂HR的心扉，轻松斩获心仪Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-youxi-jiaose-donghuashi-jingying-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出作品集展示：预留醒目区域展示动画作品集链接和二维码",
+    "强化项目经验描述：引导清晰阐述项目职责、成果与技术应用",
+    "专业技能模块：细致罗列动画软件、引擎及相关技术能力",
+    "视觉冲击力强：设计风格符合游戏行业审美，彰显艺术与技术结合",
+    "可定制化强：易于根据个人风格和目标公司调整内容与排版"
+  ],
+  "tags": [
+    "应届生简历",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "游戏角色动画师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1078.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-07",
+        "title": "校级“优秀毕业生”称号",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学业成绩、社会实践及综合素质方面的突出表现。"
+      },
+      {
+        "date": "2018-12",
+        "title": "校内游戏设计大赛一等奖",
+        "issuer": "中国传媒大学",
+        "description": "参与团队作品《光影边缘》获得一等奖，负责角色动画设计。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "MotionBuilder",
+          "3ds Max",
+          "ZBrush"
+        ],
+        "category": "3D动画软件"
+      },
+      {
+        "items": [
+          "Unity 3D",
+          "Unreal Engine"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "关键帧动画",
+          "动作捕捉",
+          "骨骼绑定",
+          "动画混合"
+        ],
+        "category": "动画技术"
+      },
+      {
+        "items": [
+          "PBR流程",
+          "实时渲染",
+          "Shader Graph"
+        ],
+        "category": "图形渲染"
+      },
+      {
+        "items": [
+          "角色设计",
+          "团队协作",
+          "版本控制(Git)",
+          "项目管理"
+        ],
+        "category": "设计与协作"
+      }
+    ],
+    "summary": "资深游戏角色动画师，拥有5年以上游戏行业经验，精通3D角色动画制作，熟练运用MotionBuilder、Maya、3ds Max等主流动画软件。擅长根据设计需求，创作富有表现力、流畅自然的动作序列，尤其在PBR流程、实时渲染动画和动作捕捉数据处理方面拥有丰富实战经验。致力于通过精湛的动画技术，提升游戏角色的沉浸感和用户体验，为团队贡献高质量的艺术表现。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2019-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修三维动画、游戏设计、数字影像处理等课程，奠定扎实艺术与技术基础。</li><li>参与多个校内游戏项目开发，负责角色动画设计与实现，熟悉游戏开发流程。</li><li>荣获校级“优秀毕业生”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏角色动画师",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与<strong>多款MMORPG及竞技类游戏</strong>的角色动画制作，包括核心战斗动作、待机、表情等，确保动画与游戏核心玩法高度契合。</li><li>主导开发项目<strong>《星辰远征》</strong>（代号）的角色动画系统优化，通过引入<strong>程序化动画</strong>和<strong>IK骨骼绑定</strong>技术，将动画迭代效率提升<strong>25%</strong>，并显著减少了动画穿插问题。</li><li>负责<strong>动作捕捉数据</strong>的清理、修缮与重定向，将其高效整合进游戏引擎，提升动画真实感和表现力，最终呈现效果获得内部评测<strong>90%</strong>以上满意度。</li><li>与策划、程序团队紧密协作，根据游戏节奏和用户反馈，调整动画表现力，优化用户体验，使核心角色动画流畅度提升<strong>15%</strong>。</li><li>指导初级动画师，分享动画制作技巧与行业最佳实践，帮助团队整体动画水平提升。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "游戏角色动画师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>手游项目《幻世录》</strong>（二次元风格）中<strong>30+</strong>个主要角色及<strong>50+</strong>个NPC的动画制作，涵盖战斗、跑动、表情等全套动作。</li><li>熟练运用<strong>Maya</strong>和<strong>MotionBuilder</strong>进行关键帧动画制作和动作捕捉数据处理，确保动画风格与整体美术风格一致性。</li><li>参与制定<strong>PBR流程</strong>下角色动画的制作规范和标准，将动画资源包体大小优化<strong>10%</strong>，同时保持高质量视觉效果。</li><li>与研发团队紧密合作，解决动画在游戏引擎中的兼容性问题，确保动画在不同平台上的稳定表现。</li><li>通过持续学习和实践，将个人动画制作效率提升了<strong>20%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "毕业设计项目：互动叙事游戏《归途》",
+        "endDate": "2019-06",
+        "startDate": "2018-09",
+        "description": "<ul><li><strong>项目背景：</strong>基于Unity引擎开发的第三人称互动叙事游戏，旨在探索非线性叙事与角色情感表达。</li><li><strong>个人角色：</strong>核心动画师，负责所有主要角色（<strong>3个</strong>）及关键NPC（<strong>5个</strong>）的动画制作。</li><li><strong>核心贡献：</strong><ul><li>独立完成角色骨骼绑定、权重刷制，并制作超过<strong>100套</strong>基础动作和情感动画。</li><li>引入<strong>动画混合树</strong>（Animation Blend Tree）技术，实现角色动作的平滑过渡与自然衔接。</li><li>与程序协作，将动画与<strong>IK系统</strong>、<strong>物理系统</strong>结合，提升角色交互的真实感。</li><li>项目最终获得校级优秀毕业设计奖，动画表现力获得评委高度评价。</li></ul></li></ul>",
+        "organization": "中国传媒大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Autodesk Maya高级认证",
+        "issuer": "Autodesk",
+        "description": "认证对Maya软件的熟练掌握及高级应用能力。"
+      },
+      {
+        "date": "2020-11",
+        "name": "MotionBuilder专家级认证",
+        "issuer": "Autodesk",
+        "description": "认证在MotionBuilder中处理动作捕捉数据、动画重定向及实时动画制作的专家级技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "2516",
+  "title": "全栈开发工程师专业简历模板：助您技术与管理双线发展",
+  "description": "此模板专为全栈开发工程师设计，强调技术深度与项目管理能力的结合。版面布局清晰，突出技术栈、项目经验和解决问题能力，帮助您在众多求职者中脱颖而出。适用于希望展示多技能、寻求技术领导或高级开发岗位的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-quanzhan-kaifa-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈与项目经验",
+    "清晰展示全栈能力",
+    "强调解决问题与创新思维",
+    "专业排版，易于ATS系统识别",
+    "支持个性化定制"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师",
+    "后端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "全栈开发工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2516.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "因在核心业务系统重构项目中的突出贡献而获得此荣誉。"
+      },
+      {
+        "date": "2019-06",
+        "title": "腾讯技术创新奖",
+        "issuer": "腾讯科技",
+        "description": "表彰在用户行为分析系统开发中展现的创新思维和技术实力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Vue.js",
+          "React.js",
+          "TypeScript",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Java (Spring Boot)",
+          "Python (Flask/Django)",
+          "Go"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "Elasticsearch"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Git"
+        ],
+        "category": "云平台与 DevOps"
+      },
+      {
+        "items": [
+          "微服务",
+          "RESTful API",
+          "GraphQL",
+          "高并发",
+          "分布式系统",
+          "MQTT"
+        ],
+        "category": "架构与协议"
+      }
+    ],
+    "summary": "资深全栈开发工程师，拥有8年多元化互联网产品研发经验，精通前端Vue/React、后端Node.js/Java/Python技术栈。擅长高并发、大数据量系统架构设计与优化，具备从需求分析到项目落地的全周期管理能力。致力于通过技术创新驱动业务增长，曾主导多项核心业务系统重构，实现性能提升<strong>30%</strong>，用户体验满意度提升<strong>25%</strong>。寻求全栈开发工程师职位，期待在充满挑战的环境中持续创造价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>等核心课程，奠定坚实理论基础。</li><li>参与多项<strong>校级科研项目</strong>，担任核心开发人员，提升团队协作与问题解决能力。</li><li>荣获<strong>优秀毕业生</strong>、<strong>国家奖学金</strong>等荣誉，GPA<strong>3.8/4.0</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级全栈开发工程师",
+        "endDate": "2024-03",
+        "startDate": "2020-03",
+        "description": "<ul><li>深度参与<strong>核心产品线</strong>（日活用户超<strong>1亿</strong>）的<strong>用户增长与体验优化项目</strong>，负责从前端交互到后端服务接口的全栈开发与维护。</li><li>主导并完成了<strong>推荐算法服务</strong>的<strong>Node.js</strong>重构，将单次请求响应时间从<strong>150ms</strong>降低至<strong>50ms</strong>，并发处理能力提升<strong>2倍</strong>，支撑了亿级流量的稳定运行。</li><li>负责<strong>A/B测试平台</strong>的前后端开发，实现可视化配置与数据实时反馈，帮助产品团队快速迭代功能，提升转化率<strong>15%</strong>。</li><li>引入并推广<strong>Vue 3</strong>和<strong>TypeScript</strong>，优化前端开发规范和组件库，提升开发效率<strong>20%</strong>，减少线上Bug率<strong>10%</strong>。</li><li>参与<strong>分布式缓存系统</strong>（Redis）和<strong>消息队列</strong>（Kafka）的设计与优化，确保系统在高并发场景下的稳定性和数据一致性。</li><li>指导<strong>2名初级工程师</strong>，帮助其快速融入团队并提升技术能力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "全栈开发工程师",
+        "endDate": "2020-02",
+        "startDate": "2016-07",
+        "description": "<ul><li>参与<strong>微信小程序电商平台</strong>的构建与迭代，负责商品管理、订单系统、支付模块等核心功能的<strong>前端（React）</strong>与<strong>后端（Java Spring Boot）</strong>开发。</li><li>独立完成了<strong>用户行为分析系统</strong>的开发，通过<strong>大数据</strong>技术（Hadoop、Spark）对用户数据进行清洗、存储与分析，为运营决策提供数据支持，提升用户留存率<strong>8%</strong>。</li><li>负责<strong>API网关</strong>的设计与实现，统一管理对外接口，提供认证、限流、熔断等功能，确保系统安全与稳定。</li><li>优化数据库（MySQL）查询性能，通过索引优化和SQL重构，使<strong>复杂查询效率提升40%</strong>。</li><li>积极参与代码评审，推动团队采用<strong>敏捷开发</strong>模式，缩短开发周期<strong>15%</strong>。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong> 为实现家庭设备的智能互联与远程控制，提升生活便利性。</li><li><strong>个人角色：</strong> 独立完成系统设计、开发与部署。</li><li><strong>技术栈：</strong> <strong>前端（React Native）</strong>用于移动端App，<strong>后端（Python Flask）</strong>提供API服务，<strong>MQTT</strong>协议进行设备通信，<strong>MongoDB</strong>存储设备状态数据。</li><li><strong>项目成果：</strong> 实现了对智能灯光、空调、门锁等设备的远程控制与状态监控，支持多用户管理。部署后用户反馈良好，成功连接<strong>50+</strong>设备，系统响应延迟低于<strong>100ms</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台重构项目",
+        "endDate": "2022-02",
+        "startDate": "2021-05",
+        "description": "<ul><li><strong>项目背景：</strong> 为应对快速增长的用户量和复杂业务需求，对现有在线教育平台进行技术栈升级与架构重构。</li><li><strong>个人角色：</strong> 核心后端开发负责人，负责课程管理、直播互动模块的后端服务设计与实现。</li><li><strong>技术栈：</strong> <strong>Java Spring Cloud</strong>微服务架构，<strong>Kafka</strong>实现消息队列，<strong>Elasticsearch</strong>提供全文检索，<strong>Kubernetes</strong>进行容器编排。</li><li><strong>项目成果：</strong> 重构后系统并发承载能力提升<strong>3倍</strong>，课程加载时间缩短<strong>25%</strong>。支持<strong>10万+</strong>并发用户同时在线学习和互动，显著提升用户体验和平台稳定性。</li></ul>",
+        "organization": "字节跳动 (工作项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "AWS认证解决方案架构师 - 助理级",
+        "issuer": "Amazon Web Services",
+        "description": "掌握AWS云服务架构设计与部署能力。"
+      },
+      {
+        "date": "2020-11",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum.org",
+        "description": "熟悉敏捷开发流程和Scrum框架，提升项目管理和团队协作效率。"
+      }
+    ]
+  }
+}

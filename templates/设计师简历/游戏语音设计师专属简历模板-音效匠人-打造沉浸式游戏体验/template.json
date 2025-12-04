@@ -1,0 +1,138 @@
+{
+  "id": "1189",
+  "title": "游戏语音设计师专属简历模板：音效匠人，打造沉浸式游戏体验",
+  "description": "此模板专为游戏语音设计师量身定制，突出音效设计、声音合成、语音录制与后期处理等核心技能。版面设计简洁专业，强调项目经验与作品集链接，助力求职者清晰展示在游戏音效领域的技术实力与艺术造诣，快速获得面试机会，加入顶尖游戏开发团队，共同打造引人入胜的听觉盛宴。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-youxi-yuyin-shejishi-zhuan_shu-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出音效设计与制作核心技能",
+    "预留作品集链接展示区域",
+    "强化项目经验与成果呈现",
+    "专业排版，彰显艺术与技术融合"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "设计师简历",
+  "position": "游戏语音设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1189.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》语音系统优化项目中的突出贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "上海市优秀毕业生",
+        "issuer": "上海市教育委员会",
+        "description": "表彰学业成绩优异和综合素质突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "语音合成 (TTS)",
+          "语音识别 (ASR)",
+          "自然语言处理 (NLP)",
+          "声学建模"
+        ],
+        "category": "语音技术"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "category": "编程语言与框架"
+      },
+      {
+        "items": [
+          "Unity",
+          "Unreal Engine",
+          "Wwise",
+          "FMOD"
+        ],
+        "category": "游戏开发与工具"
+      },
+      {
+        "items": [
+          "深度学习",
+          "模型训练与优化",
+          "数据增强",
+          "情感识别"
+        ],
+        "category": "AI与机器学习"
+      },
+      {
+        "items": [
+          "音频编辑",
+          "混音",
+          "音效设计",
+          "录音技术"
+        ],
+        "category": "声音设计与制作"
+      }
+    ],
+    "summary": "资深游戏语音设计师，拥有扎实的音频技术背景和丰富的游戏项目经验。精通语音合成、语音识别和声学建模，擅长运用AI技术提升游戏语音交互体验。致力于为玩家提供沉浸式、高品质的语音内容，有效提升用户参与度和游戏满意度。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、语音信号处理等课程</li><li>参与多项语音技术相关的科研项目，发表SCI论文<strong>1篇</strong></li><li>荣获<strong>优秀毕业生</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏语音设计师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与<strong>《王者荣耀》</strong>、<strong>《和平精英》</strong>等头部游戏的语音系统设计与优化，负责游戏内语音交互、AI语音合成、语音识别等核心模块的研发与落地。</li><li>主导开发了基于<strong>深度学习</strong>的语音情感识别模型，将游戏角色语音情感表现力提升了<strong>25%</strong>，显著增强了玩家代入感。</li><li>优化游戏内语音聊天系统，通过引入<strong>噪声抑制</strong>和<strong>回声消除</strong>技术，语音清晰度提升了<strong>30%</strong>，用户满意度调研中相关评分提高<strong>0.5分</strong>。</li><li>负责游戏角色语音资产的管理与迭代，与配音演员、音效师紧密合作，确保语音内容与游戏世界观高度契合，提升了<strong>15%</strong>的玩家对角色语音的喜爱度。</li><li>探索并引入了<strong>多模态交互技术</strong>，将语音与表情、动作结合，为未来游戏交互模式奠定基础。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "AI语音助理系统",
+        "endDate": "2020-12",
+        "startDate": "2020-03",
+        "description": "<ul><li>独立设计并实现了一款基于<strong>Transformer</strong>架构的AI语音助理系统，集成了语音识别（ASR）、自然语言理解（NLU）和语音合成（TTS）功能。</li><li>系统在特定领域的数据集上，ASR准确率达到<strong>96%</strong>，NLU意图识别准确率达到<strong>92%</strong>。</li><li>利用<strong>Tacotron 2</strong>和<strong>WaveNet</strong>模型进行语音合成，生成语音的自然度（MOS）评分达到<strong>4.2分</strong>。</li><li>项目代码已开源至<strong>GitHub</strong>，获得<strong>100+</strong>星标，展示了扎实的AI语音技术应用能力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "语音算法实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>智能音箱</strong>语音唤醒模块的优化工作，通过数据增强和模型剪枝，将唤醒延迟降低了<strong>20ms</strong>，功耗降低<strong>10%</strong>。</li><li>协助进行语音识别模型的训练和调优，处理<strong>1000小时+</strong>语音数据，提升了模型在嘈杂环境下的鲁棒性。</li><li>对<strong>声学模型</strong>和<strong>语言模型</strong>进行迭代，在内部测试中，识别准确率提升了<strong>1.5%</strong>。</li></ul>",
+        "organization": "百度（上海）人工智能实验室"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-11",
+        "name": "国家计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "337",
+  "title": "实习生高效求职模板：助你斩获心仪Offer",
+  "description": "本实习生简历模板专为在校大学生及应届毕业生设计，旨在帮助你突出学术背景、项目经验和实习成果，即使经验较少也能展现个人潜力。模板布局清晰，重点突出，助你快速吸引招聘官注意，轻松开启职业生涯第一步。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-shixisheng-gaoxiao-qiuzhi-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出教育背景与专业技能",
+    "强化项目经验与实践成果展示",
+    "简洁明了，易于阅读",
+    "可定制化设计，适应不同行业需求"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "实习生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/337.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得，表彰学业成绩和综合表现优异，GPA排名专业前<strong>10%</strong>。"
+      },
+      {
+        "date": "2023-09",
+        "title": "全国大学生数学建模竞赛二等奖",
+        "issuer": "中国工业与应用数学学会",
+        "description": "在全国性竞赛中，通过团队协作解决复杂数学问题，展现了优秀的分析和建模能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "Go"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "MySQL",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "category": "后端框架与数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "VS Code",
+          "Jira"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "category": "数据分析与机器学习"
+      }
+    ],
+    "summary": "作为一名充满热情和学习能力强的实习生，我致力于通过实践将所学理论知识应用于实际项目中。具备出色的问题解决能力、团队协作精神和快速学习新技能的潜力。渴望在充满活力的环境中贡献力量，积极承担责任，并为团队带来价值。我注重细节，追求卓越，期待在实习岗位上持续成长并取得突出成就。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>。</li><li>连续两年获得<strong>校级优秀学生奖学金</strong>，GPA排名前<strong>10%</strong>。</li><li>积极参与学院组织的<strong>创新创业实践项目</strong>，培养了扎实的理论基础和实践应用能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与公司核心产品的功能开发与优化，协助团队完成<strong>3个</strong>新功能模块的开发，提升用户体验。</li><li>负责后端API接口的编写与测试，使用<strong>Python/Java</strong>语言，确保接口的稳定性和高效性，处理<strong>每日百万级</strong>的数据请求。</li><li>参与代码评审，提出优化建议并完成代码重构，使模块代码可维护性提高<strong>20%</strong>。</li><li>通过分析线上日志和用户反馈，定位并解决了<strong>10+</strong>个生产环境的Bug，保障了系统的稳定运行。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-12",
+        "startDate": "2023-09",
+        "description": "<ul><li>作为核心成员，主导开发基于<strong>协同过滤算法</strong>的智能推荐系统，旨在提升用户内容发现效率。</li><li>负责数据预处理、模型训练与评估，利用<strong>Python</strong>和<strong>Pandas</strong>处理了<strong>10万+</strong>条用户行为数据。</li><li>系统上线后，经小范围测试，用户点击率提升<strong>15%</strong>，推荐准确率达到<strong>85%</strong>。</li><li>撰写项目报告及技术文档，分享设计思路与实现细节，获得课程项目<strong>“优秀”</strong>评价。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "科技协会核心成员",
+        "endDate": "2024-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>组织并策划了<strong>5场</strong>技术讲座和<strong>3次</strong>编程竞赛，吸引了超过<strong>500名</strong>学生参与。</li><li>负责协会官网的日常维护和内容更新，确保信息及时准确传达，网站访问量提升<strong>30%</strong>。</li><li>协助指导新生编程入门，提供<strong>1对1</strong>辅导，帮助<strong>20余名</strong>同学掌握基础编程技能。</li><li>培养了出色的组织协调能力和团队合作精神，有效提升了协会的凝聚力和影响力。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩<strong>580分</strong>，具备良好的英语阅读、写作和听力能力。"
+      },
+      {
+        "date": "2023-03",
+        "name": "Python数据分析与可视化证书",
+        "issuer": "Coursera",
+        "description": "完成数据科学相关课程，掌握Python在数据处理和可视化方面的应用。"
+      }
+    ]
+  }
+}

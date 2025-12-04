@@ -1,0 +1,144 @@
+{
+  "id": "2152",
+  "title": "公务员（国考/省考）无经验简历模板",
+  "description": "本模板专为准备参加国考和省考的公务员考生设计，尤其适合应届生或无相关工作经验的应聘者。模板结构清晰，重点突出教育背景、专业技能、实习实践和项目经验，旨在帮助考生有效展示自身潜力，精准匹配公务员招录要求，提高简历筛选通过率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-gongwuyuan-guokao-shengkao-jianli-muban-preview.jpg",
+  "category": "公务员",
+  "features": [
+    "突出政治素养与社会责任感",
+    "强化教育背景和专业优势展示",
+    "优化实习实践与项目经验描述",
+    "符合公务员招录简历规范",
+    "简洁专业，易于阅读和HR筛选"
+  ],
+  "tags": [
+    "应届生简历",
+    "经济学类",
+    "法学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "公务员（国考/省考）",
+  "experience": "应届生/无经验",
+  "industry": "政府机构/公共事业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2152.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "社会实践优秀个人",
+        "issuer": "中国人民大学",
+        "description": "表彰在社会实践活动中表现突出，为社会做出积极贡献的个人"
+      },
+      {
+        "date": "2022-09",
+        "title": "优秀学生奖学金",
+        "issuer": "中国人民大学",
+        "description": "连续三年获得，表彰学业成绩优异和综合表现突出的学生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)",
+          "WPS Office",
+          "Visio"
+        ],
+        "category": "办公软件"
+      },
+      {
+        "items": [
+          "SPSS",
+          "问卷星",
+          "数据收集与整理",
+          "报告撰写"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "公文写作",
+          "会议组织",
+          "信息管理",
+          "档案管理"
+        ],
+        "category": "行政管理"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "公众服务",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "沟通协调"
+      },
+      {
+        "items": [
+          "行政法",
+          "公共政策",
+          "时事政治",
+          "法律法规解读"
+        ],
+        "category": "政策法规"
+      }
+    ],
+    "summary": "具备扎实的政治理论基础和政策理解能力，熟悉行政管理和公共服务流程。在校期间积极参与社会实践和志愿服务，培养了严谨细致的工作作风、出色的沟通协调能力和解决问题的能力。渴望投身公共服务事业，致力于为国家和人民贡献力量，实现个人价值与社会价值的统一。",
+    "education": [
+      {
+        "major": "行政管理",
+        "degree": "法学学士",
+        "school": "中国人民大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：行政法与行政诉讼法、公共政策分析、公共经济学、政治学原理、社会调查方法与统计</li><li>连续三年获得“<strong>优秀学生奖学金</strong>”</li><li>积极参与学术研讨会和讲座，拓宽专业视野，撰写多篇高质量课程论文，其中一篇关于<strong>地方政府治理创新</strong>的论文被评为“<strong>优秀毕业论文</strong>”</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "办公室实习生",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>协助处理日常行政事务，包括文件起草、收发、归档及会议记录整理，确保<strong>95%</strong>以上的文件流转准确无误，提升办公室运行效率</li><li>参与区政府重要会议的会务筹备工作，包括场地布置、设备调试、资料准备等，确保<strong>10余次</strong>大型会议顺利召开</li><li>负责政府官方网站信息的更新与维护，校对发布各类通知公告及政策文件，累计发布信息<strong>50余条</strong>，保障信息传达的及时性和准确性</li><li>协助处理市民来访和电话咨询，耐心解答政策疑问，引导办理相关业务，有效提升市民满意度<strong>10%</strong></li></ul>",
+        "organization": "北京市海淀区人民政府办公室"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部干事",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各类活动的宣传策划与执行，包括海报设计、文案撰写、新媒体平台运营，成功推广<strong>10余场</strong>校园活动，累计覆盖学生超过<strong>5000人次</strong></li><li>独立完成学生会官方微信公众号<strong>50余篇</strong>推文的编辑与发布，平均阅读量提升<strong>15%</strong>，有效扩大了学生会影响力</li><li>组织和协调部门内部成员进行宣传物料制作，确保宣传内容符合学校规定及宣传效果最大化</li></ul>",
+        "organization": "中国人民大学学生会"
+      },
+      {
+        "type": "project",
+        "title": "社区养老服务现状调研项目",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>项目背景：针对北京市X区社区养老服务供给问题，展开深度调研以提出优化建议</li><li>个人角色：项目组核心成员，负责问卷设计、数据收集与分析、报告撰写</li><li>项目执行：<br>  - 负责设计并优化调查问卷，确保数据收集的有效性和全面性<br>  - 在X个社区发放并回收<strong>200份</strong>有效问卷，开展<strong>10次</strong>深度访谈，收集一手数据<br>  - 利用SPSS对收集数据进行统计分析，识别社区养老服务中的<strong>核心痛点</strong>和<strong>需求缺口</strong><br>  - 撰写调研报告，提出<strong>3项</strong>具体可行的政策建议，包括引入社会组织参与、优化社区资源配置等</li><li>项目成果：调研报告获得课程<strong>最高分</strong>，并被学院推荐至地方民政部门作为参考，体现了对公共服务领域的深刻理解和实践能力</li></ul>",
+        "organization": "中国人民大学（课程项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "国家计算机等级考试二级（MS Office高级应用）",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握Word、Excel、PowerPoint等办公软件的高级功能"
+      },
+      {
+        "date": "2021-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语听说读写能力"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "2725",
+  "title": "211高校专属：客户端开发工程师 (iOS/Android) 校招简历模板",
+  "description": "本模板专为211高校客户端开发（iOS/Android方向）应届生及校招生设计。模板结构清晰，重点突出项目经验与技术能力，旨在帮助求职者高效展现专业素养和学习潜力，轻松应对名企校招。排版简洁大气，符合技术岗位招聘偏好，助您在众多简历中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-211-gaoxiao-kehuduan-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "高校分类",
+  "features": [
+    "针对211高校生优化，突出学术背景与项目经验",
+    "iOS/Android开发方向专属模块，精准展现技术栈",
+    "简洁专业排版，符合技术类岗位招聘审美",
+    "引导式内容填写，提升简历制作效率",
+    "强调学习能力与解决问题能力"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "客户端开发工程师",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2725.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级一等奖学金",
+        "issuer": "某211大学",
+        "description": "连续三年获得，表彰学业成绩优异和综合表现突出"
+      },
+      {
+        "date": "2022-09",
+        "title": "优秀学生干部",
+        "issuer": "某211大学",
+        "description": "表彰在学生会工作中的突出贡献和领导能力"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Swift",
+          "Objective-C",
+          "Kotlin",
+          "Java",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "UIKit",
+          "SwiftUI",
+          "Core Data",
+          "GCD",
+          "Alamofire",
+          "SnapKit"
+        ],
+        "category": "iOS开发"
+      },
+      {
+        "items": [
+          "Jetpack Compose",
+          "Android SDK",
+          "Retrofit",
+          "Glide",
+          "Room",
+          "OkHttp"
+        ],
+        "category": "Android开发"
+      },
+      {
+        "items": [
+          "Xcode",
+          "Android Studio",
+          "Git",
+          "Jira",
+          "Figma",
+          "RESTful API"
+        ],
+        "category": "开发工具与技术"
+      },
+      {
+        "items": [
+          "MVC",
+          "MVVM",
+          "组件化",
+          "模块化",
+          "响应式编程"
+        ],
+        "category": "设计模式与架构"
+      },
+      {
+        "items": [
+          "Instruments",
+          "内存分析",
+          "卡顿优化",
+          "网络优化",
+          "Crash分析"
+        ],
+        "category": "性能优化与调试"
+      }
+    ],
+    "summary": "作为一名专注于iOS/Android客户端开发的工程师，我精通Swift、Objective-C、Kotlin和Java，熟练掌握多线程、网络编程及UI布局优化。我擅长从零构建高性能、高可用性的移动应用程序，并具备独立解决复杂技术问题的能力。我渴望将我的技术专长应用于挑战性项目，为用户带来卓越的产品体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "某211大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构与算法、操作系统、计算机网络、面向对象程序设计、移动应用开发、软件工程、编译原理、数据库系统等。</li><li>连续<strong>三年</strong>获得校级<strong>一等奖学金</strong>，并荣获“<strong>优秀学生干部</strong>”称号。</li><li>参与“<strong>大学生创新创业训练计划</strong>”项目，负责移动端原型开发与技术实现。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "iOS开发实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与公司核心产品<strong>亿级日活</strong>APP的iOS客户端开发，负责新功能模块的需求分析、设计与实现。</li><li>独立完成<strong>用户反馈模块</strong>和<strong>内容推荐算法展示优化</strong>，优化后用户反馈提交率提升<strong>15%</strong>，推荐内容点击率提升<strong>8%</strong>。</li><li>负责<strong>内存泄漏</strong>和<strong>卡顿问题</strong>的排查与优化，通过Instruments工具分析并修复了<strong>50+</strong>处内存泄漏，使APP启动速度提升<strong>10%</strong>。</li><li>参与组件化架构设计与重构，提升了代码复用率和开发效率，为后续迭代节省了约<strong>20%</strong>的开发时间。</li><li>熟悉CocoaPods等依赖管理工具，参与构建CI/CD流程，提升了测试与发布效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手APP (iOS/Android)",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为独立开发者，从零开始设计并开发了一款跨平台智能学习助手APP，旨在帮助用户高效管理学习计划和资源。</li><li><strong>iOS端</strong>采用<strong>SwiftUI</strong>构建用户界面，集成<strong>Core Data</strong>进行数据持久化，实现学习任务管理、番茄钟计时、笔记记录等功能。</li><li><strong>Android端</strong>使用<strong>Kotlin</strong>和<strong>Jetpack Compose</strong>，集成<strong>Room Persistence Library</strong>，实现功能与iOS端对齐，并针对Android特性进行优化。</li><li>集成第三方<strong>AI问答接口</strong>，实现智能答疑功能，提升用户学习效率。</li><li>通过<strong>Git</strong>进行版本控制，遵循<strong>MVC/MVVM</strong>设计模式，确保代码质量和可维护性。</li><li>APP在应用商店上线后，累计获得<strong>500+</strong>下载量，用户活跃度达到<strong>40%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责技术部日常管理及人员培训，组织并实施了<strong>3次</strong>技术分享会，提升部门成员技术能力。</li><li>主导开发并维护学生会官方网站及微信小程序，支持校内各项活动线上报名与信息发布，服务学生用户<strong>5000+</strong>。</li><li>成功组织<strong>1次</strong>校园编程竞赛，吸引了<strong>100+</strong>名学生参与，提升了学生会影响力。</li></ul>",
+        "organization": "某211大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "CET-6"
+      }
+    ]
+  }
+}

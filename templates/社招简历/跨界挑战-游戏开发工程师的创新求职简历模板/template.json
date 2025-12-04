@@ -1,0 +1,163 @@
+{
+  "id": "918",
+  "title": "跨界挑战：游戏开发工程师的创新求职简历模板",
+  "description": "本模板专为有志于游戏开发领域的工程师设计，尤其适合具备其他技术背景，希望通过简历突出跨界能力和学习潜力的求职者。模板结构清晰，强调项目经验和技术栈，助您在竞争激烈的游戏行业脱颖而出，展现您的创新思维和对游戏的热情。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-kua-jie-tiao-zhan-you-xi-kai-fa-gong-cheng-shi-chuang-xin-qiu-zhi-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出跨界背景与学习能力",
+    "强化项目经验展示模块",
+    "个性化技能图谱设计",
+    "适应游戏行业招聘偏好",
+    "简洁专业，易于阅读"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "转行简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏开发工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/918.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学业成绩、科研成果和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2016-09",
+        "title": "校级奖学金",
+        "issuer": "华中科技大学",
+        "description": "连续四年获得此奖项，表彰学业成绩和综合表现优秀的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity3D",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "C++",
+          "Python",
+          "C#",
+          "Lua"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "DirectX",
+          "OpenGL",
+          "Vulkan",
+          "PBR",
+          "Shader"
+        ],
+        "category": "图形学与渲染"
+      },
+      {
+        "items": [
+          "TCP/IP",
+          "UDP",
+          "多线程",
+          "分布式系统"
+        ],
+        "category": "网络与并发"
+      },
+      {
+        "items": [
+          "算法优化",
+          "数据结构设计",
+          "性能调优"
+        ],
+        "category": "数据结构与算法"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce",
+          "Jira",
+          "VSCode",
+          "Visual Studio"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "作为一名经验丰富的游戏开发工程师，我专注于游戏客户端与服务器端的架构设计与开发，精通C++、Python及常用游戏引擎。我具备卓越的问题解决能力和团队协作精神，致力于通过技术创新提升游戏性能和玩家体验。我的职业目标是加入一家富有创新精神的游戏公司，共同打造高品质、富有影响力的游戏产品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：<strong>游戏引擎架构</strong>、<strong>图形学</strong>、<strong>人工智能</strong>、<strong>分布式系统</strong>等。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li><li>参与多项科研项目，发表<strong>SCI论文1篇</strong>，<strong>EI论文2篇</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>面向对象程序设计</strong>。</li><li>连续四年获得<strong>校级奖学金</strong>。</li><li>担任学院<strong>学生会技术部部长</strong>，负责学院网站及信息系统的开发与维护。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏客户端工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责核心自研<strong>MMORPG手游《幻境征途》</strong>的客户端架构设计与功能开发。</li><li>主导性能优化工作，通过<strong>Shader优化</strong>、<strong>模型LOD</strong>、<strong>合批渲染</strong>等技术，使游戏帧率在主流设备上稳定提升<strong>25%</strong>，CPU占用降低<strong>18%</strong>。</li><li>设计并实现了<strong>PBR材质系统</strong>与<strong>动态天气系统</strong>，提升游戏画面表现力，获得玩家群体<strong>90%</strong>以上好评。</li><li>参与新一代<strong>游戏引擎</strong>的模块化开发，负责<strong>渲染管线</strong>和<strong>资源管理模块</strong>的迭代，新模块上线后加载速度提升<strong>30%</strong>，内存占用降低<strong>10%</strong>。</li><li>协助团队解决复杂技术难题，如<strong>网络同步延迟</strong>与<strong>内存泄漏</strong>问题，确保游戏稳定运行，线上故障率降低<strong>15%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "多人在线实时对战游戏《星际争霸：重铸》",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>项目背景：为探索<strong>高性能网络同步</strong>与<strong>复杂AI行为树</strong>在游戏中的应用而开发的个人独立项目。</li><li>个人角色：<strong>核心开发者</strong>，负责游戏所有客户端与服务器端逻辑。</li><li>技术栈：<strong>Unity3D</strong> (客户端), <strong>C#</strong>, <strong>Photon PUN</strong> (网络), <strong>NavMesh</strong> (AI寻路)。</li><li>核心实现：<br><ul><li>设计并实现<strong>帧同步</strong>与<strong>状态同步</strong>相结合的网络同步方案，确保在<strong>200ms</strong>延迟下游戏体验流畅，无明显卡顿。</li><li>开发了基于<strong>行为树</strong>的AI系统，支持多达<strong>10种不同单位</strong>的智能决策，AI决策响应时间平均低于<strong>50ms</strong>。</li><li>实现了<strong>可破坏环境</strong>与<strong>物理模拟</strong>，提升战斗反馈的真实感。</li></ul></li><li>项目价值：通过此项目深入理解了复杂网络游戏的开发挑战，并验证了多种<strong>优化策略</strong>的有效性，为后续商业项目打下坚实基础。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于UE5的开放世界RPG原型《遗落之地》",
+        "endDate": "2022-05",
+        "startDate": "2021-09",
+        "description": "<ul><li>项目背景：旨在探索<strong>虚幻引擎5</strong>的最新特性，如<strong>Lumen</strong>、<strong>Nanite</strong>在大型开放世界游戏中的应用。</li><li>个人角色：<strong>项目组长</strong>，负责整体架构设计、核心战斗系统以及部分美术资产整合。</li><li>技术栈：<strong>Unreal Engine 5</strong>, <strong>C++</strong>, <strong>蓝图</strong>。</li><li>核心实现：<br><ul><li>搭建了<strong>大型开放世界场景</strong>，利用<strong>Nanite</strong>和<strong>Lumen</strong>实现高细节度渲染，平均帧率保持在<strong>60FPS</strong>以上。</li><li>设计并实现了<strong>非线性任务系统</strong>与<strong>动态昼夜循环</strong>，增强游戏世界的沉浸感。</li><li>开发了基于<strong>行为树</strong>和<strong>状态机</strong>的AI系统，支持<strong>3种不同敌人类型</strong>的战斗逻辑，提升战斗体验。</li></ul></li><li>项目价值：成功验证了UE5在大型项目开发中的高效性，并获得了<strong>校级优秀毕业设计</strong>的荣誉，为个人在游戏引擎深度开发方面积累了宝贵经验。</li></ul>",
+        "organization": "大学毕业设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "高级软件架构师认证",
+        "issuer": "中国软件行业协会",
+        "description": "证明在软件系统架构设计与优化方面的专业能力。"
+      },
+      {
+        "date": "2020-11",
+        "name": "C++高级程序设计证书",
+        "issuer": "Microsoft",
+        "description": "证明在C++语言及面向对象设计方面的高级技能。"
+      }
+    ]
+  }
+}

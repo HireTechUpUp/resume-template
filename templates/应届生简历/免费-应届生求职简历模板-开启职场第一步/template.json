@@ -1,0 +1,140 @@
+{
+  "id": "326",
+  "title": "【免费】应届生求职简历模板：开启职场第一步",
+  "description": "专为应届毕业生量身定制的免费简历模板，突出教育背景、实习经历和社会实践，帮助你清晰展现个人优势和潜力，轻松应对校招和实习申请，助你赢在职场起跑线。设计简洁专业，易于编辑，让你快速拥有高质量简历。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-ying-jie-sheng-qiu-zhi-mian-fei-jian-li-mo-ban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "免费使用，无额外费用",
+    "突出教育背景与学术成就",
+    "强调实习与项目经验",
+    "简洁专业，符合校招标准",
+    "易于编辑，快速上手"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "计算机类",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "无经验",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/326.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，表彰学业成绩优异及综合表现突出，GPA排名专业前<strong>10%</strong>。"
+      },
+      {
+        "date": "2022-05",
+        "title": "“挑战杯”大学生课外学术科技作品竞赛三等奖",
+        "issuer": "上海交通大学",
+        "description": "参与“基于大数据分析的城市交通优化系统”项目，负责前端数据可视化部分。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript (ES6+)",
+          "TypeScript"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "React.js",
+          "Vue.js",
+          "Redux",
+          "Vuex"
+        ],
+        "category": "前端框架与库"
+      },
+      {
+        "items": [
+          "Ant Design",
+          "Element UI",
+          "Webpack",
+          "Git"
+        ],
+        "category": "UI框架与工具"
+      },
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "数据结构",
+          "算法"
+        ],
+        "category": "编程语言与基础"
+      },
+      {
+        "items": [
+          "RESTful API",
+          "性能优化",
+          "响应式设计",
+          "跨浏览器兼容"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "积极主动、学习能力强的应届毕业生，熟练掌握前端开发技术栈，包括HTML、CSS、JavaScript、React和Vue。在校期间积极参与多个项目开发，具备扎实的编程基础和解决问题的能力。渴望在前端开发领域深耕，致力于通过技术创新为用户带来卓越的产品体验，期待在充满活力的团队中贡献力量并实现个人价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、数据库原理、<strong>Web前端开发</strong>、<strong>软件工程</strong>等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名专业前<strong>10%</strong>。</li><li>积极参与<strong>学科竞赛</strong>与<strong>科研项目</strong>，提升理论与实践结合能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "在线教育平台前端开发",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景</strong>：独立开发一款支持在线课程学习、答疑互动、作业提交等功能的教育平台前端，旨在提升用户学习体验。</li><li><strong>技术栈</strong>：<strong>React</strong>、<strong>Redux</strong>、<strong>Ant Design</strong>、Axios、Webpack。</li><li><strong>职责与贡献</strong>：<ul><li>负责整体前端架构设计与模块划分，实现了响应式布局，适配PC和移动端，提升用户体验<strong>20%</strong>。</li><li>独立完成课程列表、课程详情、在线播放器、用户中心等核心模块的开发，确保功能<strong>准确性98%</strong>。</li><li>优化组件渲染性能，通过按需加载和状态管理，将页面加载速度提升<strong>15%</strong>。</li><li>集成第三方<strong>富文本编辑器</strong>和<strong>视频播放器</strong>，支持多种教学资源展示。</li></ul></li><li><strong>项目成果</strong>：成功搭建一个功能完善、交互流畅的在线教育平台前端原型，为后续后端集成奠定坚实基础。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景</strong>：与团队成员合作，开发一个基于<strong>Vue.js</strong>的智能家居控制系统前端界面，实现对家中智能设备的远程控制和状态监控。</li><li><strong>技术栈</strong>：<strong>Vue.js</strong>、Vuex、Element UI、Node.js（模拟后端）。</li><li><strong>职责与贡献</strong>：<ul><li>负责系统登录、设备列表展示、设备状态实时更新等界面的设计与开发。</li><li>通过<strong>WebSocket</strong>实现前端与后端的数据实时通信，确保设备状态更新延迟低于<strong>100ms</strong>。</li><li>实现了设备分组、场景模式设置等功能，提升用户操作便利性<strong>30%</strong>。</li><li>参与接口联调与前端单元测试，代码覆盖率达到<strong>85%</strong>，有效减少Bug数量。</li></ul></li><li><strong>项目成果</strong>：成功构建一个稳定、高效的智能家居控制前端，获得课程设计<strong>优秀评价</strong>。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会技术部成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>参与校内各项活动的技术支持，包括网站维护、海报制作、现场设备调试等。</li><li>负责学生会官网的日常更新与功能优化，确保网站<strong>稳定运行99.9%</strong>。</li><li>协助组织策划多场校园技术分享会，累计服务<strong>500+</strong>学生。</li><li>培养了良好的团队协作能力和沟通能力。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "全国计算机等级考试二级（C语言）",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

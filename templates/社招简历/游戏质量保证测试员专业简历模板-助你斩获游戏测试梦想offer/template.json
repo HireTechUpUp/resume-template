@@ -1,0 +1,160 @@
+{
+  "id": "1201",
+  "title": "游戏质量保证测试员专业简历模板：助你斩获游戏测试梦想Offer",
+  "description": "本模板专为游戏行业质量保证测试员设计，突出游戏测试经验、技能和项目成果。采用简洁专业的布局，强调核心竞争力，如Bug追踪、测试用例设计、自动化测试等。适用于有一定经验或希望进入游戏行业的测试专业人士，助您在竞争激烈的游戏行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-youxi-zhiliang-baozheng-ceshiyuan-jianli-muban-preview.jpg",
+  "category": "游戏行业",
+  "features": [
+    "突出游戏测试项目经验及成果",
+    "强化Bug管理与缺陷报告能力展示",
+    "专业技能模块，涵盖各类测试工具与方法",
+    "简洁布局，信息直观，易于HR快速筛选",
+    "针对游戏行业特点优化内容呈现"
+  ],
+  "tags": [
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏质量保证测试员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1201.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、社会实践及综合素质方面的突出表现"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩优异获得此项荣誉"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 188-8888-8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "功能测试",
+          "性能测试",
+          "兼容性测试",
+          "回归测试",
+          "接口测试",
+          "白盒测试",
+          "黑盒测试"
+        ],
+        "category": "测试方法与理论"
+      },
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "Bugzilla",
+          "Tapd",
+          "Postman",
+          "Fiddler",
+          "PerfDog"
+        ],
+        "category": "测试工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "SQL",
+          "Shell脚本"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "Airtest",
+          "Pytest"
+        ],
+        "category": "自动化测试"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "SQL Server"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Android",
+          "iOS",
+          "PC"
+        ],
+        "category": "游戏引擎与平台"
+      }
+    ],
+    "summary": "资深游戏质量保证测试员，具备扎实的测试理论基础与丰富的游戏测试经验。精通多平台游戏测试流程与方法，擅长缺陷追踪、性能分析及自动化测试工具运用。致力于通过严谨的测试流程和高效的问题解决能力，确保游戏产品高质量上线，为玩家提供卓越的游戏体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、数据库原理、<strong>游戏设计与开发</strong></li><li>荣获<strong>校级奖学金</strong>多次，积极参与<strong>软件测试</strong>相关课程项目</li><li>毕业设计项目：基于Unity的<strong>3D动作游戏</strong>开发与测试，负责<strong>模块测试</strong>及<strong>性能优化</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏质量保证测试员",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>大型MMORPG手游</strong>《星辰纪元》的<strong>全生命周期测试</strong>，包括功能测试、兼容性测试、性能测试、回归测试及版本验收，确保产品质量达标。</li><li>主导设计并执行<strong>测试用例集</strong>，覆盖率提升<strong>15%</strong>，有效捕获核心系统缺陷。通过优化测试流程，将<strong>关键路径缺陷发现率提升至95%</strong>。</li><li>使用<strong>Jira</strong>、<strong>TestLink</strong>等工具进行缺陷管理与测试进度追踪，协同开发团队高效解决问题，平均缺陷修复周期缩短<strong>20%</strong>。</li><li>参与自动化测试脚本的编写与维护，使用<strong>Python</strong>和<strong>Selenium</strong>实现<strong>UI自动化测试</strong>，每日自动化测试执行效率提升<strong>30%</strong>，减少重复性人工测试工作量。</li><li>对游戏服务器稳定性、客户端性能（帧率、内存占用）进行深度分析与优化建议，协助优化后，游戏<strong>平均帧率提升10%</strong>，<strong>闪退率降低5%</strong>。</li><li>撰写详细的测试报告与风险评估，为项目决策提供准确数据支持，成功保障<strong>3个大型版本</strong>及<strong>12个小型版本</strong>的按时高质量上线。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研策略游戏《部落崛起》测试项目",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景：</strong>独立开发一款基于Unity的PC端策略游戏，旨在实践游戏开发与测试流程。</li><li><strong>个人角色：</strong>负责项目<strong>整体测试策略</strong>制定、测试用例设计与执行、缺陷管理及性能分析。</li><li><strong>关键技术与方法：</strong>运用<strong>黑盒测试</strong>和<strong>白盒测试</strong>方法，进行功能、性能、兼容性等多维度测试。使用<strong>Fiddler</strong>抓包分析网络请求，<strong>PerfDog</strong>进行性能监控。</li><li><strong>项目成果与业务影响：</strong>累计发现并定位<strong>超过100个缺陷</strong>，包括逻辑漏洞、UI异常、性能瓶颈等，确保了游戏核心玩法的稳定性和流畅性。通过优化资源加载策略，游戏<strong>启动时间缩短15%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "游戏社团核心成员",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>积极参与社团组织的各类<strong>游戏开发与测试活动</strong>，协助组织并参与<strong>校内游戏Jam</strong>活动，负责多个参赛作品的<strong>功能测试</strong>与<strong>崩溃复现</strong>。</li><li>协助指导新生进行游戏测试基础知识学习，分享测试经验与技巧，提升团队整体测试水平。</li><li>组织并参与<strong>游戏故障分析讨论会</strong>，累计分析<strong>超过50个</strong>真实游戏缺陷案例，提升问题定位与解决能力。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "软件测试工程师（中级）",
+        "issuer": "中国软件评测中心",
+        "description": "证明具备扎实的软件测试理论知识与实践能力"
+      },
+      {
+        "date": "2021-11",
+        "name": "ISTQB认证测试工程师基础级",
+        "issuer": "ISTQB",
+        "description": "国际认可的软件测试专业认证"
+      }
+    ]
+  }
+}

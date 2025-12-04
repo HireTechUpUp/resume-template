@@ -1,0 +1,153 @@
+{
+  "id": "284",
+  "title": "应届生求职优选：大学生个人简历范本",
+  "description": "本模板专为大学生及应届毕业生设计，简洁明了，突出教育背景、实习经历和项目成果。通过清晰的版面布局和重点内容展示，帮助毕业生在众多求职者中脱颖而出，获得心仪的面试机会。适用于校招、实习以及初入职场的各类求职场景。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-daxuesheng-geren-jianli-yangben-yingjiesheng-youxuan-preview.jpg",
+  "category": "通用类",
+  "features": [
+    "为应届生量身定制，突出学业和实践能力",
+    "简洁排版，信息一目了然，快速抓住HR眼球",
+    "可灵活调整模块，适应不同专业和求职方向",
+    "提供专业措辞建议，助力内容优化"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "教育行业",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生个人",
+  "experience": "应届生",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/284.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得校级奖学金，表彰学业成绩优异"
+      },
+      {
+        "date": "2023-05",
+        "title": "ACM国际大学生程序设计竞赛省级二等奖",
+        "issuer": "中国计算机学会",
+        "description": "在省级竞赛中表现出色，体现了优秀的算法设计和编程能力"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "Flask",
+          "Node.js"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "IntelliJ IDEA"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "数据结构与算法",
+          "操作系统",
+          "计算机网络",
+          "Linux"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "作为一名积极进取、成绩优异的大学生，我具备扎实的学业基础和多领域的实践经验。我擅长团队协作与沟通，熟练掌握多项专业技能，并致力于通过持续学习和实践，在未来的职业生涯中创造价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "工学学士",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构</strong>、<strong>算法分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>等</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>5%</strong></li><li>参与多项科研项目，并在<strong>ACM国际大学生程序设计竞赛</strong>中获得省级二等奖</li><li>积极参与学生社团活动，担任<strong>学生会科技部干事</strong>，组织并策划多场技术分享会</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>参与<strong>微信小程序</strong>的后端开发与维护，负责新功能模块的设计与实现，提升了用户体验评分<strong>8%</strong></li><li>协助优化现有API接口性能，通过引入<strong>缓存机制</strong>，使接口响应时间平均缩短<strong>15%</strong></li><li>独立完成<strong>单元测试</strong>和<strong>集成测试</strong>，确保代码质量，减少线上BUG发生率<strong>20%</strong></li><li>与产品经理、前端开发人员紧密协作，参与需求评审和技术方案讨论，确保项目按时交付</li></ul>",
+        "organization": "腾讯科技（上海）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2024-01",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立设计并开发一款基于<strong>协同过滤算法</strong>的智能推荐系统，用于电影推荐场景</li><li>使用<strong>Python</strong>、<strong>Pandas</strong>、<strong>Scikit-learn</strong>进行数据处理、模型训练与评估，推荐准确率达到<strong>85%</strong></li><li>构建<strong>RESTful API</strong>接口，支持用户个性化推荐服务，系统并发处理能力达到<strong>100请求/秒</strong></li><li>项目代码已托管至<strong>GitHub</strong>，并撰写详细的技术文档，方便后续迭代与维护</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "科技部干事",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>策划并组织了<strong>5场</strong>技术交流沙龙和<strong>3次</strong>编程竞赛，累计吸引超过<strong>500名</strong>学生参与</li><li>负责学生会官方微信公众号的技术内容撰写与发布，文章阅读量平均提升<strong>25%</strong></li><li>协调外部资源，成功邀请<strong>3位</strong>知名企业技术专家来校进行讲座，拓展学生视野</li><li>提升了组织协调能力和活动执行力，获得了学生会优秀干事称号</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-06",
+        "name": "全国计算机等级考试二级（Python）",
+        "issuer": "教育部考试中心",
+        "description": "证明具备扎实的Python编程能力"
+      },
+      {
+        "date": "2022-12",
+        "name": "英语六级证书（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "证明具备较强的英语听说读写能力"
+      }
+    ]
+  }
+}

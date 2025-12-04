@@ -1,0 +1,164 @@
+{
+  "id": "2140",
+  "title": "【高阶算法】自动驾驶算法工程师精选简历模板",
+  "description": "本模板专为自动驾驶算法工程师量身定制，突出展示核心算法能力、项目经验和技术栈。排版专业，逻辑清晰，助您在众多简历中脱颖而出，获得心仪的自动驾驶领域职位。适用于资深或有潜力的算法工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-zidong-jiashi-suanfa-gongchengshi-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出算法核心竞争力",
+    "强化项目经验与成果展示",
+    "优化技术栈呈现方式",
+    "专业排版，提升阅读体验",
+    "针对自动驾驶行业特性优化"
+  ],
+  "tags": [
+    "AI人工智能",
+    "技术开发",
+    "程序员简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "自动驾驶算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2140.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予在学业成绩、科研创新和社会实践等方面表现突出的优秀研究生。"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在校期间综合表现优异，具备良好职业素养和发展潜力的毕业生。"
+      },
+      {
+        "date": "2020-05",
+        "title": "蓝桥杯全国软件和信息技术专业人才大赛一等奖",
+        "issuer": "工业和信息化部人才交流中心",
+        "description": "在C/C++程序设计赛道中，凭借扎实的算法功底和编程能力获得全国一等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Linux Bash"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ROS",
+          "Apollo",
+          "Autoware"
+        ],
+        "category": "自动驾驶框架"
+      },
+      {
+        "items": [
+          "目标检测 (YOLO, PointRCNN)",
+          "语义分割",
+          "点云处理 (PCL)"
+        ],
+        "category": "感知算法"
+      },
+      {
+        "items": [
+          "IMU/GNSS融合",
+          "SLAM",
+          "高精地图"
+        ],
+        "category": "定位与建图"
+      },
+      {
+        "items": [
+          "轨迹预测",
+          "运动规划",
+          "决策算法"
+        ],
+        "category": "预测与规划"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "TensorRT"
+        ],
+        "category": "深度学习框架"
+      }
+    ],
+    "summary": "作为一名经验丰富的自动驾驶算法工程师，我专注于感知、预测和规划领域，具备深厚的C++/Python开发功底以及ROS、PCL等核心工具使用经验。我致力于通过优化算法提升车辆的自主决策能力和行驶安全性，渴望在创新驱动的环境中，贡献技术专长，推动自动驾驶技术迈向新的高度。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：高级数据结构、算法设计与分析、机器学习、深度学习、计算机视觉、机器人学、自动驾驶系统</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>，以优异成绩毕业</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：C++程序设计、数据结构、操作系统、计算机网络、人工智能导论</li><li>在校期间积极参与各类编程竞赛，曾获<strong>“蓝桥杯”</strong>全国软件和信息技术专业人才大赛一等奖</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "自动驾驶算法实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>高精地图建图与定位模块</strong>的研发，负责IMU与GNSS融合定位算法的优化与实现，将定位精度从<strong>1.5米</strong>提升至<strong>0.5米</strong>，显著提高了车辆在无GPS信号区域的定位鲁棒性。</li><li>协助开发基于<strong>激光雷达点云</strong>的<strong>目标检测与跟踪算法</strong>，优化聚类与分割策略，使平均检测召回率提升<strong>8%</strong>，虚警率降低<strong>5%</strong>。</li><li>负责<strong>ROS</strong>环境下算法模块的集成与测试，编写单元测试与系统测试用例，确保代码质量与系统稳定性。</li><li>参与<strong>传感器数据标定</strong>工具的开发与维护，包括相机、激光雷达、IMU等多传感器协同标定，将标定效率提升<strong>20%</strong>。</li></ul>",
+        "organization": "地平线机器人"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的自动驾驶感知系统",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>设计并实现了一套基于<strong>YOLOv7</strong>和<strong>PointRCNN</strong>的自动驾驶感知系统，用于<strong>2D图像目标检测</strong>和<strong>3D点云目标检测</strong>，支持车辆、行人、自行车等多种目标识别。</li><li>负责数据集的预处理、模型训练与调优，在KITTI数据集上，<strong>2D目标检测平均精度（mAP）达到85%</strong>，<strong>3D目标检测平均精度达到78%</strong>。</li><li>利用<strong>TensorRT</strong>对模型进行部署优化，将推理速度提升<strong>3倍</strong>，满足实时性要求。</li><li>在<strong>ROS</strong>仿真环境中对感知系统进行集成测试，验证了系统在复杂交通场景下的鲁棒性与准确性。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "project",
+        "title": "多传感器融合定位系统开发",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立设计并开发了一套基于<strong>卡尔曼滤波（EKF/UKF）</strong>和<strong>粒子滤波</strong>的多传感器融合定位算法，融合GPS、IMU、轮速计和激光雷达数据，实现车辆高精度定位。</li><li>在实际道路测试中，系统定位精度在城市峡谷区域优于<strong>0.3米</strong>，相比单一GPS定位精度提升<strong>60%</strong>。</li><li>利用<strong>C++</strong>和<strong>Eigen库</strong>高效实现算法，并进行多线程优化，确保算法实时运行。</li><li>撰写并提交了毕业论文，获得了<strong>“优秀毕业设计”</strong>荣誉。</li></ul>",
+        "organization": "上海交通大学（毕业设计）"
+      },
+      {
+        "type": "organization",
+        "title": "机器人协会技术部部长",
+        "endDate": "2020-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>负责组织和指导协会成员进行机器人项目开发，包括<strong>ROS</strong>基础、<strong>SLAM</strong>算法、机器人控制等技术培训，累计培养<strong>50余名</strong>新成员。</li><li>主导开发了<strong>“智能搬运机器人”</strong>项目，负责运动规划和路径优化模块，使机器人寻路效率提升<strong>15%</strong>。</li><li>组织并参与<strong>RoboMaster</strong>机器人大赛，带领团队获得<strong>华中赛区二等奖</strong>。</li></ul>",
+        "organization": "华中科技大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "大学英语六级证书",
+        "issuer": "全国大学英语四、六级考试委员会",
+        "description": "CET-6，分数：580"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "3268",
+  "title": "匠心独运：专业铣工简历模板，助你技艺出众，脱颖而出",
+  "description": "此铣工简历模板专为CNC铣工、普通铣工、数控铣床操作员等机械制造领域专业人士设计。模板布局清晰，突出技能专长、项目经验和职业成就，助您在众多求职者中脱颖而出，获得心仪的职位。模板强调实际操作能力和解决问题的经验，是展现您精湛技艺的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-jiangxin-duyun-zhuanye-xigong-jianli-muban-zhu-ni-jiyi-chuzhong-tuoying-erchu-preview.jpg",
+  "category": "工学类",
+  "features": [
+    "突出技能专长与设备操作能力",
+    "优化项目经验展示模块",
+    "强调安全生产与质量意识",
+    "简洁专业的设计风格，提升可读性"
+  ],
+  "tags": [
+    "传统手艺类",
+    "机械类",
+    "制造业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "铣工",
+  "experience": "未指定",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3268.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "上海精密机械制造有限公司",
+        "description": "表彰在生产效率和产品质量方面做出的突出贡献。"
+      },
+      {
+        "date": "2022-06",
+        "title": "技能竞赛一等奖",
+        "issuer": "上海市职业技能鉴定中心",
+        "description": "在铣工技能大赛中，以精湛的技艺和高效的完成度荣获第一名。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "数控铣床",
+          "普通铣床",
+          "三轴/五轴加工",
+          "精密加工"
+        ],
+        "category": "铣削加工"
+      },
+      {
+        "items": [
+          "FANUC",
+          "SIEMENS",
+          "G/M代码",
+          "CAM软件"
+        ],
+        "category": "数控编程"
+      },
+      {
+        "items": [
+          "机械制图",
+          "公差配合",
+          "刀具选择",
+          "切削参数优化"
+        ],
+        "category": "机械识图与工艺"
+      },
+      {
+        "items": [
+          "日常点检",
+          "故障排除",
+          "预防性维护"
+        ],
+        "category": "设备维护"
+      },
+      {
+        "items": [
+          "尺寸检测",
+          "形位公差控制",
+          "质量标准"
+        ],
+        "category": "质量控制"
+      }
+    ],
+    "summary": "资深铣工，拥有X年精密机械加工经验，熟练掌握各类铣床操作与维护，精通图纸解读、工艺规划及刀具选择。致力于通过精湛的技艺与高效的生产，确保产品质量达到最高标准，为企业提质增效贡献力量。具备良好的团队协作与问题解决能力。",
+    "education": [
+      {
+        "major": "数控技术应用",
+        "degree": "技工",
+        "school": "上海市高级技工学校",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>系统学习机械制图、金属材料与热处理、数控编程与操作等专业知识。</li><li>熟练掌握铣削、车削、磨削等基本加工工艺，并实践操作各类机床。</li><li>参与毕业设计项目，负责精密零件的数控铣削加工，精度达到<strong>±0.02mm</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级铣工",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责各类精密工件的铣削加工，包括复杂曲面、槽、孔等，严格按照图纸和工艺要求进行操作，产品合格率保持在<strong>99.5%</strong>以上。</li><li>熟练操作<strong>三轴、五轴数控铣床</strong>及普通铣床，精通<strong>FANUC、SIEMENS</strong>等主流数控系统编程与调试，确保加工过程的稳定性和精度。</li><li>独立完成刀具的选择、安装与校准，优化切削参数，有效将加工效率提升<strong>10%</strong>，同时延长刀具使用寿命。</li><li>定期对铣床设备进行日常点检、维护与保养，及时发现并解决设备故障，确保设备<strong>98%</strong>的正常运行时间。</li><li>参与新产品试制和工艺改进，提出多项合理化建议，累计为公司节约生产成本约<strong>XX万元</strong>。</li><li>指导新入职铣工进行技能培训和操作规范学习，协助团队提升整体加工水平。</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      },
+      {
+        "type": "project",
+        "title": "高精度模具零件加工项目",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为满足客户对高精度模具零件的需求，公司启动该项目，要求加工精度达到<strong>0.01mm</strong>级别。</li><li><strong>个人角色：</strong> 核心铣工，负责关键模具型腔及镶件的精密铣削加工。</li><li><strong>项目执行：</strong> 深入分析零件图纸及技术要求，制定详细的铣削工艺路线。利用<strong>五轴数控铣床</strong>进行复杂曲面加工，并通过多次试切和测量，精确调整刀具路径和切削参数。严格控制加工过程中的变形和热影响，确保零件尺寸和形位公差。</li><li><strong>项目成果：</strong> 成功完成<strong>15套</strong>高精度模具零件的加工任务，所有零件均通过三坐标测量仪检测，精度达到设计要求，合格率<strong>100%</strong>，为后续模具组装和产品生产提供了有力保障，项目提前<strong>1周</strong>完成。</li></ul>",
+        "organization": "上海精密机械制造有限公司 (内部项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-10",
+        "name": "高级铣工职业资格证书",
+        "issuer": "中华人民共和国人力资源和社会保障部"
+      },
+      {
+        "date": "2021-07",
+        "name": "数控机床操作与编程证书",
+        "issuer": "上海市职业技能鉴定中心"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "471",
+  "title": "资深提示词工程师求职模板：优化人机交互，打造AI高效沟通",
+  "description": "本模板专为资深提示词工程师精心设计，突出求职者在优化人机交互、提升AI模型沟通效率方面的核心能力和项目经验。模板结构清晰，强调Prompt Engineering、自然语言处理和用户体验设计等关键技能，助您在AI领域脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-zhishen-tishici-gongchengshi-muban-renji-jiaohu-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出Prompt Engineering核心技能",
+    "强调优化人机交互与效率提升",
+    "专业项目经验展示模块",
+    "适配AI、AIGC等新兴行业",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "AI人工智能",
+    "提示词工程师",
+    "AIGC创作者",
+    "提示词工程师",
+    "3-5年经验"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "资深提示词工程师",
+  "experience": "3-5年",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/471.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动年度技术创新奖",
+        "issuer": "字节跳动",
+        "description": "表彰在AI应用创新和提示工程领域做出的突出贡献。"
+      },
+      {
+        "date": "2020-01",
+        "title": "百度优秀新人奖",
+        "issuer": "百度",
+        "description": "奖励在自然语言处理算法优化方面的杰出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.user@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Prompt Engineering",
+          "Chain-of-Thought",
+          "Few-shot Learning",
+          "RAG",
+          "Agentic Workflow"
+        ],
+        "category": "提示工程"
+      },
+      {
+        "items": [
+          "大语言模型(LLMs)",
+          "NLP",
+          "机器学习",
+          "深度学习",
+          "模型微调",
+          "多模态AI"
+        ],
+        "category": "AI模型与技术"
+      },
+      {
+        "items": [
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "Hugging Face Transformers",
+          "LangChain"
+        ],
+        "category": "编程语言与框架"
+      },
+      {
+        "items": [
+          "数据清洗",
+          "A/B测试",
+          "模型评估",
+          "Jupyter",
+          "SQL"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "用户体验设计",
+          "对话系统设计",
+          "用户反馈集成",
+          "产品思维"
+        ],
+        "category": "人机交互优化"
+      }
+    ],
+    "summary": "资深提示词工程师，在自然语言处理和AI模型优化领域拥有<strong>5年</strong>以上经验。精通大语言模型（LLMs）的提示工程、模型微调与性能评估，擅长将业务需求转化为高效的AI解决方案。致力于通过创新的提示策略和人机交互优化，显著提升AI应用的用户体验和业务价值，具备独立负责复杂AI项目并推动落地的能力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等核心课程。</li><li>参与多项国家级科研项目，在<strong>自然语言理解</strong>和<strong>深度学习</strong>领域积累了扎实的理论基础和实践经验。</li><li>硕士论文专注于<strong>人机对话系统</strong>的交互优化与情感识别。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习软件开发生命周期、数据结构与算法、操作系统等专业知识。</li><li>荣获<strong>校级优秀毕业生</strong>称号，在校期间积极参与各类编程竞赛与创新项目。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI应用工程师/提示词工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责核心产品线中<strong>大语言模型（LLMs）</strong>的提示工程策略设计与优化，通过A/B测试和用户反馈迭代，将模型响应的<strong>用户满意度提升了20%</strong>，同时将<strong>无效回复率降低了15%</strong>。</li><li>主导开发并维护内部<strong>提示工程管理平台</strong>，实现了提示词版本控制、效果评估自动化，提升团队协作效率<strong>30%</strong>。</li><li>与产品、研发团队紧密合作，将复杂的业务需求转化为可执行的AI任务，成功上线<strong>3个</strong>基于LLM的新功能模块，其中一个模块<strong>DAU增长了10%</strong>。</li><li>深入研究前沿<strong>人机交互优化</strong>技术，探索多模态提示与生成式AI在用户体验中的应用，设计并实施了多轮对话机制，显著提升了用户与AI系统的交互流畅性和智能化水平。</li><li>参与构建AI模型效果评估体系，利用自动化测试和人工标注相结合的方式，将模型评估周期缩短了<strong>25%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "自然语言处理工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>智能问答系统</strong>的核心算法研发，负责知识图谱构建和语义理解模块的优化，使问答准确率<strong>提高了8%</strong>。</li><li>设计并实现基于深度学习的文本分类和实体识别模型，处理数据量达<strong>亿级</strong>，模型召回率和准确率均达到<strong>90%以上</strong>。</li><li>协助团队完成<strong>情感分析模型</strong>的开发与部署，为产品舆情监控提供技术支持，有效识别用户情绪倾向，为产品决策提供数据依据。</li><li>优化模型推理效率，通过模型剪枝和量化技术，将线上服务响应时间<strong>缩短了10%</strong>。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Google Certified Professional - Machine Learning Engineer",
+        "issuer": "Google",
+        "description": "获得Google官方认证的机器学习工程师资质。"
+      },
+      {
+        "date": "2021-08",
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services",
+        "description": "通过AWS机器学习专业认证，具备在AWS云上设计、实现和部署机器学习解决方案的能力。"
+      }
+    ]
+  }
+}

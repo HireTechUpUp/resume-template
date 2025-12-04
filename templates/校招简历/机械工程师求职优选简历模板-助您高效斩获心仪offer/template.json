@@ -1,0 +1,137 @@
+{
+  "id": "2618",
+  "title": "机械工程师求职优选简历模板：助您高效斩获心仪Offer",
+  "description": "本机械工程师简历模板专为机械类岗位量身定制，布局专业严谨，突出项目经验与技术实力。适用于各类机械工程师、机械设计工程师、自动化工程师等职位，助您在众多求职者中脱颖而出，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-jixiegongchengshi-youxuan-jianli-muban-preview.jpg",
+  "category": "工科类",
+  "features": [
+    "专业布局，突出工程项目经验",
+    "技能模块清晰，量化技术能力",
+    "内容详实，充分展示职业素养",
+    "适配多种机械类细分岗位",
+    "简洁大气，符合工业领域审美"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "工学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "机械工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2618.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩和综合表现优异的学生"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间综合表现突出、学业成绩优异的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "ANSYS Workbench",
+          "有限元分析（FEA）"
+        ],
+        "category": "机械设计与分析"
+      },
+      {
+        "items": [
+          "产品生命周期管理（PLM）",
+          "跨部门协作",
+          "质量控制",
+          "技术文档撰写"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "机加工",
+          "注塑成型",
+          "3D打印",
+          "材料选型"
+        ],
+        "category": "制造工艺与材料"
+      },
+      {
+        "items": [
+          "MATLAB",
+          "Python",
+          "机器人控制",
+          "数据处理"
+        ],
+        "category": "编程与自动化"
+      }
+    ],
+    "summary": "资深机械工程师，精通机械设计、仿真分析与制造工艺优化。在精密机械、自动化设备和产品研发领域拥有丰富经验，擅长运用SolidWorks、AutoCAD等工具进行三维建模与工程制图。具备卓越的问题解决能力和项目管理能力，致力于通过创新设计提升产品性能和生产效率，为企业带来显著价值。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：机械设计、材料力学、有限元分析、机器人学、制造工艺学。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次</strong>国家奖学金。</li><li>参与多项校级科研项目，掌握了从理论到实践的机械工程全链条知识。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "机械工程师",
+        "endDate": "2024-05",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责新一代智能设备机械结构设计与优化，主导完成<strong>3款</strong>核心产品的机械设计评审与验证，确保产品符合严苛的性能和可靠性标准。</li><li>运用<strong>SolidWorks</strong>和<strong>ANSYS Workbench</strong>进行<strong>有限元分析（FEA）</strong>、<strong>运动仿真</strong>和<strong>结构优化</strong>，成功将某关键部件的重量降低了<strong>15%</strong>，同时提升了<strong>20%</strong>的结构强度。</li><li>与跨部门团队紧密协作，参与产品从概念到量产的全生命周期管理，有效解决了生产过程中出现的<strong>10余项</strong>机械结构问题，将生产不良率降低了<strong>8%</strong>。</li><li>负责供应商技术对接与质量控制，参与制定并优化了<strong>5项</strong>关键零部件的检测标准，确保供应链产品质量达到<strong>99.5%</strong>合格率。</li><li>撰写并维护技术文档、设计规范和测试报告，累计完成<strong>超过50份</strong>专业技术报告。</li></ul>",
+        "organization": "华为技术有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能工业机器人臂设计与优化",
+        "endDate": "2022-01",
+        "startDate": "2021-03",
+        "description": "<ul><li>独立负责<strong>三自由度工业机器人臂</strong>的机械结构设计，包括连杆、关节、末端执行器等关键部件。</li><li>通过<strong>SolidWorks</strong>进行三维建模和装配，并使用<strong>ADAMS</strong>进行运动学和动力学仿真，优化了机器人臂的运动轨迹和负载能力，将末端重复定位精度提升了<strong>30%</strong>。</li><li>设计并搭建了实验样机，进行了负载测试和稳定性分析，样机在满载情况下运行<strong>超过200小时</strong>无故障。</li><li>撰写项目报告和学术论文<strong>1篇</strong>，并成功申请<strong>1项</strong>实用新型专利。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "internship",
+        "title": "机械设计实习生",
+        "endDate": "2021-09",
+        "startDate": "2021-07",
+        "description": "<ul><li>协助工程师进行汽车零部件的<strong>CAD建模</strong>和<strong>工程图绘制</strong>，熟悉了汽车行业的设计流程和标准。</li><li>参与新车型某内饰部件的结构改进项目，提出<strong>2项</strong>优化建议，有效降低了制造成本<strong>约5%</strong>。</li><li>协助进行原型件的装配和测试，记录并分析实验数据，为设计迭代提供了<strong>关键数据支撑</strong>。</li></ul>",
+        "organization": "上海汽车集团股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-05",
+        "name": "SolidWorks认证专家（CSWP）",
+        "issuer": "Dassault Systèmes",
+        "description": "证明具备高级SolidWorks建模、装配和工程图绘制能力"
+      },
+      {
+        "date": "2020-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      }
+    ]
+  }
+}

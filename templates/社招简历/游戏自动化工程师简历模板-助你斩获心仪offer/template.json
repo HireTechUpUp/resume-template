@@ -1,0 +1,165 @@
+{
+  "id": "1134",
+  "title": "游戏自动化工程师简历模板：助你斩获心仪Offer",
+  "description": "本模板专为游戏自动化工程师量身定制，突出测试开发、自动化测试、质量保证等核心技能与项目经验。排版清晰，重点突出，助你快速吸引招聘官目光，展现专业素养和解决问题的能力，是游戏行业求职者的不二之选。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-youxi-zidonghua-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出自动化测试框架设计与实现能力",
+    "强调游戏测试领域专业经验",
+    "优化项目经验展示，突出技术贡献",
+    "清晰展示编程语言及工具掌握情况",
+    "专业排版，提升简历可读性与美观度"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏自动化工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1134.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏卓越贡献奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在游戏自动化测试领域取得的显著成就和对产品质量的突出贡献。"
+      },
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在校期间学业成绩优异，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C#",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "Unity Test Framework",
+          "Pytest",
+          "Junit"
+        ],
+        "category": "自动化测试框架"
+      },
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "Fiddler",
+          "Charles",
+          "Postman",
+          "Airtest"
+        ],
+        "category": "测试工具"
+      },
+      {
+        "items": [
+          "Jenkins",
+          "Git",
+          "GitLab CI",
+          "SVN"
+        ],
+        "category": "CI/CD与版本控制"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "游戏性能分析",
+          "AI测试"
+        ],
+        "category": "游戏引擎与技术"
+      }
+    ],
+    "summary": "资深游戏自动化工程师，具备丰富的游戏测试与自动化开发经验，精通Python、C#等编程语言，熟练运用各类自动化测试框架和工具。擅长设计、开发和维护高效稳定的游戏自动化测试系统，助力产品质量提升和研发效率优化。致力于通过技术创新解决复杂问题，追求卓越，为游戏产品的成功发布贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：<strong>软件测试与质量保证</strong>、<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>人工智能</strong>。</li><li>参与多项科研项目，深入学习<strong>自动化理论</strong>及<strong>软件工程实践</strong>。</li><li>获得<strong>优秀毕业生</strong>荣誉称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习<strong>软件开发生命周期</strong>、<strong>测试方法与技术</strong>。</li><li>获得<strong>国家奖学金</strong>，连续四年被评为<strong>校级优秀学生</strong>。</li><li>积极参与<strong>ACM程序设计竞赛</strong>，提升编程与问题解决能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏自动化工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>主导<strong>大型MMORPG</strong>项目的自动化测试体系建设，从零搭建<strong>UI自动化测试框架</strong>（基于<strong>Unity Test Framework</strong>和<strong>Appium</strong>），实现了核心玩法流程的<strong>90%</strong>自动化覆盖率。</li><li>设计并开发<strong>游戏性能监控工具</strong>，实时捕获客户端<strong>帧率、内存、CPU占用</strong>等关键指标，通过自动化分析，提前发现<strong>30+</strong>性能瓶颈，使游戏发布前性能指标提升<strong>15%</strong>。</li><li>负责<strong>服务端接口自动化测试</strong>，使用<strong>Python+Requests</strong>编写测试用例，集成至<strong>Jenkins CI/CD</strong>流程，确保每次代码提交后接口的稳定性，发现并修复<strong>200+</strong>潜在缺陷。</li><li>带领团队引入<strong>AI辅助测试技术</strong>，利用<strong>图像识别</strong>和<strong>机器学习</strong>优化测试用例的智能生成与执行，将测试效率提升<strong>25%</strong>，减少了<strong>50%</strong>的人工回归测试时间。</li><li>参与构建和维护<strong>自动化测试报告平台</strong>，提供直观的测试结果展示和趋势分析，有效缩短测试周期<strong>10%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的智能游戏角色行为测试系统",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>针对<strong>游戏AI角色</strong>的行为模式进行自动化测试，设计并实现了基于<strong>强化学习</strong>的测试代理，模拟玩家行为与游戏环境互动。</li><li>利用<strong>OpenAI Gym</strong>和<strong>PyTorch</strong>构建训练环境，实现了代理的<strong>自主探索与学习</strong>，能够发现传统脚本测试难以覆盖的边缘行为和潜在Bug。</li><li>系统能够自动生成<strong>测试报告</strong>和<strong>行为录像</strong>，帮助开发人员快速定位问题并优化游戏AI逻辑，发现<strong>10+</strong>深层AI行为异常。</li><li>项目成果在<strong>GitHub</strong>上开源，获得<strong>50+</strong>星标，并被多个小型游戏工作室参考。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "游戏测试开发实习生",
+        "endDate": "2022-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与<strong>手游项目</strong>的自动化测试脚本开发，使用<strong>Python</strong>和<strong>Airtest</strong>编写了<strong>50+</strong>条自动化测试用例，覆盖注册登录、新手引导等核心流程。</li><li>协助搭建<strong>自动化测试环境</strong>，包括<strong>Jenkins</strong>配置、<strong>设备管理</strong>等，提升测试执行效率<strong>20%</strong>。</li><li>负责日常回归测试的执行与结果分析，提交并跟踪<strong>100+</strong>条Bug，确保版本质量。</li><li>深入学习游戏客户端与服务器的交互机制，提升对游戏测试的理解。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "organization",
+        "title": "科技协会副会长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>组织并策划了<strong>10+</strong>场技术沙龙和编程竞赛，吸引<strong>500+</strong>名学生参与，极大地活跃了校园科技氛围。</li><li>负责协会<strong>技术项目的管理与实施</strong>，包括<strong>网站开发</strong>、<strong>移动应用开发</strong>等，提升了团队协作能力和项目管理经验。</li><li>成功争取到<strong>2+</strong>项校级科研基金，用于支持学生创新项目。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "软件测试工程师（高级）",
+        "issuer": "中国软件测评中心",
+        "description": null
+      },
+      {
+        "date": "2020-05",
+        "name": "Python编程能力认证（PCEP）",
+        "issuer": "Python Institute",
+        "description": null
+      }
+    ]
+  }
+}

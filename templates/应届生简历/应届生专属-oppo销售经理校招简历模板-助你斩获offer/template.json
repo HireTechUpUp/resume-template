@@ -1,0 +1,135 @@
+{
+  "id": "2948",
+  "title": "应届生专属：OPPO销售经理校招简历模板，助你斩获Offer！",
+  "description": "本模板专为渴望加入OPPO担任销售经理的应届毕业生设计。突出个人潜力、学习能力和社团/实习经验，强调与销售岗位相关的软技能如沟通、协调、抗压能力。简洁专业的排版，帮助应届生在众多简历中脱颖而出，直击HR招聘需求，是应届生求职OPPO销售经理岗位的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-oppo-xiaoshou-jingli-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对应届生优化，突出潜力与学习能力",
+    "强化销售相关软技能展示，如沟通、协调、抗压",
+    "简洁专业排版，提升简历阅读体验",
+    "预留项目/实习经验模块，方便个性化填写",
+    "聚焦OPPO企业文化与销售岗位需求"
+  ],
+  "tags": [
+    "应届生简历",
+    "销售经理",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "销售经理",
+  "experience": "应届生",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2948.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀学生干部",
+        "issuer": "华南理工大学",
+        "description": "表彰在学生工作中的突出表现和领导能力。"
+      },
+      {
+        "date": "2022-09",
+        "title": "学业优秀奖学金",
+        "issuer": "华南理工大学",
+        "description": "表彰在学业上的优异成绩，专业排名前<strong>10%</strong>。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "中国 广州"
+    },
+    "skills": [
+      {
+        "items": [
+          "市场分析",
+          "客户沟通",
+          "销售策略",
+          "竞品分析",
+          "渠道管理"
+        ],
+        "category": "销售与市场"
+      },
+      {
+        "items": [
+          "Excel",
+          "SPSS",
+          "数据可视化",
+          "市场调研"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "团队协作",
+          "活动策划",
+          "执行与协调",
+          "目标管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英语（熟练）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名充满激情、具备出色沟通与组织能力的应届毕业生，我渴望加入OPPO销售团队。在校期间，我积极参与各类社团活动与实践项目，锻炼了市场分析、客户沟通及团队协作能力。我熟悉智能手机市场动态，对OPPO品牌文化和产品有深入理解，期待将所学知识与实践经验转化为销售业绩，助力OPPO市场拓展。",
+    "education": [
+      {
+        "major": "市场营销",
+        "degree": "管理学学士",
+        "school": "华南理工大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>市场营销学</strong>、<strong>消费者行为学</strong>、<strong>销售管理</strong>、<strong>品牌管理</strong>、<strong>数据分析与应用</strong>等，打下坚实理论基础。</li><li>在校期间积极参与各类商业案例分析与市场调研项目，多次获得<strong>学业奖学金</strong>。</li><li>毕业设计研究方向为“智能手机品牌市场营销策略研究”，深入分析了<strong>OPPO</strong>等主流品牌的市场表现。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "市场营销实习生",
+        "endDate": "2023-10",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助市场部进行<strong>竞品分析</strong>与<strong>消费者调研</strong>，收集并整理市场数据，为营销策略制定提供支持。</li><li>参与策划并执行<strong>2场线上营销活动</strong>，通过内容优化和社群互动，使活动触达用户增长<strong>15%</strong>，互动率提升<strong>10%</strong>。</li><li>负责社交媒体平台（微信、微博）日常内容运营，撰写并发布<strong>30+篇</strong>营销文案，提升品牌曝光度。</li><li>协助销售团队进行渠道数据分析，整理销售报告，初步了解销售流程与渠道管理。</li></ul>",
+        "organization": "某知名快消品公司"
+      },
+      {
+        "type": "project",
+        "title": "智能手机市场营销策略分析项目",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>作为项目组核心成员，针对<strong>智能手机市场</strong>进行深入研究，尤其聚焦于<strong>年轻消费者群体</strong>的购买决策因素。</li><li>通过问卷调研、焦点小组访谈等方式，收集<strong>200+份</strong>有效数据，分析并总结消费者对<strong>OPPO</strong>等品牌的认知与偏好。</li><li>结合市场数据与理论知识，提出<strong>3项</strong>针对<strong>OPPO</strong>品牌在<strong>Z世代</strong>市场提升渗透率的营销策略建议，涵盖产品创新、渠道拓展和品牌传播，获得课程<strong>A级评价</strong>。</li><li>完成一份<strong>1.5万字</strong>的专业市场分析报告，展示了数据分析与策略规划能力。</li></ul>",
+        "organization": "华南理工大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "市场部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>10余项</strong>大型校园活动的市场推广与招商工作，累计引入<strong>5万元+</strong>赞助资金。</li><li>组建并管理<strong>10人</strong>的市场推广团队，制定并执行宣传方案，确保活动信息有效覆盖<strong>2万+</strong>师生。</li><li>成功策划并执行<strong>“校园文化节”</strong>线上线下整合营销，吸引<strong>3000+</strong>学生参与，提升活动知名度<strong>25%</strong>。</li><li>与校内外商家建立良好合作关系，锻炼了商务谈判与资源整合能力。</li></ul>",
+        "organization": "学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语六级 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩：<strong>580分</strong>"
+      },
+      {
+        "date": "2023-08",
+        "name": "市场营销师（初级）",
+        "issuer": "中国市场学会",
+        "description": "掌握市场营销基础理论与实务操作。"
+      }
+    ]
+  }
+}

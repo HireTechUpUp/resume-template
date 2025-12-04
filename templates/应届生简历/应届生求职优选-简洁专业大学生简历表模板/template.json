@@ -1,0 +1,146 @@
+{
+  "id": "286",
+  "title": "应届生求职优选：简洁专业大学生简历表模板",
+  "description": "本简历表模板专为大学生及应届毕业生设计，采用简洁明了的布局和专业规范的格式，帮助求职者清晰展示教育背景、实习经历、项目经验和个人技能。模板注重内容逻辑性，易于 HR 快速浏览，是大学生迈向职场的第一步的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-ying-jie-sheng-qiu-zhi-you-xuan-da-xue-sheng-jian-li-biao-mo-ban-preview.jpg",
+  "category": "应届生简历",
+  "features": [
+    "标准表格化设计，信息一目了然",
+    "突出教育背景和学业成就",
+    "预留实习/项目经验展示空间",
+    "清晰的技能与奖项罗列区域",
+    "适合快速填写和打印"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "管理学类",
+    "校招简历",
+    "教育学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/286.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "优秀学生奖学金",
+        "issuer": "UP大学",
+        "description": "连续两年获得校级优秀学生奖学金，表彰在学业和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2023-05",
+        "title": "校级“创新杯”科技竞赛二等奖",
+        "issuer": "UP大学",
+        "description": "凭借“智能校园导航系统”项目荣获校级科技竞赛二等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Django",
+          "Flask",
+          "HTML",
+          "CSS",
+          "Vue.js"
+        ],
+        "category": "Web开发"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "版本控制与项目管理"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)"
+        ],
+        "category": "办公软件"
+      }
+    ],
+    "summary": "作为一名积极进取的大学生，我具备扎实的学业基础和丰富的项目实践经验。我渴望将所学知识应用于实际，通过参与团队项目和社团活动，培养了出色的沟通、协作和解决问题的能力。我致力于在未来的职业生涯中不断学习和成长，为组织带来价值，并期待在充满挑战和机遇的环境中贡献自己的力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "UP大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>、<strong>数据库原理</strong>。</li><li>连续<strong>两年</strong>���得校级<strong>“优秀学生奖学金”</strong>，综合成绩排名专业前<strong>10%</strong>。</li><li>积极参与学术研讨会，提交并发表<strong>1篇</strong>关于<strong>人工智能应用</strong>的论文。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能校园导航系统开发",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景</strong>：针对校园内路线复杂、新生易迷路等问题，旨在开发一款集路径规划、地点搜索、实时定位于一体的智能导航系统。</li><li><strong>个人角色</strong>：核心开发成员，主要负责<strong>后端API接口设计与实现</strong>及<strong>数据库优化</strong>。</li><li><strong>项目价值</strong>：<br/><ul><li>采用<strong>Python</strong>和<strong>Django框架</strong>搭建后端，实现地图数据管理和路径规划算法。</li><li>设计并优化<strong>MySQL数据库</strong>结构，有效存储和检索校园地理信息，将查询效率提升<strong>20%</strong>。</li><li>与前端团队紧密协作，确保接口联调顺畅，系统上线后，用户满意度达<strong>90%</strong>以上。</li><li>系统成功在校内推广，累计服务师生超过<strong>5000人次</strong>，显著提升校园生活便利性。</li></ul></li></ul>",
+        "organization": "UP大学创新实验室"
+      },
+      {
+        "type": "organization",
+        "title": "宣传部干事",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>职责定位</strong>：负责学生会各类活动的<strong>宣传策划与执行</strong>，提升活动影响力。</li><li><strong>核心工作</strong>：<br/><ul><li>参与策划并执行<strong>10余场</strong>校园文化活动，包括迎新晚会、校庆活动等，累计触达学生<strong>20000余人次</strong>。</li><li>独立完成<strong>20余篇</strong>活动新闻稿撰写和<strong>30余份</strong>宣传海报、视频制作。</li><li>运营学生会官方微信公众号，通过优化内容策略，使粉丝增长率提升<strong>15%</strong>，文章阅读量平均提升<strong>10%</strong>。</li><li>协调各部门的宣传需求，确保信息传递的及时性和准确性。</li></ul></li></ul>",
+        "organization": "UP大学学生会"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的垃圾分类识别应用",
+        "endDate": "2022-04",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景</strong>：响应环保号召，利用机器学习技术开发一款能够识别和分类垃圾的移动应用原型。</li><li><strong>个人角色</strong>：独立完成项目设计、模型训练与原型开发。</li><li><strong>项目价值</strong>：<br/><ul><li>收集并标注<strong>10000余张</strong>垃圾图片数据集，用于模型训练。</li><li>使用<strong>TensorFlow</strong>构建<strong>CNN模型</strong>，实现对四类垃圾（可回收、厨余、有害、其他）的准确识别，识别准确率达到<strong>85%</strong>。</li><li>开发基于<strong>Android</strong>的原型应用，用户可以通过拍照上传垃圾图片进行分类识别。</li><li>通过该项目，深入理解了机器学习项目的全流程，提升了<strong>数据处理</strong>和<strong>模型部署</strong>能力。</li></ul></li></ul>",
+        "organization": "个人兴趣项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语四级证书 (CET-4)",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

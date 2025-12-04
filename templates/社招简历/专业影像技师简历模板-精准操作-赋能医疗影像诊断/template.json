@@ -1,0 +1,131 @@
+{
+  "id": "1446",
+  "title": "专业影像技师简历模板：精准操作，赋能医疗影像诊断",
+  "description": "此模板专为影像技师精心设计，突出您在X光、CT、MRI等医疗影像设备操作方面的专业技能和丰富经验。版面布局清晰，信息重点突出，有助于招聘者快速了解您的核心能力和对患者检查的严谨态度。无论您是经验丰富的资深技师，还是初入职场的影像专业人才，此模板都能助您在医疗行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-yingxiang-jishi-zhuanye-jianli-muban-preview.jpg",
+  "category": "医疗卫生",
+  "features": [
+    "突出医疗影像设备操作经验，如X光、CT、MRI",
+    "强调患者检查流程的严谨性和准确性",
+    "可自定义技能列表，展示专业操作能力",
+    "清晰的教育背景和工作经历模块，一目了然",
+    "简洁专业的排版设计，符合医疗行业严谨风格"
+  ],
+  "tags": [
+    "技术开发",
+    "医疗行业",
+    "医学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "影像技师",
+  "experience": "不限",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1446.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学医学院",
+        "description": "表彰在学业成绩、社会实践和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励在校期间品学兼优的优秀学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "X光",
+          "CT",
+          "MRI",
+          "DSA",
+          "PACS系统"
+        ],
+        "category": "影像设备操作"
+      },
+      {
+        "items": [
+          "辐射防护",
+          "图像质量优化",
+          "影像诊断学",
+          "解剖学",
+          "生理学"
+        ],
+        "category": "影像技术与理论"
+      },
+      {
+        "items": [
+          "患者体位摆放",
+          "急救处理",
+          "无菌操作",
+          "SOP执行",
+          "医疗安全"
+        ],
+        "category": "医疗操作与规范"
+      },
+      {
+        "items": [
+          "GE AW4.7",
+          "Siemens Syngo",
+          "Philips IntelliSpace",
+          "Microsoft Office"
+        ],
+        "category": "专业软件"
+      }
+    ],
+    "summary": "资深影像技师，在X光、CT、MRI等多种影像设备操作方面拥有扎实的专业技能和丰富实践经验。精通影像检查流程、图像质量优化及辐射防护，具备卓越的患者沟通能力和应急处理能力。致力于通过精准的影像诊断，为临床提供高质量支持，提升医疗服务效率和患者满意度。",
+    "education": [
+      {
+        "major": "医学影像学",
+        "degree": "本科",
+        "school": "上海交通大学医学院",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修医学影像诊断学、影像设备学、医学物理学、病理学等核心课程。</li><li>系统学习了X线、CT、MRI、超声等多种影像技术原理与临床应用。</li><li>通过<strong>多项实验操作和临床实习</strong>，熟练掌握各类影像设备的规范操作与图像质量评估。</li><li>毕业论文《基于深度学习的CT图像肺结节智能识别研究》获得<strong>优秀论文</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "影像技师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>X光、CT、MRI</strong>等多种影像设备的日常操作、维护及图像采集，确保设备高效稳定运行，每月完成<strong>超过300例</strong>检查。</li><li>严格执行影像检查规程和辐射防护措施，确保患者及自身安全，近两年内辐射事故率为<strong>0</strong>。</li><li>根据临床诊断需求，优化扫描参数和成像序列，提升图像质量，使诊断准确率提升<strong>5%</strong>。</li><li>熟练掌握急诊、门诊及住院患者的影像检查流程，有效应对突发情况，缩短急诊等待时间<strong>10%</strong>。</li><li>积极参与科室质控管理，协助建立并完善影像技师操作SOP，使操作规范性提升<strong>15%</strong>。</li><li>参与新引进的<strong>高端MRI设备</strong>的调试与操作培训，并作为核心成员，指导新入职技师完成设备操作培训。</li></ul>",
+        "organization": "上海瑞金医院"
+      },
+      {
+        "type": "internship",
+        "title": "实习影像技师",
+        "endDate": "2022-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>在带教老师指导下，学习并实践<strong>X光、CT、MRI</strong>等常规影像检查技术，累计完成<strong>超过200例</strong>病例操作。</li><li>协助患者进行检查体位摆放和心理疏导，提高患者配合度，有效减少重复检查率<strong>8%</strong>。</li><li>参与科室影像数据归档与管理，熟悉PACS系统操作，确保数据安全与可追溯性。</li><li>定期参加科室疑难病例讨论，提升影像诊断的理论知识与实践技能，获得带教老师高度评价。</li></ul>",
+        "organization": "复旦大学附属华山医院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "放射医学技师资格证",
+        "issuer": "国家卫生健康委员会",
+        "description": "通过国家统一考试，具备从事放射医学技师工作的专业资质。"
+      },
+      {
+        "date": "2023-03",
+        "name": "高级心肺复苏（ACLS）证书",
+        "issuer": "美国心脏协会（AHA）",
+        "description": "掌握高级心血管生命支持技术，具备急危重症患者的抢救能力。"
+      }
+    ]
+  }
+}

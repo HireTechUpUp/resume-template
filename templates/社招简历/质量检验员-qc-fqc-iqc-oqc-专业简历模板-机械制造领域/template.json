@@ -1,0 +1,126 @@
+{
+  "id": "2678",
+  "title": "质量检验员（QC/FQC/IQC/OQC）专业简历模板 - 机械制造领域",
+  "description": "本模板专为质量检验员（QC/FQC/IQC/OQC）设计，尤其适用于机械制造行业的求职者。模板结构清晰，重点突出质量管理、检验流程、数据分析及问题解决能力，助力您在众多简历中脱颖而出。无论您是IQC来料检验、IPQC过程检验、FQC终检还是OQC出货检验，都能完美展现您的专业素养和经验。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-zhiliang-jianyan-yuan-jianli-muban-preview.jpg",
+  "category": "品质管理类",
+  "features": [
+    "针对QC/FQC/IQC/OQC岗位定制化内容模块",
+    "突出质量管理体系及检验标准应用能力",
+    "强调数据分析与问题解决成果",
+    "适配机械制造行业背景，专业性强",
+    "简洁专业设计，易于HR快速筛选"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "质量检验员",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2678.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ISO9001",
+          "IATF16949",
+          "CMMI",
+          "QC七大手法"
+        ],
+        "category": "质量管理体系"
+      },
+      {
+        "items": [
+          "三坐标测量仪(CMM)",
+          "投影仪",
+          "粗糙度仪",
+          "光谱仪",
+          "卡尺/千分尺"
+        ],
+        "category": "检验工具与设备"
+      },
+      {
+        "items": [
+          "SPC统计过程控制",
+          "FMEA失效模式分析",
+          "8D问题解决",
+          "MSA测量系统分析"
+        ],
+        "category": "质量控制方法"
+      },
+      {
+        "items": [
+          "SAP QM模块",
+          "AutoCAD",
+          "SolidWorks",
+          "Microsoft Office"
+        ],
+        "category": "软件应用"
+      },
+      {
+        "items": [
+          "中文",
+          "英语(CET-4)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "资深质量检验员，拥有X年多在机械制造领域的质量管理经验，精通IQC、IPQC、FQC及OQC全流程检验标准与操作。擅长运用各类测量工具和质量控制方法，精准识别并解决产品缺陷，确保产品符合严苛的质量标准。致力于通过持续优化检验流程和提升团队效率，为企业提供高质量的产品保障。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程包括：<strong>工程力学</strong>、<strong>机械设计基础</strong>、<strong>机械制造技术</strong>、<strong>质量管理与控制</strong>、<strong>材料科学与工程</strong>等</li><li>积极参与学院组织的<strong>机械创新设计竞赛</strong>，获得<strong>校级二等奖</strong></li><li>完成毕业设计《<strong>精密机械零件的加工工艺与质量控制研究</strong>》，深入探讨了加工精度对产品质量的影响及相应的检验方法</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "质量检验主管",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>全面负责公司<strong>进料检验（IQC）</strong>、<strong>过程检验（IPQC）</strong>、<strong>最终检验（FQC）</strong>及<strong>出货检验（OQC）</strong>的全流程管理与监督，确保产品质量符合国家标准和客户要求，将<strong>产品一次性合格率提升了8%</strong></li><li>制定并优化各类检验标准、操作规程和检验报告模板，确保检验工作的标准化和规范化，<strong>减少了30%</strong>因标准不明确导致的检验误差</li><li>主导引进并实施<strong>自动化检测设备</strong>，提升检验效率和准确性，使关键工序的检验时间<strong>缩短了15%</strong>，同时降低了<strong>5%</strong>的人力成本</li><li>组织并实施质量缺陷分析与改进，与生产、研发团队紧密协作，共同解决质量问题，成功处理<strong>超过50起</strong>重大质量异常，累计为公司挽回<strong>经济损失超20万元</strong></li><li>负责检验团队的日常管理、技能培训和绩效考核，带领团队成员<strong>通过CMMI三级认证</strong>，整体检验能力和专业素养获得显著提升</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      },
+      {
+        "type": "work",
+        "title": "质量检验员",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>执行机械零部件和整机产品的<strong>IQC、IPQC、FQC检验</strong>，熟练运用<strong>卡尺、千分尺、高度规、三坐标测量仪（CMM）</strong>等精密测量工具，确保测量数据的准确性</li><li>严格按照产品图纸和技术规范进行尺寸、外观、性能等各项指标的检验，并及时记录和归档检验数据，<strong>确保数据准确率达到99%以上</strong></li><li>参与不合格品（NCR）的评审与处置，协助工程师进行<strong>根本原因分析</strong>，并提出改进建议，协助将不合格品率<strong>降低了1.2%</strong></li><li>定期对检验设备进行校准和维护，保证设备的正常运行和测量精度</li><li>协助部门主管完成<strong>质量体系文件的编写和更新</strong>，参与内部质量审核，为公司通过<strong>ISO9001体系认证</strong>贡献力量</li></ul>",
+        "organization": "江苏智能装备有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "质量工程师（中级）",
+        "issuer": "中国质量协会"
+      },
+      {
+        "date": "2021-11",
+        "name": "ISO9001内审员证书",
+        "issuer": "TÜV Rheinland"
+      },
+      {
+        "date": "2020-09",
+        "name": "CMM三坐标测量仪操作证",
+        "issuer": "上海计量测试技术研究院"
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "466",
+  "title": "AIGC创意设计师专业简历：人机协作艺术引领未来设计",
+  "description": "本模板专为AIGC创意设计师量身定制，强调人机协作的设计理念与实践成果。模板设计简洁现代，突出AI工具应用能力、创意产出及项目经验，助您在AI与艺术融合的浪潮中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-aigc-chuangyi-shejishi-renji-xiezuo-yishu-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出AIGC工具与技术应用能力",
+    "强调人机协作的设计理念与案例",
+    "作品集与项目经验展示区块优化",
+    "创新设计风格，符合未来趋势",
+    "支持跨领域创意项目呈现"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "UI/UX设计师",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC创意设计师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/466.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "中央美术学院",
+        "description": "表彰在学业成绩、科研创新及社会实践方面的卓越表现。"
+      },
+      {
+        "date": "2024-05",
+        "title": "年度创新设计奖",
+        "issuer": "中央美术学院",
+        "description": "授予硕士毕业设计项目《未来之声》，表彰其在AIGC艺术与交互设计领域的突破性贡献。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中国传媒大学",
+        "description": "表彰学业成绩优异，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "DALL-E",
+          "ControlNet",
+          "LoRA",
+          "Prompt Engineering"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "After Effects",
+          "Figma",
+          "Blender",
+          "ZBrush"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "Cinema 4D",
+          "Octane Render",
+          "Redshift",
+          "Unity 3D",
+          "Unreal Engine"
+        ],
+        "category": "3D与渲染"
+      },
+      {
+        "items": [
+          "视觉传达",
+          "概念设计",
+          "数字绘画",
+          "交互设计",
+          "用户体验",
+          "品牌视觉"
+        ],
+        "category": "专业技能"
+      },
+      {
+        "items": [
+          "Python (基础)",
+          "GLSL",
+          "C# (Unity)",
+          "HTML/CSS (基础)"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "人机协作艺术",
+          "设计思维",
+          "敏捷设计",
+          "数据驱动设计",
+          "视觉叙事"
+        ],
+        "category": "设计方法"
+      }
+    ],
+    "summary": "资深AIGC创意设计师，精通AI绘画、3D建模及后期渲染，擅长将前沿AI技术与艺术设计��度融合，实现人机协作下的创新表达。在产品营销、视觉传达及品牌建设方面拥有丰富经验，致力于通过生成式AI提升设计效率与创意边界，为企业带来显著的商业价值和视觉冲击力。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中央美术学院",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主攻前沿数字艺术理论与实践，深入研究AIGC、虚拟现实、交互设计等领域。</li><li>参与多项校级及省级科研项目，探索AI在艺术创作中的应用与伦理。</li><li>核心课程：AI艺术生成、3D建模与动画、视觉叙事、交互设计原理、数据可视化。</li><li>获评“优秀毕业生”称号，作品《共生之境：AI驱动的沉浸式体验》入选学院年度毕业展。</li></ul>"
+      },
+      {
+        "major": "动画与数字艺术",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习动画原理、数字绘画、影视后期制作等专业知识。</li><li>参与校级多媒体设计项目，负责角色设计与场景构建。</li><li>核心课程：数字图像处理、动画创作、视听语言、平面设计、插画艺术。</li><li>荣获“三好学生”称号及国家奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC创意设计师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责公司AI视觉产品线的创意概念孵化与视觉表现设计，将前沿AIGC技术（如Stable Diffusion, Midjourney）应用于广告营销、品牌视觉及数字内容创作，提升内容生产效率<strong>40%</strong>。</li><li>主导并执行多个大型商业项目，包括为<strong>某头部品牌</strong>设计AI生成系列海报，使其社交媒体互动率提升<strong>25%</strong>，品牌曝光量增长<strong>30%</strong>。</li><li>构建并优化AIGC设计工作流，结合ControlNet、LoRA等技术精确控制生成效果，实现风格统一与精准化输出，项目迭代周期缩短<strong>20%</strong>。</li><li>与产品、研发团队紧密协作，参与AI模型训练反馈与调优，推动AI生成图像质量与多样性持续提升，确保设计成果符合商业目标和用户需求。</li><li>探索人机协作新范式，通过Prompt Engineering、Inpainting/Outpainting等技术，将设计师的创意意图高效转化为AI可理解的指令，实现艺术与技术的无缝融合。</li></ul>",
+        "organization": "某知名科技公司（AI视觉事业部）"
+      },
+      {
+        "type": "project",
+        "title": "AI驱动的交互式数字展项《未来之声》",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景：</strong>探索AIGC在沉浸式艺术体验中的应用，旨在通过AI生成的声音与视觉元素，构建一个响应观众互动的数字艺术空间。</li><li><strong>个人角色：</strong>项目负责人与核心设计师，负责整体概念规划、AI模型选型、视觉风格定义、交互逻辑设计及最终呈现。</li><li><strong>项目执行：</strong><ul><li>利用<strong>GANs（生成对抗网络）</strong>训练模型生成独特的视觉纹理和动态效果，并结合<strong>实时音频分析</strong>技术，使视觉元素随观众声音变化而演化。</li><li>采用<strong>Unity 3D</strong>进行场景搭建和交互编程，集成AI生成模块，实现流畅的实时渲染和沉浸式体验。</li><li>负责展项的用户体验测试与优化，确保交互的直观性和艺术表现力。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功在学院毕业展上展出，吸引超过<strong>5000</strong>名观众体验，获得高度评价，被评为“年度创新设计奖”。</li><li>作品在行业媒体获得广泛关注，被<strong>3</strong>家艺术类媒体报道，有效提升了个人及团队的学术影响力。</li><li>证明了AIGC在交互艺术领域的巨大潜力，为后续商业合作奠定基础。</li></ul></li></ul>",
+        "organization": "中央美术学院（硕士毕业设计项目）"
+      },
+      {
+        "type": "internship",
+        "title": "数字内容实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助团队进行游戏内数字资产的设计与优化，参与角色皮肤、道具原画的创意讨论与迭代。</li><li>负责游戏宣发素材的制作与后期处理，包括海报、宣传视频片段的视觉特效添加，提升素材发布效率<strong>15%</strong>。</li><li>学习并实践AIGC工具在初期概念探索中的应用，辅助设计师快速生成多种设计方案，缩短概念设计周期<strong>10%</strong>。</li><li>参与用户反馈收集与分析，为产品视觉体验优化提供数据支持。</li></ul>",
+        "organization": "腾讯（IEG互动娱乐事业群）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "Adobe Certified Professional (ACP) - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Photoshop进行图像处理与设计的能力。"
+      },
+      {
+        "date": "2023-01",
+        "name": "Midjourney高级应用认证",
+        "issuer": "AI艺术设计联盟",
+        "description": "认证在Midjourney提示工程和风格控制方面的专业能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "3172",
+  "title": "深耕水利：专业水文学家简历模板，助你解锁冷门高技术职位",
+  "description": "此水文学家简历模板专为水文、水资源、环境科学等领域专业人士设计。模板注重突出项目经验、数据分析能力和专业技术应用，如GIS、水文模型等，帮助求职者在冷门高技术岗位中脱颖而出。布局清晰，强调科研成果和实践能力，适用于寻求水利、环保、科研院所及相关政府机构职位的水文学家。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-shui-wen-xue-jia-leng-men-gao-ji-shu-zhi-wei-mo-ban-preview.jpg",
+  "category": "科研/专业技术类",
+  "features": [
+    "突出项目经验与科研成果",
+    "强调数据分析与模型应用能力",
+    "优化专业技能展示区块",
+    "适配冷门高技术岗位需求",
+    "简洁专业，易于阅读"
+  ],
+  "tags": [
+    "AI产品经理",
+    "UI/UX设计师",
+    "咨询行业",
+    "广告传媒",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "水文学家 (Hydrologist)",
+  "experience": "3-5年, 5年以上",
+  "industry": "水利、环保、科研",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3172.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "国家科学技术进步奖二等奖 (团队成员)",
+        "issuer": "中华人民共和国国务院",
+        "description": "参与“流域水资源高效利用与智慧管理关键技术及应用”项目，贡献突出。"
+      },
+      {
+        "date": "2020-11",
+        "title": "中国水利学会优秀青年论文奖",
+        "issuer": "中国水利学会",
+        "description": "表彰在水文学及水资源领域取得的创新性研究成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "SWAT",
+          "HEC-HMS",
+          "MODFLOW",
+          "MIKE SHE",
+          "水文预报"
+        ],
+        "category": "水文模型与模拟"
+      },
+      {
+        "items": [
+          "ArcGIS",
+          "QGIS",
+          "空间分析",
+          "遥感数据处理",
+          "地图制图"
+        ],
+        "category": "地理信息系统 (GIS)"
+      },
+      {
+        "items": [
+          "Python (Pandas, NumPy, Matplotlib)",
+          "R",
+          "SQL",
+          "统计分析",
+          "机器学习"
+        ],
+        "category": "数据分析与编程"
+      },
+      {
+        "items": [
+          "水资源规划",
+          "水环境监测",
+          "洪水风险评估",
+          "水旱灾害防御",
+          "气候变化影响评估"
+        ],
+        "category": "水资源管理"
+      },
+      {
+        "items": [
+          "项目规划与执行",
+          "团队协作",
+          "技术报告撰写",
+          "跨部门沟通",
+          "科研项目管理"
+        ],
+        "category": "项目管理与沟通"
+      }
+    ],
+    "summary": "资深水文学家，在水资源管理、洪水预测与风险评估、水环境监测及气候变化影响研究方面拥有超过8年经验。精通GIS应用、水文模型构建与数据分析，致力于通过科学研究与创新技术，为可持续水资源开发与管理提供精准解决方案。具备卓越的项目管理能力和跨学科团队协作经验。",
+    "education": [
+      {
+        "major": "水文学及水资源",
+        "degree": "博士",
+        "school": "中国科学院大学",
+        "endDate": "2017-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主攻<strong>流域水文过程模拟</strong>与<strong>气候变化对水资源影响</strong>研究，发表SCI论文<strong>3篇</strong>。</li><li>参与国家自然科学基金重点项目“<strong>典型流域水文过程与生态响应机制</strong>”，负责数据采集与模型校准。</li><li>荣获<strong>优秀博士毕业生</strong>称号及<strong>国家奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "水利工程",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2012-07",
+        "startDate": "2009-09",
+        "description": "<ul><li>研究方向：<strong>城市洪涝模拟与风险评估</strong>，硕士论文获得<strong>优秀论文奖</strong>。</li><li>参与“<strong>北京市雨洪管理系统优化</strong>”项目，负责模型构建与情景分析。</li><li>获得<strong>校级三好学生</strong>荣誉。</li></ul>"
+      },
+      {
+        "major": "水文与水资源工程",
+        "degree": "学士",
+        "school": "武汉大学",
+        "endDate": "2009-07",
+        "startDate": "2005-09",
+        "description": "<ul><li>系统学习<strong>水文观测</strong>、<strong>水文计算</strong>、<strong>水文预报</strong>等核心课程。</li><li>获得<strong>校级优秀学生干部</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级水文学家",
+        "endDate": "2024-05",
+        "startDate": "2017-07",
+        "description": "<ul><li>牵头负责<strong>国家重点研发计划</strong>“<strong>流域水沙过程与水生态健康评估</strong>”子课题，成功开发高精度水文-水质耦合模型，将<strong>流域水质预测精度提升15%</strong>，为流域管理提供科学依据。</li><li>主导多项<strong>大型水利工程</strong>（如南水北调中线工程配套项目）的<strong>水文影响评价</strong>与<strong>风险分析</strong>，提供关键技术支持，确保项目顺利通过环评。</li><li>负责<strong>洪水预报预警系统</strong>的优化升级，通过引入机器学习算法，将<strong>预报时效性提高24小时</strong>，<strong>预报精度提升10%</strong>，有效降低了洪水灾害损失，保护了<strong>超过100万人口</strong>的生命财产安全。</li><li>指导并培养初级水文学家<strong>5名</strong>，建立内部水文数据分析与建模标准化流程，提升团队整体效率<strong>20%</strong>。</li><li>撰写并发布<strong>30余篇</strong>高质量研究报告和技术规范，其中<strong>5篇</strong>被国家水利部门采纳为政策参考。</li></ul>",
+        "organization": "中国水利水电科学研究院"
+      },
+      {
+        "type": "project",
+        "title": "黄河流域水资源承载力评估项目",
+        "endDate": "2023-08",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为响应国家黄河流域生态保护和高质量发展战略，对流域水资源承载力进行全面评估，以指导区域水资源合理配置与可持续利用。</li><li><strong>个人角色：</strong> 项目核心技术负责人，负责水资源承载力评估模型设计、数据集成与情景分析。</li><li><strong>项目执行：</strong> <ul><li>整合气象、水文、社会经济等多源异构数据，构建<strong>黄河流域多尺度水资源承载力评估模型</strong>。</li><li>运用GIS技术进行空间分析，识别水资源超载区域，并提出差异化管理策略，为区域经济发展提供水资源保障。</li><li>组织开展多轮专家研讨，优化模型参数与评估指标，确保评估结果的科学性与权威性。</li></ul></li><li><strong>项目成果：</strong> <ul><li>成功完成黄河流域<strong>8个省级行政区</strong>的水资源承载力评估报告，评估报告被水利部采纳，为国家黄河流域水资源调控提供了重要决策依据。</li><li>识别出<strong>15个</strong>水资源严重超载区，并提出针对性解决方案，预计可为当地<strong>节约用水2亿立方米/年</strong>。</li><li>开发了一套可扩展的水资源承载力评估工具集，缩短了未来同类项目<strong>50%</strong>的评估周期。</li></ul></li></ul>",
+        "organization": "中国水利水电科学研究院"
+      },
+      {
+        "type": "project",
+        "title": "京津冀地区地下水超采区修复与管理研究",
+        "endDate": "2020-12",
+        "startDate": "2019-01",
+        "description": "<ul><li><strong>项目背景：</strong> 针对京津冀地区严重的地下水超采问题，研究提出科学的修复与管理方案，以恢复地下水位并保障区域供水安全。</li><li><strong>个人角色：</strong> 核心研究员，负责地下水流-溶质运移模型构建与修复方案效果评估。</li><li><strong>项目执行：</strong> <ul><li>收集分析京津冀地区长达<strong>30年</strong>的地下水位、降水、径流和用水量数据，揭示地下水动态变化规律。</li><li>利用<strong>MODFLOW</strong>和<strong>MT3DMS</strong>模型，模拟不同修复情景下（如南水北调补给、地下水回灌等）地下水位的恢复效果和污染物迁移路径。</li><li>设计并优化<strong>3套</strong>地下水超采区修复方案，包括再生水回灌、地表水置换等，并进行成本效益分析。</li></ul></li><li><strong>项目成果：</strong> <ul><li>编制《京津冀地区地下水超采区修复与管理技术指南》，为地方政府提供了可操作的修复路径，已在<strong>河北衡水</strong>、<strong>保定</strong>等超采区试点应用。</li><li>通过模型模拟和方案实施，预计可使区域地下水位平均<strong>每年回升0.5-1米</strong>，有效缓解地下水资源危机。</li><li>项目成果被《水利学报》等核心期刊收录<strong>2篇</strong>，提升了研究的学术影响力。</li></ul></li></ul>",
+        "organization": "中国水利水电科学研究院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-05",
+        "name": "注册水利工程师",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": "具备水利工程设计、施工、管理等专业能力。"
+      },
+      {
+        "date": "2017-09",
+        "name": "GIS高级应用工程师",
+        "issuer": "中国地理信息产业协会",
+        "description": "熟练掌握GIS软件操作与空间数据分析技术。"
+      }
+    ]
+  }
+}

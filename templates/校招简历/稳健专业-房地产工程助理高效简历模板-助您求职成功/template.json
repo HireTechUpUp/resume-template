@@ -1,0 +1,137 @@
+{
+  "id": "1947",
+  "title": "稳健专业：房地产工程助理高效简历模板，助您求职成功",
+  "description": "本模板专为房地产工程助理职位设计，突出工程项目管理、施工协调和成本控制能力。版面布局简洁大方，内容结构清晰，便于招聘方快速获取关键信息。适用于应届毕业生及1-3年工作经验的求职者，助您在竞争激烈的房地产行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-fangdichan-gongcheng-zhuli-gaoxiao-jianli-muban-preview.jpg",
+  "category": "行业模板",
+  "features": [
+    "突出工程项目协调与管理经验",
+    "强化成本控制与质量把控能力",
+    "简洁专业版式，一目了然",
+    "适应不同经验层级求职者",
+    "强调沟通协作与问题解决能力"
+  ],
+  "tags": [
+    "房地产",
+    "1-3年经验",
+    "运营专员",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "房地产工程助理",
+  "experience": "不限",
+  "industry": "房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1947.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-09",
+        "title": "学业优秀奖学金",
+        "issuer": "同济大学",
+        "description": "连续三年获得"
+      },
+      {
+        "date": "2023-06",
+        "title": "土木工程专业综合设计优秀奖",
+        "issuer": "同济大学",
+        "description": "项目成果被评为优秀"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "AutoCAD",
+          "Revit",
+          "PKPM",
+          "SAP2000",
+          "Project"
+        ],
+        "category": "工程软件"
+      },
+      {
+        "items": [
+          "进度控制",
+          "质量管理",
+          "安全管理",
+          "成本控制"
+        ],
+        "category": "施工管理"
+      },
+      {
+        "items": [
+          "工程造价",
+          "项目开发流程",
+          "招投标管理"
+        ],
+        "category": "房地产知识"
+      },
+      {
+        "items": [
+          "沟通协调",
+          "数据分析",
+          "文档管理",
+          "团队协作"
+        ],
+        "category": "通用技能"
+      }
+    ],
+    "summary": "具备扎实的房地产工程理论基础与实践能力，熟悉工程项目全生命周期管理。在工程图纸解读、施工现场管理、质量与安全控制方面经验丰富，尤其擅长协调沟通，推动项目按时交付。期望在房地产工程领域深耕发展，为公司贡献专业价值。",
+    "education": [
+      {
+        "major": "土木工程",
+        "degree": "学士",
+        "school": "同济大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：工程力学、结构设计原理、建筑施工技术、项目管理、工程经济学、房地产开发与经营。</li><li>连续三年获得<strong>学业优秀奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>参与土木工程专业综合设计，独立完成某高层建筑结构设计与施工方案编制。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "工程助理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助项目经理和工程师进行<strong>房地产工程项目</strong>的日常管理与协调工作，参与多个住宅及商业综合体项目。</li><li>负责施工现场的<strong>工程资料整理</strong>与归档，包括施工日志、会议纪要、工程变更单等，确保资料完整性和规范性。</li><li>协助进行施工进度跟踪，每周汇总施工进度报告，并对偏离计划的关键节点提出预警，有效提升信息传达效率<strong>20%</strong>。</li><li>参与现场<strong>质量安全巡查</strong>，识别并记录不符合项，协助工程师督促施工方及时整改，共发现并协助处理<strong>30余项</strong>安全隐患和质量问题，确保施工符合规范要求。</li><li>协助进行材料进场验收，核对材料规格、数量与质量证明文件，确保符合设计及采购要求，减少因材料问题导致的返工率<strong>5%</strong>。</li><li>参与工程例会，记录并整理会议决议，协助跟进各项任务的落实情况。</li></ul>",
+        "organization": "万科地产上海分公司"
+      },
+      {
+        "type": "project",
+        "title": "高层建筑结构设计与施工模拟项目",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>作为项目核心成员，负责某<strong>30层高层住宅</strong>的结构设计与施工方案编制。</li><li>运用<strong>PKPM、SAP2000</strong>等软件进行结构分析与计算，优化梁柱截面尺寸，节约材料成本约<strong>8%</strong>。</li><li>编制详细的施工组织设计，包括施工总平面布置、关键工序施工方案、质量安全控制措施，确保施工流程的合理性与高效性。</li><li>通过<strong>BIM技术</strong>进行施工过程模拟，提前识别并解决了<strong>5处</strong>潜在的施工冲突点，有效避免后期返工。</li><li>最终设计方案获得课程设计<strong>优秀评价</strong>，并被选为班级示范案例。</li></ul>",
+        "organization": "同济大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "外联部干事",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学院各类活动赞助的洽谈与合作，成功为学院迎新晚会、专业技能大赛等活动争取到总计<strong>2万元</strong>的赞助资金。</li><li>拓展并维护与校外企业的合作关系，通过组织企业宣讲会和招聘会，为学生提供<strong>10余个</strong>实习和就业��会，提升学院影响力。</li><li>策划并组织多场校企交流活动，搭建学生与行业专家沟通平台，提升学生专业认知。</li></ul>",
+        "organization": "土木工程学院学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩：550分"
+      },
+      {
+        "date": "2021-06",
+        "name": "计算机二级 (C语言)",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "2060",
+  "title": "推荐算法工程师高薪简历模板：斩获大厂offer，突出项目经验与数据能力",
+  "description": "本简历模板专为推荐算法工程师量身定制，突出项目经验、模型优化能力和数据分析洞察力。通过清晰的结构和重点内容展示，帮助求职者在众多简历中脱颖而出，直击HR和面试官的关注点，提高面试邀约率。适用于1-5年推荐算法经验的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-tuijian-suanfa-gongchengshi-gaoxin-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目经验，量化项目成果",
+    "强调算法模型优化与创新能力",
+    "展示数据分析与洞察力",
+    "简洁专业的设计，易于HR快速筛选",
+    "可定制化模块，灵活适应不同背景"
+  ],
+  "tags": [
+    "互联网",
+    "计算机类",
+    "程序员简历",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "推荐算法工程师",
+  "experience": "1-5年",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2060.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "清华大学",
+        "description": "表彰在学业和科研方面取得的卓越成就"
+      },
+      {
+        "date": "2019-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间表现突出、综合素质优秀的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Scala",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost",
+          "LightGBM"
+        ],
+        "category": "机器学习/深度学习"
+      },
+      {
+        "items": [
+          "召回算法",
+          "排序算法",
+          "冷启动",
+          "多目标优化",
+          "用户行为建模"
+        ],
+        "category": "推荐系统"
+      },
+      {
+        "items": [
+          "Spark",
+          "Hadoop",
+          "Flink",
+          "Kafka",
+          "Hive",
+          "Elasticsearch"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "AWS",
+          "Git",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "云平台/工具"
+      }
+    ],
+    "summary": "资深推荐算法工程师，具备5年以上推荐系统、机器学习和大数据平台开发经验。精通深度学习、强化学习在推荐领域的应用，擅长用户行为建模、召回、排序及多目标优化。主导并优化多个核心推荐系统，实现了用户活跃度、转化率和营收的显著提升。致力于通过技术���新驱动业务增长，寻求充满挑战的推荐算法职位。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：机器学习、深度学习、数据挖掘、自然语言处理、分布式系统、算法设计与分析</li><li>参与多项国家级科研项目，在推荐系统、强化学习等领域发表多篇学术论文</li><li>获得<strong>“优秀毕业生”</strong>、<strong>“国家奖学金”</strong>等荣誉</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：数据结构、操作系统、计算机网络、数据库原理、C++/Java编程</li><li>积极参与各类编程竞赛和社团活动，培养了扎实的编程基础和团队协作能力</li><li>获得<strong>“校级三好学生”</strong>荣誉</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级推荐算法工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导并优化了<strong>短视频推荐系统</strong>的核心算法，负责召回、排序、冷启动及多目标优化策略。</li><li>创新性地引入<strong>深度强化学习</strong>（DRL）模型，优化了用户长期价值（LTV）预测，使得用户次日留存率提升<strong>3.5%</strong>，月活用户增长<strong>8%</strong>，显著提升了用户体验和平台粘性。</li><li>负责基于用户行为序列建模的<strong>兴趣图谱构建</strong>，结合多模态特征（视频内容、音频、文本），提升了推荐内容的精准性，CTR提升<strong>12%</strong>，视频完播率提升<strong>7%</strong>。</li><li>设计并实现了<strong>实时特征平台</strong>，通过Kafka、Flink等技术，实现特征秒级更新，支持百亿级特征向量的存储与召回，模型迭代效率提升<strong>30%</strong>。</li><li>指导并培养初级算法工程师<strong>2名</strong>，推动团队技术分享与知识沉淀，提升团队整体技术实力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "推荐算法工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>作为核心成员参与<strong>新闻资讯推荐系统</strong>的迭代优化，负责用户画像构建、文章内容理解及推荐策略开发。</li><li>基于<strong>图神经网络</strong>（GNN）技术，构建用户-文章协同图，有效解决了长尾内容推荐和冷启动问题，提升了推荐覆盖率和新颖性，新闻点击率提升<strong>5.2%</strong>。</li><li>负责<strong>AB实验平台</strong>的搭建与维护，确保实验结果的准确性和可复现性，支持了<strong>20+</strong>核心推荐策略的快速迭代与上线。</li><li>优化推荐系统的<strong>性能和稳定性</strong>，通过模型剪枝、量化等技术，将模型推理延迟降低<strong>20%</strong>，支持了千万级QPS的并发请求。</li><li>参与团队技术分享，贡献了<strong>3篇</strong>内部技术博客，促进团队内部技术交流。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "基于多模态信息的商品推荐系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有电商推荐系统对商品多模态信息利用不足的问题，旨在构建一个融合文本、图像、视频等多模态特征的商品推荐系统，提升推荐的精准度和多样性。</li><li><strong>个人角色：</strong>独立负责系统设计、模型开发、数据处理与系统部署。</li><li><strong>项目价值：</strong>通过融合多模态信息，提高推荐系统对用户潜在兴趣的捕捉能力，为用户提供更个性化、更丰富的购物体验。</li><li><strong>项目执行：</strong></li><ul><li>收集并预处理电商平台商品数据，包含商品标题（文本）、商品图片（图像）、商品介绍视频（视频）。</li><li>采用<strong>BERT</strong>对文本信息进行语义编码，使用<strong>ResNet</strong>提取图像特征，并通过<strong>Transformer</strong>结构处理视频序列信息。</li><li>设计并实现<strong>多模态融合网络</strong>，将不同模态的特征进行有效融合，构建统一的商品表示向量。</li><li>基于融合特征，构建<strong>双塔召回模型</strong>和<strong>深度排序模型</strong>（如DIN/DIEN），实现了从海量商品中高效召回并精准排序。</li><li>在<strong>公开数据集</strong>上进行离线评估，相较于单一模态推荐模型，CTR提升<strong>18%</strong>，召回率提升<strong>15%</strong>。</li><li>使用<strong>Flask</strong>搭建后端API，通过<strong>Docker</strong>进行容器化部署，实现了推荐服务的快速响应。</li></ul></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "高级数据分析师认证",
+        "issuer": "中国计算机学会",
+        "description": "证明在数据分析、统计建模和数据可视化方面的专业技能"
+      },
+      {
+        "date": "2022-08",
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services (AWS)",
+        "description": "证明在AWS平台上设计、实现和部署机器学习解决方案的能力"
+      }
+    ]
+  }
+}

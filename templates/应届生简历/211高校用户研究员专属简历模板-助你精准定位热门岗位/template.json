@@ -1,0 +1,135 @@
+{
+  "id": "2729",
+  "title": "211高校用户研究员专属简历模板：助你精准定位热门岗位",
+  "description": "本模板专为211高校毕业生及在校生设计，旨在帮助用户研究员求职者突出其在学术背景、研究能力和项目经验方面的优势。模板结构清晰，强调数据分析、用户画像构建和报告撰写等核心技能，助您在激烈的竞争中脱颖而出，精准匹配企业热门用户研究岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-211-gaoxiao-yonghu-yanjiuyuan-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "高校分类",
+  "features": [
+    "针对211高校背景优化，突出学术优势",
+    "强化用户研究方法与工具应用展示",
+    "案例与项目经验模块突出，量化成果",
+    "适配热门用户研究岗位需求，精准匹配",
+    "专业排版与设计，提升简历专业度"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "互联网",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "用户研究员",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2729.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-11",
+        "title": "华东师范大学优秀研究生奖学金",
+        "issuer": "华东师范大学",
+        "description": "基于学业成绩和综合表现，获得校级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "定性研究",
+          "定量研究",
+          "用户访谈",
+          "可用性测试",
+          "问卷设计",
+          "A/B测试",
+          "眼动追踪"
+        ],
+        "category": "用户研究方法"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Python (Pandas, NumPy)",
+          "Excel",
+          "SQL"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure RP",
+          "Miro",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "原型设计与协作"
+      },
+      {
+        "items": [
+          "用户画像",
+          "用户旅程图",
+          "竞品分析",
+          "研究报告撰写",
+          "跨部门沟通"
+        ],
+        "category": "报告与洞察"
+      }
+    ],
+    "summary": "作为一名经验丰富的用户研究员，我专注于通过深入的用户洞察驱动产品创新与优化。擅长定性与定量研究方法，具备出色的数据分析、报告撰写和跨部门协作能力。致力于将用户需求转化为可落地的产品解决方案，以提升用户体验和业务价值。在互联网、教育科技等领域积累了丰富实践经验，能高效支持产品全生命周期决策。",
+    "education": [
+      {
+        "major": "心理学",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修认知心理学、社会心理学、实验心理学、用户体验研究等课程，奠定扎实的用户研究理论基础。</li><li>参与多项国家级科研项目，掌握严谨的实验设计、数据收集与分析方法，熟练运用SPSS、Python进行统计分析。</li><li>多次荣获<strong>校级优秀研究生奖学金</strong>，积极参与学术交流，发表<strong>核心期刊论文1篇</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "用户研究实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>抖音短视频App</strong>的用户体验研究项目，针对用户留存和内容消费行为进行深入分析。</li><li>独立负责<strong>8项</strong>用户访谈与可用性测试，收集并整理用户反馈<strong>超过200条</strong>，通过Nvivo进行编码分析，形成<strong>5份</strong>高质量研究报告。</li><li>协助产品团队进行新功能的用户需求验证，提出<strong>10+条</strong>优化建议，其中<strong>3项</strong>建议被采纳并成功上线，有效提升了用户满意度<strong>5%</strong>。</li><li>通过数据分析发现用户痛点，参与设计并执行了<strong>3次</strong>A/B测试方案，促使核心功能点击率提升<strong>12%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台用户体验优化项目",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>针对某在线教育平台的用户流失问题，主导用户研究项目，旨在提升用户学习完成率。</li><li>设计并实施了<strong>问卷调查（N=500+）</strong>、<strong>深度访谈（N=20）</strong>、<strong>眼动追踪（N=10）</strong>等多种研究方法，全面洞察用户学习行为和痛点。</li><li>撰写了<strong>1份</strong>详细的用户画像与旅程图，识别出课程设计不合理、互动性不足等核心问题。</li><li>提出<strong>5项</strong>可行的产品优化方案，包括增加学习路径引导、引入激励机制等，经内部验证，预计可提升学习完成率<strong>10%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会学术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责组织策划校级学术讲座和分享会<strong>超过10场</strong>，邀请知名学者，平均每场参与人数超过<strong>150人</strong>。</li><li>成功举办<strong>“心理学研究方法”</strong>系列工作坊，吸引<strong>200余名</strong>学生参与，显著提升了学生的科研实践能力。</li><li>协调跨部门合作，有效管理<strong>15人</strong>的团队，确保各项活动顺利进行，获得师生一致好评。</li></ul>",
+        "organization": "华东师范大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "用户体验设计（UX Design）专业证书",
+        "issuer": "Coursera",
+        "description": "由Google提供的专业认证，涵盖用户研究、线框图、原型设计、可用性测试等。"
+      },
+      {
+        "date": "2022-01",
+        "name": "SPSS数据分析高级认证",
+        "issuer": "IBM",
+        "description": "熟练掌握SPSS软件在统计分析、数据挖掘方面的应用。"
+      }
+    ]
+  }
+}

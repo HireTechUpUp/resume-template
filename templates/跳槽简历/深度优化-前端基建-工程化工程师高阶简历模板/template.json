@@ -1,0 +1,161 @@
+{
+  "id": "2004",
+  "title": "深度优化：前端基建/工程化工程师高阶简历模板",
+  "description": "本模板专为前端基建及工程化工程师量身打造，突出展现其在前端架构、性能优化、构建工具、自动化流程等方面的核心能力与项目经验。模板结构清晰，强调技术深度和广度，助力候选人精准匹配大厂及高阶职位需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-qianduan-jijian-gongchenghua-gongchengshi-gaojie-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出工程化实践与基建成果",
+    "强调技术选型与架构设计能力",
+    "优化项目经验呈现，量化成果",
+    "适用于资深及专家级前端人才"
+  ],
+  "tags": [
+    "互联网",
+    "程序员简历",
+    "3-5年经验",
+    "跳槽简历",
+    "前端工程师"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "前端基建/工程化工程师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2004.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司年度优秀员工",
+        "issuer": "某知名互联网公司",
+        "description": "表彰在前端基建领域的技术突破及对团队的卓越贡献。"
+      },
+      {
+        "date": "2022-06",
+        "title": "技术创新奖",
+        "issuer": "某知名互联网公司",
+        "description": "奖励在前端工程化平台重构项目中的创新性贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "React.js",
+          "Vue.js",
+          "Webpack",
+          "Vite",
+          "Babel",
+          "Rollup"
+        ],
+        "category": "前端框架与技术"
+      },
+      {
+        "items": [
+          "CI/CD",
+          "Jenkins",
+          "GitLab CI/CD",
+          "Docker",
+          "Kubernetes",
+          "Monorepo"
+        ],
+        "category": "工程化与DevOps"
+      },
+      {
+        "items": [
+          "Web Performance",
+          "Lighthouse",
+          "Web Vitals",
+          "Sentry",
+          "Prometheus"
+        ],
+        "category": "性能优化与监控"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Node.js",
+          "Git",
+          "ESLint",
+          "Prettier"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "Jest",
+          "Cypress",
+          "Testing Library",
+          "Storybook",
+          "TDD"
+        ],
+        "category": "测试与质量保障"
+      }
+    ],
+    "summary": "资深前端基建/工程化工程师，拥有丰富的Web前端开发经验，专注于构建高效、可维护、可扩展的前端基础设施。精通前端构建工具、自动化部署、性能优化及组件��开发，致力于通过技术创新提升研发效率和产品质量。具备卓越的问题解决能力和团队协作精神。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修计算机网络、数据结构、算法设计与分析、软件工程等核心课程。</li><li>参与多项国家级科研项目，在分布式系统和并行计算领域取得了显著成果。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li><li>毕业论文主题：<strong>《基于微前端架构的前端应用性能优化研究》</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件开发生命周期、编程范式、数据库原理等。</li><li>多次获得<strong>“校级优秀学生”</strong>和<strong>“国家励志奖学金”</strong>。</li><li>积极参与校内外技术竞赛，获得<strong>“ACM程序设计大赛二等奖”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端基建工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导构建和维护公司级前端<strong>工程化平台</strong>，包括脚手架、组件库、构建工具链、CI/CD流程，覆盖超过<strong>20个</strong>核心业务团队，使项目初始化时间缩短<strong>40%</strong>。</li><li>负责前端<strong>微前端架构</strong>的选型与落地，推动业务系统模块化，提升跨团队协作效率<strong>25%</strong>，并有效降低维护成本。</li><li>设计并实现<strong>前端性能监控平台</strong>，集成Lighthouse、Web Vitals等指标，通过数据驱动优化，使核心业务页面首屏加载时间平均缩短<strong>1.5秒</strong>，用户体验评分提升<strong>10%</strong>。</li><li>开发并推广内部<strong>UI组件库</strong>（基于React/Vue），提供超过<strong>50个</strong>高质量、可复用的组件，显著提升了开发效率和产品一致性，减少了<strong>30%</strong>的重复开发工作。</li><li>负责<strong>自动化测试体系</strong>建设，引入单元测试、集成测试、E2E测试框架，使核心业务代码测试覆盖率达到<strong>85%</strong>以上，有效减少线上缺陷<strong>15%</strong>。</li><li>组织并主讲内部前端技术分享，培养初中级前端工程师<strong>10余名</strong>，提升团队整体技术水平。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "前端工程化平台重构项目",
+        "endDate": "2023-09",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>原有前端工程化体系老旧，构建速度慢，维护成本高，无法满足日益增长的业务需求。</li><li><strong>个人角色：</strong>核心技术负责人，负责整体架构设计、技术选型及核心模块开发。</li><li><strong>项目价值：</strong>设计并实现了基于Webpack 5和Vite双引擎的<strong>构建系统</strong>，支持差异化打包和按需加载，构建速度提升<strong>60%</strong>。</li><li>重构<strong>脚手架工具</strong>，新增模板管理、插件机制，支持快速创建项目和模块，新项目搭建时间从<strong>1小时</strong>缩短至<strong>10分钟</strong>。</li><li>引入<strong>Monorepo管理</strong>（基于pnpm Workspace），统一管理多个子项目和组件库，简化依赖管理，提升代码复用率<strong>20%</strong>。</li><li>搭建<strong>前端CI/CD流水线</strong>，集成代码规范检查（ESLint/Prettier）、自动化测试、灰度发布等，部署效率提升<strong>50%</strong>，降低了人为操作失误率。</li></ul>",
+        "organization": "公司内部项目"
+      },
+      {
+        "type": "project",
+        "title": "微前端基座应用开发",
+        "endDate": "2022-11",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>公司多个业务线产品日益庞大，耦合度高，团队间协作困难，急需解耦。</li><li><strong>个人角色：</strong>主导微前端方案研究与基座应用开发。</li><li><strong>项目价值：</strong>调研并选型<strong>qiankun</strong>微前端框架，设计并实现基座应用，负责子应用注册、通信机制、路由管理等核心功能。</li><li>解决微前端在样式隔离、JS沙箱、资源加载等方面的<strong>技术挑战</strong>，确保应用间的独立运行和兼容性。</li><li>推动首批<strong>3个</strong>核心业务子应用接入微前端架构，实现了独立部署和迭代，显著提升了团队并行开发效率<strong>30%</strong>。</li><li>通过<strong>按需加载</strong>子应用资源，优化了首屏加载性能，基座应用启动时间缩短<strong>20%</strong>。</li></ul>",
+        "organization": "公司内部项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "高级前端开发工程师认证",
+        "issuer": "中国软件行业协会",
+        "description": "证明在前端开发领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2021-03",
+        "name": "AWS Certified Developer – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "证明具备云计算平台开发和部署能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "293",
+  "title": "应届生求职优选：大学生个人简历模板（通用版）",
+  "description": "本模板专为大学生及应届毕业生设计，简洁明了，突出教育背景、实习经历和项目经验，助力快速获得面试机会。内容结构清晰，排版专业，适用于各类求职场景，助你轻松脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-daxuesheng-geren-jianli-muban-yingjiesheng-qiuzhi-preview.jpg",
+  "category": "通用",
+  "features": [
+    "专为应届生优化，突出学业及实践优势",
+    "排版简洁大方，内容结构清晰易读",
+    "包含教育背景、实习实践、项目经验等核心模块",
+    "提供个性化修改建议，提升简历竞争力",
+    "支持多行业通用，快速适配不同岗位"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "经济学类",
+    "文学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生个人",
+  "experience": "应届毕业生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/293.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得"
+      },
+      {
+        "date": "2022-05",
+        "title": "“挑战杯”创业大赛校级二等奖",
+        "issuer": "北京大学",
+        "description": "项目“智能垃圾分类系统”"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "市场调研",
+          "竞品分析",
+          "营销策划",
+          "品牌推广",
+          "新媒体运营"
+        ],
+        "category": "市场营销"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Excel",
+          "数据可视化",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Microsoft Office",
+          "Figma",
+          "Canva",
+          "XMind"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英语（CET-6）"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "项目管理",
+          "团队协作",
+          "沟通表达",
+          "问题解决"
+        ],
+        "category": "通用技能"
+      }
+    ],
+    "summary": "作为一名充满激情的应届毕业生，我具备扎实的理论基础和丰富的实践经验。在校期间，我积极参与各类项目和社团活动，培养了出色的学习能力、团队协作能力和解决问题的能力。我渴望将所学知识应用于实际工作，为贵公司带来价值，并持续学习成长，实现个人与公司的共同发展。",
+    "education": [
+      {
+        "major": "市场营销",
+        "degree": "管理学学士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>市场营销原理</strong>、<strong>消费者行为学</strong>、<strong>品牌管理</strong>、<strong>整合营销传播</strong>、<strong>市场研究</strong>、<strong>数据分析与应用</strong></li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名专业前<strong>10%</strong></li><li>参与“<strong>挑战杯</strong>”创业大赛，项目“智能垃圾分类系统”荣获校级二等奖</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "市场助理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助团队进行市场调研和竞品分析，撰写了<strong>10+</strong>份市场分析报告，为产品策略调整提供了数据支持</li><li>参与<strong>抖音</strong>短视频平台营销活动策划与执行，协助完成<strong>3</strong>场线上直播活动，累计观看人数超过<strong>100万</strong></li><li>负��社交媒体平台（微信、微博）内容运营，独立撰写并发布<strong>50+</strong>篇营销文案，提升用户互动率<strong>15%</strong></li><li>整理用户反馈数据，分析用户行为模式，为产品迭代提供建议，采纳率达<strong>80%</strong></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "“智能学习助手”APP市场推广项目",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>担任项目负责人，带领<strong>5</strong>人团队，负责一款针对大学生学习痛点的APP市场推广策略制定与执行</li><li>通过线上问卷、线下访谈等方式收集<strong>200+</strong>份用户需求，确定核心卖点和目标用户群体</li><li>制定线上线下整合营销方案，包括校园推广、社群运营、新媒体宣传等，并在校园内成功举办<strong>2</strong>场推广活动</li><li>项目成果：APP上线<strong>1</strong>个月内，注册用户增长<strong>30%</strong>，用户活跃度提升<strong>20%</strong>，获得课程<strong>A+</strong>评级</li></ul>",
+        "organization": "大学课程项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各类活动的宣传策划与执行，统筹管理<strong>10</strong>人宣传团队</li><li>组织并完成了<strong>20+</strong>场校园大型活动的宣传工作，包括迎新晚会、校庆活动等，确保宣传物料按时高质量产出</li><li>创新宣传形式，引入短视频、H5等新媒体技术，提升宣传效果<strong>25%</strong>，扩大活动影响力</li><li>协调校内外媒体资源，与<strong>5+</strong>家校园媒体建立合作关系，有效拓展宣传渠道</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": ""
+      },
+      {
+        "date": "2021-03",
+        "name": "计算机二级证书（MS Office）",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

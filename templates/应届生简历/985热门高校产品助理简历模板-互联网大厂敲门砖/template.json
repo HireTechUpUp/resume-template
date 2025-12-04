@@ -1,0 +1,148 @@
+{
+  "id": "2210",
+  "title": "985热门高校产品助理简历模板：互联网大厂敲门砖",
+  "description": "本模板专为985高校背景，志向互联网大厂的产品助理求职者设计。模板结构清晰，突出项目经验和数据分析能力，旨在帮助应届生或1-3年经验的产品新人，高效展示自身优势和潜力，抓住大厂实习或初级岗位机会。版面简洁大气，符合互联网行业审美，助你脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-985-gaoxiao-chanpin-zhuli-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出985高校背景，强化教育优势",
+    "产品项目经验模块，聚焦核心能力",
+    "数据分析与用户研究成果展示区",
+    "简洁专业设计，符合互联网审美",
+    "适配大厂招聘系统简历解析"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "产品助理",
+  "experience": "应届生/1-3年经验",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2210.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "中国人民大学",
+        "description": "表彰在学业成绩和综合表现方面突出的学生"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校级二等奖",
+        "issuer": "中国人民大学",
+        "description": "参赛项目为“基于AI的个性化学习路径推荐系统”，负责产品原型设计与用户体验优化"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "原型设计",
+          "PRD撰写",
+          "用户调研",
+          "竞品分析",
+          "产品路线图"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas)",
+          "数据可视化",
+          "AARRR模型",
+          "AB测试"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "XMind",
+          "MindManager"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Slack",
+          "Scrum",
+          "敏捷开发"
+        ],
+        "category": "项目协作"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)",
+          "Google Workspace"
+        ],
+        "category": "办公软件"
+      }
+    ],
+    "summary": "作为一名对互联网产品充满热情的985院校毕业生，我具备扎实的产品理论基础和敏锐的用户洞察力。通过多项产品项目实践，熟练掌握产品全生命周期管理，擅长需求分析、原型设计及数据驱动的迭代优化。我渴望加入创新团队，以严谨的逻辑思维和出色的沟通协作能力，推动产品从概念走向成功，为用户创造卓越的体验价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "中国人民大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、计算机网络、<strong>数据库原理</strong>、软件工程、<strong>人机交互</strong>、产品设计与管理、<strong>经济学原理</strong>、市场营销。</li><li>荣获<strong>校级优秀学生奖学金</strong>（2021-2022学年），参与多项创新创业竞赛，培养了扎实的理论基础和跨学科分析能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能学习助手APP产品设计",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对大学生学习效率低下和资源分散痛点，设计一款集日程管理、学习打卡、资料共享、AI答疑于一体的智能学习助手APP。</li><li><strong>个人角色：</strong>独立负责产品从概念到原型设计的全流程，包括<strong>市场调研</strong>、<strong>用户画像构建</strong>、<strong>需求分析</strong>、<strong>功能模块设计</strong>、<strong>原型绘制</strong>（Axure）及<strong>PRD撰写</strong>。</li><li><strong>关键行动与成果：</strong><ul><li>通过<strong>用户访谈</strong>和<strong>问卷调研</strong>，收集<strong>200+</strong>份有效反馈，识别核心痛点，并提炼出<strong>15+</strong>项核心功能需求。</li><li>设计并绘制了<strong>50+</strong>个高保真原型页面和<strong>30+</strong>个交互流程，确保用户体验的流畅性和直观性。</li><li>撰写了详细的产品需求文档（PRD），明确了产品逻辑、功能规则和技术接口，为后续开发提供清晰指引。</li><li>在校内组织<strong>2</strong>轮用户测试，迭代优化了<strong>5</strong>项关键功能，用户满意度提升<strong>20%</strong>。</li></ul></li><li><strong>项目价值：</strong>此项目深入实践了产品经理的核心职责，提升了需求分析、原型设计、PRD撰写及用户测试的实战能力，对产品全生命周期管理有了更深刻的理解。</li></ul>",
+        "organization": "个人项目/课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "学术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>职责定位：</strong>负责组织策划并执行学生会学术相关活动，提升学生学术素养和学习氛围。</li><li><strong>核心成就：</strong><ul><li>成功策划并组织了<strong>“求是讲坛”系列学术讲座5场</strong>，邀请校内外知名学者分享，累计吸引<strong>1000+</strong>名学生参与，平均到场率达到<strong>85%</strong>。</li><li>主导“<strong>期末复习资料共享计划</strong>”，搭建线上资料库，覆盖<strong>10+</strong>个学院的<strong>50+</strong>门核心课程，下载量超过<strong>5000+</strong>次，有效提升了同学们的复习效率。</li><li>管理并培训<strong>15名</strong>部门干事，建立标准化活动流程和协作机制，团队执行效率提升<strong>25%</strong>。</li></ul></li><li><strong>能力提升：</strong>在活动策划、项目管理、团队协作和沟通协调方面得到了全面锻炼，培养了严谨的组织能力和解决问题的能力。</li></ul>",
+        "organization": "中国人民大学学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "在线教育平台用户增长分析",
+        "endDate": "2023-12",
+        "startDate": "2023-10",
+        "description": "<ul><li><strong>项目背景：</strong>基于某在线教育平台的公开数据，分析用户行为和增长趋势，提出优化建议。</li><li><strong>个人角色：</strong>独立完成数据收集、清洗、分析及报告撰写。</li><li><strong>关键行动与成果：</strong><ul><li>利用Python（Pandas, Matplotlib）对用户注册、活跃、付费等数据进行多维度分析，识别关键增长指标。</li><li>通过<strong>AARRR模型</strong>分析用户生命周期，发现新用户留存率在<strong>30天内下降10%</strong>的问题。</li><li>根据数据分析结果，提出<strong>3</strong>项具体优化建议，包括课程推荐算法优化、社群活跃度提升和新手引导流程改进，并量化预期效果，如预计可提升新用户次月留存<strong>3-5%</strong>。</li></ul></li><li><strong>项目价值：</strong>提升了数据分析能力和基于数据进行产品优化的思维，深化了对用户增长策略的理解。</li></ul>",
+        "organization": "个人实践"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "产品经理（PMP）认证",
+        "issuer": "项目管理协会（PMI）",
+        "description": "掌握产品管理核心知识体系和项目管理方法"
+      },
+      {
+        "date": "2023-07",
+        "name": "用户体验设计（UXD）认证",
+        "issuer": "Coursera",
+        "description": "学习了用户研究、信息架构、交互设计和可用性测试等UX核心技能"
+      }
+    ]
+  }
+}

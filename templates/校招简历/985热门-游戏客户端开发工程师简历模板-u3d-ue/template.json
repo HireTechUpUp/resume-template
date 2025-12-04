@@ -1,0 +1,172 @@
+{
+  "id": "2181",
+  "title": "985热门-游戏客户端开发工程师简历模板 (U3D/UE)",
+  "description": "专为985高校毕业生及有志于游戏客户端开发（特别是U3D/UE方向）的工程师打造。本模板结构清晰，重点突出项目经验、技术栈与解决问题能力，助力您在竞争激烈的游戏行业脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-21-showcase-985-remen-youxi-kehuduan-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出项目经验与技术栈，精准匹配游戏公司需求",
+    "针对U3D/UE开发技能优化展示区域",
+    "精炼排版，易于HR快速锁定核心竞争力",
+    "适配985高校背景，强化教育优势"
+  ],
+  "tags": [
+    "计算机类",
+    "程序员简历",
+    "游戏行业",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏客户端开发工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2181.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学术成绩和综合表现上的卓越成就。"
+      },
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "表彰在校期间的杰出学术表现和综合素质。"
+      },
+      {
+        "date": "2020-11",
+        "title": "ACM程序设计竞赛省级二等奖",
+        "issuer": "湖北省计算机学会",
+        "description": "在省级ACM程序设计竞赛中，团队协作获得优异成绩。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 5 (UE5)",
+          "Cocos2d-x"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python",
+          "Lua"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ShaderLab",
+          "HLSL",
+          "PBR",
+          "渲染管线优化"
+        ],
+        "category": "图形学与渲染"
+      },
+      {
+        "items": [
+          "TCP/IP",
+          "UDP",
+          "Socket编程",
+          "Photon PUN 2"
+        ],
+        "category": "网络通信"
+      },
+      {
+        "items": [
+          "Unity Profiler",
+          "Unreal Insights",
+          "RenderDoc"
+        ],
+        "category": "性能优化工具"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Perforce"
+        ],
+        "category": "版本管理"
+      }
+    ],
+    "summary": "作为一名985院校毕业的卓越游戏客户端开发工程师，精通U3D和UE引擎，具备扎实的C++/C#编程功底和丰富的游戏开发经验。专注于高性能、高可用性游戏客户端架构设计与优化，熟练掌握图形渲染、网络通信及游戏逻辑实现。致力于通过创新技术和卓越的执行力，打造沉浸式游戏体验，实现产品商业目标。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>游戏引擎原理与实践</strong>、<strong>高级图形学</strong>、<strong>分布式系统设计</strong>、<strong>算法与数据结构</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并多次获得<strong>国家奖学金</strong>及<strong>校级一等奖学金</strong>，GPA排名前<strong>5%</strong>。</li><li>参与多项科研项目，发表<strong>2篇核心期刊论文</strong>，提升了在复杂系统设计与优化方面的能力。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>数据结构与算法</strong>、<strong>计算机网络</strong>、<strong>操作系统</strong>。</li><li>连续四年获得<strong>校级优秀学生干部</strong>称号，组织并参与多项学院活动。</li><li>积极参与<strong>ACM程序设计竞赛</strong>，获得<strong>省级二等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏客户端开发实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与某大型MMORPG手游的客户端开发工作，主要负责<strong>角色系统</strong>和<strong>技能特效</strong>模块的开发与优化。</li><li>使用<strong>Unity3D引擎</strong>和<strong>C#语言</strong>，独立完成了<strong>3个</strong>新角色技能的客户端逻辑实现，并优化了<strong>2个</strong>现有技能的性能，使帧率提升<strong>10%</strong>。</li><li>负责<strong>Shader性能优化</strong>，通过合批处理和减少DrawCall，使特定场景渲染效率提升<strong>15%</strong>。</li><li>协助团队进行<strong>内存泄漏排查</strong>，通过工具分析和代码审查，定位并修复了<strong>5处</strong>关键内存泄漏点，有效降低了游戏卡顿率。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于UE5的开放世界生存游戏原型开发",
+        "endDate": "2023-01",
+        "startDate": "2022-08",
+        "description": "<ul><li>主导并独立完成了基于<strong>Unreal Engine 5 (UE5)</strong> 的开放世界生存游戏原型开发，涵盖<strong>世界生成</strong>、<strong>资源采集</strong>、<strong>物品合成</strong>和<strong>基础AI行为</strong>等核心系统。</li><li>利用<strong>C++</strong>和<strong>蓝图</strong>混合编程，实现了高度模块化的<strong>物品管理系统</strong>，支持<strong>50+</strong>种可合成物品，并设计了高效的<strong>背包UI逻辑</strong>。</li><li>优化了<strong>地形LOD和植被渲染</strong>，在保持视觉效果的同时，将帧率稳定在<strong>60FPS</strong>以上，场景加载时间缩短<strong>20%</strong>。</li><li>自主设计并实现了<strong>寻路AI系统</strong>，支持多类型敌人行为模式，提升了游戏交互的真实感和挑战性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "Unity3D多人在线竞技游戏开发",
+        "endDate": "2022-02",
+        "startDate": "2021-10",
+        "description": "<ul><li>作为核心开发成员，参与了基于<strong>Unity3D</strong>引擎的<strong>多人在线竞技游戏</strong>的开发，负责<strong>网络同步</strong>和<strong>UI系统</strong>的实现。</li><li>采用<strong>Photon PUN 2</strong>框架，实现了低延迟的<strong>玩家位置同步</strong>和<strong>技能释放同步</strong>，确保了多玩家体验的流畅性，网络延迟平均降低<strong>15%</strong>。</li><li>设计并实现了<strong>可扩展的UI框架</strong>，支持血条、技能冷却、计分板等动态UI元素的实时更新，响应速度提升<strong>25%</strong>。</li><li>完成了<strong>角色控制器</strong>和<strong>碰撞检测系统</strong>的开发，确保了游戏的精确操作和公平性。</li></ul>",
+        "organization": "课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "ACM程序设计竞赛校队成员",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>作为校队核心成员，参与日常训练与备赛，专注于<strong>算法与数据结构</strong>的深入学习与应用。</li><li>累计解决超过<strong>500道</strong>算法题目，涵盖动态规划、图论、字符串、计算几何等多个领域。</li><li>在<strong>省级ACM程序设计竞赛</strong>中荣获<strong>二等奖</strong>，展现了卓越的编程能力和问题解决能力。</li><li>协助指导低年级队员，分享解题经验和技巧，提升团队整体实力。</li></ul>",
+        "organization": "华中科技大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "国家计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "人力资源和社会保障部",
+        "description": "证明在软件设计和开发方面的专业能力。"
+      },
+      {
+        "date": "2023-01",
+        "name": "Unity Certified Developer",
+        "issuer": "Unity Technologies",
+        "description": "官方认证的Unity开发专业技能水平。"
+      }
+    ]
+  }
+}

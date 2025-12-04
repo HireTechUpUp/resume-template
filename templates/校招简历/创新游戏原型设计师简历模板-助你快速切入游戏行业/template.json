@@ -1,0 +1,159 @@
+{
+  "id": "1179",
+  "title": "创新游戏原型设计师简历模板：助你快速切入游戏行业",
+  "description": "本简历模板专为游戏原型设计师量身定制，突出游戏设计理念、快速原型开发能力和跨职能协作经验。版面设计简洁专业，重点突出项目经验、技术栈和创意作品集，助你在竞争激烈的游戏行业中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-youxi-yuanxing-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师类",
+  "features": [
+    "突出游戏项目经验与成果",
+    "强调原型设计工具与技术栈",
+    "展示创意作品集链接",
+    "优化团队协作与沟通能力描述",
+    "适应游戏行业招聘偏好"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏原型设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1179.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学业成绩、社会实践和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩优异、综合素质突出的全日制在校学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Godot",
+          "Blender",
+          "Maya"
+        ],
+        "category": "游戏引擎与工具"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "Principle",
+          "Loom"
+        ],
+        "category": "原型设计与交互"
+      },
+      {
+        "items": [
+          "C#",
+          "Python",
+          "Lua",
+          "JavaScript",
+          "GDScript"
+        ],
+        "category": "编程语言与脚本"
+      },
+      {
+        "items": [
+          "游戏化设计",
+          "用户体验UCD",
+          "迭代设计",
+          "数据驱动设计",
+          "A/B测试"
+        ],
+        "category": "设计理论与方法"
+      },
+      {
+        "items": [
+          "AIGC",
+          "机器学习基础",
+          "行为树",
+          "状态机",
+          "XR原型"
+        ],
+        "category": "AI与创新技术"
+      }
+    ],
+    "summary": "资深游戏原型设计师，精通快速原型开发、交互设计与用户体验优化，擅长将抽象概念转化为具象 playable demo。在游戏设计、迭代与创新方面拥有丰富经验，致力于通过高效原型验证，显著提升游戏开发效率与用户满意度。渴望在创新驱动型团队中，运用设计与技术能力，打造下一代沉浸式游戏体验。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修交互设计、用户体验研究、游戏设计理论、数字媒体艺术等课程，奠定扎实理论基础。</li><li>参与多项跨学科设计项目，专注于人机交互与创新应用，培养系统性解决问题的能力。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>，总成绩排名前<strong>5%</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习数据结构、算法、计算机图形学、人工智能等核心课程，掌握扎实编程基础。</li><li>积极参与ACM程序设计竞赛，获得<strong>全国二等奖</strong>，提升逻辑思维与问题解决能力。</li><li>担任班级学习委员，协助组织多场学习交流活动，提升团队协作与沟通能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏原型设计师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多款<strong>S级</strong>自研游戏的早期概念验证与原型开发，涵盖<strong>MMORPG</strong>、<strong>开放世界</strong>及<strong>MOBA</strong>等类型，为项目决策提供关键依据。</li><li>主导设计并实现了<strong>XX个</strong>核心玩法原型，通过快速迭代与用户测试，平均缩短<strong>20%</strong>的设计验证周期，有效降低开发风险。</li><li>与策划、程序、美术团队紧密协作，将抽象设计理念转化为可玩性高的原型，成功推动<strong>3款</strong>游戏进入正式开发阶段。</li><li>创新性地引入<strong>AIGC</strong>工具辅助原型设计，将初期概念图生成效率提升<strong>30%</strong>，为美术团队提供更丰富的视觉参考。</li><li>优化原型工作流，独立开发<strong>1套</strong>内部原型工具集，提升团队原型开发效率<strong>15%</strong>，并减少了<strong>10%</strong>的沟通成本。</li><li>通过深度用户调研与数据分析（如：用户行为路径、留存率等），对原型进行<strong>50+次</strong>迭代优化，显著提升用户体验和核心玩法吸引力。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《失落方舟》玩法原型设计",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>基于<strong>Unity3D</strong>引擎，独立设计并开发了<strong>PvP竞技场</strong>和<strong>Roguelike地牢探索</strong>两大核心玩法原型，旨在探索新的战斗与成长机制。</li><li>实现了独特的<strong>技能组合系统</strong>和<strong>环境互动机制</strong>，通过A/B测试验证了不同设计方案的用户偏好，优化了<strong>25%</strong>的核心战斗体验。</li><li>负责从概念设计、功能实现到UI/UE优化的全流程，最终产出具备高度可玩性的Alpha版本，获得<strong>XX位</strong>内部测试玩家的积极反馈。</li><li>项目过程中，有效利用行为树和状态机管理AI行为，实现了<strong>3种</strong>不同类型敌人的智能寻路与攻击逻辑。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手原型开发",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>作为核心成员，参与智能学习助手的产品原型设计与开发，旨在提升在线学习效率。</li><li>负责用户行为分析模块的设计与实现，利用<strong>Python</strong>和<strong>机器学习算法</strong>（如：协同过滤）为用户推荐个性化学习路径，提升内容推荐准确率达<strong>18%</strong>。</li><li>使用<strong>Axure RP</strong>制作高保真原型并进行用户测试，收集<strong>50+份</strong>用户反馈，根据反馈迭代产品功能，优化了<strong>30%</strong>的用户交互流程。</li><li>该项目在校内创新创业大赛中荣获<strong>一等奖</strong>，并获得<strong>5万元</strong>的项目启动资金。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "游戏设计与开发专业认证",
+        "issuer": "中国游戏产业年会",
+        "description": "证明在游戏设计、开发流程、项目管理等方面的专业能力。"
+      },
+      {
+        "date": "2019-08",
+        "name": "高级交互设计师认证",
+        "issuer": "国际用户体验协会 (UXPA)",
+        "description": "证明在人机交互、用户体验设计、可用性测试等方面的专业技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "2745",
+  "title": "211高校专属：自动驾驶算法工程师高薪offer简历模版",
+  "description": "本模板专为211高校的自动驾驶算法工程师设计，聚焦于突出算法研发能力、项目经验和创新思维。模板结构清晰，强调技术栈匹配度与解决实际问题的能力，助力求职者在激烈的自动驾驶领域竞争中脱颖而出，斩获高薪offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-zidong-jiashi-suanfa-gongchengshi-211-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "算法能力突出：强化算法理论与实践经验展示",
+    "项目经验细化：深度解析自动驾驶相关项目贡献",
+    "技术栈匹配优化：精准匹配行业主流技术要求",
+    "数据驱动亮点：强调数据分析与优化能力",
+    "针对211高校学生特点优化"
+  ],
+  "tags": [
+    "AI人工智能",
+    "计算机类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "自动驾驶算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2745.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合表现方面的突出成就"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "表彰在本科期间的卓越学业成绩和综合素质"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ROS",
+          "Apollo",
+          "Autoware"
+        ],
+        "category": "自动驾驶框架"
+      },
+      {
+        "items": [
+          "激光雷达点云处理",
+          "视觉感知",
+          "多传感器融合",
+          "目标检测与跟踪"
+        ],
+        "category": "感知算法"
+      },
+      {
+        "items": [
+          "行为预测",
+          "路径规划",
+          "运动控制",
+          "轨迹优化"
+        ],
+        "category": "决策规划"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "OpenCV"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Git",
+          "Linux",
+          "Docker",
+          "Gazebo"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "经验丰富的自动驾驶算法工程师，精通感知、融合、规划与控制算法，具备深厚的C++/Python编程功底和ROS/Apollo开发经验。在复杂环境感知、高精度定位及决策规划领域取得显著成果，致力于通过创新算法和工程实践推动自动驾驶技术落地，寻求在领先企业中迎接挑战，共同构建未来智能出行。",
+    "education": [
+      {
+        "major": "控制科学与工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：自动驾驶原理与技术、机器人学、机器学习、深度学习、计算机视觉、最优控制、模式识别</li><li>参与多项国家级科研项目，在自动驾驶感知融合、决策规划方向积累了丰富的理论知识与实践经验</li><li>获得<strong>国家奖学金</strong>、<strong>优秀研究生</strong>等荣誉</li></ul>"
+      },
+      {
+        "major": "自动化",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：自动控制原理、信号与系统、传感器与检测技术、嵌入式系统</li><li>连续三年获得<strong>校级一等奖学金</strong>，并被评为<strong>优秀毕业生</strong></li><li>参与机器人竞赛并获得全国二等奖</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "自动驾驶算法实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>Apollo自动驾驶平台感知模块</strong>的研发与优化，主要负责<strong>激光雷达点云语义分割算法</strong>的改进</li><li>通过引入<strong>自适应特征融合网络</strong>，使模型在复杂城市场景下的分割精度提升了<strong>8.5%</strong>，误检率降低了<strong>12%</strong></li><li>负责<strong>多传感器融合定位模块</strong>的开发与测试，优化了IMU与GPS数据融合算法，将车辆在隧道和高楼遮挡区域的定位精度提升了<strong>15cm</strong>，定位稳定性提高了<strong>10%</strong></li><li>协助团队进行算法部署与性能调优，成功将感知算法的实时性提升了<strong>20%</strong>，满足车规级要求</li></ul>",
+        "organization": "百度Apollo"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的自动驾驶感知与决策系统",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：针对城市复杂交通场景下的自动驾驶挑战，设计并实现一套集感知、决策、规划于一体的自动驾驶系统原型</li><li>个人角色：核心算法设计与实现者，主要负责<strong>多目标跟踪（MOT）</strong>和<strong>行为预测（Behavior Prediction）</strong>模块的开发</li><li>技术栈：<strong>PyTorch</strong>、<strong>OpenCV</strong>、<strong>ROS</strong>、<strong>Python</strong></li><li>成果：<br/>  - 研发并部署了基于<strong>Transformer架构</strong>的多目标跟踪算法，在公开数据集（如KITTI）上，跟踪精度（MOTA）达到<strong>88.5%</strong>，实时性满足<strong>25帧/秒</strong><br/>  - 设计了基于<strong>GNN（图神经网络）</strong>的车辆行为预测模型，能够准确预测目标车辆未来<strong>3秒</strong>的轨迹，预测准确率达到<strong>92%</strong><br/>  - 成功集成感知结果与预测信息，为下游决策规划模块提供了可靠输入，并在仿真环境中验证了系统的鲁棒性</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "project",
+        "title": "高精度地图构建与局部路径规划",
+        "endDate": "2022-06",
+        "startDate": "2021-10",
+        "description": "<ul><li>项目背景：探索基于激光雷达和视觉传感器的高精度地图构建方法，并结合地图信息进行局部路径规划</li><li>个人角色：负责<strong>地图点云配准</strong>、<strong>特征提取</strong>及<strong>规划算法设计</strong></li><li>技术栈：<strong>C++</strong>、<strong>PCL</strong>、<strong>Eigen</strong>、<strong>ROS Navigation Stack</strong></li><li>成果：<br/>  - 实现了基于<strong>LOAM/LIO-SAM</strong>的实时SLAM算法，构建了<strong>0.05m</strong>精度的高精度地图，地图构建效率提升了<strong>30%</strong><br/>  - 开发了融合<strong>A*算法</strong>与<strong>Dijkstra算法</strong>的混合路径规划器，结合高精度地图信息，显著提升了路径的平滑性和安全性，规划成功率达到<strong>98%</strong><br/>  - 优化了局部避障策略，在复杂动态障碍物环境下，紧急避障响应时间缩短了<strong>0.2秒</strong></li></ul>",
+        "organization": "实验室项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "自动驾驶系统工程师认证",
+        "issuer": "中国汽车工程学会",
+        "description": "证明在自动驾驶系统设计、开发与测试方面的专业能力"
+      },
+      {
+        "date": "2022-08",
+        "name": "ROS机器人开发工程师认证",
+        "issuer": "机器人技术联盟",
+        "description": "证明熟练掌握ROS框架进行机器人软件开发"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "1486",
+  "title": "AI中台产品经理高端简历模板：赋能智能业务增长",
+  "description": "本AI中台产品经理简历模板专为AI产品经理量身定制，突出AI中台项目经验、数据驱动决策能力及跨部门协作沟通技巧。模板设计简洁专业，重点展示AI/ML项目落地成果，助力您在AI领域脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-ai-zhongtai-chanpin-jingli-gaoduan-jianli-muban-preview.jpg",
+  "category": "产品经理",
+  "features": [
+    "突出AI/ML项目成果展示区",
+    "强化数据驱动与业务洞察能力描述",
+    "预留AI中台架构理解与规划模块",
+    "简洁专业设计，适配AI科技公司风格",
+    "强调团队协作与沟通能力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AI中台产品经理",
+  "experience": "未指定",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1486.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在AI中台建设中的突出贡献，成功推动多个核心模块上线。"
+      },
+      {
+        "date": "2020-03",
+        "title": "产品创新奖",
+        "issuer": "百度",
+        "description": "表彰在个性化搜索功能设计中的创新性和业务价值。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "AI中台建设",
+          "模型生命周期管理",
+          "特征工程",
+          "AI能力市场",
+          "算法产品化"
+        ],
+        "category": "AI产品管理"
+      },
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "用户调研",
+          "PRD撰写",
+          "原型设计",
+          "A/B测试"
+        ],
+        "category": "产品设计与规划"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "数据可视化",
+          "用户行为分析",
+          "增长黑客"
+        ],
+        "category": "数据分析与决策"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨团队沟通"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "自然语言处理",
+          "推荐系统",
+          "大数据技术"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深AI中台产品经理，拥有<strong>5年</strong>以上AI产品规划、设计与落地的丰富经验，专注于将复杂AI技术转化为可赋能业务的平台级产品。擅长从0到1构建AI中台解决方案，具备深厚的数据分析、用户研究和跨团队协作能力。致力于通过技术创新和产品迭代，驱动业务增长和效率提升，实现<strong>智能化转型</strong>。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法、软件工程等核心课程。</li><li>参与多项国家级科研项目，在<strong>自然语言处理</strong>和<strong>推荐系统</strong>方向有深入研究。</li><li>荣获<strong>优秀毕业生</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI中台产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导设计并落地字节跳动<strong>AI中台</strong>核心模块，包括模型训练平台、特征工程平台、AI能力市场等，支持多个To B和To C业务线，服务<strong>超1亿</strong>日活跃用户。</li><li>负责用户需求调研与竞品分析，成功将用户痛点转化为产品功能，产品迭代周期<strong>缩短20%</strong>，用户满意度提升<strong>15%</strong>。</li><li>规划并实现了<strong>AI模型生命周期管理</strong>系统，从模型开发、部署到监控的全流程自动化，提升模型上线效率<strong>30%</strong>。</li><li>通过A/B测试和数据驱动的优化策略，助力业务方实现了<strong>转化率提升8%</strong>、用户留存率提升<strong>5%</strong>的显著成果。</li><li>与算法、研发、运营团队紧密协作，推动项目顺利交付，累计上线<strong>20+ AI能力</strong>，赋能业务创新。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与百度<strong>智能推荐系统</strong>的产品规划与迭代，负责用户画像、内容理解、召回排序等核心模块，支撑百度信息流业务。</li><li>通过数据分析和用户行为研究，识别并解决了<strong>用户点击率下降5%</strong>的问题，最终使点击率回升并增长<strong>2%</strong>。</li><li>负责与研发团队沟通需求，撰写产品PRD、原型设计、测试用例等文档，确保产品功能按时高质量上线。</li><li>推动引入新的<strong>机器学习算法</strong>，提升推荐精准度，使相关性指标提升<strong>10%</strong>。</li><li>独立负责<strong>个性化搜索</strong>功能的产品设计与优化，使搜索结果满意度提升<strong>12%</strong>。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "PMP国际项目管理师认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升项目规划与执行能力。"
+      },
+      {
+        "date": "2019-11",
+        "name": "高级数据分析师认证",
+        "issuer": "中国统计学会",
+        "description": "熟练运用各类数据分析工具和方法，进行深度数据挖掘与分析。"
+      }
+    ]
+  }
+}

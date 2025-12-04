@@ -1,0 +1,145 @@
+{
+  "id": "1297",
+  "title": "沉浸式游戏翻译简历模板：助你踏入全球游戏本地化领域",
+  "description": "本模板专为游戏翻译专业人士精心打造，突出语言能力、文化理解和游戏本地化经验。版面设计简洁专业，重点展示项目经验、翻译工具掌握情况，以及对不同游戏类型和风格的适应能力。无论你是资深游戏翻译还是有志于进入该领域的新人，此模板都能助你清晰展示核心竞争力，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-youxi-fanyi-jianli-muban-chenjinshi-preview.jpg",
+  "category": "行业类",
+  "features": [
+    "突出游戏本地化项目经验，量化翻译成果",
+    "强调多语言能力和不同文化背景的适应性",
+    "展示CAT工具、术语管理等专业技能",
+    "优化排版，清晰呈现翻译作品集链接",
+    "适配不同游戏类型（RPG、MOBA、SLG等）的翻译侧重点"
+  ],
+  "tags": [
+    "游戏行业",
+    "文学类",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏翻译",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1297.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学"
+      },
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部"
+      },
+      {
+        "date": "2022-05",
+        "title": "全国大学生翻译竞赛二等奖",
+        "issuer": "中国翻译协会"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Trados Studio",
+          "MemoQ",
+          "SDL Passolo",
+          "Smartcat"
+        ],
+        "category": "翻译工具"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (精通)",
+          "日文 (基础)"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "LQA测试",
+          "术语管理",
+          "风格指南",
+          "文化适应性"
+        ],
+        "category": "游戏本地化"
+      },
+      {
+        "items": [
+          "Trello",
+          "Jira",
+          "MS Office",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "游戏行业知识",
+          "翻译理论",
+          "跨文化沟通",
+          "文学素养"
+        ],
+        "category": "专业知识"
+      }
+    ],
+    "summary": "资深游戏翻译，精通中英双语，对游戏本地化流程和文化差异有深入理解。擅长将游戏文本精准、生动地进行跨文化转译，确保玩家沉浸式体验。具备出色的沟通协调能力和团队协作精神，致力于为全球玩家提供高质量的游戏内容。",
+    "education": [
+      {
+        "major": "翻译学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>系统学习了翻译理论、本地化项目管理、计算机辅助翻译（CAT）工具应用等课程。</li><li>深入研究了游戏本地化策略与跨文化传播，撰写了《游戏文本本地化中的文化适应性研究》毕业论文，获得<strong>A-</strong>评级。</li><li>参与了多项校内翻译实践项目，包括游戏剧情、UI文本及营销材料的翻译与审校。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏本地化实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>3款</strong>大型网络游戏的英文本地化项目，负责游戏内文本（剧情、道具描述、UI）的英译中工作，累计翻译字数超过<strong>15万</strong>。</li><li>协助高级翻译进行术语表建立与维护，确保翻译风格与术语的一致性，将术语错误率降低了<strong>10%</strong>。</li><li>参与本地化测试（LQA），识别并报告文本显示、格式及文化适应性问题，共提交<strong>50+</strong>条有效反馈。</li><li>与项目经理和开发团队紧密协作，及时沟通翻译需求和反馈，确保项目按期交付，准时率达到<strong>98%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《星际探险》本地化项目",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>独立负责一款<strong>Steam</strong>平台独立游戏《星际探险》的英译中本地化工作，包括游戏剧情、角色对话、系统提示及成就描述等，总字数达<strong>8万</strong>字。</li><li>创建并维护项目专属术语库与风格指南，确保翻译质量和一致性。</li><li>利用<strong>Trados Studio</strong>等CAT工具提高翻译效率，项目交付时间缩短了<strong>15%</strong>。</li><li>翻译版本上线后，获得玩家社区积极反馈，有效提升了游戏在中文市场的口碑。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "校内游戏社团翻译组负责人",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责组织和管理社团内部的<strong>5人</strong>翻译小组，定期进行游戏相关文本（如游戏新闻、评测、开发日志）的翻译与分享。</li><li>策划并主持了<strong>2次</strong>游戏本地化专题讲座，邀请行业专家分享经验，提升社团成员对游戏翻译的理解。</li><li>协调社团与外部独立游戏工作室的合作，成功协助翻译了<strong>1款</strong>小型游戏的宣传材料，获得对方好评。</li></ul>",
+        "organization": "上海交通大学游戏爱好者协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "CATTI二级笔译证书",
+        "issuer": "中国外文局"
+      },
+      {
+        "date": "2021-07",
+        "name": "剑桥商务英语高级证书 (BEC Higher)",
+        "issuer": "剑桥大学考试委员会"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "2749",
+  "title": "211高校机器人算法工程师专属简历模板：突出科研与项目经验",
+  "description": "本模板专为211高校的机器人算法工程师设计，重点突出在校期间的科研项目、算法开发及实践经验。结构清晰，内容专业，旨在帮助毕业生或初级工程师在众多求职者中脱颖而出，获得心仪的机器人算法工程师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-211-gaoxiao-jiqiren-suanfa-gongchengshi-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对性强调科研与项目成果",
+    "优化算法能力展示模块",
+    "突出高校背景及学术优势",
+    "简洁专业的设计风格",
+    "可定制化的技能和工具列表"
+  ],
+  "tags": [
+    "AI人工智能",
+    "计算机类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "机器人算法工程师",
+  "experience": "应届生",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2749.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级学业一等奖学金",
+        "issuer": "某211大学",
+        "description": "奖励学业成绩优异的学生，排名专业前5%"
+      },
+      {
+        "date": "2022-08",
+        "title": "全国大学生机器人大赛三等奖",
+        "issuer": "中国机器人学会",
+        "description": "在机器人创新设计与任务执行方面表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ROS",
+          "ROS2"
+        ],
+        "category": "机器人操作系统"
+      },
+      {
+        "items": [
+          "运动规划(A*, Dijkstra, DWA)",
+          "路径优化",
+          "视觉SLAM",
+          "传感器融合(EKF)",
+          "机器学习",
+          "深度学习"
+        ],
+        "category": "算法"
+      },
+      {
+        "items": [
+          "MoveIt!",
+          "OpenCV",
+          "PCL",
+          "Eigen",
+          "Gazebo",
+          "Rviz",
+          "Git"
+        ],
+        "category": "开发工具与库"
+      },
+      {
+        "items": [
+          "UR机械臂",
+          "激光雷达",
+          "IMU",
+          "深度相机"
+        ],
+        "category": "硬件平台"
+      }
+    ],
+    "summary": "深耕机器人算法领域，尤其在运动规划、路径优化及视觉SLAM方面具备扎实理论基础与丰富实践经验。熟练运用C++/Python进行算法开发与系统集成，具备优秀的解决复杂工程问题的能力。期待将所学应用于前沿机器人技术研发，推动产品落地与创新，助力公司实现技术突破与商业价值。",
+    "education": [
+      {
+        "major": "控制科学与工程",
+        "degree": "硕士",
+        "school": "某211大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：机器人学、高级控制理论、计算机视觉、机器学习、概率机器人、多传感器融合。</li><li>参与多项机器人相关科研项目，如“<strong>基于深度学习的机器人抓取规划</strong>”与“<strong>多智能体协作路径规划</strong>”。</li><li>多次获得校级<strong>学业奖学金</strong>，积极参与学科竞赛并取得优异成绩。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于多传感器融合的自主导航机器人",
+        "endDate": "2024-05",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对室内复杂环境下的机器人高精度定位与路径规划需求，设计并实现一套多传感器融合的自主导航系统。</li><li><strong>职责与贡献：</strong><br>• 负责<strong>激光雷达SLAM</strong>（Gmapping/Cartographer）与<strong>视觉里程计</strong>（VO）的算法选型、集成与优化，成功将定位精度提升<strong>15%</strong>。<br>• 开发基于<strong>扩展卡尔曼滤波（EKF）</strong>的多传感器融合模块，融合IMU、编码器、激光雷达和视觉数据，实现机器人姿态估计误差降低<strong>20%</strong>。<br>• 设计并实现基于<strong>A*算法</strong>与<strong>Dijkstra算法</strong>的全局路径规划以及基于<strong>DWA算法</strong>的局部避障控制，确保机器人在动态障碍物环境下安全、高效运行，平均路径规划时间缩短<strong>10%</strong>。<br>• 完成ROS（Robot Operating System）环境下系统集成与调试，编写C++节点，实现模块间通信与数据同步，系统稳定性达到<strong>98%</strong>。</li><li><strong>成果：</strong>该系统在实验室环境下通过测试，实现了机器人在未知环境中的自主建图、高精度定位与动态避障，为后续科研项目提供了坚实的基础。</li></ul>",
+        "organization": "某211大学（硕士毕业设计）"
+      },
+      {
+        "type": "project",
+        "title": "工业机械臂智能抓取系统研发",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>为提升工业生产线自动化水平，研究并开发一套具备视觉识别与智能抓取能力的工业机械臂系统。</li><li><strong>职责与贡献：</strong><br>• 参与基于<strong>深度学习</strong>（YOLOv5）的目标检测模型训练与部署，实现对不同形状工件的快速识别，识别准确率达到<strong>95%</strong>以上。<br>• 负责机械臂运动学与动力学建模，并基于<strong>MoveIt!</strong>规划器实现<strong>轨迹优化</strong>与<strong>碰撞检测</strong>，抓取成功率提升至<strong>90%</strong>。<br>• 开发基于<strong>OpenCV</strong>的视觉引导模块，通过图像处理算法对抓取点进行精确计算，将抓取点定位误差控制在<strong>±1mm</strong>。<br>• 完成机器人操作系统（ROS）与机械臂控制器（UR5）的通信接口开发，实现视觉数据与运动控制指令的实时交互。</li><li><strong>成果：</strong>该系统成功应用于模拟工业场景，显著提高了机械臂的抓取效率与精度，为未来工业自动化生产提供了可行性方案。</li></ul>",
+        "organization": "某211大学（科研项目）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "ROS机器人开发实践与社区贡献",
+        "endDate": "2023-01",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景：</strong>通过实践ROS核心模块，加深对机器人软件架构的理解，并积极参与开源社区交流。</li><li><strong>职责与贡献：</strong><br>• 独立完成基于<strong>ROS Melodic</strong>的差速轮机器人仿真，包括URDF模型构建、Gazebo仿真环境搭建及Rviz可视化。<br>• 学习并实践ROS中的<strong>Navigation Stack</strong>，调试AMCL、move_base等模块，实现机器人在仿真环境下的自主导航。<br>• 参与开源社区讨论，贡献了关于ROS节点通信性能优化的<strong>2篇</strong>技术分享文章，获得社区成员的积极反馈。</li><li><strong>成果：</strong>巩固了ROS开发技能，提升了问题解决能力，并对机器人软件系统有了更全面的认识。</li></ul>",
+        "organization": "个人项目/开源社区"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "ROS开发工程师认证",
+        "issuer": "某机器人培训机构",
+        "description": ""
+      },
+      {
+        "date": "2022-06",
+        "name": "C++高级编程证书",
+        "issuer": "某在线教育平台",
+        "description": ""
+      }
+    ]
+  }
+}

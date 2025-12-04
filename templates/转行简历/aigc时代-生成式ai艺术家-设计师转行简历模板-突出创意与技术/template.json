@@ -1,0 +1,134 @@
+{
+  "id": "937",
+  "title": "AIGC时代：生成式AI艺术家/设计师转行简历模板 | 突出创意与技术",
+  "description": "本模板专为从传统设计/艺术行业转型的生成式AI艺术家和设计师量身定制。模板强调跨领域能力，突出您在艺术设计领域的深厚功底，并有效整合AIGC技术应用经验。通过作品集链接、项目案例展示和核心技能罗列，帮助您在竞争激烈的AI艺术设计领域脱颖而出，成功实现职业转型。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-shengchengshi-ai-yishujia-shejishi-zhuanhang-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "艺术与AI技能融合展示模块",
+    "作品集与项目经验突出呈现",
+    "针对转行者的能力迁移说明",
+    "前沿AIGC工具与技术应用体现",
+    "清晰的个人亮点与职业目标"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历",
+    "转行简历"
+  ],
+  "primaryTag": "转行简历",
+  "position": "生成式AI艺术家/设计师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/937.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "DALL-E 3",
+          "RunwayML"
+        ],
+        "category": "生成式AI工具"
+      },
+      {
+        "items": [
+          "Prompt Engineering",
+          "ControlNet",
+          "LoRA",
+          "模型微调",
+          "图像生成"
+        ],
+        "category": "AI技术与概念"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe After Effects"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "视觉传达",
+          "品牌设计",
+          "用户体验设计",
+          "交互设计",
+          "平面设计"
+        ],
+        "category": "设计理论与方法"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "设计冲刺",
+          "跨部门协作",
+          "设计评审"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深视觉设计师，拥有<strong>6年</strong>的数字艺术与设计经验，专注于将创新思维与前沿技术融合。凭借深厚的艺术功底和对AI工具的敏锐洞察，成功从传统设计领域转型至生成式AI艺术与设计。精通<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>等生成式AI工具，擅长通过<strong>Prompt Engineering</strong>创作高质量视觉内容。致力于探索AI在艺术与设计领域的无限可能，驱动创意边界，为产品带来独特且引人注目的视觉体验。",
+    "education": [
+      {
+        "major": "视觉传达设计",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修视觉设计、品牌策略、互动媒体等课程，奠定扎实的美术与设计理论基础。</li><li>参与多个校级设计项目，其中<stong>“未来城市”概念设计项目</stong>获得“学院优秀毕业设计”荣誉。</li><li>深入研究色彩心理学与版式设计，培养敏锐的审美洞察力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级视觉设计师",
+        "endDate": "2024-03",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责公司核心产品线的视觉设计工作，包括UI界面、品牌形象、营销物料等，支持产品迭代与市场推广，直接影响<strong>千万级用户</strong>的视觉体验。</li><li>主导设计团队的<stong>设计规范制定与维护</stong>，确保视觉风格统一性与用户体验连贯性，将设计效率提升<strong>15%</strong>。</li><li>深度参与用户研究与设计验证，通过A/B测试优化设计方案，使关键页面<strong>用户转化率提升8%</strong>。</li><li>引入并推广<strong>Figma</strong>、<strong>Sketch</strong>等先进设计工具，提升团队协作效率与设计产出质量。</li><li>负责新入职设计师的培训与指导，帮助团队成员快速成长，提升整体设计水平。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "AI数字艺术探索项目",
+        "endDate": "2024-03",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立发起并完成了<stong>一系列AI数字艺术作品创作</stong>，探索生成式AI在艺术表达中的潜力。</li><li>精通<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>等工具，通过<strong>Prompt Engineering</strong>技术，生成多种风格的高质量艺术图像，实现<strong>90%以上</strong>的Prompt命中率。</li><li>研究并实践各种模型微调与图像后期处理技术，提升作品的艺术性和商业价值。</li><li>将作品发布至个人艺术社交平台，获得超过<strong>5000次</strong>的浏览量和<strong>1000次</strong>互动，证明了作品的市场吸引力。</li><li>掌握<strong>ControlNet</strong>、<strong>LoRA</strong>等进阶技术，实现对AI生成内容的精准控制，满足特定设计需求。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "品牌IP形象AI生成设计",
+        "endDate": "2023-12",
+        "startDate": "2023-08",
+        "description": "<ul><li>与某初创公司合作，利用生成式AI技术设计其<strong>全新品牌IP形象</strong>。</li><li>通过多轮迭代和Prompt优化，在<strong>2周内</strong>生成了<strong>50+</strong>个符合品牌调性的IP形象概念，显著加速了设计周期。</li><li>利用AI工具快速产出多种风格和姿态的IP形象，为客户提供了丰富的选择，最终选定方案的满意度达到<strong>95%</strong>。</li><li>协助团队将AI生成图像与传统设计流程结合，确保IP形象在不同应用场景下的延展性与一致性。</li></ul>",
+        "organization": "项目合作"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-10",
+        "name": "Adobe认证平面设计师",
+        "issuer": "Adobe"
+      },
+      {
+        "date": "2023-07",
+        "name": "AI艺术创作与Prompt Engineering高级研修班结业证书",
+        "issuer": "某知名在线教育平台"
+      }
+    ]
+  }
+}

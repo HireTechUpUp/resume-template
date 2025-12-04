@@ -1,0 +1,170 @@
+{
+  "id": "2072",
+  "title": "高效SRE：网站重构工程师精英简历模板（含SRE经验）",
+  "description": "本模板专为网站重构工程师（含SRE经验）量身定制，突出SRE（Site Reliability Engineering）核心能力，强调系统稳定性、可靠性和性能优化经验。版面设计简洁专业，重点突出技术栈、项目经验和解决复杂问题的能力，助您在众多求职者中脱颖而出，直达理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-wangzhan-zhonggou-gongchengshi-sre-jingying-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出SRE核心能力，强化系统可靠性经验",
+    "专业技术栈展示区域，快速匹配岗位要求",
+    "项目经验模块优化，强调解决复杂问题能力",
+    "简洁专业版面，提升简历阅读体验",
+    "支持自定义内容，满足个性化求职需求"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师",
+    "后端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "网站重构工程师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2072.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司年度优秀员工",
+        "issuer": "某知名互联网公司",
+        "description": "表彰在前端性能优化和SRE运维方面的卓越贡献。"
+      },
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "在硕士期间获得，表彰学业优秀和科研成果。"
+      },
+      {
+        "date": "2015-09",
+        "title": "校级三好学生",
+        "issuer": "华中科技大学",
+        "description": "在本科期间多次获得，表彰全面发展。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript (ES6+)",
+          "TypeScript",
+          "Vue.js",
+          "React.js",
+          "Webpack",
+          "Vite"
+        ],
+        "category": "前端开发"
+      },
+      {
+        "items": [
+          "Lighthouse",
+          "Web Vitals",
+          "CDN",
+          "SSR/CSR",
+          "Prometheus",
+          "Grafana",
+          "Nginx",
+          "Docker"
+        ],
+        "category": "性能优化/SRE"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Jenkins",
+          "GitHub Actions",
+          "GitLab CI"
+        ],
+        "category": "版本控制/CI/CD"
+      },
+      {
+        "items": [
+          "Linux",
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "操作系统/数据库"
+      },
+      {
+        "items": [
+          "问题解决",
+          "团队协作",
+          "沟通能力",
+          "学习能力",
+          "项目管理"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深网站重构工程师，在高性能前端架构、系统SRE运维及用户体验优化方面拥有<strong>5年</strong>经验。精通HTML、CSS、JavaScript及多种前端框架，具备<strong>百万级并发</strong>系统优化能力，致力于通过技术创新提升产品性能与稳定性，实现业务目标。熟悉<strong>SEO优化</strong>和<strong>跨平台兼容性</strong>，能独立解决复杂技术问题，并带领团队达成卓越成果。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、人工智能</li><li>参与<strong>国家级科研项目</strong>“分布式系统性能优化研究”，负责<strong>高并发</strong>场景下的<strong>负载均衡</strong>算法设计与实现。</li><li>荣获<strong>优秀毕业生</strong>称号，并获得<strong>国家奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：C++程序设计、Java程序设计、数据库原理、Web开发技术、软件测试</li><li>参与“智能家居系统”<strong>校级创新项目</strong>，负责前端界面设计与交互逻辑实现，成功部署<strong>原型系统</strong>。</li><li>荣获<strong>校级三好学生</strong>，并多次获得<strong>校级奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级网站重构工程师 (SRE方向)",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心业务<strong>前端架构设计与重构</strong>，引入<strong>微前端架构</strong>，提升开发效率<strong>30%</strong>，支持<strong>百万级并发</strong>用户访问。</li><li>主导前端性能优化项目，通过<strong>代码分割</strong>、<strong>图片懒加载</strong>、<strong>CDN优化</strong>等手段，将页面首屏加载时间缩短<strong>40%</strong>，核心页面<strong>LCP指标提升25%</strong>，显著提升用户体验。</li><li>构建并维护前端<strong>CI/CD流水线</strong>与<strong>自动化部署</strong>系统，将部署周期从<strong>1小时</strong>缩短至<strong>10分钟</strong>，确保发布效率与系统稳定性。</li><li>深度参与<strong>SRE运维</strong>工作，负责监控系统搭建（Prometheus、Grafana），故障排查与应急响应，将前端可用性从<strong>99.5%</strong>提升至<strong>99.98%</strong>，有效降低故障率。</li><li>推动组件化开发，设计并实现<strong>通用UI组件库</strong>，复用率达<strong>80%</strong>，缩短新项目开发周期达<strong>20%</strong>。</li><li>优化<strong>SEO策略</strong>，通过<strong>语义化HTML</strong>、<strong>SSR</strong>和<strong>结构化数据</strong>等技术，使核心业务关键词在搜索引擎排名提升<strong>10-15%</strong>。</li><li>协助团队进行技术分享与指导，培养初级工程师，提升团队整体技术水平。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "work",
+        "title": "网站重构工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责电商平台核心页面的<strong>前端开发与重构</strong>，确保跨浏览器、跨设备兼容性。</li><li>参与用户体验优化项目，通过<strong>A/B测试</strong>和数据分析，对页面交互进行迭代优化，提升用户转化率<strong>5%</strong>。</li><li>与后端工程师紧密协作，完成<strong>API接口联调</strong>，确保数据传输效率与准确性。</li><li>负责前端代码质量管理，实施<strong>Code Review</strong>机制，并编写单元测试，覆盖率达到<strong>85%</strong>。</li><li>积极响应并解决线上问题，平均每两周处理<strong>10+</strong>个线上bug，保障系统稳定运行。</li><li>参与技术调研，引入<strong>Webpack</strong>进行前端资源打包优化，降低页面资源大小<strong>25%</strong>。</li></ul>",
+        "organization": "某大型电商平台"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统前端与性能优化",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统客服响应慢、效率低的痛点，设计并开发了一套基于AI的智能客服系统，旨在提供<strong>高效、个性化</strong>的服务体验。</li><li><strong>个人角色：</strong>项目负责人兼核心前端开发，负责整体架构设计、前端框架选型、核心模块开发及性能优化。</li><li><strong>技术栈：</strong>Vue 3, TypeScript, WebSocket, Node.js (Koa), Nginx, Docker。</li><li><strong>核心贡献与成果：</strong><ul><li>设计并实现了<strong>响应式</strong>、<strong>组件化</strong>的用户界面，支持<strong>多渠道接入</strong>（Web、App内嵌），提升用户体验。</li><li>采用<strong>WebSocket</strong>进行实时通信，确保消息传输的<strong>低延迟</strong>，平均响应时间缩短至<strong>100ms</strong>以内。</li><li>优化前端打包配置，引入<strong>Tree Shaking</strong>和<strong>代码分割</strong>，使前端资源包大小减少<strong>30%</strong>。</li><li>部署<strong>CDN</strong>加速静态资源，并配置<strong>Nginx缓存</strong>策略，页面加载速度提升<strong>20%</strong>。</li><li>通过<strong>Docker</strong>容器化部署，简化了开发与部署流程，提升了部署效率。</li><li>模拟测试环境下，系统可支持<strong>1000+并发</strong>用户，CPU利用率低于<strong>50%</strong>。</li></ul></li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "高级前端开发工程师认证",
+        "issuer": "中国软件行业协会",
+        "description": "获得国家认可的高级前端开发专业技术资格。"
+      },
+      {
+        "date": "2021-03",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS上设计和部署可扩展、高可用、容错、经济高效的分布式系统方面的专业知识。"
+      }
+    ]
+  }
+}

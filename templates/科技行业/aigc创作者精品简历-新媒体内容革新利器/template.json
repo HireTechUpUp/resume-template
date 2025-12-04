@@ -1,0 +1,164 @@
+{
+  "id": "462",
+  "title": "AIGC创作者精品简历：新媒体内容革新利器",
+  "description": "本模板专为AIGC创作者设计，融合前沿AI技术与新媒体内容创作理念，助您在数字时代脱颖而出。模板风格现代、简洁，突出项目经验与作品集，强调AI工具应用能力和内容创新思维。特别适合致力于推动新媒体内容革新的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-aigc-chuangzuozhe-jingpin-jianli-xin-meiti-gexin-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC项目经验与成果展示",
+    "强化AI工具应用能力描述",
+    "优化新媒体内容创作亮点",
+    "专业排版，适配数字媒体阅读习惯",
+    "支持作品集链接与二维码展示"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "提示词工程师",
+    "AIGC创作者",
+    "新媒体",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AIGC创作者",
+  "experience": "未指定",
+  "industry": "AIGC内容创作",
+  "sourceUrl": "https://upcv.tech/jianlimoban/462.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-11",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学术研究和综合素质方面的卓越表现"
+      },
+      {
+        "date": "2023-06",
+        "title": "北京大学优秀毕业生",
+        "issuer": "北京大学",
+        "description": "授予在校期间学习成绩优异、综合表现突出的毕业生"
+      },
+      {
+        "date": "2021-10",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛二等奖",
+        "issuer": "共青团中央、中国科协、教育部等",
+        "description": "凭借《AIGC在新闻传播中的应用》项目获得此殊荣"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "ChatGPT",
+          "Midjourney",
+          "Stable Diffusion",
+          "RunwayML",
+          "DALL-E"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "内容策略",
+          "用户增长",
+          "数据分析",
+          "社群运营",
+          "SEO优化"
+        ],
+        "category": "新媒体运营"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "SQL",
+          "数据可视化"
+        ],
+        "category": "编程与数据"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Premiere Pro",
+          "Canva",
+          "Figma"
+        ],
+        "category": "设计与制作"
+      },
+      {
+        "items": [
+          "创新思维",
+          "团队管理",
+          "项目协调",
+          "沟通能力",
+          "问题解决"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深AIGC创作者，拥有深厚的新媒体内容创作和运营经验。擅长利用人工智能工具革新内容生产流程，实现效率和质量双重提升。主导多项AIGC项目，包括智能文案生成、AI绘画与视频制作等，成功助力品牌实现用户增长和商业目标。对AIGC前沿技术和应用趋势有深刻理解，致力于探索AI在内容领域的无限可能。",
+    "education": [
+      {
+        "major": "新闻与传播学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2023-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修<p>数字媒体艺术、计算传播学、人机交互研究</p></li><li>深入研究AI在新闻传播领域的应用，完成硕士毕业论文《AIGC技术对新媒体内容生产模式的影响研究》</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>国家奖学金</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容总监",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>主导AIGC内容战略规划与执行，构建AI驱动的内容生产体系，实现内容生产效率提升<strong>40%</strong>，成本降低<strong>20%</strong></li><li>负责AI文案工具的研发与迭代，通过自然语言处理（NLP）技术，生成高质量营销文案，使广告点击率（CTR）平均提升<strong>15%</strong></li><li>运用AI绘画与视频生成技术，创新性地打造系列视觉内容，单个项目在抖音平台获得超过<strong>5000万</strong>次曝光，用户互动率提升<strong>25%</strong></li><li>组建并管理<strong>10人</strong>AIGC创作团队，搭建内外部AIGC人才培养体系，提升团队整体AI工具应用能力</li><li>与产品、研发团队紧密协作，将用户反馈和市场趋势融入AIGC工具优化，推动产品功能迭代<strong>3次</strong></li></ul>",
+        "organization": "字节跳动（AI创新事业部）"
+      },
+      {
+        "type": "internship",
+        "title": "新媒体运营实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助运营团队进行<strong>新媒体内容</strong>创作与分发，负责微信公众号、微博等平台日常内容更新，发布内容<strong>100+</strong>篇</li><li>参与用户调研与数据分析，优化内容策略，使公众号粉丝增长率提升<strong>10%</strong>，文章平均阅读量提升<strong>8%</strong></li><li>学习并应用AI辅助工具进行内容初步创作和素材整理，提升个人工作效率<strong>15%</strong></li><li>撰写并发布多篇爆款文章，其中一篇阅读量突破<strong>10万+</strong>，有效提升品牌影响力</li></ul>",
+        "organization": "腾讯（内容生态部）"
+      },
+      {
+        "type": "project",
+        "title": "基于GPT-3的智能文案生成系统开发（个人项目）",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>独立设计并开发一款基于<strong>GPT-3</strong>（现已升级至GPT-4）的智能文案生成系统原型，旨在提升广告文案创作效率</li><li>系统能够根据用户输入的关键词和行业背景，自动生成多风格、高质量的营销文案，初步测试显示文案生成效率提升<strong>5倍</strong></li><li>集成情感分析模块，确保生成文案的情感倾向符合品牌调性，用户满意度达到<strong>85%</strong></li><li>利用Python、TensorFlow和PyTorch进行模型训练和优化，实现了模型参数的有效调优</li></ul>",
+        "organization": "独立项目"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会宣传部部长",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>负责学生会所有官方宣传渠道的运营与管理，包括微信公众号、校园广播站等，策划并执行<strong>50+</strong>场校园活动宣传方案</li><li>引入创新宣传形式，如短视频、H5页面等，提升宣传内容吸引力，使学生会公众号粉丝增长<strong>30%</strong></li><li>组织并培训<strong>15人</strong>的宣传团队，提升团队成员在新媒体内容创作、排版及数据分析等方面的能力</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "Adobe Certified Professional (ACP) - Premiere Pro",
+        "issuer": "Adobe",
+        "description": "证明在视频编辑、特效制作方面的专业技能"
+      },
+      {
+        "date": "2021-08",
+        "name": "Python数据分析师认证",
+        "issuer": "中国工业和信息化部教育与考试中心",
+        "description": "证明在数据处理、分析和可视化方面的能力"
+      }
+    ]
+  }
+}

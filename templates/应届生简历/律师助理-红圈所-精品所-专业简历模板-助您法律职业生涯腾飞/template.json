@@ -1,0 +1,142 @@
+{
+  "id": "2399",
+  "title": "律师助理（红圈所/精品所）专业简历模板：助您法律职业生涯腾飞",
+  "description": "本律师助理简历模板专为志在进入中国顶级红圈所及精品律所的法律专业人才量身定制。模板设计注重法律行业的严谨性与专业性，突出法学教育背景、实习经验、法律研究能力及专业技能。版面布局清晰，信息呈现逻辑性强，旨在帮助求职者高效展现其在民商事、知识产权、争议解决等领域的实践经验与学术素养，助力您在竞争激烈的法律市场中脱颖而出，获得心仪的律师助理职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-lvshi-zhuli-hongquansuo-jingpinsuo-jianli-muban-preview.jpg",
+  "category": "法律类",
+  "features": [
+    "法律行业定制化排版，凸显专业性",
+    "重点突出法学教育与实践经验",
+    "预留法律技能与证书展示区域",
+    "适配红圈所/精品所招聘偏好"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "咨询行业",
+    "法学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "律师助理",
+  "experience": "应届生/实习生",
+  "industry": "咨询行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2399.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-05",
+        "title": "全国大学生模拟法庭竞赛三等奖",
+        "issuer": "中国法学会",
+        "description": "在全国大学生模拟法庭竞赛中，作为队长带领团队荣获三等奖。"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "华东政法大学",
+        "description": "因学业成绩优异和综合表现突出，多次获得校级优秀学生奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "法律研究与检索",
+          "法律文书撰写",
+          "尽职调查",
+          "合同审查",
+          "争议解决"
+        ],
+        "category": "法律专业技能"
+      },
+      {
+        "items": [
+          "公司法",
+          "证券法",
+          "民商法",
+          "合规",
+          "知识产权"
+        ],
+        "category": "法律领域"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)",
+          "WPS Office",
+          "法律数据库"
+        ],
+        "category": "办公软件"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (CET-6)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "法学硕士，具备扎实的法律理论基础和卓越的法律研究能力。在公司法、争议解决、资本市场领域积累了一定的实习经验，熟悉法律尽职调查、法律意见书撰写、合同审查等工作。具备出色的沟通协作能力和快速学习能力，致力于在红圈所/精品所深耕法律实务，成为一名严谨、专业的律师助理。",
+    "education": [
+      {
+        "major": "民商法",
+        "degree": "法学硕士",
+        "school": "华东政法大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：公司法、证券法、合同法、民事诉讼法、商法总论、国际经济法等。</li><li>深入研究公司治理、股权投融资、争议解决等前沿法律问题，累计撰写超过<strong>20万字</strong>的法律研究报告和案例分析。</li><li>通过国家司法考试（A证），法律专业知识扎实。</li></ul>"
+      },
+      {
+        "major": "法学",
+        "degree": "法学学士",
+        "school": "华东政法大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>荣获<strong>校级优秀学生奖学金</strong>多次，连续三年被评为“三好学生”。</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，负责法律法规研究部分，项目成果被评为优秀。</li><li>积极参与模拟法庭、法律援助等活动，提升实务操作能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "律师助理实习生",
+        "endDate": "2024-06",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与公司并购与重组项目，协助律师进行法律尽职调查，审阅并整理<strong>超过500页</strong>的档案材料，确保信息准确性与完整性。</li><li>协助撰写法律意见书、备忘录等法律文书<strong>10余份</strong>，内容涵盖公司治理、股权结构、合规性风险等。</li><li>负责法律法规及案例检索，针对特定法律问题提供<strong>超过20份</strong>研究报告，为项目决策提供支撑。</li><li>参与客户会议并记录纪要，协助律师进行资料准备和后续跟进工作，提升沟通协作效率<strong>15%</strong>。</li></ul>",
+        "organization": "金杜律师事务所（上海分所）"
+      },
+      {
+        "type": "internship",
+        "title": "法律实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-09",
+        "description": "<ul><li>协助处理多起民商事诉讼案件，包括证据收集、庭审准备、卷宗整理等，累计整理案件材料<strong>超过300份</strong>。</li><li>参与合同审查与修订工作，对各类商务合同进行合规性审查，识别潜在法律风险并提出修改建议，共审查<strong>20余份</strong>合同。</li><li>负责法院、仲裁机构的立案、送达、查询等外勤工作，熟悉司法流程，确保程序顺利进行。</li><li>完成多项法律检索任务，针对特定法律问题撰写<strong>8份</strong>法律备忘录，为律师提供参考依据。</li></ul>",
+        "organization": "方达律师事务所（上海分所）"
+      },
+      {
+        "type": "organization",
+        "title": "模拟法庭队队长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>组织并带领团队参加<strong>全国大学生模拟法庭竞赛</strong>，负责案件分析、辩论策略制定、法律文书撰写等工作，荣获<strong>全国三等奖</strong>。</li><li>指导团队成员进行法律研究和庭审技巧训练，提升团队整体专业素养和实战能力<strong>20%</strong>。</li><li>负责团队内部协调与外部联络，成功组织<strong>5场</strong>校内模拟法庭表演赛，获得师生一致好评。</li></ul>",
+        "organization": "华东政法大学法学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-11",
+        "name": "国家统一法律职业资格证书 (A证)",
+        "issuer": "中华人民共和国司法部",
+        "description": "通过国家司法考试，取得法律职业资格，具备从事法律工作的基本能力。"
+      },
+      {
+        "date": "2020-06",
+        "name": "英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "具备扎实的英语阅读、写作和沟通能力，能够熟练阅读英文法律文献。"
+      }
+    ]
+  }
+}

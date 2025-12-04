@@ -1,0 +1,144 @@
+{
+  "id": "1121",
+  "title": "UE游戏开发工程师精品简历模板：助你斩获理想Offer",
+  "description": "本模板专为UE游戏开发工程师量身打造，突出项目经验、技术栈和游戏开发成果。版面简洁大气，逻辑清晰，旨在帮助求职者快速吸引HR目光，完美展现个人专业能力与潜力，提升面试成功率。适用于有志于在游戏行业深耕的UE开发人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-ue-youxi-kaifa-gongchengshi-jingpin-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目经验与技术栈，精准匹配UE开发职位",
+    "优化排版，强调游戏开发成果与亮点",
+    "专业设计，提升简历整体质感与竞争力",
+    "可编辑性强，轻松定制个人信息"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "UE游戏开发工程师",
+  "experience": "未指定",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1121.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13888888888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unreal Engine 5",
+          "Unreal Engine 4",
+          "Unity3D"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "C++",
+          "Blueprint",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "渲染管线",
+          "物理系统",
+          "网络同步",
+          "AI行为树",
+          "性能优化"
+        ],
+        "category": "游戏开发"
+      },
+      {
+        "items": [
+          "Visual Studio",
+          "Perforce",
+          "Git",
+          "Jira"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "数据结构与算法",
+          "图形学基础",
+          "面向对象设计"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "资深UE游戏开发工程师，在游戏引擎开发领域拥有<strong>5年</strong>以上经验，精通C++和蓝图，熟悉UE4/UE5的渲染管线、物理系统和网络同步。擅长游戏核心玩法逻辑、AI系统及性能优化，主导并参与多款成功游戏的研发，致力于通过技术创新提升玩家体验与游戏品质。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：高级计算机图形学、游戏引擎架构、人工智能、数据结构与算法、操作系统等。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次</strong><strong>“国家奖学金”</strong>。</li><li>参与<strong>“基于UE4的实时渲染优化”</strong>科研项目，发表相关论文<strong>1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：C++程序设计、数字图像处理、计算机网络、软件工程概论等。</li><li>荣获<strong>“优秀学生干部”</strong>称号，并获得<strong>“三好学生”</strong>荣誉。</li><li>担任学院学生会技术部部长，组织并参与多次校级编程竞赛。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级UE游戏开发工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>3A级开放世界RPG项目《星穹幻境》</strong>的核心战斗系统与AI行为树开发，通过优化状态机和行为树逻辑，使AI决策响应速度提升<strong>20%</strong>，提升了战斗的流畅性和策略性。</li><li>主导游戏客户端性能优化，通过<strong>LOD</strong>、<strong>合批渲染</strong>、<strong>内存池管理</strong>等技术，将平均帧率从<strong>45FPS</strong>提升至<strong>60FPS</strong>，内存占用降低<strong>15%</strong>。</li><li>参与网络同步模块设计与实现，针对复杂技能和多玩家交互场景，将网络延迟降低<strong>10%</strong>，确保了多人在线体验的稳定性。</li><li>指导<strong>3名</strong>初级工程师进行UE5开发技术培训，提升团队整体开发效率<strong>15%</strong>。</li><li>成功集成第三方物理引擎与动画系统，解决了<strong>50+</strong>在复杂场景下的物理碰撞与角色动画<strong>Bug</strong>，提升了游戏真实感。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "UE游戏开发工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>MMORPG《魔幻纪元》</strong>的玩法系统开发，包括技能系统、装备系统和任务系统，确保了各模块的稳定运行和高效迭代。</li><li>负责游戏内UI框架的搭建与优化，使用<strong>UMG</strong>框架实现可复用UI组件，将UI加载时间缩短<strong>25%</strong>。</li><li>协助进行游戏BUG修复和功能迭代，累计解决<strong>200+</strong><strong>Bug</strong>，并根据玩家反馈快速迭代新功能，提升了游戏的可玩性。</li><li>参与游戏引擎工具链的定制开发，编写自动化脚本，将资源导入和处理效率提升<strong>30%</strong>。</li><li>对<strong>UE4</strong>引擎源码进行分析与定制，优化引擎启动流程和资源加载机制，缩短游戏启动时间<strong>10%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于UE5的实时光线追踪渲染DEMO",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>为深入研究UE5的<strong>Lumen</strong>和<strong>Nanite</strong>技术，以及实时光线追踪在游戏中的应用。</li><li><strong>个人角色：</strong>独立开发者，负责所有技术设计、编码和内容整合。</li><li><strong>项目内容：</strong>设计并构建了一个包含复杂几何体和多种材质的室内场景，利用<strong>UE5</strong>的最新渲染技术实现了电影级别的光照效果。</li><li><strong>技术实现：</strong>深入研究<strong>UE5</strong>的渲染管线，优化材质和模型，确保在实时渲染下保持高性能。通过调整光线追踪参数，将渲染效率提升<strong>15%</strong>，同时保持视觉质量。</li><li><strong>项目成果：</strong>成功展示了<strong>UE5</strong>在<strong>实时光线追踪</strong>方面的强大能力，平均帧率稳定在<strong>90FPS</strong>以上，为未来游戏项目中的图形表现提供了宝贵经验。项目在Github获得<strong>100+</strong>星标。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "多人在线射击游戏原型",
+        "endDate": "2019-05",
+        "startDate": "2018-09",
+        "description": "<ul><li><strong>项目背景：</strong>作为硕士毕业设计，旨在实践<strong>UE4</strong>网络同步和多人游戏开发。</li><li><strong>个人角色：</strong>核心开发者，负责网络同步、角色控制器和武器系统。</li><li><strong>项目内容：</strong>实现了一个支持<strong>4人</strong>同时在线的射击游戏原型，包含PVP模式和基础AI敌人。</li><li><strong>技术实现：</strong>采用<strong>UE4</strong>内置的网络复制系统，优化数据传输协议，将网络带宽占用降低<strong>20%</strong>。设计了基于<strong>C++</strong>的角色蓝图混合控制器和可配置的武器系统。</li><li><strong>项目成果：</strong>成功完成了游戏原型开发，在局域网环境下实现了流畅的多人对战体验，网络延迟控制在<strong>50ms</strong>以内，获得了毕业设计<strong>“优秀”</strong>等级。</li></ul>",
+        "organization": "大学毕业设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "Unreal Engine 认证开发者",
+        "issuer": "Epic Games",
+        "description": "通过Epic Games官方认证考试，证明在Unreal Engine开发领域的专业能力和实践经验。"
+      },
+      {
+        "date": "2019-01",
+        "name": "高级C++程序设计",
+        "issuer": "Coursera",
+        "description": "完成Coursera平台高级C++程序设计课程，掌握现代C++特性和高性能编程技巧。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "1406",
+  "title": "教学设计师(ID)专业简历模板：助您在教育科技领域脱颖而出",
+  "description": "此模板专为教学设计师（Instructional Designer, ID）量身定制，突出您在课程开发、学习技术应用、教育内容设计及评估方面的专业能力。版面简洁、信息结构清晰，旨在帮助ID专业人士有效展示项目经验和成果，是您在教育、科技、企业培训等领域求职的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-jiaoxue-shejishi-id-zhuanye-jianli-muban-preview.jpg",
+  "category": "职业通用",
+  "features": [
+    "突出项目成果与影响力",
+    "优化教育技术应用经验展示",
+    "强调课程设计与开发流程",
+    "适应教育、科技、企业培训多领域",
+    "简洁专业，易于HR快速识别核心能力"
+  ],
+  "tags": [
+    "产品经理",
+    "教育行业",
+    "1-3年经验",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "教学设计师",
+  "experience": "未指定",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1406.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-07",
+        "title": "北京市优秀毕业生",
+        "issuer": "北京市教育委员会",
+        "description": "表彰在学业、科研和社会实践中表现突出的优秀硕士毕业生。"
+      },
+      {
+        "date": "2019-06",
+        "title": "校级优秀论文奖",
+        "issuer": "北京师范大学",
+        "description": "硕士毕业论文《成人在线学习行为与教学设计策略研究》荣获校级优秀论文奖。"
+      },
+      {
+        "date": "2017-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在校期间学业成绩和综合表现优异的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "ADDIE模型",
+          "SAM模型",
+          "Gagne九步教学法",
+          "知识建构主义",
+          "行为主义"
+        ],
+        "category": "教学设计理论"
+      },
+      {
+        "items": [
+          "Articulate Storyline",
+          "Camtasia",
+          "Adobe Captivate",
+          "Figma",
+          "Canva"
+        ],
+        "category": "课程开发工具"
+      },
+      {
+        "items": [
+          "LMS (Moodle, Blackboard)",
+          "SCORM/xAPI",
+          "微学习",
+          "移动学习",
+          "AI辅助教学"
+        ],
+        "category": "学习技术与平台"
+      },
+      {
+        "items": [
+          "敏捷项目管理",
+          "数据分析",
+          "学习效果评估",
+          "ROI评估",
+          "用户体验设计"
+        ],
+        "category": "项目管理与评估"
+      },
+      {
+        "items": [
+          "需求分析",
+          "文案撰写",
+          "沟通协作",
+          "创新思维",
+          "问题解决"
+        ],
+        "category": "专业素养"
+      }
+    ],
+    "summary": "资深教学设计师，在成人教育和在线学习领域拥有<strong>5年</strong>以上经验，擅长运用<strong>ADDIE</strong>和<strong>SAM</strong>模型设计和开发高效学习解决方案。精通课程体系搭建、学习活动设计、评估工具开发及多媒体学习资源制作。致力于通过创新教学策略提升学习体验和转化率，曾主导项目使学员完课率提升<strong>20%</strong>，满意度达<strong>90%</strong>以上。",
+    "education": [
+      {
+        "major": "教育技术学",
+        "degree": "硕士",
+        "school": "北京师范大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>教学系统设计</strong>、<strong>学习科学</strong>、<strong>教育测量与评价</strong>、<strong>多媒体教学应用</strong>、<strong>远程教育理论与实践</strong>。</li><li>参与多项教育技术研究项目，掌握前沿教学设计理论与实践方法。</li><li>毕业论文聚焦于“<strong>成人在线学习行为与教学设计策略研究</strong>”，荣获校级优秀论文奖。</li></ul>"
+      },
+      {
+        "major": "教育学",
+        "degree": "学士",
+        "school": "华中师范大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习教育学原理、心理学、教育统计与测量等基础学科知识。</li><li>积极参与教育实践活动，积累课堂教学观察与分析经验。</li><li>多次荣获校级奖学金，并被评为“<strong>优秀学生干部</strong>”。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级教学设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导设计并开发<strong>10+</strong>门<strong>企业内训和职业技能提升</strong>在线课程，覆盖<strong>产品、运营、销售</strong>等多个领域，平均学员满意度达<strong>90%</strong>以上。</li><li>运用<strong>ADDIE模型</strong>和<strong>Blended Learning</strong>策略，从需求分析到上线评估全流程负责，确保课程内容与学习目标高度匹配。</li><li>创新性引入<strong>互动式学习活动</strong>（如H5互动、情景模拟、小组研讨），使课程完课率平均提升<strong>20%</strong>，学习效果转化率提高<strong>15%</strong>。</li><li>负责<strong>学习评估体系</strong>的建立与优化，通过数据分析（如学习路径、测试成绩、行为数据）持续迭代课程，累计优化课程内容<strong>300+</strong>学时。</li><li>带领<strong>2-3人</strong>的教学开发团队，进行课件制作、视频脚本撰写、动画设计等工作，有效管理项目进度和质量，确保按时交付<strong>95%</strong>的项目。</li><li>探索并应用<strong>AI辅助教学</strong>工具，提升教学设计效率<strong>25%</strong>，并为学员提供个性化学习路径建议。</li></ul>",
+        "organization": "智学在线教育科技公司"
+      },
+      {
+        "type": "work",
+        "title": "教学设计师",
+        "endDate": "2021-07",
+        "startDate": "2019-08",
+        "description": "<ul><li>参与设计和开发<strong>K12在线教育产品</strong>的课程内容，主要负责<strong>语文学科</strong>的教学资源开发，累计完成<strong>500+</strong>学时课程设计。</li><li>根据<strong>课程标准</strong>和<strong>学生认知特点</strong>，设计符合教学目标的学习活动和评估任务。</li><li>与学科专家、多媒体设计师、技术开发团队紧密协作，将教学设计方案转化为高质量的<strong>在线学习课件和互动练习</strong>。</li><li>进行用户访谈和教学效果的数据收集，协助进行课程迭代优化，提升用户体验和学习效率，课程平均使用时长增加<strong>10%</strong>。</li><li>熟练运用<strong>Articulate Storyline、Camtasia、PowerPoint</strong>等工具进行教学课件制作，并负责<strong>20+</strong>课程的后期质量控制和bug修复。</li></ul>",
+        "organization": "未来教育集团"
+      },
+      {
+        "type": "project",
+        "title": "企业新人岗前培训体系设计",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对公司快速扩张，新员工入职培训效率低下、留存率不高的痛点。</li><li><strong>个人角色：</strong>项目负责人，全面负责培训体系的需求分析、课程设计、实施与评估。</li><li><strong>项目成果：</strong><ul><li>通过<strong>访谈、问卷</strong>等多维度需求调研，确定新员工核心能力模型和培训重点。</li><li>设计并搭建了涵盖<strong>企业文化、产品知识、岗位技能、职业发展</strong>的<strong>30学时</strong>线上线下融合培训课程体系。</li><li>引入<strong>Gamification元素</strong>和<strong>微学习</strong>模块，提升学习趣味性和便捷性，使新人培训周期缩短<strong>20%</strong>。</li><li>培训结束后，新员工<strong>岗位胜任度提升15%</strong>，<strong>三个月内离职率降低5%</strong>。</li><li>该体系成功复制推广至多个业务部门，成为公司新员工培训的<strong>标准化范本</strong>。</li></ul></li></ul>",
+        "organization": "智学在线教育科技公司"
+      },
+      {
+        "type": "project",
+        "title": "“翻转课堂”教学模式在大学英语教学中的应用研究",
+        "endDate": "2019-06",
+        "startDate": "2018-09",
+        "description": "<ul><li><strong>项目背景：</strong>探索创新教学模式，提升大学英语教学效果和学生参与度。</li><li><strong>个人角色：</strong>核心研究人员，负责教学设计、实验执行与数据分析。</li><li><strong>项目成果：</strong><ul><li>基于<strong>ADDIE模型</strong>，设计并实施了为期一学期的“翻转课堂”教学实验，涵盖<strong>8个</strong>单元主题。</li><li>开发了<strong>预习微课、课堂互动活动、课后拓展练习</strong>等全套教学资源。</li><li>通过前后测对比和问卷调查，结果显示实验班学生<strong>学习兴趣度提升20%</strong>，<strong>期末成绩平均提高8分</strong>。</li><li>研究成果发表于核心期刊，并应用于学校<strong>大学英语教学改革</strong>实践中。</li></ul></li></ul>",
+        "organization": "北京师范大学（硕士毕业项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "高级教学设计师国际认证（CPLP）",
+        "issuer": "ATD (Association for Talent Development)",
+        "description": "国际人才发展协会认证，证明在教学设计、学习与发展领域的专业能力。"
+      },
+      {
+        "date": "2022-05",
+        "name": "项目管理专业人士认证（PMP）",
+        "issuer": "PMI (Project Management Institute)",
+        "description": "证明在项目管理领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2016-08",
+        "name": "国家教师资格证（高中信息技术）",
+        "issuer": "中华人民共和国教育部",
+        "description": "证明具备从事高中教育的专业资格。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "665",
+  "title": "【高阶算法】电商推荐算法工程师简历模板：助力你斩获大厂Offer！",
+  "description": "本模板专为电商推荐算法工程师量身定制，深度优化算法项目展示、数据分析与模型优化能力。突出你在推荐系统领域的专业技能和项目经验，助力求职者精准匹配大厂职位，提升面试成功率。适用于有1-5年电商或互联网推荐算法经验的资深工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-dianshang-tuijian-suanfa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "算法项目经验突出展示模块",
+    "数据驱动型成果量化体现",
+    "推荐系统核心技术栈聚焦",
+    "职业发展路径与规划体现",
+    "简洁专业的设计，提升阅读体验"
+  ],
+  "tags": [
+    "程序员简历",
+    "数据分析师",
+    "电商行业",
+    "3-5年经验",
+    "跳槽简历",
+    "科技行业"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "电商推荐算法工程师",
+  "experience": "1-5年经验",
+  "industry": "电商行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/665.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间学业成绩突出、综合素质优秀的学生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "奖励在校期间学习成绩和科研表现突出的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Scala"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn"
+        ],
+        "category": "机器学习框架"
+      },
+      {
+        "items": [
+          "Spark",
+          "Hadoop",
+          "Hive",
+          "Kafka"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "召回",
+          "排序",
+          "重排",
+          "冷启动",
+          "用户画像"
+        ],
+        "category": "推荐系统"
+      },
+      {
+        "items": [
+          "深度学习",
+          "强化学习",
+          "图神经网络",
+          "自然语言处理"
+        ],
+        "category": "算法理论"
+      },
+      {
+        "items": [
+          "Linux",
+          "Git",
+          "Docker",
+          "SQL"
+        ],
+        "category": "系统与工具"
+      }
+    ],
+    "summary": "资深电商推荐算法工程师，具备深厚的机器学习、深度学习及强化学习理论基础与实践经验。擅长通过数据驱动和算法优化，提升用户体验、促进业务增长。熟练掌握大规模推荐系统架构设计与优化，致力于将前沿算法落地于实际业务场景，实现显著的商业价值。期待在快速发展的电商领域持续深耕，迎接挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、深度学习、数据挖掘等核心课程，成绩优异。</li><li>参与多项国家级科研项目，在顶会发表论文<strong>2篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级推荐算法工程师",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责核心商品推荐算法的研发与优化，包括召回（多路召回、向量召回）、排序（DNN、Transformer模型）及重排策略，服务于亿级用户。</li><li>主导用户兴趣建模项目，引入<strong>行为序列建模</strong>和<strong>多模态特征融合</strong>技术，使推荐CTR提升<strong>15%</strong>，GMV提升<strong>8%</strong>。</li><li>设计并实现<strong>商品冷启动推荐系统</strong>，通过图神经网络和知识图谱技术，将新商品曝光效率提高<strong>20%</strong>，初期转化率提升<strong>10%</strong>。</li><li>参与大规模推荐系统架构升级，优化特征平台与模型训练流程，将模型迭代周期缩短<strong>30%</strong>，支持<strong>千亿级特征</strong>的实时计算。</li><li>通过A/B测试验证算法效果，分析线上数据，快速迭代优化策略，支撑多项业务指标的持续增长。</li></ul>",
+        "organization": "某头部电商平台A"
+      },
+      {
+        "type": "work",
+        "title": "推荐算法工程师",
+        "endDate": "2022-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与新闻资讯推荐系统的算法研发，负责内容理解、用户画像构建及排序模型的优化工作。</li><li>开发并部署基于<strong>Word2Vec</strong>和<strong>FastText</strong>的内容Embedding模型，提升推荐相关性<strong>12%</strong>。</li><li>独立负责<strong>负反馈机制</strong>的优化，通过引入用户点击、停留时长等隐式反馈信号，降低用户不感兴趣内容推荐比例<strong>10%</strong>。</li><li>与产品、运营团队紧密协作，根据业务需求快速调整算法策略，支持了多次重要运营活动，保障了推荐系统的稳定运行。</li></ul>",
+        "organization": "某知名互联网公司B"
+      },
+      {
+        "type": "project",
+        "title": "基于强化学习的个性化推荐系统",
+        "endDate": "2021-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>针对传统推荐系统静态推荐的局限性，提出并实现了一套基于<strong>深度强化学习（DRL）</strong>的个性化推荐框架。</li><li>利用<strong>Actor-Critic</strong>算法模拟用户与推荐系统的交互过程，优化长期用户价值。</li><li>在公开数据集上进行实验，相较于传统推荐算法，用户点击率提升<strong>18%</strong>，用户留存率提升<strong>5%</strong>。</li><li>撰写毕业论文，并成功通过答辩，获得<strong>“优秀毕业论文”</strong>。</li></ul>",
+        "organization": "清华大学 (硕士毕业设计)"
+      },
+      {
+        "type": "internship",
+        "title": "算法实习生",
+        "endDate": "2020-08",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与大数据平台的用户行为分析与建模，协助构建用户标签体系。</li><li>使用<strong>Python</strong>和<strong>Spark</strong>进行数据清洗、特征工程，处理<strong>PB级</strong>数据。</li><li>学习并实践机器学习算法（如<strong>GBDT、XGBoost</strong>）在分类和回归任务中的应用。</li><li>协助团队完成数据报告，为产品优化提供数据支持。</li></ul>",
+        "organization": "某大数据公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 - 软件设计师",
+        "issuer": "工业和信息化部",
+        "description": "国家级专业技术资格认证，证明具备软件设计与开发能力。"
+      },
+      {
+        "date": "2019-05",
+        "name": "机器学习专项课程证书",
+        "issuer": "Coursera",
+        "description": "完成斯坦福大学Andrew Ng教授的机器学习课程，掌握核心算法。"
+      }
+    ]
+  }
+}

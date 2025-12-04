@@ -1,0 +1,135 @@
+{
+  "id": "2667",
+  "title": "数控操作工（CNC技工）简历模板：精准高效，匠心独运的机械制造人才首选",
+  "description": "本模板专为数控操作工及CNC技工量身定制，突出展现机械制造领域专业技能与实践经验。模板设计简洁专业，重点强调数控机床操作、编程、维护等核心能力，并通过项目经验、技能证书等模块，全方位展现求职者的技术实力和职业素养。帮助求职者在众多简历中脱颖而出，获得机械、制造、工业自动化等行业企业的青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-shukong-caozuogong-cnc-jigong-jianli-muban-preview.jpg",
+  "category": "行业模板",
+  "features": [
+    "突出数控机床操作与编程能力",
+    "强化机械制造行业背景与经验",
+    "专业技能与认证清晰展示",
+    "项目经验模块，量化工作成果",
+    "适合技术型人才的简洁专业布局"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "1-3年经验",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "数控操作工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2667.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@up.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "FANUC",
+          "SIEMENS",
+          "Mitsubishi"
+        ],
+        "category": "数控系统"
+      },
+      {
+        "items": [
+          "数控铣削",
+          "数控车削",
+          "钻削",
+          "磨削",
+          "攻丝"
+        ],
+        "category": "加工工艺"
+      },
+      {
+        "items": [
+          "Mastercam",
+          "UG NX",
+          "AutoCAD"
+        ],
+        "category": "CAD/CAM软件"
+      },
+      {
+        "items": [
+          "游标卡尺",
+          "千分尺",
+          "深度尺",
+          "高度规",
+          "三坐标测量仪"
+        ],
+        "category": "测量工具"
+      },
+      {
+        "items": [
+          "ISO9001",
+          "公差配合",
+          "尺寸检测",
+          "SPC"
+        ],
+        "category": "质量管理"
+      },
+      {
+        "items": [
+          "不锈钢",
+          "铝合金",
+          "铜",
+          "碳钢",
+          "铸铁"
+        ],
+        "category": "材料加工"
+      }
+    ],
+    "summary": "资深数控操作工，拥有<strong>5年</strong>以上CNC设备操作、编程和维护经验，精通<strong>FANUC</strong>、<strong>SIEMENS</strong>系统。熟练掌握多种金属材料加工工艺，具备卓越的图纸理解和公差控制能力。致力于通过精益生产和效率优化，确保产品质量，降低生产成本，为企业创造更大价值。",
+    "education": [
+      {
+        "major": "数控技术",
+        "degree": "专科",
+        "school": "上海机械职业技术学院",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>数控机床编程与操作</strong>、机械制图、CAD/CAM技术、公差配合与测量技术、<strong>数控设备故障诊断与维修</strong>。</li><li>在校期间积极参与各类实践项目，熟练掌握数控机床的日常操作与维护。</li><li>获得“优秀毕业生”荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "数控操作工",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>CNC加工中心</strong>（包括<strong>三轴、五轴</strong>）的日常操作、程序调用、参数调整及刀具管理，确保产品严格符合图纸要求和工艺标准。</li><li>根据生产计划，高效完成铝合金、不锈钢、铜等多种金属材料的零件加工任务，平均<strong>月产量提升15%</strong>。</li><li>独立进行<strong>FANUC</strong>和<strong>SIEMENS</strong>系统数控程序的编辑、优化及调试，有效解决加工过程中出现的程序错误和工艺难题，<strong>产品一次合格率达到98%以上</strong>。</li><li>定期对数控设备进行日常点检、清洁和一级维护，有效延长设备使用寿命，<strong>降低故障率10%</strong>。</li><li>参与新产品试制过程，提供工艺改进建议，协助工程师优化加工方案，成功缩短新产品开发周期<strong>7%</strong>。</li><li>严格执行ISO9001质量管理体系，对加工件进行<strong>尺寸检测和质量控制</strong>，确保交付产品零缺陷。</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      },
+      {
+        "type": "project",
+        "title": "精密医疗器械零件加工项目",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为某医疗设备公司生产一批高精度、复杂曲面医疗器械关键零件，材质为医用级不锈钢，公差要求达到<strong>±0.005mm</strong>。</li><li><strong>个人角色：</strong> 核心数控操作工，负责零件的精密加工和质量控制。</li><li><strong>项目执行：</strong><ul><li>深入分析零件图纸及工艺要求，与工艺工程师共同确定最佳加工路径和刀具选择。</li><li>独立完成<strong>五轴CNC加工中心</strong>的程序调试与优化，攻克复杂曲面加工难题。</li><li>严格控制加工过程中的温度、振动等因素，并运用<strong>在线测量系统</strong>进行实时尺寸监控。</li><li>对首件进行<strong>三坐标测量</strong>，并根据测量结果对程序和工艺参数进行微调。</li></ul></li><li><strong>项目成果：</strong> 成功完成<strong>5000件</strong>零件的批量生产，所有零件均通过严格的质量检测，加工精度完全满足设计要求，为公司赢得客户的高度认可，并带来<strong>200万元</strong>的直接经济效益。</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-12",
+        "name": "数控车床操作工高级证书",
+        "issuer": "国家职业技能鉴定中心",
+        "description": "证明具备数控车床高级操作和编程能力。"
+      },
+      {
+        "date": "2019-03",
+        "name": "数控铣床操作工高级证书",
+        "issuer": "国家职业技能鉴定中心",
+        "description": "证明具备数控铣床高级操作和编程能力。"
+      }
+    ]
+  }
+}

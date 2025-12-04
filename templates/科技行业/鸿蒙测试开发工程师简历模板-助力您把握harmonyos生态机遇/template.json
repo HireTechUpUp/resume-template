@@ -1,0 +1,187 @@
+{
+  "id": "1711",
+  "title": "鸿蒙测试开发工程师简历模板：助力您把握HarmonyOS生态机遇",
+  "description": "本模板专为鸿蒙测试开发工程师量身打造，突出HarmonyOS生态系统下的测试与开发技能，强调跨平台、分布式特性测试经验。布局清晰，重点突出项目经验和技术栈，助您在激烈的竞争中脱颖而出，抓住万物互联时代的职业发展机遇。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-8-showcase-hongmeng-ceshi-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对鸿蒙生态系统优化，突出HarmonyOS测试开发关键技能",
+    "强调分布式、跨平台测试经验，符合未来技术趋势",
+    "清晰的项目经验展示区，方便突出核心贡献",
+    "简洁专业的设计风格，提升简历可读性",
+    "预设常用测试工具和开发语言模块，方便快速填写"
+  ],
+  "tags": [
+    "鸿蒙开发工程师",
+    "技术开发",
+    "程序员简历",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "鸿蒙测试开发工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1711.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "华为优秀员工奖",
+        "issuer": "华为技术有限公司",
+        "description": "表彰在鸿蒙测试开发领域的突出贡献，成功推动多个关键项目的质量提升。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业和科研方面取得的卓越成就。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "北京邮电大学",
+        "description": "表彰在校期间综合表现优异，专业能力突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Kotlin",
+          "ArkTS",
+          "Python",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "自动化测试",
+          "性能测试",
+          "兼容性测试",
+          "接口测试",
+          "白盒测试",
+          "灰盒测试"
+        ],
+        "category": "测试技术"
+      },
+      {
+        "items": [
+          "Appium",
+          "Selenium",
+          "JMeter",
+          "Postman",
+          "JUnit",
+          "Mockito",
+          "HarmonyOS Test Framework"
+        ],
+        "category": "测试框架/工具"
+      },
+      {
+        "items": [
+          "HarmonyOS",
+          "Android",
+          "OpenHarmony",
+          "Git",
+          "Jenkins",
+          "Docker",
+          "Linux"
+        ],
+        "category": "开发与平台"
+      },
+      {
+        "items": [
+          "TestLink",
+          "Jira",
+          "禅道",
+          "缺陷管理",
+          "测试用例设计"
+        ],
+        "category": "测试管理"
+      },
+      {
+        "items": [
+          "分布式系统测试",
+          "CI/CD",
+          "敏捷开发",
+          "问题分析与定位",
+          "团队协作"
+        ],
+        "category": "其他技���"
+      }
+    ],
+    "summary": "资深鸿蒙测试开发工程师，具备5年以上Android和HarmonyOS应用测试与开发经验。精通测试框架、自动化测试和性能优化，熟练掌握Java、Kotlin、ArkTS等多种开发语言，对鸿蒙生态系统有深入理解。致力于通过高效的测试策略和工具提升产品质量与用户体验，成功交付多个大型项目，实现测试覆盖率提升和缺陷率显著降低。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京邮电大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修软件工程、操作系统、数据结构与算法、计算机网络等核心课程。</li><li>参与多项校级科研项目，深入研究移动应用开发与测试技术。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "电子科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件开发生命周期、测试理论与实践。</li><li>参与软件工程实践项目，积累了丰富的团队协作和项目管理经验。</li><li>荣获<strong>“校级优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级鸿蒙测试开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>主导鸿蒙系统核心应用（如<strong>智慧出行</strong>、<strong>智能家居</strong>）的测试策略制定与执行，覆盖功能、性能、兼容性、稳定性等多个维度。</li><li>负责基于<strong>ArkTS</strong>语言的鸿蒙应用自动化测试框架搭建与维护，实现用例编写与执行效率提升<strong>40%</strong>，测试周期缩短<strong>25%</strong>。</li><li>设计并实现鸿蒙应用性能测试方案，通过内存、CPU、启动时间等关键指标的持续监控与优化，使应用启动速度提升<strong>15%</strong>，内存占用降低<strong>10%</strong>。</li><li>参与鸿蒙组件化测试工具链的开发，提升组件级测试覆盖率至<strong>90%</strong>以上，有效减少集成缺陷。</li><li>与开发团队紧密协作，引入<strong>DevOps</strong>实践，持续集成/持续部署（CI/CD）流程中集成自动化测试，提高产品迭代速度与质量。</li><li>指导初级测试工程师，分享鸿蒙测试经验与技术，提升团队整体测试能力。</li></ul>",
+        "organization": "华为技术有限公司"
+      },
+      {
+        "type": "work",
+        "title": "Android测试开发工程师",
+        "endDate": "2022-02",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责微信支付Android客户端的功能与稳定性测试，涉及数亿用户规模的核心金融交易场景。</li><li>从零搭建<strong>UI自动化测试框架</strong>（基于<strong>Appium/Selenium</strong>），并集成至<strong>Jenkins CI</strong>系统，实现核心业务流程的每日回归测试，缺陷发现率提升<strong>30%</strong>。</li><li>开发并维护<strong>性能监控工具</strong>，对应用启动、页面加载、内存占用等关键指标进行持续优化，有效降低崩溃率<strong>20%</strong>。</li><li>参与接口自动化测试平台的设计与开发，实现<strong>95%</strong>的后端接口自动化覆盖，显著提升测试效率。</li><li>与产品、开发团队紧密沟通，深入理解业务需求，提供专业的测试建议，保证产品质量。</li><li>撰写详细测试报告与缺陷报告，跟踪缺陷修复进度，确保产品按时高质量发布。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "鸿蒙分布式应用测试平台",
+        "endDate": "2023-12",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong>针对鸿蒙分布式能力复杂、跨设备协同测试难点，设计并实现一套轻量级分布式应用测试平台。</li><li><strong>个人角色：</strong>独立完成平台架构设计、核心功能开发和测试验证。</li><li><strong>项目价值：</strong>旨在简化鸿蒙多设备协同测试流程，提高测试效率。</li><li><strong>技术实现：</strong></li><ul><li>基于<strong>OpenHarmony</strong>生态，利用<strong>分布式软总线</strong>技术实现设备间通信与协同。</li><li>开发了自定义测试用例管理模块，支持多设备场景的测试用例编写与执行。</li><li>实现了测试结果的实时可视化展示与报告生成功能。</li><li>通过该平台，成功模拟了<strong>10+</strong>种分布式场景，验证了鸿蒙分布式能力的稳定性和一致性。</li></ul></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的移动应用缺陷预测系统",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>传统测试方法难以应对移动应用快速迭代的挑战，缺陷预测有助于提前发现高风险区域。</li><li><strong>个人角色：</strong>主导系统设计、数据采集、模型训练与评估。</li><li><strong>项目价值：</strong>通过机器学习方法提升缺陷预测的准确性和效率。</li><li><strong>技术实现：</strong></li><ul><li>收集并分析了<strong>3000+</strong>个移动应用的开源代码和历史缺陷数据。</li><li>利用<strong>自然语言处理（NLP）</strong>技术提取代码特征和缺陷描述信息。</li><li>构建了基于<strong>深度学习（LSTM）</strong>的缺陷预测模型，预测准确率达到<strong>85%</strong>。</li><li>开发了原型系统，能够根据代码提交历史自动识别潜在高风险模块，为测试团队提供预警。</li></ul></ul>",
+        "organization": "硕士毕业设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "软件测试工程师（高级）",
+        "issuer": "中国软件评测中心",
+        "description": "证明具备高级软件测试理论知识与实践技能。"
+      },
+      {
+        "date": "2023-06",
+        "name": "华为HarmonyOS应用开发认证",
+        "issuer": "华为开发者联盟",
+        "description": "证明在HarmonyOS应用开发与测试方面具备专业能力。"
+      }
+    ]
+  }
+}

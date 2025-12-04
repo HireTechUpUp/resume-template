@@ -1,0 +1,166 @@
+{
+  "id": "2315",
+  "title": "推荐算法工程师简历模板：精准匹配AI大厂，突出项目与优化能力",
+  "description": "本推荐算法工程师简历模板专为寻求AI、互联网大厂机会的候选人设计。模板突出项目经验、核心算法能力以及数据优化成果，帮助候选人高效展示技术实力和解决实际问题的能力，助力您在激烈的竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-21-showcase-tuijian-suanfa-gongchengshi-jianli-moban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "重点突出推荐系统项目经验",
+    "清晰展示算法模型设计与优化能力",
+    "量化数据成果，凸显技术价值",
+    "结构化排版，易于HR快速筛选",
+    "适配AI/互联网行业招聘偏好"
+  ],
+  "tags": [
+    "AI人工智能",
+    "技术开发",
+    "程序员简历",
+    "数据分析师",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "推荐算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2315.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动突出贡献奖",
+        "issuer": "字节跳动",
+        "description": "因在短视频推荐系统核心指标提升方面的卓越贡献而获得。"
+      },
+      {
+        "date": "2021-08",
+        "title": "美团创新之星",
+        "issuer": "美团",
+        "description": "表彰在外卖推荐冷启动解决方案上的创新实践。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Scala",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost"
+        ],
+        "category": "机器学习框架"
+      },
+      {
+        "items": [
+          "召回算法",
+          "排序算法",
+          "多目标优化",
+          "A/B测试",
+          "特征工程"
+        ],
+        "category": "推荐系统"
+      },
+      {
+        "items": [
+          "Spark",
+          "Hadoop",
+          "Hive",
+          "Kafka",
+          "Redis"
+        ],
+        "category": "数据处理与存储"
+      },
+      {
+        "items": [
+          "CNN",
+          "RNN",
+          "Transformer",
+          "GNN",
+          "Embedding"
+        ],
+        "category": "深度学习"
+      },
+      {
+        "items": [
+          "Kubernetes",
+          "Docker",
+          "AWS/阿里云",
+          "Git"
+        ],
+        "category": "云平台与部署"
+      }
+    ],
+    "summary": "资深推荐算法工程师，专注于利用机器学习和深度学习技术优化推荐系统，具备扎实的算法理论基础和丰富的工程实践经验。擅长用户行为分析、模型构建与迭代、特征工程、线上A/B测试，致力于通过技术创新提升用户体验和业务指标。在多个高并发互联网项目中实现了显著的业务增长，期待在推荐系统领域持续深耕，迎接新的挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修机器学习、深度学习、数据挖掘、自然语言处理、推荐系统等课程。</li><li>在校期间，积极参与多项科研项目，如“基于图神经网络的推荐算法研究”，并发表学术论文<strong>1</strong>篇。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习数据结构、算法、操作系统、计算机网络等计算机核心课程。</li><li>参与<strong>“智能问答系统设计与实现”</strong>项目，负责核心算法模块开发，提升问答准确率达<strong>85%</strong>。</li><li>连续四年获得<strong>“校级优秀学生”</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级推荐算法工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责核心短视频推荐系统的算法设计、开发与优化，深入理解用户兴趣和内容消费模式，有效提升用户粘性。</li><li>主导多模态内容理解与推荐项目，结合视频、音频、文本等多源信息，构建融合特征，使点击率（CTR）提升<strong>8.5%</strong>，人均观看时长增加<strong>7%</strong>。</li><li>优化召回策略，引入用户-物品双向协同过滤和兴趣图召回，召回效率提升<strong>12%</strong>，召回多样性提升<strong>10%</strong>。</li><li>参与排序模型迭代，引入深度学习模型（如<strong>Transformer、BERT4Rec</strong>），并结合多任务学习，使线上A/B测试指标点击率（CTR）提升<strong>1.2%</strong>，转化率（CVR）提升<strong>0.8%</strong>。</li><li>构建并维护线上实时特征平台，支持千亿级别特征的实时更新与查询，确保推荐链路的低延迟和高可用性。</li><li>负责推荐系统效果评估与异常定位，通过数据分析和日志回溯，快速定位并解决线上问题，保障系统稳定性。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "推荐算法工程师",
+        "endDate": "2022-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与外卖平台个性化推荐系统研发，负责用户行为序列建模和商品特征工程，提升用户下单转化率。</li><li>设计并实现基于<strong>LightGBM</strong>的排序模型，通过特征交叉和离线评估，使模型效果显著优于基线模型，线上A/B测试带来订单量增长<strong>3%</strong>。</li><li>负责冷启动问题解决方案，引入基于画像的推荐和热门榜单，有效提升新用户体验和新商品曝光。</li><li>与数据科学家团队协作，进行大规模用户行为数据分析，挖掘潜在用户需求和业务增长点。</li><li>参与推荐系统线上稳定性维护和性能优化，确保系统在高峰期的稳定运行。</li></ul>",
+        "organization": "美团"
+      },
+      {
+        "type": "project",
+        "title": "基于图神经网络的智能推荐系统",
+        "endDate": "2022-05",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统推荐系统难以捕获复杂用户-物品交互关系和高阶连接信息的问题，探索图神经网络（GNN）在推荐领域的应用。</li><li><strong>个人角色：</strong>项目负责人，负责整体架构设计、算法选型、模型实现与评估。</li><li><strong>关键技术：</strong>构建用户-物品二部图，采用<strong>GraphSAGE、LightGCN</strong>等GNN模型进行节点嵌入学习，并设计基于嵌入的推荐算法。</li><li><strong>成果：</strong>在公开数据集<strong>MovieLens-1M</strong>上，相比传统协同过滤算法，推荐准确率<strong>（Precision@10）提升15%</strong>，召回率<strong>（Recall@10）提升10%</strong>。模型训练时间优化<strong>20%</strong>。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "机器学习工程师认证",
+        "issuer": "Google",
+        "description": "掌握机器学习核心概念、算法和实践技能。"
+      },
+      {
+        "date": "2020-11",
+        "name": "深度学习工程师专业认证",
+        "issuer": "Coursera（吴恩达）",
+        "description": "完成深度学习五门课程，熟悉神经网络、卷积网络、序列模型等。"
+      }
+    ]
+  }
+}

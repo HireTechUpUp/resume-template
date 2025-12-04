@@ -1,0 +1,150 @@
+{
+  "id": "2951",
+  "title": "腾讯IT支持应届生专属简历模板：技术服务与沟通能力双优生首选",
+  "description": "此简历模板专为志在腾讯等一线互联网公司从事IT支持岗位的应届毕业生精心打造。模板突出展现候选人的技术服务能力、问题解决能力以及高效沟通协作能力。版面简洁专业，重点突出项目经验、实习经历和校内实践，助力应届生在众多简历中脱颖而出，直击腾讯IT支持岗位的核心要求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-tengxun-it-zhichi-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对腾讯IT支持岗位量身定制",
+    "突出应届生项目实践与实习经验",
+    "强调技术服务与沟通协作能力",
+    "简洁专业版面，提升阅读体验",
+    "引导性内容填充，助你快速完成"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "计算机类",
+    "技术开发",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "IT支持工程师",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2951.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀学生干部",
+        "issuer": "深圳大学",
+        "description": "表彰在学生会工作中的突出贡献和领导能力"
+      },
+      {
+        "date": "2022-11",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校级二等奖",
+        "issuer": "深圳大学",
+        "description": "凭借“校园智慧运维平台”项目获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "深圳"
+    },
+    "skills": [
+      {
+        "items": [
+          "Windows",
+          "macOS",
+          "Office 365",
+          "WPS",
+          "Outlook"
+        ],
+        "category": "操作系统与办公软件"
+      },
+      {
+        "items": [
+          "TCP/IP",
+          "DNS",
+          "DHCP",
+          "VPN",
+          "故障排除",
+          "系统部署"
+        ],
+        "category": "网络与系统维护"
+      },
+      {
+        "items": [
+          "ITIL",
+          "工单系统",
+          "SLA",
+          "资产管理",
+          "技术支持"
+        ],
+        "category": "IT服务管理"
+      },
+      {
+        "items": [
+          "Python",
+          "Shell",
+          "SQL",
+          "Django"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "用户支持",
+          "团队协作",
+          "问题解决",
+          "文档撰写"
+        ],
+        "category": "沟通与协作"
+      }
+    ],
+    "summary": "作为一名应届毕业生，我具备扎实的计算机软硬件基础和网络知识，对IT支持领域充满热情。精通Windows/macOS系统故障排除、网络设备配置与维护，并熟练掌握常用办公软件和ITIL基本概念。拥有丰富的校园IT服务经验，能够快速响应并解决用户问题，致力于为企业提供高效、稳定的IT运维支持。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "深圳大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、数据库原理、信息安全导论、软件工程</li><li>连续三年获得<strong>校级奖学金</strong>（2021-2023）</li><li>参与<strong>“智慧校园”</strong>IT服务项目，负责用户需求收集与技术支持，提升服务满意度<strong>20%</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "IT技术支持实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助处理公司内部员工的<strong>桌面系统</strong>、<strong>网络连接</strong>、<strong>办公软件</strong>及<strong>硬件设备</strong>故障，日均处理工单量超过<strong>15</strong>件，解决率达<strong>95%</strong>以上</li><li>参与企业级<strong>视频会议系统</strong>的日常维护与故障排查，确保会议顺利进行，保障<strong>30+</strong>会议室设备的稳定运行</li><li>负责新员工入职的IT设备配置与环境搭建，包括电脑、显示器、电话等，确保新员工<strong>1小时内</strong>快速投入工作</li><li>协助IT资产盘点与管理，优化设备借还流程，提升资产管理效率<strong>10%</strong></li><li>撰写并更新内部IT知识库文档<strong>10+</strong>篇，涵盖常见问题解决方案，有效降低重复性咨询<strong>15%</strong></li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "校园智慧运维平台开发与部署",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>针对校园内IT设备故障报修流程繁琐、响应慢的问题，主导设计并开发基于<strong>Python/Django</strong>的<strong>智慧运维平台</strong></li><li>负责系统需求分析、数据库设计及前后端开发，实现用户在线报修、工单分配、进度查询及评价功能</li><li>引入<strong>自动化故障诊断模块</strong>，通过关键字匹配和AI辅助判断，将部分简单故障的解决响应时间缩短<strong>30%</strong></li><li>部署上线后，平台覆盖全校<strong>1万+</strong>师生，平均报修响应时间从<strong>2小时</strong>缩短至<strong>30分钟</strong>，用户满意度提升<strong>25%</strong></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "IT服务部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会及各社团活动的<strong>IT设备支持</strong>与<strong>网络保障</strong>，成功支持<strong>20+</strong>场大型校园活动，确保直播、投影、音响系统稳定运行</li><li>组建并培训<strong>5人</strong>的IT服务团队，定期开展技术交流与技能培训，提升团队成员的故障排除能力</li><li>建立<strong>IT设备借用与维护制度</strong>，规范设备管理流程，降低设备损耗率<strong>10%</strong></li><li>积极响应师生IT求助，提供<strong>电脑维修</strong>、<strong>软件安装</strong>、<strong>网络配置</strong>等服务，累计服务<strong>500+</strong>人次</li></ul>",
+        "organization": "深圳大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "国家级认证，证明具备中级软件设计和开发能力"
+      },
+      {
+        "date": "2023-09",
+        "name": "ITIL 4 Foundation 认证",
+        "issuer": "AXELOS",
+        "description": "掌握IT服务管理最佳实践框架"
+      }
+    ]
+  }
+}

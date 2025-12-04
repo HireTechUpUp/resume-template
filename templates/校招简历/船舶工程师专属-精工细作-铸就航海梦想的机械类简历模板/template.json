@@ -1,0 +1,143 @@
+{
+  "id": "2640",
+  "title": "船舶工程师专属：精工细作，铸就航海梦想的机械类简历模板",
+  "description": "本船舶工程师简历模板专为机械类背景的专业人士设计，突出船舶工程领域的专业技能与项目经验。模板结构清晰，排版严谨，重点强调船舶设计、建造、维护、轮机管理等核心能力，助力您在竞争激烈的航运与海洋工程领域脱颖而出，获得心仪的船舶工程师职位。适用于应届生及有工作经验的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-chuanbo-gongchengshi-jixie-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出机械工程与船舶专业技能",
+    "优化项目经验展示，强调工程实践能力",
+    "专业术语与行业关键词优化，提升ATS匹配度",
+    "结构严谨，逻辑清晰，符合工程类简历规范",
+    "适用于船舶设计、制造、轮机、海洋工程等多个方向"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "船舶工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2640.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研能力和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2017-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "奖励在校期间品学兼优、表现突出的本科生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "AutoCAD",
+          "Tribon",
+          "ShipConstructor",
+          "Maxsurf"
+        ],
+        "category": "船舶设计软件"
+      },
+      {
+        "items": [
+          "ANSYS",
+          "NASTRAN",
+          "Abaqus",
+          "CFD"
+        ],
+        "category": "CAE仿真分析"
+      },
+      {
+        "items": [
+          "CCS",
+          "IMO",
+          "SOLAS",
+          "MARPOL"
+        ],
+        "category": "船舶规范与法规"
+      },
+      {
+        "items": [
+          "Microsoft Project",
+          "风险管理",
+          "进度控制"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "作为一名经验丰富的船舶工程师，我精通船舶设计、建造、维护和质量控制，尤其擅长利用专业知识解决复杂技术难题。我具备出色的项目管理和团队协作能力，能够高效推动项目进展，确保船舶性能和安全合规。我追求卓越，致力于通过创新技术和精细化管理，提升船舶运营效率和可靠性。",
+    "education": [
+      {
+        "major": "船舶与海洋工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：船舶结构设计、流体力学、船舶电气系统、工程热力学</li><li>参与多项国家级科研项目，掌握前沿船舶技术与研究方法</li><li>获得“优秀毕业生”荣誉称号</li></ul>"
+      },
+      {
+        "major": "船舶与海洋工程",
+        "degree": "本科",
+        "school": "哈尔滨工程大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习船舶工程基础理论与实践知识</li><li>获得“国家励志奖学金”和“三好学生”荣誉</li><li>参与学生创新项目一项，提升了实践动手能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "船舶工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责新船型的初步设计与详细设计，包括船体结构、轮机系统、电气系统、管系等，确保设计方案满足<strong>CCS规范</strong>和船东要求，并参与<strong>3</strong>艘大型集装箱船和<strong>2</strong>艘散货船的设计与优化。</li><li>主导船舶建造过程中的技术支持与质量控制，解决现场施工难题<strong>100+</strong>项，确保建造进度按期推进，并使项目平均延期率降低<strong>15%</strong>。</li><li>深度参与船舶试航与性能测试，对船舶稳性、振动、噪音等关键指标进行评估与优化，成功提升船舶燃油效率<strong>8%</strong>，降低运营成本。</li><li>协同供应商进行设备选型、技术谈判与采购管理，优化采购流程，为公司节省采购成本达<strong>5%</strong>。</li><li>编制并审核技术文件、图纸和规范，确保所有技术资料的准确性和完整性，累计完成<strong>50+</strong>份技术报告。</li><li>参与国际船级社检验与认证工作，确保船舶设计与建造符合国际海事组织（IMO）和船旗国法规。</li></ul>",
+        "organization": "中国船舶集团有限公司"
+      },
+      {
+        "type": "project",
+        "title": "大型LNG运输船振动噪声控制研究项目",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对大型LNG运输船在高速航行时产生的剧烈振动和噪声问题，影响船舶结构安全和船员舒适度，寻求有效的控制策略。</li><li><strong>个人角色：</strong>核心研发成员，负责振动噪声源识别与建模、阻尼材料应用效果评估。</li><li><strong>项目执行：</strong><ul><li>利用有限元分析软件（如<strong>ANSYS</strong>、<strong>NASTRAN</strong>）对船体结构进行模态分析和响应预测，识别关键振动频率和高振动区域。</li><li>设计并实施了多种新型阻尼材料的减振降噪方案，通过实验室测试和数值模拟验证其有效性。</li><li>优化了设备安装基础和管路支撑设计，降低了设备振动向船体的传递。</li></ul></li><li><strong>项目成果与价值：</strong><ul><li>成功将船体局部振动幅值降低<strong>20%</strong>，舱室噪声平均降低<strong>5dB(A)</strong>。</li><li>研究成果为新型LNG运输船的设计提供了重要的理论依据和技术支持，并在后续船舶设计中得到应用。</li><li>相关研究论文在核心期刊发表，提升了项目组的学术影响力。</li></ul></li></ul>",
+        "organization": "上海交通大学 (校级重点项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-12",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": ""
+      },
+      {
+        "date": "2020-08",
+        "name": "AutoCAD高级认证",
+        "issuer": "Autodesk",
+        "description": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "778",
+  "title": "【助理产品经理】创新驱动型简历模板：助你高效斩获Offer",
+  "description": "本简历模板专为志向成为助理产品经理的求职者量身定制。模板设计简洁专业，突出用户体验和项目落地能力，强调数据分析、市场洞察和跨部门协作等核心技能。适用于互联网、科技等创新驱动型行业，帮助您在众多简历中脱颖而出，高效展示您的产品思维和潜力，助力您快速拿到心仪的助理产品经理Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-zhuli-chanpin-jingli-chuangxin-qudong-muban-preview.jpg",
+  "category": "职业发展",
+  "features": [
+    "突出产品思维与项目经验",
+    "强化数据分析及市场洞察能力展示",
+    "优化跨部门协作与沟通能力描述",
+    "简洁专业的设计风格，易于ATS系统识别",
+    "提供针对性内容优化建议"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "助理产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/778.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩优异和综合表现突出获得此奖项。"
+      },
+      {
+        "date": "2023-05",
+        "title": "校级创新创业大赛二等奖",
+        "issuer": "上海交通大学",
+        "description": "凭借“智能学习助手App”项目，在全校创新创业大赛中脱颖而出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "敏捷开发",
+          "产品路线图"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "用户旅程图",
+          "信息架构"
+        ],
+        "category": "设计与原型"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Google Analytics",
+          "数据可视化",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Scrum",
+          "跨部门协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "作为一名充满激情和创新思维的助理产品经理，我致力于通过深入的用户研究和数据分析，将复杂的需求转化为用户友好的产品解决方案。我具备出色的沟通协调能力和项目管理技能，能够高效推动产品迭代，并对市场趋势和用户行为有敏锐的洞察力。期待在快速变化的环境中，为团队和产品带来显著增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、数据库原理、软件工程、人机交互、产品经理概论。</li><li>积极参与学院组织的创新创业项目，培养了扎实的技术基础和解决问题的能力。</li><li>连续<strong>两年</strong>获得“优秀学生”奖学金，GPA排名前<strong>10%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，负责<strong>用户调研</strong>、<strong>竞品分析</strong>及<strong>需求文档撰写</strong>。</li><li>协助产品经理进行<strong>数据分析</strong>，通过SQL查询和Excel整理用户行为数据，识别用户痛点，提出<strong>3项</strong>可行的产品优化建议，其中<strong>1项</strong>已成功上线。</li><li>参与新功能的设计评审与迭代，包括原型设计（Axure/Figma）和用户故事编写，确保产品功能符合用户预期，提升用户体验评分<strong>8%</strong>。</li><li>协调研发、设计、运营团队，跟进项目进度，确保功能按时高质量交付，成功推动<strong>2个</strong>核心版本迭代上线。</li><li>撰写并维护产品需求文档（PRD）和用户故事，确保团队对产品目标和功能细节有清晰的理解。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手App",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>独立负责一款<strong>智能学习助手App</strong>（包含错题管理、学习计划、番茄钟功能）的<strong>产品设计与开发</strong>。</li><li>进行了<strong>20+</strong>份用户访谈和问卷调研，收集用户需求，明确核心功能。</li><li>完成产品原型（Axure）和交互设计（Figma），并输出详细的产品需求文档。</li><li>利用Python Scrapy爬取在线学习资源，构建初步的知识库，提升学习效率。</li><li>项目上线后获得<strong>100+</strong>初期用户反馈，用户活跃度达到<strong>60%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "市场部干事",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责<strong>3场</strong>大型校园活动的市场推广和宣传工作，包括文案撰写、海报设计和线上渠道推广。</li><li>成功策划并执行了“新生欢迎周”系列活动，吸引了超过<strong>1000名</strong>新生参与，提升学生会品牌影响力<strong>15%</strong>。</li><li>与校内外商家建立合作关系，成功争取到<strong>2万元</strong>的活动赞助，保障了活动顺利进行。</li></ul>",
+        "organization": "学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "产品经理认证（PMP）",
+        "issuer": "PMI",
+        "description": "获得国际认可的产品管理专业资格认证。"
+      },
+      {
+        "date": "2023-08",
+        "name": "用户体验设计（UX Design）",
+        "issuer": "Coursera",
+        "description": "完成Google UX设计专业证书课程，掌握用户研究、线框图、原型设计等技能。"
+      }
+    ]
+  }
+}

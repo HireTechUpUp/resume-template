@@ -1,0 +1,137 @@
+{
+  "id": "1077",
+  "title": "高阶游戏动画师简历模板：打造沉浸式动态艺术作品集",
+  "description": "本游戏动画师简历模板专为经验丰富的动画师设计，突出其在游戏角色、场景、特效动画方面的专业技能与项目经验。模板采用作品集展示导向，强调视觉冲击力与个人风格，助力您在竞争激烈的游戏行业中脱颖而出，获得心仪的高薪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-gaojie-youxi-donghuashi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "作品集重点突出，直观展示动画成果",
+    "专业技能模块化，快速定位核心能力",
+    "项目经验详细化，彰显团队协作与解决问题能力",
+    "视觉风格独特，符合游戏行业审美",
+    "易于定制，快速适配不同公司招聘需求"
+  ],
+  "tags": [
+    "设计师简历",
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "游戏动画师",
+  "experience": "3-5年",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1077.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》项目动画迭代中的突出贡献，有效提升用户体验。"
+      },
+      {
+        "date": "2019-06",
+        "title": "校级优秀毕业设计",
+        "issuer": "中国传媒大学",
+        "description": "动画短片《光之翼》荣获校级优秀毕业设计，本人负责主要角色动画制作。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "3ds Max",
+          "MotionBuilder",
+          "Substance Painter"
+        ],
+        "category": "三维动画软件"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Spine",
+          "Git"
+        ],
+        "category": "游戏引擎与工具"
+      },
+      {
+        "items": [
+          "角色绑定",
+          "骨骼动画",
+          "IK/FK",
+          "动作捕捉数据处理"
+        ],
+        "category": "动画制作"
+      },
+      {
+        "items": [
+          "运动规律",
+          "角色表演",
+          "分镜设计",
+          "艺术风格把握"
+        ],
+        "category": "设计与艺术"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Jira",
+          "Confluence",
+          "跨部门沟通"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深游戏动画师，具备<strong>5年</strong>以上游戏角色、场景及特效动画制作经验，精通<strong>Maya</strong>、<strong>3ds Max</strong>、<strong>Unity</strong>等主流工具。擅长将艺术创意与技术实现完美结合，主导并参与多款成功游戏的动画制作，有效提升用户体验和产品表现力。致力于通过精湛的动画技艺，为游戏注入生命力，追求卓越的视觉表现和流畅的交互体验。",
+    "education": [
+      {
+        "major": "动画",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2019-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修动画原理、角色动画、场景设计、后期制作等课程，奠定扎实的动画理论基础。</li><li>参与多个动画短片项目，负责角色绑定与动画制作，荣获<strong>校级优秀毕业设计</strong>。</li><li>积极参与各类艺术展览和行业交流活动，拓展艺术视野与行业认知。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏动画师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导《王者荣耀》核心角色动画迭代与新英雄动画制作，优化<strong>30+</strong>个角色动画表现，提升游戏流畅度和打击感，用户反馈满意度提升<strong>15%</strong>。</li><li>负责项目动画规范制定与流程优化，设计并部署动画资产管理系统，将动画制作周期缩短<strong>20%</strong>，团队效率提升<strong>25%</strong>。</li><li>与策划、程序团队紧密协作，攻克复杂交互动画难题，成功实现<strong>5+</strong>款全新技能特效与角色动作的无缝衔接。</li><li>指导并培养初级动画师，分享经验与制作技巧，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏动画师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与《阴阳师》新式神及皮肤动画制作，完成<strong>50+</strong>个角色动画，准确把握角色个性与动作风格。</li><li>负责游戏内场景动态元素及UI动画制作，提升游戏整体视觉表现力，用户留存率提升<strong>10%</strong>。</li><li>熟练运用<strong>Maya</strong>、<strong>Unity</strong>进行动画制作与引擎集成，确保动画在游戏中的良好表现。</li><li>积极参与团队的技术分享与创新讨论，提出多项动画优化建议，其中<strong>2项</strong>被采纳并成功应用。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": "熟练掌握Maya高级动画、绑定、建模等功能。"
+      },
+      {
+        "date": "2022-09",
+        "name": "Unity 游戏开发高级认证",
+        "issuer": "Unity Technologies",
+        "description": "掌握Unity引擎动画系统、物理系统、渲染管线等高级应用。"
+      }
+    ]
+  }
+}

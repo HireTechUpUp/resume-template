@@ -1,0 +1,154 @@
+{
+  "id": "1421",
+  "title": "教育产品开发工程师专属简历模板：助力教育科技腾飞",
+  "description": "本模板专为教育产品开发工程师量身定制，突出展示您在教育科技领域的专业技能、项目经验和创新能力。简洁明了的设计风格，能有效呈现您对教学理论与技术实现的融合能力，助您在激烈的教育科技行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-jiaoyu-chanpin-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "针对教育产品特点优化排版",
+    "突出技术与教育融合的项目经验",
+    "强调创新和解决教育痛点能力",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "教育行业",
+    "技术开发",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "教育产品开发工程师",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1421.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "年度优秀员工",
+        "issuer": "学而思网校",
+        "description": "表彰在AI智能批改系统项目中做出的杰出贡献和技术领导力。"
+      },
+      {
+        "date": "2019-06",
+        "title": "技术创新奖",
+        "issuer": "猿辅导",
+        "description": "奖励在智能组卷系统算法优化方面的突出成就。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Go",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "Node.js",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "Gin",
+          "MyBatis"
+        ],
+        "category": "后端框架"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Hadoop",
+          "Spark",
+          "NLP"
+        ],
+        "category": "AI/大数据"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Jenkins",
+          "Git"
+        ],
+        "category": "云平台/DevOps"
+      }
+    ],
+    "summary": "资深教育产品开发工程师，具备<strong>7年</strong>以上教育科技行业经验，精通全栈开发技术，尤其在<strong>AI教育应用</strong>和<strong>大数据分析</strong>领域有深厚积累。擅长将前沿技术与教育场景深度融合，推动产品创新与用户体验优化。致力于通过技术赋能教育，提升学习效率与教学质量，对<strong>教育产品开发</strong>、<strong>K12教育</strong>和<strong>在线学习平台</strong>有深入理解。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2016-07",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修计算机网络、数据结构、算法设计与分析、人工智能等核心课程。</li><li>参与多项国家级科研项目，在<strong>自然语言处理</strong>和<strong>机器学习</strong>方向积累了丰富的实践经验。</li><li>荣获<strong>清华大学优秀毕业生</strong>称号，在校期间多次获得<strong>国家奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2013-07",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习软件工程理论与实践，掌握扎实的编程基础和软件开发流程。</li><li>积极参与各类编程竞赛，获得<strong>ACM/ICPC区域赛二等奖</strong>。</li><li>担任班级学习委员，组织多次技术分享活动，提升团队协作能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级教育产品开发工程师",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>主导并完成了<strong>AI智能批改系统2.0</strong>的架构设计与核心模块开发，该系统支持<strong>K12全学科作业批改</strong>，准确率提升<strong>15%</strong>，处理速度提升<strong>20%</strong>，有效降低教师批改负担<strong>30%</strong>。</li><li>负责<strong>在线互动课堂</strong>的实时音视频传输优化，通过引入WebRTC技术，将课堂延迟降低至<strong>100ms</strong>以内，用户满意度提升<strong>25%</strong>。</li><li>参与构建和维护<strong>K12教育大数据平台</strong>，设计并实现了学生学习行为分析模型，为个性化教学方案提供数据支持，帮助课程转化率提升<strong>8%</strong>。</li><li>带领<strong>3人</strong>开发小组，采用敏捷开发模式，高效迭代产品功能，累计上线<strong>20+</strong>项新功能，累计服务用户超过<strong>500万</strong>。</li><li>积极探索<strong>教育产品开发</strong>前沿技术，引入<strong>知识图谱</strong>和<strong>推荐算法</strong>，优化学习路径推荐，使学生学习效率平均提升<strong>10%</strong>。</li></ul>",
+        "organization": "学而思网校（好未来集团）"
+      },
+      {
+        "type": "work",
+        "title": "教育技术研发工程师",
+        "endDate": "2020-02",
+        "startDate": "2016-08",
+        "description": "<ul><li>参与核心产品<strong>猿题库</strong>后端服务开发与维护，支撑日均<strong>千万级</strong>用户并发访问，确保系统高可用性达<strong>99.99%</strong>。</li><li>负责<strong>智能组卷系统</strong>的设计与实现，通过优化算法，将组卷效率提升<strong>40%</strong>，题目推荐精准度提升<strong>12%</strong>。</li><li>独立完成了<strong>语音识别模块</strong>在口语评测中的集成与优化，识别准确率达到<strong>95%</strong>，为超过<strong>100万</strong>用户提供了高质量的口语练习服务。</li><li>与产品、教研团队紧密协作，将技术方案转化为可落地的教育产品功能，推动产品从概念到上线周期缩短<strong>15%</strong>。</li><li>积极参与代码评审和技术分享，提升团队整体技术水平，成功培养<strong>2名</strong>初级工程师独立承担任务。</li></ul>",
+        "organization": "猿辅导"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-05",
+        "name": "国家计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "中华人民共和国工业和信息化部教育与考试中心",
+        "description": "具备软件工程领域中级技术能力和专业水平。"
+      },
+      {
+        "date": "2021-03",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum.org",
+        "description": "掌握敏捷开发方法论，擅长团队管理与项目协调。"
+      }
+    ]
+  }
+}

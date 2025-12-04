@@ -1,0 +1,139 @@
+{
+  "id": "1467",
+  "title": "医疗算法工程师：AI辅助诊断与影像识别专业简历模板",
+  "description": "本模板专为医疗算法工程师设计，聚焦于AI辅助诊断和医疗影像识别领域。模板结构清晰，突出项目经验和算法开发能力，是人工智能与医疗健康交叉领域专业人士的理想选择，助您在竞争激烈的市场中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-yiliao-suanfa-gongchengshi-ai-fuzhu-zhenduan-yingxiang-shibie-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出医疗AI项目经验",
+    "强调算法开发与优化能力",
+    "适用于AI辅助诊断、影像识别等方向",
+    "专业排版，易于展示技术深度",
+    "兼容多平台投递"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "计算机类",
+    "医疗行业",
+    "程序员简历"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "医疗算法工程师",
+  "experience": "不限",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1467.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学术研究和综合表现方面的卓越成就"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在校期间学习成绩优异、综合素质突出、对学校有显著贡献的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Keras"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "DICOM",
+          "ITK",
+          "OpenCV",
+          "3D Slicer"
+        ],
+        "category": "医疗影像处理"
+      },
+      {
+        "items": [
+          "CNN",
+          "Transformer",
+          "U-Net",
+          "YOLO",
+          "GAN"
+        ],
+        "category": "模型与算法"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Matplotlib",
+          "Seaborn"
+        ],
+        "category": "数据分析与可视化"
+      }
+    ],
+    "summary": "资深医疗算法工程师，在AI辅助诊断和医疗影像识别领域拥有卓越专长，熟练运用深度学习、图像处理技术，成功开发并优化多项核心算法。具备从数据处理、模型训练到系统部署的全栈能力，致力于通过技术创新提升医疗诊断效率与准确性。寻求在创新医疗科技公司发挥所长，推动AI在医疗领域的深度应用。",
+    "education": [
+      {
+        "major": "生��医学工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：医学影像处理、生物医学信号分析、机器学习、深度学习、数字图像处理。</li><li>研究方向：基于深度学习的医疗影像辅助诊断系统。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "医疗算法工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>AI辅助诊断</strong>核心算法的研发与优化，专注于医疗影像识别，包括<strong>CT/MRI/X光</strong>图像的病灶检测与分割。</li><li>主导开发基于<strong>深度学习</strong>的肺结节智能识别系统，采用<strong>U-Net++</strong>和<strong>YOLOv7</strong>模型，将肺结节检测准确率提升<strong>15%</strong>，误报率降低<strong>10%</strong>。</li><li>参与构建<strong>多模态医疗数据融合</strong>平台，实现不同影像数据源的标准化处理与特征提取，提升诊断效率<strong>20%</strong>。</li><li>优化现有算法模型，引入<strong>注意力机制（Attention Mechanism）</strong>和<strong>Transformer架构</strong>，使模型推理速度提升<strong>25%</strong>，同时保持高精度。</li><li>与临床医生团队紧密协作，将算法成果成功应用于实际诊断流程，累计辅助诊断病例超过<strong>10000例</strong>，获得了积极反馈。</li></ul>",
+        "organization": "联影医疗"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的脑肿瘤分割与分类系统",
+        "endDate": "2020-12",
+        "startDate": "2020-03",
+        "description": "<ul><li>背景：针对脑肿瘤影像诊断的复杂性与人工判读的效率瓶颈，旨在开发一个自动化、高精度的分割与分类系统。</li><li>角色：核心算法设计与实现者。</li><li>技术栈：<strong>Python</strong>, <strong>TensorFlow/Keras</strong>, <strong>OpenCV</strong>, <strong>MedPy</strong>。</li><li>成果：利用<strong>U-Net</strong>模型对<strong>MRI脑部图像</strong>进行肿瘤区域的精确分割，平均Dice系数达到<strong>0.88</strong>；采用<strong>ResNet</strong>进行肿瘤良恶性分类，准确率达到<strong>92.5%</strong>。</li><li>价值：该系统为脑肿瘤的快速辅助诊断提供了有效工具，显著降低了医生阅片时间，并提高了诊断一致性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "AI驱动的心血管疾病风险预测模型",
+        "endDate": "2021-03",
+        "startDate": "2019-09",
+        "description": "<ul><li>背景：传统心血管疾病风险评估方法存在局限性，需要更精准、个性化的预测模型。</li><li>角色：项目负责人，负责数据预处理、模型选择与优化、结果分析。</li><li>技术栈：<strong>Python</strong>, <strong>Scikit-learn</strong>, <strong>XGBoost</strong>, <strong>LightGBM</strong>。</li><li>成果：整合<strong>电子病历数据、生理参数和生活习惯信息</strong>，构建多特征融合模型，在验证集上实现心血管疾病<strong>五年期风险预测AUC达到0.85</strong>。</li><li>价值：该模型为早期干预和个性化治疗提供了数据支持，有望降低心血管疾病发病率。</li></ul>",
+        "organization": "硕士毕业设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "深度学习工程师认证",
+        "issuer": "NVIDIA DLI",
+        "description": "获得NVIDIA深度学习学院颁发的专业认证"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "3433",
+  "title": "专业风电运维工程师简历模板：助力绿色能源职场晋升",
+  "description": "此模板专为风电运维工程师量身定制，突出绿色能源行业背景和专业技能。排版简洁大气，重点突出项目经验、故障诊断与处理能力，以及安全操作规范，助力您在竞争激烈的风电行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-fengdian-yunwei-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出风电行业专业术语与技能",
+    "优化项目经验展示，强调成果与贡献",
+    "强调故障诊断与处理、设备维护能力",
+    "注重安全生产与规范操作的体现",
+    "排版简洁，信息清晰，易于HR阅读"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "工学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "风电运维工程师",
+  "experience": "未指定",
+  "industry": "能源/电力",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3433.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "18888888888",
+      "location": "中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "GE",
+          "Vestas",
+          "金风",
+          "SCADA系统",
+          "故障诊断"
+        ],
+        "category": "风电机组运维"
+      },
+      {
+        "items": [
+          "高压电气设备",
+          "电力系统",
+          "变流器",
+          "电气控制"
+        ],
+        "category": "电气技术"
+      },
+      {
+        "items": [
+          "发电量优化",
+          "效率提升",
+          "故障数据分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "安全生产规范",
+          "风险评估",
+          "应急响应"
+        ],
+        "category": "安全管理"
+      },
+      {
+        "items": [
+          "Microsoft Office",
+          "AutoCAD Electrical",
+          "工业控制软件"
+        ],
+        "category": "工具与软件"
+      }
+    ],
+    "summary": "资深风电运维工程师，具备<strong>5年</strong>以上风力发电机组运维经验，精通GE、Vestas、金风等主流机型故障诊断与处理。擅长运用<strong>SCADA系统</strong>进行远程监控与数据分析，有效提升发电效率和设备可靠性。持有<strong>高压电工证</strong>及<strong>风机运维相关资质</strong>，致力于通过专业技能和严谨工作态度，确保风电场安全、高效运营。",
+    "education": [
+      {
+        "major": "电气工程及其自动化",
+        "degree": "学士",
+        "school": "华北电力大学",
+        "endDate": "2019-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修电力系统分析、电机学、电力电子技术等核心课程，奠定扎实的电气专业基础。</li><li>参与“<strong>智能电网优化调度</strong>”校级科研项目，负责数据采集与初步分析，培养严谨的科研思维与实践能力。</li><li>荣获<strong>校级二等奖学金</strong>一次，展现优秀的学习能力和学术表现。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "风电运维工程师",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>XXMW</strong>风电场的日常运维、故障诊断与处理，确保<strong>XX台</strong>风力发电机组（包括<strong>GE</strong>、<strong>Vestas</strong>、<strong>金风</strong>等主流机型）的稳定运行。</li><li>主导或参与了<strong>XX次</strong>重大故障抢修，如变流器故障、主轴承更换等，平均故障处理时间缩短<strong>15%</strong>，显著降低停机损失。</li><li>运用<strong>SCADA系统</strong>进行实时数据监控和分析，识别潜在故障风险，并通过优化运行参数，使风电场年度发电量提升<strong>3%</strong>，直接经济效益增加<strong>XX万元</strong>。</li><li>编制并优化<strong>XX份</strong>运维SOP（标准操作规程），提升团队工作效率和操作规范性。</li><li>负责高压电气设备（如箱变、开关柜、输电线路）的巡检、维护与测试，确保电力传输系统的安全可靠。</li><li>指导并培训<strong>3名</strong>初级运维工程师，提升团队整体技术水平，确保新员工快速适应工作岗位。</li><li>严格执行安全生产规章制度，参与<strong>XX次</strong>安全隐患排查与整改，实现<strong>0次</strong>重大安全事故。</li></ul>",
+        "organization": "中国龙源电力集团股份有限公司"
+      },
+      {
+        "type": "project",
+        "title": "风机叶片智能巡检系统开发与应用",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>传统叶片巡检效率低、风险高，亟需引入智能化手段提升巡检质量与效率。</li><li><strong>个人角色：</strong>核心技术成员，负责系统需求分析、无人机巡检路线规划与数据采集、图像缺陷识别算法验证。</li><li><strong>项目成果：</strong><ul><li>成功引入<strong>无人机自动巡检</strong>技术，巡检效率提升<strong>30%</strong>，大幅降低人工巡检的风险和成本。</li><li>结合<strong>AI图像识别技术</strong>，实现叶片裂纹、腐蚀等缺陷的自动识别，识别准确率达到<strong>90%</strong>以上。</li><li>通过该系统，发现并提前处理了<strong>XX处</strong>潜在叶片缺陷，有效避免了<strong>XX次</strong>因叶片损伤导致的停机事故，减少损失<strong>XX万元</strong>。</li></ul></li></ul>",
+        "organization": "中国龙源电力集团股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-06",
+        "name": "高压电工证",
+        "issuer": "国家电网"
+      },
+      {
+        "date": "2019-09",
+        "name": "风力发电机组运维工程师资格证书",
+        "issuer": "中国可再生能源学会"
+      }
+    ]
+  }
+}

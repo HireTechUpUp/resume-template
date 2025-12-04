@@ -1,0 +1,118 @@
+{
+  "id": "1491",
+  "title": "AI技术产品经理专业简历模板：赋能您的AI职业生涯",
+  "description": "这款AI技术产品经理简历模板专为AI领域的产品经理量身定制，突出AI项目经验、产品规划能力和跨职能协作能力。模板设计现代、简洁，能够有效展示您在AI产品生命周期中的关键贡献，帮助您在激烈的AI技术产品经理岗位竞争中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-ai-jishu-chanpin-jingli-zhuanye-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI项目经验突出展示模块",
+    "产品规划与策略能力强调",
+    "跨职能协作与沟通能力体现",
+    "数据驱动决策能力呈现",
+    "现代化简洁设计，提升专业度"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AI技术产品经理",
+  "experience": "未指定",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1491.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "AI技术落地",
+          "商业化策略",
+          "用户体验设计"
+        ],
+        "category": "AI产品管理"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "NLP",
+          "CV",
+          "数据分析"
+        ],
+        "category": "技术能力"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "SCRUM",
+          "Jira",
+          "跨职能协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "Tableau",
+          "Figma",
+          "Confluence"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "资深AI技术产品经理，在人工智能领域拥有超过5年经验，专注于将复杂技术转化为用户友好的产品解决方案。擅长AI产品规划、需求分析、跨职能团队协作及产品生命周期管理。具备深厚的技术理解力与市场洞察力，成功推动多项AI产品从0到1商业化落地，实现业务增长和效率提升。致力于以数据驱动和用户为中心的方法论，持续创新和优化AI产品体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法等核心课程，奠定坚实技术基础。</li><li>参与多项国家级科研项目，在自然语言处理、计算机视觉领域积累实践经验。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI产品经理",
+        "endDate": "2024-05",
+        "startDate": "2020-08",
+        "description": "<ul><li>负责<strong>核心AI中台产品线</strong>，包括<strong>自然语言处理（NLP）</strong>和<strong>计算机视觉（CV）</strong>基础能力平台的产品规划与迭代。深入理解业务需求，将前沿AI技术转化为可复用的产品组件，支撑公司内部<strong>20+</strong>业务线。</li><li>主导设计并上线<strong>智能内容审核AI产品</strong>，通过引入多模态识别技术，使审核效率提升<strong>30%</strong>，误判率降低<strong>15%</strong>，每月处理内容量超过<strong>10亿</strong>条。</li><li>推动AI能力开放平台建设，定义API接口和SDK标准，赋能第三方开发者，成功引入<strong>100+</strong>外部合作伙伴，实现平台调用量月均增长<strong>20%</strong>。</li><li>协同研发团队优化模型训练与部署流程，引入<strong>DevOps for AI</strong>理念，将模型迭代周期从<strong>2周</strong>缩短至<strong>3天</strong>，显著提升产品响应市场变化的能力。</li><li>定期进行市场竞品分析和用户调研，挖掘潜在需求，撰写详细的产品需求文档（PRD）和用户故事，确保产品方向与市场趋势一致。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI产品经理",
+        "endDate": "2020-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>智能语音助手</strong>核心功能模块的产品设计与优化，负责语音识别（ASR）和自然语言理解（NLU）的产品化落地。</li><li>通过用户行为数据分析和A/B测试，优化语音交互流程，使用户满意度提升<strong>10%</strong>，语音指令识别准确率提升<strong>5%</strong>。</li><li>协同技术团队完成<strong>知识图谱构建</strong>与应用，支撑问答系统的准确性和覆盖面，使问题解决率提升<strong>8%</strong>。</li><li>负责跨部门沟通协调，协调研发、测试、运营等团队，确保产品按时高质量交付。</li><li>撰写产品原型、流程图及用户体验规范，确保产品设计的人性化和易用性。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "PMP国际项目管理师认证",
+        "issuer": "PMI"
+      },
+      {
+        "date": "2021-08",
+        "name": "AI产品经理高级认证",
+        "issuer": "中科院自动化所"
+      }
+    ]
+  }
+}

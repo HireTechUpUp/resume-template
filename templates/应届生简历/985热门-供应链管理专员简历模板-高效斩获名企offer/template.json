@@ -1,0 +1,143 @@
+{
+  "id": "2277",
+  "title": "985热门-供应链管理专员简历模板：高效斩获名企offer",
+  "description": "本模板专为985/211高校供应链管理相关专业毕业生及1-3年经验的求职者设计。版面简洁大气，突出项目经验和数据成果，助力您在众多求职者中脱颖而出，高效斩获知名企业供应链管理专员职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-985-remen-gongyinglian-guanli-zhuanyuan-jianli-muban-preview.jpg",
+  "category": "热门模板",
+  "features": [
+    "针对性优化供应链管理专业术语和关键词",
+    "突出项目经验和量化成果展示",
+    "简洁专业的设计风格，符合企业招聘偏好",
+    "适配校招和社招场景，一键套用"
+  ],
+  "tags": [
+    "应届生简历",
+    "制造业",
+    "管理学类",
+    "1-3年经验"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "供应链管理专员",
+  "experience": "应届生/1-3年经验",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2277.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "中国人民大学",
+        "description": "连续三年获得此荣誉，以表彰在学业和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2022-12",
+        "title": "全国大学生供应链设计大赛三等奖",
+        "issuer": "教育部高等学校物流管理与工程类专业教学指导委员会",
+        "description": "在团队项目中负责供应链网络设计与成本优化，获得全国级奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "采购与供应商管理",
+          "库存优化",
+          "物流与仓储管理",
+          "需求预测",
+          "供应链风险管理"
+        ],
+        "category": "供应链管理"
+      },
+      {
+        "items": [
+          "Excel (高级)",
+          "SQL",
+          "Python (数据处理)",
+          "Power BI",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "SAP ERP (MM/SD模块)",
+          "WMS (仓储管理系统)",
+          "OA系统"
+        ],
+        "category": "企业系统"
+      },
+      {
+        "items": [
+          "项目协调",
+          "进度控制",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (CET-6)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名985院校毕业生，我具备扎实的供应链管理理论知识和丰富的实践经验。在供应链优化、采购管理、物流协调及数据分析方面展现出卓越能力。我致力于通过精细化管理和创新解决方案，提升供应链效率和响应速度，为企业创造更大价值。期待在供应链管理领域持续深耕，迎接挑战并实现职业成长。",
+    "education": [
+      {
+        "major": "供应链管理",
+        "degree": "管理学学士",
+        "school": "中国人民大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括：供应链战略与设计、采购与供应管理、物流与运输管理、运营管理、数据分析与决策、国际贸易实务等。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>。</li><li>积极参与校内外供应链管理相关社团活动，担任供应链协会核心成员，组织多次行业沙龙与企业参访活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "供应链管理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>京东物流</strong>华北区域的仓储与配送优化项目。负责数据收集、整理与分析，识别供应链瓶颈，协助团队完成<strong>库存周转率提升10%</strong>的优化目标。</li><li>协助采购部门进行供应商评估与筛选，建立新的供应商评估体系，使<strong>核心供应商数量增加15%</strong>，保障关键物料供应稳定性。</li><li>利用<strong>SAP系统</strong>进行订单追踪和库存管理，确保信息流与物流的准确同步，将订单处理效率提升<strong>8%</strong>。</li><li>参与编写供应链风险评估报告，对潜在风险点进行预警，并提出应对策略，有效降低<strong>供应链中断风险5%</strong>。</li></ul>",
+        "organization": "京东集团"
+      },
+      {
+        "type": "project",
+        "title": "智能仓储管理系统优化项目",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，负责对某中小型制造企业的现有仓储管理流程进行诊断与优化，旨在提升其<strong>入库、出库效率</strong>。</li><li>通过实地调研和数据分析，发现现有系统在库存位置管理、拣货路径规划方面的不足，并提出基于<strong>ABC分类法</strong>和<strong>动态库位管理</strong>的改进方案。</li><li>利用<strong>Python</strong>编写模拟程序，对优化方案进行仿真测试，结果显示拣货效率提升<strong>12%</strong>，库存盘点时间缩短<strong>18%</strong>。</li><li>撰写项目报告，详细阐述了系统优化后的预期效益和实施路径，获得导师高度评价。</li></ul>",
+        "organization": "校内实践项目"
+      },
+      {
+        "type": "organization",
+        "title": "供应链管理协会核心成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>积极参与协会日常运营和活动策划，成功组织并执行了<strong>5场</strong>大型行业沙龙和<strong>3次</strong>企业参访活动（如参观<strong>顺丰速运</strong>分拣中心），吸引了超过<strong>500名</strong>学生参与。</li><li>负责协会公众号内容运营，撰写多篇供应链管理前沿文章，提升协会在校内外的知名度，公众号粉丝增长<strong>20%</strong>。</li><li>协助组织校级供应链管理案例分析大赛，负责赛程规划、选手招募与协调，提升了团队协作和组织能力。</li></ul>",
+        "organization": "中国人民大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "采购与供应管理专业证书 (CPSM)",
+        "issuer": "ISM-China",
+        "description": "国际采购与供应管理协会认证，证明具备专业的采购与供应管理知识和技能。"
+      },
+      {
+        "date": "2022-11",
+        "name": "物流师职业资格证书 (中级)",
+        "issuer": "中国物流与采购联合会",
+        "description": "国家认证，具备物流运营、管理与规划能力。"
+      }
+    ]
+  }
+}

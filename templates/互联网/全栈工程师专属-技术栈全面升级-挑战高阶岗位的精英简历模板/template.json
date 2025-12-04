@@ -1,0 +1,171 @@
+{
+  "id": "919",
+  "title": "全栈工程师专属：技术栈全面升级，挑战高阶岗位的精英简历模板",
+  "description": "本模板专为寻求全栈工程师岗位的技术精英设计，旨在帮助您全面展示前端、后端、数据库及DevOps等多领域的技术实力与项目经验。模板结构清晰，重点突出，助您快速吸引招聘官的目光，挑战更全面的技术栈，实现职业生涯的跃升。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-quanzhan-gongchengshi-jingying-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "全面展示前后端技术栈与项目经验",
+    "突出跨领域协作和解决复杂问题的能力",
+    "优化项目描述，强调技术选型与成果",
+    "预留DevOps、云服务等前沿技术展示区",
+    "简洁专业的设计，提升简历可读性"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师",
+    "后端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "全栈工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/919.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在用户增长平台项目中取得的显著成果和贡献。"
+      },
+      {
+        "date": "2020-12",
+        "title": "年度最佳新人奖",
+        "issuer": "腾讯科技",
+        "description": "表彰入职第一年内，在SaaS平台CRM模块开发中的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "React.js",
+          "Vue.js",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Python",
+          "Go",
+          "Java",
+          "Spring Boot",
+          "Flask",
+          "Gin"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "Elasticsearch"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Git",
+          "Jenkins"
+        ],
+        "category": "云平台与DevOps"
+      },
+      {
+        "items": [
+          "RESTful API",
+          "微服务架构",
+          "性能优化",
+          "系统设计",
+          "敏捷开发"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深全栈工程师，在前端开发、后端服务构建、数据库设计和DevOps实践方面拥有<strong>5年</strong>以上丰富经验。精通<strong>JavaScript、Python、Go</strong>等多种编程语言，熟练运用<strong>React、Node.js、Spring Boot</strong>等主流框架。具备卓越的问题解决能力和创新思维，致力于通过技术创新驱动业务增长，寻求全栈工程师岗位，挑战更全面的技术栈。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：数据结构与算法、操作系统、计算机网络、软件工程、人工智能、分布式系统</li><li>荣获<strong>优秀毕业生</strong>称号，并多次获得<strong>校级奖学金</strong></li><li>参与国家级科研项目“基于<strong>机器学习</strong>的<strong>智能推荐系统</strong>研究”，负责数据预处理与模型优化</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：面向对象程序设计、数据库原理、编译原理、离散数学、计算机组成原理</li><li>在校期间积极参与各类编程竞赛，获得<strong>全国大学生软件设计大赛二等奖</strong></li><li>担任<strong>学生会科技部部长</strong>，组织多场技术分享会和编程沙龙</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级全栈工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与公司核心产品线的全栈开发，负责从<strong>前端UI</strong>到<strong>后端API</strong>、<strong>数据库设计</strong>及<strong>部署维护</strong>的全生命周期管理。</li><li>主导开发并优化了用户增长平台，通过A/B测试和数据驱动的迭代，使新用户注册转化率提升了<strong>15%</strong>，日活跃用户（DAU）增长<strong>200万+</strong>。</li><li>负责构建高并发、低延迟的<strong>Node.js</strong>微服务，支持每秒<strong>5000+</strong>请求，服务响应时间平均缩短<strong>30%</strong>。</li><li>引入并推广<strong>React Hooks</strong>和<strong>TypeScript</strong>，优化前端组件库，提升开发效率<strong>25%</strong>，降低线上Bug率<strong>10%</strong>。</li><li>设计并实施了<strong>CI/CD</strong>流水线，自动化部署流程，将发布周期从<strong>2小时</strong>缩短至<strong>15分钟</strong>，提升交付效率<strong>80%</strong>。</li><li>指导并培养初级工程师，组织内部技术分享，推动团队整体技术水平提升。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "全栈开发工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与了企业级SaaS平台的研发，负责<strong>Spring Boot</strong>后端服务开发与<strong>Vue.js</strong>前端界面构建。</li><li>独立完成了客户关系管理（CRM）模块的开发，实现了数据可视化和报表生成，提升了销售团队工作效率<strong>20%</strong>。</li><li>优化了数据库查询性能，通过索引优化和SQL重构，使核心业务查询响应时间缩短<strong>40%</strong>。</li><li>负责系统集成与第三方API对接，确保数据流的顺畅和安全。</li><li>积极参与代码评审，提出优化建议，保证代码质量与可维护性。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>基于物联网技术，实现家庭设备的远程控制与自动化，提升居住便利性和能源效率。</li><li><strong>个人角色：</strong>独立负责从需求分析、系统设计、前后端开发到部署测试的全过程。</li><li><strong>技术栈：</strong>前端使用<strong>React Native</strong>开发移动端App，后端采用<strong>Python Flask</strong>构建API服务，数据库使用<strong>MongoDB</strong>存储设备数据。</li><li><strong>核心功能：</strong>实现了设备（灯光、空调、窗帘等）的定时开关、场景联动、语音控制。</li><li><strong>项目成果：</strong>系统运行稳定，用户体验良好，成功控制<strong>10+</strong>智能设备，平均响应时间低于<strong>200ms</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台V2.0重构",
+        "endDate": "2022-09",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景：</strong>原有在线教育平台架构老旧，性能瓶颈明显，用户体验不佳，需进行全面重构以支持业务快速发展。</li><li><strong>个人角色：</strong>核心开发成员，负责课程管理模块、直播系统接口以及支付网关的后端重构与前端对接。</li><li><strong>技术栈：</strong>后端采用<strong>Go语言</strong>和<strong>Gin框架</strong>，数据库迁移至<strong>PostgreSQL</strong>，前端使用<strong>React</strong>和<strong>Ant Design</strong>。</li><li><strong>核心贡献：</strong>设计并实现了高并发的直播间聊天系统，支持<strong>10万+</strong>并发用户，消息延迟控制在<strong>100ms</strong>以内。优化了课程视频流分发逻辑，视频加载时间缩短<strong>25%</strong>。</li><li><strong>项目成果：</strong>平台重构后，系统稳定性提升<strong>99.9%</strong>，用户满意度提升<strong>15%</strong>，为后续新功能迭代奠定了坚实基础。</li></ul>",
+        "organization": "公司项目（字节跳动）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-06",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS平台上设计和部署可扩展、高可用、容错、经济高效的分布式系统的能力。"
+      },
+      {
+        "date": "2022-09",
+        "name": "Certified Kubernetes Application Developer (CKAD)",
+        "issuer": "Linux Foundation",
+        "description": "证明在Kubernetes上设计、构建、配置和暴露云原生应用的能力。"
+      }
+    ]
+  }
+}

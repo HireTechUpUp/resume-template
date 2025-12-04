@@ -1,0 +1,141 @@
+{
+  "id": "2001",
+  "title": "前端可视化开发工程师简历模板：D3.js & ECharts 技能突出，助力数据呈现",
+  "description": "此简历模板专为前端可视化开发工程师精心设计，突出展示D3.js、ECharts等核心可视化库的实战经验与项目成果。模板结构清晰，信息重点突出，能够帮助求职者高效展现数据可视化能力和技术深度，快速获得面试机会。适用于有一定前端开发基础，并专注于数据可视化领域的工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-qianduan-ke-shi-hua-kai-fa-gong-cheng-shi-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出可视化项目经验与成果",
+    "强调D3.js、ECharts等核心技能",
+    "专业排版，提升简历阅读体验",
+    "支持自定义主题与布局，彰显个性",
+    "适配多种设备预览"
+  ],
+  "tags": [
+    "互联网",
+    "程序员简历",
+    "科技行业",
+    "前端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "前端可视化开发工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2001.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在数据可视化项目中的突出贡献和技术创新。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "表彰在校期间优异的学业成绩和科研表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "D3.js",
+          "ECharts",
+          "Three.js",
+          "WebGL",
+          "SVG/Canvas"
+        ],
+        "category": "可视化技术"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "React",
+          "Nuxt.js",
+          "Next.js"
+        ],
+        "category": "前端框架"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Webpack",
+          "Vite",
+          "Git",
+          "数据结构",
+          "算法"
+        ],
+        "category": "工具与方法"
+      },
+      {
+        "items": [
+          "数据清洗",
+          "数据建模",
+          "性能优化",
+          "大数据可视化"
+        ],
+        "category": "数据处理"
+      }
+    ],
+    "summary": "资深前端可视化开发工程师，<strong>3+年</strong>可视化项目经验，精通<strong>D3.js</strong>、<strong>ECharts</strong>等主流可视化库，擅长将复杂数据转化为直观、富有洞察力的视觉呈现。具备深厚的前端技术栈，包括<strong>Vue.js/React</strong>、<strong>TypeScript</strong>等。在数据可视化、交互设计和性能优化方面拥有丰富实践，致力于通过创新技术提升用户体验和数据价值。曾成功交付多个大型可视化项目，有效支撑业务决策与增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修数据结构、算法分析、计算机图形学、人机交互等课程，奠定了扎实的计算机科学基础。</li><li>参与导师的<strong>“大数据可视化分析平台”</strong>科研项目，负责前端模块开发与数据渲染优化。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端可视化工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心数据产品的前端可视化模块开发，负责从需求分析到上线维护的全生命周期管理，支持<strong>亿级用户</strong>数据分析与决策。</li><li>基于<strong>D3.js</strong>和<strong>WebGL</strong>，主导开发高性能实时数据监控大屏，实现<strong>每秒更新千条数据</strong>的流畅渲染，将数据延迟降低了<strong>30%</strong>。</li><li>负责<strong>ECharts</strong>组件库的二次封装与优化，提升团队开发效率<strong>25%</strong>，并确保图表风格和交互的一致性。</li><li>优化复杂图表渲染性能，通过<strong>Canvas/SVG</strong>混合渲染及数据分层策略，将大型图表加载时间缩短了<strong>40%</strong>，用户满意度提升<strong>15%</strong>。</li><li>推动可视化最佳实践和设计规范的制定，举办内部技术分享<strong>5场</strong>，提升团队整体可视化能力。</li><li>协同产品经理和后端工程师，将业务需求转化为可落地的技术方案，确保项目按时高质量交付。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "金融大数据风控可视化系统",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>独立设计并开发了一款基于<strong>Vue.js</strong>和<strong>D3.js</strong>的金融大数据风控可视化系统，旨在通过图谱分析、时间序列图、热力图等多维度展现风险数据。</li><li>实现了<strong>千万级</strong>节点和边的关系图谱渲染，通过力导向布局和聚类算法优化，确保复杂关系的可读性。</li><li>集成<strong>ECharts</strong>用于展示贷款逾期率、用户信用评分等关键指标的时间趋势和分布。</li><li>系统支持自定义筛选和下钻功能，帮助用户快速定位风险点，提升风险识别效率<strong>20%</strong>。</li><li>采用<strong>Webpack</strong>进行性能优化，实现代码分割和按需加载，首屏加载时间控制在<strong>2秒</strong>以内。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "计算机学院学生会技术部部长",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责学生会官方网站的日常维护与功能迭代，引入最新前端技术栈，提升用户体验。</li><li>组织并指导技术部成员开展前端技术分享和编程实践活动<strong>10余次</strong>，培养新成员技术能力。</li><li>协助学院各类活动的线上宣传与报名系统开发，支持<strong>千人级</strong>活动顺利举办。</li></ul>",
+        "organization": "清华大学计算机学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级前端开发工程师认证",
+        "issuer": "中国软件行业协会",
+        "description": "证明在前端开发领域的专业知识和实践能力。"
+      }
+    ]
+  }
+}

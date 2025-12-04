@@ -1,0 +1,153 @@
+{
+  "id": "2062",
+  "title": "LLM大模型算法工程师简历模板：突出AI技术与项目经验",
+  "description": "本模板专为大模型算法工程师设计，强调AI技术深度、LLM项目经验和算法优化能力。布局清晰，逻辑严谨，突出量化成果，助力AI领域专业人士脱颖而出。适用于有志于在大模型、深度学习、自然语言处理等前沿领域发展的算法工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-llm-da-mo-xing-suan-fa-gong-cheng-shi-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "AI技术栈突出展示区域",
+    "LLM项目经验重点呈现",
+    "算法优化与模型部署成果量化",
+    "技术能力与研究方向清晰分类",
+    "简洁专业，突出核心竞争力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "技术开发",
+    "程序员简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "大模型算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2062.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-07",
+        "title": "优秀博士毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究和综合表现上的突出成就"
+      },
+      {
+        "date": "2021-12",
+        "title": "腾讯之星",
+        "issuer": "腾讯公司",
+        "description": "表彰在算法创新和项目贡献方面的卓越表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "JAX"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "LLM",
+          "NLP",
+          "Transformer",
+          "Prompt Engineering"
+        ],
+        "category": "自然语言处理"
+      },
+      {
+        "items": [
+          "模型量化",
+          "模型剪枝",
+          "ONNX",
+          "TensorRT"
+        ],
+        "category": "模型优化与部署"
+      },
+      {
+        "items": [
+          "AWS",
+          "阿里云",
+          "Docker",
+          "Kubernetes",
+          "Git"
+        ],
+        "category": "云平台与工具"
+      }
+    ],
+    "summary": "资深大模型算法工程师，拥有超过5年的AI研发经验，专注于自然语言处理（NLP）和大规模语言模型（LLM）的研发与优化。精通深度学习框架与算法，具备从模型预训练、微调到部署的全栈能力。在提升模型性能、降低推理成本及推动业务落地方面取得显著成果，致力于通过创新AI技术解决复杂业务挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "博士",
+        "school": "清华大学",
+        "endDate": "2020-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主攻自然语言处理与深度学习方向，深入研究<strong>LLM</strong>预训练与微调技术。</li><li>参与多项国家级科研项目，发表高质量学术论文<strong>3篇</strong>，其中<strong>CCF A类会议/期刊1篇</strong>。</li><li>荣获<strong>“优秀博士毕业生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级大模型算法工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-03",
+        "description": "<ul><li>主导负责公司核心<strong>LLM</strong>（大规模语言模型）的研发与优化工作，包括模型架构设计、预训练数据处理与微调策略制定。</li><li>通过引入<strong>LoRA</strong>及<strong>QLoRA</strong>等参数高效微调技术，成功将模型微调时间缩短<strong>40%</strong>，同时保持甚至提升了模型在特定任务上的性能。</li><li>优化模型推理效率，采用<strong>FlashAttention</strong>和<strong>KV Cache</strong>优化，使核心业务场景的推理延迟降低<strong>25%</strong>，日均服务请求量提升<strong>30%</strong>。</li><li>参与构建和维护大规模预训练语料库，有效提升语料清洗和去重效率<strong>50%</strong>，为模型训练提供高质量数据支撑。</li><li>与产品和工程团队紧密协作，推动<strong>LLM</strong>能力在智能客服、内容生成、代码辅助等多个产品线落地，累计为公司带来<strong>千万级</strong>营收增长。</li><li>指导并培养初级算法工程师<strong>2名</strong>，共同攻克技术难题，提升团队整体研发效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "算法工程师",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与<strong>NLP</strong>核心算法的研发与实现，重点关注文本分类、情感分析和命名实体识别等任务。</li><li>负责<strong>Transformer</strong>系列模型的优化与应用，在内部评测中，模型准确率提升<strong>5%</strong>，召回率提升<strong>8%</strong>。</li><li>构建并维护自动化模型训练与评估平台，将模型迭代周期缩短<strong>20%</strong>，提高研发效率。</li><li>针对特定业务场景，设计并实现了基于知识图谱的问答系统，提升问答准确率<strong>10%</strong>。</li><li>撰写技术文档和专利申请，积极分享技术经验，为团队知识积累做出贡献。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "基于多模态融合的智能对话系统",
+        "endDate": "2024-01",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有对话系统在处理复杂语义和多模态信息时的局限性，旨在开发一个能融合文本、图像信息的智能对话系统。</li><li><strong>个人角色：</strong>核心算法设计与实现者。</li><li><strong>主要工作：</strong><ul><li>设计并实现基于<strong>CLIP</strong>和<strong>Transformer</strong>的多模态编码器，有效融合图像和文本特征。</li><li>构建多模态对话数据集，并设计相应的预训练任务和微调策略。</li><li>开发基于<strong>检索-生成混合模型</strong>的对话生成模块，提升对话的连贯性和信息丰富度。</li></ul></li><li><strong>项目成果：</strong>在公开数据集上，该系统在对话流畅度和信息准确性方面均优于基线模型<strong>15%</strong>，实现了更自然、更智能的人机交互体验。</li></ul>",
+        "organization": "个人研究项目"
+      },
+      {
+        "type": "project",
+        "title": "LLM量化与剪枝技术研究",
+        "endDate": "2020-06",
+        "startDate": "2019-03",
+        "description": "<ul><li><strong>项目背景：</strong>大型语言模型体积庞大，部署成本高昂，旨在研究模型压缩技术以降低部署门槛。</li><li><strong>个人角色：</strong>项目负责人与主要研究员。</li><li><strong>主要工作：</strong><ul><li>深入研究<strong>LLM</strong>的<strong>量化（Quantization）</strong>和<strong>剪枝（Pruning）</strong>算法，包括后训练量化（PTQ）和量化感知训练（QAT）。</li><li>提出一种<strong>自适应剪枝策略</strong>，根据模型层的重要性动态调整剪枝率。</li><li>在<strong>BERT</strong>和<strong>GPT-2</strong>等模型上进行实验验证，实现模型大小平均减少<strong>60%</strong>，同时性能下降控制在<strong>1%</strong>以内。</li></ul></li><li><strong>项目成果：</strong>研究成果发表于<strong>ACL会议</strong>，为模型轻量化提供了有效途径，显著降低了大型<strong>NLP</strong>模型的部署和推理成本。</li></ul>",
+        "organization": "博士毕业项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-06",
+        "name": "深度学习工程师认证",
+        "issuer": "NVIDIA DLI",
+        "description": "掌握深度学习基础，包括神经网络架构、训练技巧及部署优化"
+      },
+      {
+        "date": "2020-01",
+        "name": "阿里云大数据工程师认证",
+        "issuer": "阿里云",
+        "description": "熟悉大数据处理技术与平台，为模型训练打下基础"
+      }
+    ]
+  }
+}

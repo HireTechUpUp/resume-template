@@ -1,0 +1,171 @@
+{
+  "id": "2952",
+  "title": "腾讯质效研发应届生专属简历模板：高效斩获大厂Offer",
+  "description": "本模板专为腾讯质效研发岗应届生精心设计，突出项目经验、技术能力和实习经历，助力你从众多求职者中脱颖而出。结构清晰，重点突出，完美适配大厂招聘要求，提高简历通过率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-tengxun-zhixiao-yefang-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "研发类",
+  "features": [
+    "针对腾讯质效研发岗位优化",
+    "突出项目经验和技术栈",
+    "校招亮点模块设计",
+    "简洁专业，易读性强",
+    "适配大厂HR筛选习惯"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "腾讯质效研发",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2952.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-08",
+        "title": "全国大学生计算机设计大赛一等奖",
+        "issuer": "教育部高等学校计算机类专业教学指导委员会",
+        "description": "凭借“基于AI的智能缺陷分析与预测系统”项目获得国家级奖项。"
+      },
+      {
+        "date": "2022-10",
+        "title": "硕士研究生国家奖学金",
+        "issuer": "华中科技大学",
+        "description": "基于学业成绩、科研成果及综合表现获得。"
+      },
+      {
+        "date": "2018-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "华中科技大学",
+        "description": "连续三年获得校级荣誉，表彰在学业和综合素质方面的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "深圳市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "自动化测试",
+          "性能测试",
+          "接口测试",
+          "白盒测试",
+          "黑盒测试"
+        ],
+        "category": "测试技术"
+      },
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "JMeter",
+          "Postman",
+          "JUnit",
+          "TestNG"
+        ],
+        "category": "测试工具"
+      },
+      {
+        "items": [
+          "CI/CD",
+          "Jenkins",
+          "Git",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "质量管理与DevOps"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "SQL Server"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Linux",
+          "Spring Boot",
+          "Flask"
+        ],
+        "category": "操作系统与框架"
+      }
+    ],
+    "summary": "作为一名充满激情的应届生，我专注于软件测试与质量效能提升，精通多种测试工具���编程语言。我在项目实践中展现出卓越的问题解决能力和创新思维，致力于通过技术优化提升产品质量和研发效率。期待在腾讯质效研发岗位上，贡献我的专业知识和实践经验，与团队共同成长，推动产品卓越发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "获得<strong>硕士研究生一等奖学金</strong>；积极参与学科竞赛，荣获<strong>全国大学生计算机设计大赛一等奖</strong>。深入学习<strong>软件测试理论</strong>、<strong>质量管理体系</strong>及<strong>DevOps实践</strong>，为质效研发奠定坚实基础。"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "本科期间成绩优异，连续三年获得<strong>校级优秀学生奖学金</strong>。广泛涉猎<strong>数据结构</strong>、<strong>算法设计</strong>、<strong>操作系统</strong>等核心课程，为后续专业学习和实践打下坚实基础。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "测试开发工程师实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>参与<strong>微信小程序</strong>自动化测试框架的开发与维护，利用<strong>Python</strong>和<strong>Selenium/Appium</strong>编写测试脚本，提升测试效率<strong>30%</strong>。</li><li>负责核心业务模块的功能测试、性能测试和兼容性测试，发现并提交<strong>50+</strong>个高质量缺陷，协助开发团队及时修复，保障产品上线质量。</li><li>主导设计并实现了<strong>API自动化测试平台</strong>的部分模块，支持<strong>HTTP/HTTPS协议</strong>，覆盖<strong>200+</strong>个接口，将接口测试周期缩短<strong>25%</strong>。</li><li>参与CI/CD流程的优化，将测试环节集成到Jenkins流水线中，实现<strong>自动化构建与部署</strong>，减少<strong>人工干预80%</strong>。</li><li>定期进行测试报告的撰写与分析，为产品迭代提供数据支持，协助团队提升整体研发效能。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的智能缺陷分析与预测系统",
+        "endDate": "2023-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>针对软件开发过程中缺陷定位困难、预测不准确的问题，设计并开发了一套<strong>基于机器学习的智能缺陷分析与预测系统</strong>。</li><li>利用<strong>Python</strong>、<strong>Scikit-learn</strong>等工具，对历史缺陷数据进行清洗、特征工程和模型训练，采用<strong>XGBoost</strong>和<strong>Random Forest</strong>算法，实现了对潜在缺陷模块的<strong>准确率达到90%</strong>。</li><li>构建缺陷知识图谱，通过自然语言处理技术（<strong>NLP</strong>）对缺陷描述进行语义分析，提升缺陷分类与关联效率<strong>40%</strong>。</li><li>开发Web可视化界面（<strong>Flask + Vue.js</strong>），提供缺陷趋势分析、高风险模块预警等功能，为研发团队提供决策支持，预计可减少<strong>20%</strong>的后期修复成本。</li><li>撰写项目报告并发表于校级学术论坛，获得<strong>优秀论文奖</strong>。</li></ul>",
+        "organization": "个人项目/校内科研"
+      },
+      {
+        "type": "organization",
+        "title": "学生会科技部部长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责组织和策划<strong>10+场</strong>校园科技活动，包括编程大赛、技术讲座、创新创业训练营等，累计吸引<strong>2000+名</strong>同学参与。</li><li>管理并维护学生会官方网站及微信公众号，内容更新频率提升<strong>50%</strong>，用户活跃度增长<strong>20%</strong>。</li><li>协调校内外资源，成功邀请多位行业专家进行分享，提升了活动的专业性和影响力。</li><li>培养团队成员的组织协调能力和技术实践能力，带领部门获得<strong>“优秀学生组织”</strong>称号。</li></ul>",
+        "organization": "华中科技大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "软件设计师（中级）",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发、测试和维护的专业知识和能力。"
+      },
+      {
+        "date": "2019-12",
+        "name": "英语六级",
+        "issuer": "教育部考试中心",
+        "description": "总分580，具备良好的英语阅读、写作和听力能力。"
+      }
+    ]
+  }
+}

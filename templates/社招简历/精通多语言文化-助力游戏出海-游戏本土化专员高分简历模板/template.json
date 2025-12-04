@@ -1,0 +1,155 @@
+{
+  "id": "3078",
+  "title": "精通多语言文化，助力游戏出海——游戏本土化专员高分简历模板",
+  "description": "此模板专为游戏本土化专员设计，突出候选人在语言、文化理解、项目协调和游戏行业知识方面的专业能力。版面布局清晰，强调跨文化沟通和解决问题的能力，适合希望在游戏出海领域发展的专业人士。本模板尤其适用于应对冷门岗位的挑战，帮助您精准展示独特优势。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-youxi-benduhua-zhuanyuan-lengmen-gangwei-muban-preview.jpg",
+  "category": "冷门岗位",
+  "features": [
+    "突出多语言和跨文化沟通能力",
+    "强调游戏行业本土化项目经验",
+    "优化冷门岗位关键词呈现",
+    "内容模块化，易于定制和更新",
+    "专业排版，展现严谨细致的工作态度"
+  ],
+  "tags": [
+    "互联网",
+    "医疗行业",
+    "电商行业",
+    "转行简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏本土化专员",
+  "experience": "不限",
+  "industry": "游戏",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3078.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "米哈游年度优秀员工",
+        "issuer": "米哈游",
+        "description": "表彰在游戏本地化项目中的突出贡献和卓越表现"
+      },
+      {
+        "date": "2015-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "在校期间学术成绩优异，综合表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "中文（母语）",
+          "英文（精通）",
+          "日文（流利）",
+          "韩文（熟练）"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "SDL Trados Studio",
+          "memoQ",
+          "Passolo",
+          "Xbench"
+        ],
+        "category": "本地化工具"
+      },
+      {
+        "items": [
+          "Jira",
+          "Asana",
+          "Scrum",
+          "Agile"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "游戏术语",
+          "文化适应性",
+          "质量保证",
+          "术语管理",
+          "风格指南"
+        ],
+        "category": "专业知识"
+      },
+      {
+        "items": [
+          "Microsoft Office Suite",
+          "Google Workspace",
+          "Git",
+          "Excel"
+        ],
+        "category": "软件技能"
+      }
+    ],
+    "summary": "资深游戏本土化专员，具备五年以上多语言游戏内容本地化经验，精通游戏术语和文化背景转换。擅长跨部门协作，确保本地化质量与进度，曾成功主导多款AAA级游戏在亚洲市场的本地化发布，显著提升用户满意度和市场接受度。致力于通过精准的语言和文化表达，为全球玩家提供沉浸式游戏体验。",
+    "education": [
+      {
+        "major": "翻译学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修翻译理论与实践、本地化工程、跨文化交际</li><li>参与多项文学作品和技术文档的翻译项目，掌握CAT工具和术语管理</li><li>毕业论文：<p>《游戏本地化中的文化适应性研究》</p></li></ul>"
+      },
+      {
+        "major": "英语语言文学",
+        "degree": "学士",
+        "school": "上海外国语大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习英语语言、文学、历史及文化，打下坚实语言基础</li><li>获得国家奖学金，多次荣获“优秀学生”称号</li><li>参与学校辩论社，提升逻辑思维与表达能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏本土化专员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责《原神》等多款知名游戏的多语言本地化项目管理，包括中文、日文、韩文、英文等<strong>10+</strong>语言，确保高质量交付</li><li>制定并优化本地化流程，引入<strong>CAT工具</strong>（如Trados Studio, memoQ）和<strong>术语管理系统</strong>，将本地化效率提升<strong>20%</strong></li><li>与研发、运营、市场团队紧密协作，确保游戏内容、UI、营销文案的文化适应性和语言准确性</li><li>主导并解决了《崩坏：星穹铁道》日文版本地化中的文化冲突问题，用户满意度提升<strong>15%</strong>，显著降低了负面反馈</li><li>建立并维护本地化供应商关系，管理外部翻译团队，确保项目按期交付并控制预算</li><li>定期进行本地化质量审查和用户反馈分析，迭代优化本地化策略</li></ul>",
+        "organization": "米哈游"
+      },
+      {
+        "type": "work",
+        "title": "游戏本土化专员",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与《王者荣耀》海外版（Arena of Valor）的本地化工作，主要负责英文和日文内容的翻译、校对和文化适应性调整</li><li>协助构建和维护游戏本地化术语库和风格指南，确保多语言版本的一致性与专业性</li><li>与游戏策划、程序、美术团队沟通，解决本地化过程中的技术和内容难题，确保游戏逻辑和体验的连贯性</li><li>对游戏内文本、音频、视频进行质量控制，确保最终产品符合目标市场玩家的预期</li><li>在《PUBG Mobile》本地化项目中，通过优化翻译流程，将首次本地化周期缩短了<strong>10%</strong></li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《星际探险家》本地化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为项目负责人，独立完成一款科幻题材独立游戏的中文到英文、日文的本地化工作</li><li>负责游戏文本、UI、营销素材的翻译和文化适应性调整，确保游戏世界观和剧情的完整呈现</li><li>利用<strong>SDL Trados Studio</strong>建立翻译记忆库和术语库，保证翻译质量和效率</li><li>通过用户测试和反馈收集，对本地化内容进行迭代优化，提升了游戏在海外玩家中的接受度</li><li>最终版本在Steam平台获得<strong>85%</strong>以上的好评率，海外销量增长<strong>25%</strong></li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "CATTI一级笔译证书",
+        "issuer": "中国外文局",
+        "description": "中国翻译专业资格（水平）考试最高级别证书"
+      },
+      {
+        "date": "2016-05",
+        "name": "TOEFL iBT 110分",
+        "issuer": "ETS",
+        "description": "英语非母语者的国际学术英语测试高分证明"
+      }
+    ]
+  }
+}

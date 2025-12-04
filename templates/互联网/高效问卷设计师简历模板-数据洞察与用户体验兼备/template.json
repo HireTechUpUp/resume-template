@@ -1,0 +1,149 @@
+{
+  "id": "811",
+  "title": "高效问卷设计师简历模板：数据洞察与用户体验兼备",
+  "description": "本模板专为问卷设计师量身打造，突出您在数据收集、问卷逻辑设计、用户体验优化以及数据分析方面的专业能力。通过清晰的模块划分和重点突出，帮助您快速展示项目经验和问卷成果，适用于互联网、市场研究、咨询等多个行业。助您在求职过程中脱颖而出，获得心仪的问卷设计师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-gaoxiao-wenjuan-shejishi-jianli-muban-preview.jpg",
+  "category": "职业通用",
+  "features": [
+    "突出数据分析与洞察能力",
+    "强调问卷设计逻辑与结构",
+    "展示用户体验优化成果",
+    "可灵活调整的项目经验模块",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "数据分析师",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "问卷设计师",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/811.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "某知名市场研究公司",
+        "description": "因在问卷设计与数据分析方面的突出贡献，获得公司年度优秀员工奖。"
+      },
+      {
+        "date": "2019-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "在校期间学术表现优异，获得一等学业奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 188 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "问卷设计",
+          "量表开发",
+          "信效度分析",
+          "用户调研",
+          "市场调研",
+          "数据解读"
+        ],
+        "category": "问卷设计与分析"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Python (Pandas, NumPy)",
+          "Excel (高级)",
+          "Tableau"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "问卷星",
+          "Qualtrics",
+          "SurveyMonkey"
+        ],
+        "category": "调研平台"
+      },
+      {
+        "items": [
+          "心理测量学",
+          "统计学",
+          "定性研究",
+          "定量研究",
+          "A/B测试"
+        ],
+        "category": "研究方法"
+      },
+      {
+        "items": [
+          "逻辑思维",
+          "沟通协调",
+          "问题解决",
+          "项目管理",
+          "跨部门协作"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深问卷设计师，精通问卷设计原理、量表开发与数据分析，擅长将业务需求转化为科学、高效的调研问卷。具备卓越的逻辑思维、沟通协调能力，致力于通过精准的问卷设计为企业提供决策支持，实现数据驱动的业务增长。在用户研究、市场调研等领域拥有丰富经验，并能熟练运用各类调研工具。",
+    "education": [
+      {
+        "major": "心理学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修心理测量学、统计学、社会学研究方法、用户体验研究等课程。</li><li>深入学习问卷设计、量表开发、数据处理与分析等专业技能，并参与多项心理学研究项目。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级问卷设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>产品体验</strong>、<strong>市场趋势</strong>、<strong>用户行为</strong>等多个领域的问卷设计与优化，平均每月完成<strong>5-8份</strong>复杂问卷设计，确保问卷逻辑严谨性与数据采集效率。</li><li>主导开发并实施<strong>3套</strong>标准化用户满意度调研问卷体系，覆盖产品全生命周期，收集用户反馈逾<strong>100万条</strong>，为产品迭代提供关键数据支持。</li><li>与业务部门紧密协作，将业务目标转化为具体的调研需求，通过科学的问卷设计，提升调研数据准确性<strong>15%</strong>，有效支持了<strong>2个</strong>核心产品的市场策略调整。</li><li>运用SPSS、Python进行数据清洗、分析与报告撰写，为客户提供<strong>可视化</strong>、<strong>可行动</strong>的调研洞察，帮助客户决策效率提升<strong>20%</strong>。</li><li>培训并指导初级问卷设计师，提升团队整体设计能力，参与编写公司问卷设计规范，被团队采纳并实施，有效缩短问卷设计周期<strong>10%</strong>。</li></ul>",
+        "organization": "某知名市场研究公司"
+      },
+      {
+        "type": "project",
+        "title": "用户行为偏好调研项目",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>为某头部互联网公司设计一套用户行为偏好调研问卷，旨在深入了解用户对新兴短视频内容的消费习惯与偏好，为内容策略调整提供数据支持。</li><li><strong>个人职责：</strong>作为核心问卷设计师，负责问卷结构设计、题型选择、措辞优化及逻辑流控制。</li><li><strong>关键行动：</strong><br/><ul><li>通过<strong>用户访谈</strong>和<strong>竞品分析</strong>，深入理解用户需求和行业痛点，梳理出<strong>20+</strong>核心调研维度。</li><li>设计包含<strong>多项选择</strong>、<strong>量表题</strong>、<strong>开放题</strong>等多种题型的混合式问卷，并通过<strong>预测试</strong>迭代<strong>3轮</strong>，确保问卷的信度和效度。</li><li>与数据分析师协作，优化问卷数据结构，确保数据可直接用于<strong>SPSS</strong>和<strong>Python</strong>分析。</li></ul></li><li><strong>项目成果：</strong><br/><ul><li>成功收集<strong>5万+</strong>有效样本，问卷完成率达到<strong>85%</strong>，问卷数据质量远超预期。</li><li>基于调研数据，识别出<strong>3个</strong>关键用户行为模式，为客户提供了<strong>5条</strong>可执行的内容优化建议。</li><li>客户采纳建议后，新上线内容的用户互动率提升了<strong>12%</strong>，用户停留时长增加<strong>8%</strong>，项目获得客户高度评价。</li></ul></li></ul>",
+        "organization": "某知名市场研究公司"
+      },
+      {
+        "type": "internship",
+        "title": "市场调研实习生",
+        "endDate": "2020-12",
+        "startDate": "2020-07",
+        "description": "<ul><li>协助项目经理进行<strong>市场调研问卷</strong>的初稿设计和修订，参与了<strong>5个</strong>行业报告的问卷设计工作。</li><li>负责问卷平台搭建与数据录入，确保数据输入的准确性，处理了超过<strong>2000份</strong>问卷数据。</li><li>参与数据清洗、整理与初步分析，使用Excel制作基础数据图表，为项目报告提供辅助材料。</li><li>收集整理行业资料与竞品信息，撰写<strong>2篇</strong>市场简报，为团队提供市场动态参考。</li></ul>",
+        "organization": "某知名咨询公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "SPSS统计分析师认证（高级）",
+        "issuer": "IBM",
+        "description": "证明具备使用SPSS进行高级统计分析的能力。"
+      },
+      {
+        "date": "2021-03",
+        "name": "Python数据分析专项能力证书",
+        "issuer": "Coursera",
+        "description": "证明掌握Python在数据处理、分析与可视化方面的应用。"
+      }
+    ]
+  }
+}

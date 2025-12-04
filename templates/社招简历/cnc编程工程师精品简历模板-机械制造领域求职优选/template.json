@@ -1,0 +1,147 @@
+{
+  "id": "2656",
+  "title": "CNC编程工程师精品简历模板：机械制造领域求职优选",
+  "description": "本CNC编程工程师简历模板专为机械制造行业求职者设计，突出CNC编程、数控机床操作、工艺优化、CAD/CAM软件应用等核心技能。模板结构清晰，逻辑严谨，能有效展示项目经验与技术能力，助力您在竞争激烈的机械类岗位中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-cnc-biancheng-gongchengshi-jingpin-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出CNC编程与数控技术核心能力",
+    "优化项目经验展示，强调成果与贡献",
+    "适配机械制造行业招聘偏好",
+    "简洁专业的设计风格，提升简历可读性",
+    "预留作品集链接入口"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "CNC编程工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2656.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀工程师",
+        "issuer": "XX精密制造有限公司",
+        "description": "表彰在五轴编程优化和生产效率提升方面的卓越贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "技术创新奖",
+        "issuer": "XX汽车零部件有限公司",
+        "description": "奖励在汽车零部件加工工艺优化项目中取得的显著成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "多轴编程",
+          "五轴联动",
+          "宏程序",
+          "后置处理",
+          "G/M代码"
+        ],
+        "category": "CNC编程"
+      },
+      {
+        "items": [
+          "Mastercam",
+          "UG NX CAM",
+          "PowerMILL",
+          "SolidCAM"
+        ],
+        "category": "CAM软件"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "Creo Parametric"
+        ],
+        "category": "CAD软件"
+      },
+      {
+        "items": [
+          "精密加工",
+          "刀具选型",
+          "夹具设计",
+          "切削参数优化",
+          "表面质量控制"
+        ],
+        "category": "加工工艺"
+      },
+      {
+        "items": [
+          "GD&T",
+          "SPC",
+          "FMEA",
+          "PPM分析",
+          "三坐标测量"
+        ],
+        "category": "质量管理"
+      }
+    ],
+    "summary": "资深CNC编程工程师，在精密机械加工领域拥有<strong>5年</strong>以上经验。精通多轴CNC编程、CAM软件应用及加工工艺优化，擅长复杂零件的程序开发与现场调试。致力于通过<strong>高效编程</strong>和<strong>工艺创新</strong>，显著提升生产效率、<strong>降低成本15%</strong>，并确保产品质量达到<strong>PPM<50</strong>。寻求在先进制造企业中，运用专业技能推动技术进步与生产卓越。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修机械设计制造及其自动化、数控技术、CAD/CAM技术、材料力学、工程热力学等课程。</li><li>在校期间积极参与<strong>精密加工技术</strong>及<strong>智能制造</strong>相关科研项目，熟悉前沿理论与实践。</li><li>硕士论文研究方向：<strong>基于AI的数控加工路径优化</strong>，提升加工效率<strong>10%</strong>。</li></ul>"
+      },
+      {
+        "major": "机械工程",
+        "degree": "本科",
+        "school": "东南大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习机械原理、机械设计、工程材料、互换性与测量技术等核心课程。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并多次获得<strong>学业奖学金</strong>。</li><li>积极参与<strong>机械创新设计竞赛</strong>，获得省级二等奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级CNC编程工程师",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责复杂<strong>航空航天零部件</strong>的<strong>五轴CNC程序开发与优化</strong>，成功将加工时间平均缩短<strong>20%</strong>，材料利用率提升<strong>10%</strong>。</li><li>主导引进并实施<strong>Mastercam、UG NX CAM</strong>等CAM软件的最新功能，有效提升编程效率<strong>30%</strong>，减少人为错误。</li><li>与工艺部门紧密协作，解决加工过程中的技术难题，优化刀具路径和切削参数，将不良品率从<strong>2%降低至0.5%</strong>。</li><li>参与新产品试制及小批量生产的<strong>工艺验证</strong>，确保从设计到生产的顺利过渡，项目交付周期缩短<strong>15%</strong>。</li><li>指导初级工程师进行编程技能培训，提升团队整体技术水平。</li></ul>",
+        "organization": "XX精密制造有限公司"
+      },
+      {
+        "type": "work",
+        "title": "CNC编程工程师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>独立负责汽车发动机关键部件（如缸体、缸盖）的<strong>三轴/四轴CNC程序编写与调试</strong>，确保产品尺寸精度达到±<strong>0.01mm</strong>。</li><li>根据图纸和技术要求，选用合适的刀具、夹具及切削参数，优化加工工艺，单件加工成本降低<strong>8%</strong>。</li><li>对现有程序进行<strong>仿真验证</strong>和<strong>后置处理</strong>，有效避免干涉和过切，将首次程序通过率提升至<strong>95%</strong>。</li><li>协助生产线解决突发加工问题，确保生产计划按时完成，保证了<strong>200万件</strong>/年的零部件供应。</li><li>参与新设备的安装、调试与验收，熟悉<strong>DMG MORI、MAZAK</strong>等主流数控机床的操作与维护。</li></ul>",
+        "organization": "XX汽车零部件有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-10",
+        "name": "国家职业资格证书（数控机床操作工高级）",
+        "issuer": "人力资源和社会保障部",
+        "description": "证明具备高级数控机床操作与编程能力。"
+      },
+      {
+        "date": "2017-08",
+        "name": "SolidWorks认证专家（CSWP）",
+        "issuer": "Dassault Systèmes",
+        "description": "证明在SolidWorks三维设计软件方面达到专家级水平。"
+      }
+    ]
+  }
+}

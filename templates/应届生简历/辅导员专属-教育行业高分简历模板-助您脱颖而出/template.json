@@ -1,0 +1,156 @@
+{
+  "id": "1390",
+  "title": "【辅导员专属】教育行业高分简历模板，助您脱颖而出！",
+  "description": "专为辅导员职位量身定制，此简历模板突出教育行业特色及软技能，例如沟通协调、学生管理、活动组织等。结构清晰，重点突出，旨在帮助求职者高效展现其在学生服务、心理辅导、职业发展指导方面的专业能力和丰富经验，助力您在众多应聘者中脱颖而出，获得心仪的辅导员职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-fudaoyuan-jiaoyu-hangye-gaofen-jianli-muban-preview.jpg",
+  "category": "教育类",
+  "features": [
+    "突出教育背景与实践经验",
+    "强化沟通协调与学生工作能力展示",
+    "专业排版，提升简历阅读体验",
+    "针对辅导员岗位优化关键词",
+    "可灵活调整内容模块"
+  ],
+  "tags": [
+    "应届生简历",
+    "教育行业",
+    "人力资源",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "辅导员",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1390.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国人民大学",
+        "description": "表彰在校期间学习成绩优异、综合表现突出、社会实践积极的毕业生"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等奖学金",
+        "issuer": "中国人民大学",
+        "description": "连续三年获得，表彰学业成绩和综合表现优异的学生"
+      },
+      {
+        "date": "2019-12",
+        "title": "优秀学生干部",
+        "issuer": "中国人民大学",
+        "description": "表彰在学生工作中表现突出、贡献显著的学生干部"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "思想政治教育",
+          "日常事务管理",
+          "危机干预",
+          "心理健康辅导",
+          "职业规划指导"
+        ],
+        "category": "学生管理"
+      },
+      {
+        "items": [
+          "校园活动策划",
+          "项目执行",
+          "团队协作",
+          "沟通协调"
+        ],
+        "category": "活动组织与策划"
+      },
+      {
+        "items": [
+          "问卷设计",
+          "SPSS",
+          "数据统计",
+          "报告撰写"
+        ],
+        "category": "数据分析与研究"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)",
+          "WPS Office"
+        ],
+        "category": "办公软件"
+      }
+    ],
+    "summary": "资深教育管理专业人士，在学生思想政治教育、日常管理、心理健康辅导及职业规划方面拥有扎实理论基础和丰富实践经验。擅长组织学生活动、危机干预和家校沟通，致力于培养德智体美劳全面发展的优秀大学生，曾成功组织多项大型校园活动，提升学生参与度<strong>20%</strong>，有效解决学生心理问题<strong>50+</strong>例，获得师生一致好评。",
+    "education": [
+      {
+        "major": "思想政治教育",
+        "degree": "硕士",
+        "school": "北京师范大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>思想政治教育原理与方法</strong>、<strong>教育心理学</strong>、<strong>大学生发展与教育</strong>、<strong>危机干预与心理健康教育</strong>、<strong>职业生涯规划与就业指导</strong></li><li>参与“新时代大学生思想政治教育创新模式研究”课题，负责<strong>问卷设计与数据分析</strong>，撰写研究报告，为课题提供了<strong>关键数据支持</strong>。</li></ul>"
+      },
+      {
+        "major": "教育学",
+        "degree": "学士",
+        "school": "中国人民大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>荣获<strong>校级优秀学生干部</strong>称号，连续三年获得<strong>一等奖学金</strong>。</li><li>担任<strong>学生会组织部部长</strong>，成功策划并执行<strong>10余场</strong>校园文化活动，平均参与人数超过<strong>500人</strong>，显著提升了学生组织的凝聚力和影响力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "学生事务助理",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>协助辅导员处理<strong>200余名</strong>本科生日常事务，包括学籍管理、请假审批、奖助学金评定等，确保信息准确率达<strong>99%</strong>。</li><li>参与策划并组织<strong>新生入学教育系列活动</strong>和<strong>毕业生文明离校系列活动</strong>，提升学生参与度<strong>15%</strong>，获得学生和老师的高度认可。</li><li>协助开展学生心理健康普查与个案咨询，协助处理<strong>10余起</strong>学生突发事件，有效维护校园稳定。</li><li>负责撰写<strong>学生工作简报</strong>和<strong>新闻稿件</strong>，多篇稿件被校内媒体采用。</li></ul>",
+        "organization": "清华大学学生工作部"
+      },
+      {
+        "type": "project",
+        "title": "大学生心理健康与危机干预研究",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员参与校级课题，旨在探索<strong>大学生心理健康问题识别与危机干预的有效机制</strong>。</li><li>负责设计<strong>心理健康量表</strong>，对<strong>500名</strong>学生进行问卷调查，并利用<strong>SPSS</strong>进行数据统计分析。</li><li>撰写研究报告，提出<strong>“三级预警-四层干预”</strong>心理危机干预体系，被学院采纳并应用于日常学生工作中。</li><li>研究成果成功发表于《<strong>青年研究</strong>》期刊，提升了课题组的学术影响力。</li></ul>",
+        "organization": "北京师范大学"
+      },
+      {
+        "type": "organization",
+        "title": "校心理健康协会骨干成员",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>积极参与协会组织的<strong>心理健康知识普及讲座</strong>和<strong>团辅活动</strong>，累计服务学生<strong>超过1000人次</strong>。</li><li>负责<strong>心理咨询室</strong>的值班工作，提供初步心理支持和信息转介，协助解决学生<strong>20余例</strong>心理困扰。</li><li>策划并执行<strong>“阳光心理，健康成长”</strong>主题系列活动，活动覆盖全校<strong>15个</strong>学院，有效提升了学生对心理健康的重视程度。</li></ul>",
+        "organization": "中国人民大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-10",
+        "name": "高等学校教师资格证",
+        "issuer": "教育部",
+        "description": ""
+      },
+      {
+        "date": "2021-08",
+        "name": "国家心理咨询师三级证书",
+        "issuer": "人力资源和社会保障部",
+        "description": ""
+      },
+      {
+        "date": "2019-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      }
+    ]
+  }
+}

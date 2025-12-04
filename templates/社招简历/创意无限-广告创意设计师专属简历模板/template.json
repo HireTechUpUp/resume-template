@@ -1,0 +1,135 @@
+{
+  "id": "823",
+  "title": "创意无限，广告创意设计师专属简历模板",
+  "description": "这款广告创意设计师简历模板专为在广告、传媒、营销领域寻求突破的创意人才设计。模板版面简洁大气，突出作品展示和项目经验，强调创意理念和视觉表达能力。通过清晰的模块划分和灵活的布局，帮助您有效展现创意成果、核心技能和个人特质，让您的简历在众多求职者中脱颖而出，抓住招聘经理的眼球。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-guanggao-chuangyi-shejishi-zhaunshu-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "作品集突出展示区域，直观呈现创意成果",
+    "项目经验模块化，清晰罗列职责与成就",
+    "个人技能与工具掌握可视化呈现",
+    "简洁专业的设计风格，符合行业审美",
+    "可定制化色彩与字体，彰显个性"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "广告传媒",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "广告创意设计师",
+  "experience": "不限",
+  "industry": "广告传媒",
+  "sourceUrl": "https://upcv.tech/jianlimoban/823.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-11",
+        "title": "全国大学生广告艺术大赛优秀奖",
+        "issuer": "中国广告协会",
+        "description": "凭借创新广告作品《绿色出行，从我做起》获得全国优秀奖项，展现了在广告创意与执行方面的潜力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe InDesign",
+          "Figma",
+          "After Effects",
+          "Premiere Pro"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "广告创意",
+          "品牌策略",
+          "整合营销",
+          "用户洞察",
+          "市场分析"
+        ],
+        "category": "创意与策略"
+      },
+      {
+        "items": [
+          "平面设计",
+          "UI/UX设计",
+          "品牌VI设计",
+          "动效设计",
+          "包装设计"
+        ],
+        "category": "设计领域"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "项目协调",
+          "提案演示",
+          "团队管理"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深广告创意设计师，拥有<strong>5年</strong>以上行业经验，专注于<strong>品牌视觉传达</strong>和<strong>营销活动策划</strong>。精通从概念构思到最终执行的全流程，擅长将复杂信息转化为引人注目的视觉语言，曾主导项目实现<strong>用户参与度提升30%</strong>，并有效提升品牌知名度。熟练运用各类设计软件，具备强大的跨部门协作和项目管理能力，致力于通过创新设计为品牌创造<strong>卓越市场价值</strong>。",
+    "education": [
+      {
+        "major": "视觉传达设计",
+        "degree": "学士",
+        "school": "上海大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程包括<strong>广告设计</strong>、<strong>品牌形象设计</strong>、<strong>平面构成</strong>、<strong>色彩构成</strong>及<strong>设计心理学</strong>等。</li><li>在校期间积极参与各类设计竞赛，曾获得<strong>“全国大学生广告艺术大赛”优秀奖</strong>。</li><li>毕业设计项目《城市记忆》荣获<strong>学院优秀毕业设计</strong>，探索地域文化与现代设计的融合。</li><li>担任班级文艺委员，组织策划多场校园文化活动，提升团队协作和沟通能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级广告创意设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多个<strong>头部品牌</strong>（如快消、科技、汽车行业）的<strong>年度整合营销传播项目</strong>，从策略制定到视觉执行全流程把控。</li><li>主导并执行了<strong>15+</strong>个大型线上线下 campaign 的创意设计，包括<strong>KV设计</strong>、<strong>社交媒体内容</strong>、<strong>H5互动</strong>、<strong>线下活动物料</strong>等，其中某新产品上市campaign在<strong>2个月内</strong>实现<strong>销售额增长25%</strong>。</li><li>深入参与用户洞察和市场分析，将消费者心理融入创意概念，提升广告的<strong>精准性和转化率</strong>。</li><li>管理并指导初级设计师团队，提供创意指导和设计评审，确保项目高质量交付，团队整体效率提升<strong>15%</strong>。</li><li>成功提案并落地<strong>3个</strong>百万级预算的品牌项目，客户满意度达到<strong>90%以上</strong>。</li></ul>",
+        "organization": "某知名4A广告公司"
+      },
+      {
+        "type": "work",
+        "title": "广告创意设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责客户<strong>品牌推广</strong>及<strong>营销活动</strong>的创意构思与视觉设计，涵盖平面广告、数字广告、品牌VI等。</li><li>参与并完成了<strong>20+</strong>个中小型项目的创意设计，包括社交媒体海报、信息图表、短视频脚本分镜等。</li><li>与客户、策略团队、文案团队紧密合作，将营销策略转化为具有<strong>视觉冲击力</strong>和<strong>商业价值</strong>的创意方案。</li><li>独立完成从概念草图到最终完稿的全过程，确保设计作品符合品牌调性并按时交付。</li><li>通过持续学习和实践，熟练掌握了<strong>After Effects</strong>和<strong>Premiere Pro</strong>等视频剪辑软件，为项目增加了<strong>动态视觉表现力</strong>。</li></ul>",
+        "organization": "某数字营销机构"
+      },
+      {
+        "type": "project",
+        "title": "品牌重塑项目：『城市漫游者』文创品牌",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>一个专注于城市文化探索的文创品牌，面临品牌形象老化、市场辨识度低的问题，急需进行全面品牌升级。</li><li><strong>个人角色：</strong>项目负责人及主设计师，全面负责品牌策略、视觉识别系统（VIS）设计及推广物料。</li><li><strong>项目执行：</strong><ul><li>进行了深入的<strong>市场调研</strong>和<strong>目标用户分析</strong>，定义品牌核心价值和个性。</li><li>重新设计了品牌<strong>Logo</strong>、<strong>标准字体</strong>、<strong>色彩系统</strong>及<strong>辅助图形</strong>，使其更具现代感和艺术气息。</li><li>延展设计了产品包装、线上商城界面、社交媒体模板等<strong>全套应用物料</strong>，确保品牌视觉统一性。</li><li>策划并执行了品牌重塑后的<strong>线上推广活动</strong>，包括创意海报、短视频内容及互动H5。</li></ul></li><li><strong>项目成果：</strong><ul><li>新品牌形象上线后，在<strong>3个月内</strong>，品牌社交媒体关注度<strong>提升40%</strong>，线上产品销售额<strong>增长20%</strong>。</li><li>获得了<strong>行业设计奖项提名</strong>，提升了品牌在文创领域的知名度和影响力。</li><li>通过此次项目，深化了对<strong>品牌战略</strong>和<strong>整合营销</strong>的理解，并成功将理论应用于实践。</li></ul></li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-08",
+        "name": "Adobe认证专家（ACA）- Photoshop",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Adobe Photoshop软件，具备专业图像处理和设计能力。"
+      },
+      {
+        "date": "2022-03",
+        "name": "用户体验设计（UX Design）专业证书",
+        "issuer": "Coursera",
+        "description": "通过系统学习用户研究、信息架构、原型设计等UX核心知识，提升了以用户为中心的设计思维。"
+      }
+    ]
+  }
+}

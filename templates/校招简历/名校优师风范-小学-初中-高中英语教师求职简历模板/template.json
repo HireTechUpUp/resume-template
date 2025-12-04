@@ -1,0 +1,176 @@
+{
+  "id": "1045",
+  "title": "名校优师风范：小学/初中/高中英语教师求职简历模板",
+  "description": "本模板专为小学、初中、高中各学段英语教师量身定制，简洁大气的设计突显教育工作者的专业素养和亲和力。内容结构清晰，重点突出教学经验、教学成果以及英语专业能力，助您在众多求职者中脱颖而出，轻松获得面试机会。无论是应届毕业生还是资深教师，都能通过此模板展现最佳自我。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-xiaoxue-chuzhong-gaozhong-yingyu-jiaoshi-jianli-muban-preview.jpg",
+  "category": "教育类",
+  "features": [
+    "针对性突出教学经验与成果",
+    "强化英语专业能力展示",
+    "简洁专业的设计风格",
+    "适合不同学段教师使用",
+    "易于个性化编辑与调整"
+  ],
+  "tags": [
+    "教育行业",
+    "校招简历",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "英语教师",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1045.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海外国语大学",
+        "description": "表彰在学业成绩、社会实践和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励品学兼优、家庭经济困难的优秀大学生。"
+      },
+      {
+        "date": "2018-09",
+        "title": "一等奖学金",
+        "issuer": "上海外国语大学",
+        "description": "奖励学业成绩排名前<strong>5%</strong>的优秀学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "课程设计",
+          "课堂管理",
+          "差异化教学",
+          "教学评估",
+          "多媒体教学"
+        ],
+        "category": "教学技能"
+      },
+      {
+        "items": [
+          "英语专业八级",
+          "流利口语",
+          "学术写作",
+          "跨文化沟通",
+          "普通话一级乙等"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "第二语言习得",
+          "教育心理学",
+          "新课标理解",
+          "教学法应用"
+        ],
+        "category": "教育理论"
+      },
+      {
+        "items": [
+          "PPT",
+          "Word",
+          "Excel",
+          "ClassIn",
+          "腾讯会议"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "学生心理辅导",
+          "家校沟通",
+          "团队协作",
+          "活动组织"
+        ],
+        "category": "其他能力"
+      }
+    ],
+    "summary": "经验丰富的教育工作者，具备扎实的英语语言功底和教学理论知识。擅长小学、初中及高中英语教学，能根据学生特点设计互动性强、富有启发性的课程，激发学生学习兴趣。精通多种教学法，致力于培养学生的语言能力和跨文化交流意识，在提升学生成绩和综合素养方面成果显著。",
+    "education": [
+      {
+        "major": "学科教学（英语）",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：英语教育理论与实践、第二语言习得、跨文化交际、教育心理学、课程与教学论。</li><li>参与多项教育研究项目，深入理解基础教育阶段英语教学的特点与挑战。</li><li>积极参与教学技能培训，掌握先进的教育技术和教学方法。</li></ul>"
+      },
+      {
+        "major": "英语（师范方向）",
+        "degree": "本科",
+        "school": "上海外国语大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>荣获<strong>校级优秀毕业生</strong>称号，获得<strong>一等奖学金</strong>多次。</li><li>系统学习英语语言学、文学、翻译、口译等专业知识，并接受系统的师范技能训练。</li><li>通过<strong>TEM-8（英语专业八级）</strong>，具备扎实的听说读写译能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "高中英语实习教师",
+        "endDate": "2024-01",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立承担高一英语教学任务，负责<strong>2个</strong>班级的日常授课，共计<strong>80名</strong>学生，批改作业、辅导答疑，并参与听力口语教学。</li><li>根据<strong>新课标</strong>要求，创新设计教学活动，将情景教学、任务型教学法融入课堂，有效提升学生学习主动性。</li><li>参与<strong>高三英语备考</strong>教研组工作，协助指导学生进行高考英语冲刺，所在班级期末考试英语平均分提升<strong>5%</strong>。</li><li>协助班主任管理班级日常事务，组织策划<strong>2次</strong>大型英语角活动，广受师生好评。</li></ul>",
+        "organization": "上海市示范性高中附属中学"
+      },
+      {
+        "type": "internship",
+        "title": "初中英语实习教师",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助指导老师进行初二英语教学，参与<strong>3个</strong>班级的备课、授课及课后辅导工作。</li><li>负责设计和批改单元测试卷，分析学生薄弱环节，并提供个性化学习建议，帮助<strong>30%</strong>的学生提升了英语学习兴趣。</li><li>组织<strong>英语单词竞赛</strong>和<strong>英语配音活动</strong>，激发学生学习热情，提升学生词汇量和口语表达能力。</li><li>利用<strong>多媒体教学工具</strong>，制作生动有趣的课件，提升课堂互动性，学生课堂参与度提高<strong>15%</strong>。</li></ul>",
+        "organization": "上海市重点初级中学"
+      },
+      {
+        "type": "organization",
+        "title": "外语学院学生会学习部部长",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>策划并组织了<strong>“英语演讲比赛”</strong>和<strong>“英语辩论赛”</strong>，吸引超过<strong>100名</strong>学生参与，提升了学院的学术氛围。</li><li>负责组织<strong>“四六级英语备考讲座”</strong>系列活动，邀请资深教师分享经验，帮助<strong>200余名</strong>学生顺利通过考试。</li><li>协调学生会各部门，成功举办<strong>“外语文化节”</strong>，展现多元语言魅力。</li></ul>",
+        "organization": "上海外国语大学"
+      },
+      {
+        "type": "extracurricular",
+        "title": "在线英语辅导教师",
+        "endDate": "2021-08",
+        "startDate": "2020-07",
+        "description": "<ul><li>为<strong>20余名</strong>小学至高中学生提供一对一在线英语辅导，根据学生学习进度和特点定制个性化教学方案。</li><li>利用<strong>在线互动平台</strong>，开展口语练习、语法讲解、阅读理解等课程，帮助学生提升英语综合能力。</li><li>定期与家长沟通学生学习情况，提供反馈与建议，获得<strong>95%</strong>的家长满意度评价。</li></ul>",
+        "organization": "某在线教育机构"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-12",
+        "name": "高级中学英语教师资格证",
+        "issuer": "教育部考试中心",
+        "description": "具备在高级中学从事英语教学的法定资格。"
+      },
+      {
+        "date": "2021-06",
+        "name": "英语专业八级证书 (TEM-8)",
+        "issuer": "全国高校英语专业教学指导委员会",
+        "description": "证明英语听、说、读、写、译综合能力达到专业最高水平。"
+      },
+      {
+        "date": "2020-03",
+        "name": "普通话水平测试一级乙等",
+        "issuer": "国家语言文字工作委员会",
+        "description": "具备标准流利的普通话发音能力，适用于教学工作。"
+      }
+    ]
+  }
+}

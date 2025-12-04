@@ -1,0 +1,145 @@
+{
+  "id": "2663",
+  "title": "智能制造工程师专业简历模板：机械类岗位优选，助您斩获高薪Offer！",
+  "description": "此智能制造工程师简历模板专为机械类背景求职者设计，完美适配智能制造、工业自动化、机器人等高新科技领域。模板结构清晰，突出项目经验与技术能力，强调数据化成果呈现，助您在众多求职者中脱颖而出，快速获得面试机会。适用于有一定经验的工程师，也为应届毕业生提供了展示潜力的空间。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-zhineng-zhizao-gongcheng-shi-jianli-muban-preview.jpg",
+  "category": "专业岗位",
+  "features": [
+    "突出项目经验，量化成果展示",
+    "强化技术栈与专业技能模块",
+    "适配智能制造、工业自动化等前沿领域",
+    "简洁专业设计，提升简历可读性",
+    "预设工程师核心竞争力关键词"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "智能制造工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2663.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "PLC编程（西门子S7-1500/1200，施耐德M340/M580）",
+          "SCADA系统（WinCC，Intouch）",
+          "HMI开发",
+          "伺服/变频器调试"
+        ],
+        "category": "自动化控制"
+      },
+      {
+        "items": [
+          "MES系统集成",
+          "工业物联网（IIoT）",
+          "数据采集与分析",
+          "机器视觉"
+        ],
+        "category": "智能制造系统"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "Ansys",
+          "机械结构优化"
+        ],
+        "category": "机械设计与仿真"
+      },
+      {
+        "items": [
+          "KUKA机器人编程",
+          "ABB机器人编程",
+          "机器人路径规划",
+          "协作机器人应用"
+        ],
+        "category": "工业机器人"
+      },
+      {
+        "items": [
+          "Python",
+          "C#",
+          "SQL",
+          "MATLAB",
+          "Git"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "需求分析",
+          "解决方案设计",
+          "项目实施与调试",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深智能制造工程师，在机械设计、自动化控制、MES系统集成及工业物联网领域拥有<strong>5年+</strong>丰富经验。精通SolidWorks、AutoCAD等设计软件，熟练掌握PLC编程与SCADA系统开发。主导并优化多条智能生产线，实现生产效率提升<strong>20%</strong>，产品不良率降低<strong>15%</strong>。致力于运用前沿技术推��智能制造转型升级，以数据驱动决策，助力企业实现卓越运营。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>机械设计理论</strong>、<strong>自动化控制原理</strong>、<strong>工业机器人技术</strong>、<strong>智能制造系统</strong>、先进制造工艺、有限元分析</li><li>参与国家级科研项目“基于机器视觉的精密装配自动化技术研究”，负责视觉算法开发与系统集成，成功将装配精度提升<strong>30%</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>机械原理</strong>、<strong>机械设计</strong>、<strong>电工电子技术</strong>、<strong>控制工程基础</strong>、制造工程学</li><li>参与校级创新项目“模块化智能搬运机器人设计”，负责结构设计与运动控制模块开发。</li><li>获得<strong>“国家励志奖学金”</strong>及<strong>“校级优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "智能制造工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>智能产线</strong>的规划、设计与实施，包括<strong>PLC控制系统</strong>（西门子S7-1500）、<strong>SCADA系统</strong>（WinCC）和<strong>HMI界面开发</strong>。主导某汽车零部件生产线改造项目，通过引入<strong>自动化装配单元</strong>和<strong>AGV物料配送系统</strong>，使生产效率提升<strong>25%</strong>，人力成本降低<strong>18%</strong>。</li><li>参与<strong>MES系统</strong>（Manufacturing Execution System）与底层设备的集成，实现生产数据实时采集、分析与可视化。通过数据驱动的精益生产改进，产品一次合格率从<strong>92%</strong>提升至<strong>97%</strong>。</li><li>应用<strong>工业机器人</strong>（KUKA、ABB）进行工艺优化和编程调试，负责机器人视觉引导系统集成，实现复杂工件的精密抓取与定位，提升<strong>10%</strong>的装配精度。</li><li>提供技术支持和培训，协助客户解决生产现场的自动化和智能化问题，累计完成<strong>20+</strong>次技术方案评审与实施指导，客户满意度达到<strong>95%</strong>以上。</li></ul>",
+        "organization": "西门子（中国）有限公司"
+      },
+      {
+        "type": "work",
+        "title": "自动化系统工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>工业自动化项目</strong>的技术方案制定、设备选型和系统集成，专注于<strong>运动控制系统</strong>（伺服电机、变频器）的优化设计。成功实施某食品包装线自动化升级，包装速度提升<strong>20%</strong>。</li><li>负责<strong>PLC程序</strong>的编写、调试与优化（主要使用Schneider Unity Pro和SoMachine），并进行现场故障诊断及排除，确保生产线稳定运行。</li><li>参与<strong>工业物联网（IIoT）</strong>解决方案的开发与部署，利用数据采集网关连接现场设备，实现设备状态远程监控与预测性维护，有效降低非计划停机时间<strong>15%</strong>。</li><li>与销售团队紧密合作，为客户提供技术咨询和售前支持，累计参与<strong>10+</strong>个大型项目招投标，并成功协助签署<strong>5+</strong>个百万级合同。</li></ul>",
+        "organization": "施耐德电气（中国）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "西门子自动化技术认证（TIA Portal）",
+        "issuer": "西门子（中国）有限公司"
+      },
+      {
+        "date": "2018-11",
+        "name": "SolidWorks高级工程师认证",
+        "issuer": "达索系统"
+      },
+      {
+        "date": "2020-09",
+        "name": "工业机器人操作与编程（KUKA）",
+        "issuer": "KUKA学院"
+      }
+    ]
+  }
+}

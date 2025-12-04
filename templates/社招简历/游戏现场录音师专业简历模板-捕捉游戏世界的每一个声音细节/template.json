@@ -1,0 +1,168 @@
+{
+  "id": "1197",
+  "title": "游戏现场录音师专业简历模板：捕捉游戏世界的每一个声音细节",
+  "description": "此模板专为游戏行业现场录音师量身定制，突出您在游戏音频录制、声音设计和后期制作方面的专业技能与项目经验。简洁的布局与清晰的模块设计，能够有效展示您的技术实力和对游戏声音艺术的独特理解。适用于有志于在游戏开发团队中担任现场录音、音效设计等职位的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-youxi-xianchang-luyinshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出项目经验与作品集链接",
+    "专业技能模块，清晰展示录音、混音、声学知识",
+    "简洁设计，聚焦核心专业能力",
+    "适配游戏行业招聘偏好",
+    "强调对游戏音效的理解和创新能力"
+  ],
+  "tags": [
+    "技术开发",
+    "1-3年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏现场录音师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1197.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "中国传媒大学优秀毕业生",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学业成绩、科研创新和社会实践方面的突出表现"
+      },
+      {
+        "date": "2019-05",
+        "title": "大学生电影节最佳音效提名 (团队奖)",
+        "issuer": "大学生电影节组委会",
+        "description": "参与独立短片《深海之谜》的现场录音工作，贡献突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Wwise",
+          "FMOD",
+          "Unity Audio",
+          "Unreal Audio"
+        ],
+        "category": "游戏音频工具"
+      },
+      {
+        "items": [
+          "Pro Tools",
+          "Ableton Live",
+          "Reaper",
+          "Logic Pro X"
+        ],
+        "category": "音频工作站 (DAW)"
+      },
+      {
+        "items": [
+          "麦克风技术",
+          "混音台操作",
+          "同期录音",
+          "声场布局"
+        ],
+        "category": "现场录音"
+      },
+      {
+        "items": [
+          "音效制作",
+          "环境音效",
+          "语音处理",
+          "空间音频"
+        ],
+        "category": "声音设计"
+      },
+      {
+        "items": [
+          "C# (Unity)",
+          "Python (音频自动化)",
+          "MIDI"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "版本控制 (Git)",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深游戏音频专家，在游戏声音设计、现场录音和后期制作方面拥有丰富经验。精通各种录音设备和音频工作站软件，能够独立完成从概念到实施的全流程音频解决方案。具备卓越的团队协作和沟通能力，致力于通过创新音频技术提升游戏沉浸感和用户体验。对游戏行业充满热情，渴望在游戏现场录音领域发挥专长。",
+    "education": [
+      {
+        "major": "录音艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：<strong>游戏音频设计</strong>、<strong>数字音频工作站技术</strong>、<strong>声学原理</strong>、<strong>混音与母带处理</strong>、<strong>现场录音技术</strong>、<strong>声音合成</strong>、<strong>交互音频系统设计</strong></li><li>参与多个校级<strong>游戏音频项目</strong>，负责声音素材采集、效果设计与后期混音</li><li>毕业论文：《基于Unity引擎的<strong>游戏音效实时渲染</strong>技术研究与实践》</li></ul>"
+      },
+      {
+        "major": "录音艺术",
+        "degree": "学士",
+        "school": "北京电影学院",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习了<strong>录音理论</strong>、<strong>音频工程</strong>、<strong>音乐声学</strong>、<strong>电声技术</strong></li><li>积极参与校内外<strong>影视剧组的现场录音</strong>实践，积累了丰富的实战经验</li><li>曾获学院<strong>优秀学生奖学金</strong>，GPA排名前<strong>10%</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级音频工程师",
+        "endDate": "2024-06",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责多款<strong>大型MMORPG游戏</strong>的<strong>现场录音</strong>、<strong>声音设计</strong>与<strong>后期制作</strong>，确保高品质音频输出，提升玩家沉浸感。</li><li>主导搭建并优化<strong>专业级录音棚</strong>，引入先进的<strong>麦克风阵列</strong>和<strong>多声道录音系统</strong>，使录音效率提升<strong>20%</strong>，声音素材质量提升<strong>15%</strong>。</li><li>独立完成<strong>角色配音</strong>、<strong>环境音效</strong>、<strong>武器音效</strong>和<strong>UI音效</strong>的录制与制作，并对<strong>音频引擎</strong>（如Wwise、FMOD）进行集成与调试。</li><li>管理并指导初级音频工程师团队，提升团队整体技术水平，成功交付<strong>3款</strong>核心游戏项目的音频内容，其中一款游戏上线首月流水突破<strong>10亿</strong>。</li><li>创新性地应用<strong>空间音频技术</strong>，为游戏引入<strong>3D音效</strong>，使玩家对游戏内声音定位的准确性提升了<strong>25%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "internship",
+        "title": "音频制作实习生",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>协助音频团队进行游戏音效素材的<strong>录制、编辑与整理</strong>，参与了多款手游的音效制作流程。</li><li>负责<strong>音频数据管理</strong>和<strong>版本控制</strong>，确保音频资源的准确性和一致性。</li><li>参与<strong>游戏配音演员的现场录音</strong>，负责设备搭建、监听与文件管理，协助录制了超过<strong>50小时</strong>的对话内容。</li><li>学习并实践使用<strong>Wwise</strong>和<strong>FMOD</strong>等音频中间件，将音频内容导入游戏引擎进行调试，优化了<strong>3个</strong>小型游戏模块的音频表现。</li></ul>",
+        "organization": "米哈游"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《星际探索者》音频总监",
+        "endDate": "2021-02",
+        "startDate": "2020-09",
+        "description": "<ul><li>负责整个游戏的<strong>声音设计与实现</strong>，包括<strong>环境音效</strong>、<strong>武器音效</strong>、<strong>UI音效</strong>、<strong>角色语音处理</strong>等。</li><li>独立完成<strong>所有声音素材的录制与后期制作</strong>，运用<strong>Pro Tools</strong>和<strong>Ableton Live</strong>进行混音和母带处理，确保音频质量达到专业标准。</li><li>与游戏开发团队紧密协作，优化音频在<strong>Unity引擎</strong>中的集成，确保音效与游戏事件的完美同步。</li><li>项目上线后，获得<strong>独立游戏平台推荐</strong>，玩家对音效反馈积极，认为其显著提升了游戏的<strong>沉浸感</strong>和<strong>代入感</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "电影《深海之谜》现场录音师",
+        "endDate": "2018-08",
+        "startDate": "2018-07",
+        "description": "<ul><li>作为主录音师，负责电影<strong>所有场景的同期声录制</strong>，确保对话清晰、环境音饱满。</li><li>熟练操作<strong>Nagr</strong>a和<strong>Sound Devices</strong>录音机，以及各种<strong>指向性麦克风</strong>，应对不同拍摄环境的挑战。</li><li>在复杂的<strong>水下拍摄场景</strong>中，成功克服技术难题，完成了高质量的音频录制，保障了后期制作的顺利进行。</li><li>项目最终获得<strong>大学生电影节最佳音效提名</strong>，个人在同期录音方面的能力得到高度认可。</li></ul>",
+        "organization": "学生剧组"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-11",
+        "name": "Pro Tools Expert认证",
+        "issuer": "Avid Technology",
+        "description": "熟练掌握Pro Tools高级功能，包括混音、母带处理和后期制作"
+      },
+      {
+        "date": "2020-08",
+        "name": "Wwise认证用户",
+        "issuer": "Audiokinetic",
+        "description": "掌握Wwise音频中间件的集成与应用"
+      }
+    ]
+  }
+}

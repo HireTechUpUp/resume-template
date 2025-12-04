@@ -1,0 +1,141 @@
+{
+  "id": "930",
+  "title": "AI产品经理简历模板：赋能未来智能，助您脱颖而出",
+  "description": "本AI产品经理简历模板专为AI领域求职者设计，融合了最新的AI行业趋势与产品管理核心能力。模板结构清晰，突出项目经验、技术栈与AI产品落地能力，帮助候选人精准展现其在AI产品规划、开发与市场推广方面的独特优势。适用于有志于在人工智能、机器学习、大数据等领域深耕的产品经理。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-ai-chanpin-jingli-jianli-muban-funeng-weilai-preview.jpg",
+  "category": "产品管理",
+  "features": [
+    "AI项目经验模块，突出算法理解与应用",
+    "产品路线图与策略展示，强调商业洞察力",
+    "跨职能团队协作能力凸显，适应AI项目复杂性",
+    "AIGC与大模型应用案例展示，紧跟前沿",
+    "数据驱动型决策体现，量化产品成果"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "AIGC内容创作",
+    "产品经理简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "AI产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/930.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动“卓越贡献奖”",
+        "issuer": "字节跳动",
+        "description": "表彰在AIGC产品线创新及业务增长方面做出的突出贡献。"
+      },
+      {
+        "date": "2021-07",
+        "title": "清华大学“优秀毕业生”",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究、社会实践和综合素质方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "AIGC产品",
+          "个性化推荐",
+          "智能客服",
+          "AI模型评估",
+          "数据驱动决策"
+        ],
+        "category": "AI产品管理"
+      },
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "产品路线图",
+          "用户体验设计"
+        ],
+        "category": "产品设计与规划"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "NLP",
+          "CV",
+          "Python"
+        ],
+        "category": "技术理解与应用"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "跨团队协作",
+          "项目里程碑",
+          "风险管理"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深AI产品经理，专注于将前沿人工智能技术与用户需求深度融合，推动产品创新与业务增长。具备从0到1构建AI产品全生命周期管理经验，擅长需求分析、模型评估、数据驱动决策及跨团队协作。在自然语言处理、计算机视觉领域有深厚积累，成功主导并落地多个AI产品，实现用户体验和商业价值的双重提升，致力于用AI赋能未来。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法、软件工程等核心课程。</li><li>参与多项国家级科研项目，专注于自然语言处理和推荐系统方向。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI产品经理",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导设计并落地了多项<strong>AI驱动的个性化推荐</strong>和<strong>内容生成功能</strong>，成功将用户次日留存率提升了<strong>3.5%</strong>，日均使用时长增加<strong>15分钟</strong>。</li><li>负责<strong>AIGC</strong>（AI Generated Content）产品线的规划与迭代，从0到1构建了智能文案生成工具和短视频智能剪辑平台，推动上线后，内容生产效率提升了<strong>40%</strong>，为平台带来了超过<strong>500万</strong>的新增内容创作者。</li><li>负责<strong>AI产品</strong>的需求分析、竞品调研、技术评估及路线图规划，与算法、研发、设计团队紧密协作，确保产品按时高质量交付。通过优化产品流程和算法策略，使核心AI模型推理效率提升了<strong>20%</strong>，资源成本降低了<strong>10%</strong>。</li><li>建立并优化<strong>AI产品数据监控体系</strong>，通过A/B测试和用户行为分析，持续迭代产品功能，提升用户满意度。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能客服机器人项目",
+        "endDate": "2023-09",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为<strong>核心产品经理</strong>，主导设计并落地了基于<strong>Transformer模型</strong>的智能客服机器人，旨在提升用户服务效率和满意度。</li><li>负责用户需求收集、对话流程设计、意图识别与实体抽取能力规划，并与算法团队协作，引入<strong>知识图谱</strong>和<strong>多轮对话管理</strong>技术。</li><li>通过优化对话逻辑和回复策略，成功将用户问题解决率提升了<strong>25%</strong>，人工客服转接率降低了<strong>30%</strong>，预计每年节省运营成本超过<strong>100万元</strong>。</li><li>项目上线后，用户反馈积极，显著提升了用户体验。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "AI面试官系统",
+        "endDate": "2021-06",
+        "startDate": "2020-03",
+        "description": "<ul><li>作为<strong>项目负责人</strong>，设计并开发了一套基于<strong>计算机视觉</strong>和<strong>自然语言处理</strong>的AI面试官系统，用于初步筛选候选人。</li><li>系统能够分析面试者的<strong>表情、语音语调、关键词</strong>等，评估其沟通能力和岗位匹配度。</li><li>采用<strong>深度学习模型</strong>进行情感识别和语义理解，并在内部测试中达到了<strong>85%</strong>的准确率，有效减少了人力筛选成本。</li><li>该项目获得学院<strong>“优秀毕业设计”</strong>称号。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "掌握新产品开发全生命周期管理知识体系。"
+      },
+      {
+        "date": "2020-11",
+        "name": "Machine Learning Engineer Nanodegree",
+        "issuer": "Udacity",
+        "description": "深入学习机器学习算法、模型部署与优化。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "476",
+  "title": "AIGC时代：高级提示词工程师简历模板",
+  "description": "本模板专为高级提示词工程师量身定制，强调算法理解与提示策略能力，助您在AIGC领域脱颖而出。模板结构清晰，突出项目经验、模型优化和创新能力，适用于具备一定经验，希望在AI领域深耕的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-gaoji-tishici-gongchengshi-jianli-muban-preview.jpg",
+  "category": "AI/AIGC类",
+  "features": [
+    "突出算法理解与提示策略能力",
+    "强调AIGC项目实战经验",
+    "优化模型交互与效果展示",
+    "展示创新思维与问题解决能力",
+    "适应AI行业最新招聘趋势"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "AIGC创作者",
+    "提示词工程师"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "高级提示词工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/476.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "百度技术创新奖",
+        "issuer": "百度（中国）有限公司",
+        "description": "表彰在提示词工程领域的创新贡献，显著提升产品性能。"
+      },
+      {
+        "date": "2021-12",
+        "title": "优秀员工奖",
+        "issuer": "百度（中国）有限公司",
+        "description": "认可在智能客服项目中的突出表现和团队贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Scikit-learn"
+        ],
+        "category": "机器学习与深度学习"
+      },
+      {
+        "items": [
+          "LLM",
+          "Prompt Engineering",
+          "Transformer",
+          "Fine-tuning",
+          "RLHF",
+          "NER",
+          "Text Classification"
+        ],
+        "category": "大模型与NLP"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Matplotlib",
+          "Jupyter"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "云平台与部署"
+      }
+    ],
+    "summary": "资深人工智能专家，在自然语言处理、机器学习及深度学习领域拥有<strong>5年+</strong>丰富经验。精通大模型提示词工程与优化，具备深厚的算法理解与创新能力。致力于通过<strong>高效提示策略</strong>提升模型性能，助力业务实现<strong>智能化升级</strong>与<strong>效率飞跃</strong>。熟悉多模态数据处理，具备卓越的问题解决和团队协作能力，寻求在<strong>高级提示词工程师</strong>岗位上持续突破。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等核心课程。</li><li>参与多项国家级科研项目，在<strong>模式识别</strong>与<strong>智能系统</strong>领域积累深厚理论与实践基础。</li><li>硕士论文《基于深度学习的中文文本情感分析模型优化》获得<strong>优秀论文奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级人工智能工程师",
+        "endDate": "2023-12",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>大语言模型（LLM）</strong>的提示词工程与优化，通过设计和迭代<strong>高级提示策略</strong>，使模型在特定任务上的准确率平均提升<strong>15%</strong>，响应速度加快<strong>10%</strong>。</li><li>主导开发<strong>自动化提示词生成与评估工具</strong>，将提示词开发效率提升<strong>30%</strong>，并有效降低人工干预成本。</li><li>参与构建和优化<strong>多模态大模型</strong>的输入提示，成功应用于图像生成、视频理解等项目，提升内容生成质量<strong>20%</strong>。</li><li>深入研究<strong>Transformer架构</strong>、<strong>RLHF（人类反馈强化学习）</strong>等前沿技术，并将其应用于<strong>提示词精调</strong>，显著改善模型在复杂语境下的理解能力和生成质量。</li><li>与产品团队紧密协作，将提示词工程成果赋能于智能客服、内容创作等<strong>核心业务场景</strong>，累计为公司节省运营成本<strong>超过500万元</strong>。</li><li>指导并培养初级工程师，组建<strong>提示词工程专家组</strong>，推动内部知识共享与技术创新。</li></ul>",
+        "organization": "百度（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "多模态内容生成优化项目",
+        "endDate": "2022-11",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为提升公司在短视频和社交媒体内容创作领域的竞争力，需优化现有大模型在多模态内容（文本、图片、视频）生成方面的质量与效率。</li><li><strong>个人角色：</strong> 核心提示词工程师，负责多模态输入提示策略设计与模型调优。</li><li><strong>项目执行：</strong> 深入分析不同模态数据的特点，设计了融合文本描述、图像特征和视频元数据的<strong>复合提示范式</strong>。通过迭代优化提示词结构、引入<strong>负面提示（Negative Prompts）</strong>和<strong>引导提示（Guidance Prompts）</strong>，提升生成内容的精准性和多样性。</li><li><strong>项目成果：</strong> 成功将生成内容的视觉一致性提升<strong>25%</strong>，创意性提升<strong>18%</strong>，并使生成效率提高<strong>15%</strong>。该项目成果已应用于公司内部多个创意内容生成平台，支撑了<strong>数百万级</strong>用户UGC内容的快速产出。</li></ul>",
+        "organization": "百度（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能客服问答系统提示词优化",
+        "endDate": "2021-08",
+        "startDate": "2021-01",
+        "description": "<ul><li><strong>项目背景：</strong> 现有智能客服系统在处理复杂用户问题时，回答准确率和用户满意度有待提升。</li><li><strong>个人角色：</strong> 提示词优化负责人，主导提升问答系统性能。</li><li><strong>项目执行：</strong> 针对特定业务场景，设计并实施了基于<strong>少量样本学习（Few-shot Learning）</strong>的提示词策略，构建了包含业务知识和对话上下文的<strong>结构化提示模板</strong>。通过大规模A/B测试和用户反馈机制，持续迭代优化提示词，并引入<strong>思维链（Chain-of-Thought）</strong>提示，增强模型推理能力。</li><li><strong>项目成果：</strong> 问答系统的<strong>准确率提升了20%</strong>，用户满意度提升了<strong>15%</strong>，平均响应时间缩短<strong>10%</strong>，显著降低了人工客服的介入率<strong>12%</strong>。该优化方案被推广至公司其他客服产品线，产生了显著的业务价值。</li></ul>",
+        "organization": "百度（中国）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "高级数据科学家认证",
+        "issuer": "中国科学院大学",
+        "description": "涵盖机器学习、深度学习、大数据分析等核心技能。"
+      },
+      {
+        "date": "2023-05",
+        "name": "Prompt Engineering for ChatGPT",
+        "issuer": "DeepLearning.AI",
+        "description": "深入学习提示词工程原理与实践，掌握高效优化大型语言模型的方法。"
+      }
+    ]
+  }
+}

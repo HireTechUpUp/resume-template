@@ -1,0 +1,153 @@
+{
+  "id": "3471",
+  "title": "校招通用模板",
+  "description": "专为2026届本科毕业生量身定制的校招通用简历模板。雅蓝模板以其简洁、专业的版面设计，帮助应届生清晰展示教育背景、项目经历和个人技能。整体风格沉稳而不失活力，能有效吸引招聘官的目光，助力你在激烈的校招竞争中脱颖而出，成功斩获心仪的Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-ying-jie-sheng-xiao-zhao-ya-lan-mo-ban-preview.jpg",
+  "category": "校招通用",
+  "features": [
+    "雅致蓝调设计，提升专业度",
+    "模块化布局，信息清晰可见",
+    "突出教育背景和项目经验",
+    "适合无工作经验的应届生"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "经济学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "未指定",
+  "experience": "应届毕业生",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3471.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "校级三好学生",
+        "issuer": "北京大学",
+        "description": "因学业成绩优异和综合表现突出获得此荣誉"
+      },
+      {
+        "date": "2023-05",
+        "title": "ACM程序设计竞赛二等奖",
+        "issuer": "北京大学",
+        "description": "在校级ACM程序设计竞赛中表现出色，获得二等奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "MyBatis",
+          "RESTful API",
+          "Tomcat"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Maven",
+          "IntelliJ IDEA",
+          "VS Code",
+          "Linux"
+        ],
+        "category": "开发工具与平台"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "Scikit-learn",
+          "数据分析",
+          "模型优化"
+        ],
+        "category": "机器学习"
+      }
+    ],
+    "summary": "作为一名充满热情和求知欲的应届毕业生，我具备扎实的计算机科学基础和出色的学习能力。在校期间，我积极参与多个项目，熟练掌握了Java、Python等编程语言，并积累了丰富的项目开发和团队协作经验。我渴望将所学知识应用于实际工作，通过持续学习和不懈努力，为企业创造价值，实现个人职业成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2026-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>等，平均学分绩点（GPA）达到<strong>3.8/4.0</strong>。</li><li>积极参与学院组织的<strong>科研项目</strong>和<strong>技术讲座</strong>，拓宽专业视野，提升解决复杂问题的能力。</li><li>荣获<strong>校级三好学生</strong>荣誉称号，并在<strong>ACM程序设计竞赛</strong>中获得<strong>二等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于深度学习的智能推荐系统",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>负责<strong>系统架构设计</strong>和<strong>核心算法实现</strong>，基于Python与TensorFlow构建深度学习模型，实现用户行为预测与商品推荐。</li><li>收集并处理了<strong>超过10万条</strong>用户行为数据，通过<strong>特征工程</strong>将数据维度提升<strong>20%</strong>，有效提升模型训练效率。</li><li>优化推荐算法，使系统<strong>推荐准确率提升了15%</strong>，用户点击率提高了<strong>8%</strong>，并在期末项目评比中获得<strong>A+</strong>。</li><li>撰写项目报告，详细阐述了模型原理、实验过程与结果分析，展示了扎实的理论基础和实践能力。</li></ul>",
+        "organization": "北京大学（课程项目）"
+      },
+      {
+        "type": "project",
+        "title": "校园二手交易平台开发",
+        "endDate": "2024-01",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立设计并开发了基于<strong>Spring Boot</strong>后端框架和<strong>Vue.js</strong>前端框架的校园二手交易平台。</li><li>实现了用户注册登录、商品发布、浏览搜索、在线聊天、订单管理等核心功能模块。</li><li>采用<strong>MySQL</strong>数据库进行数据存储，并设计了高效的数据库表结构，确保数据访问速度和系统稳定性。</li><li>通过压力测试，系统支持<strong>500+并发用户</strong>，并在校内小范围测试中获得师生一致好评，用户反馈积极，日均活跃用户达<strong>[XX]</strong>人。</li></ul>",
+        "organization": "北京大学（个人项目）"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2024-09",
+        "startDate": "2023-09",
+        "description": "<ul><li>负责学生会<strong>官方网站的日常维护与功能迭代</strong>，主导完成了网站<strong>前端界面优化</strong>，提升用户体验<strong>[XX]%</strong>。</li><li>组织并指导部门成员进行<strong>编程技能培训</strong>，如Python入门、Web开发基础等，成功培训<strong>20余名</strong>学生。</li><li>策划并实施了<strong>3场</strong>大型校园技术分享活动，邀请行业专家进行讲座，参与人数累计超过<strong>500人次</strong>，极大地促进了校园技术交流氛围。</li><li>协调跨部门技术需求，为学生会各类活动提供技术支持，确保活动的顺利进行。</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "大学英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": "总分<strong>550</strong>分"
+      },
+      {
+        "date": "2022-12",
+        "name": "全国计算机等级考试二级C++",
+        "issuer": "教育部考试中心",
+        "description": "考核编程语言基础及应用能力"
+      }
+    ]
+  }
+}

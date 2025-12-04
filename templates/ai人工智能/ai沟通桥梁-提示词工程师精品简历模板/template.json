@@ -1,0 +1,138 @@
+{
+  "id": "470",
+  "title": "AI沟通桥梁：提示词工程师精品简历模板",
+  "description": "这款精品简历模板专为提示词工程师量身定制，突出您在AI沟通和模型优化方面的核心能力。模板设计简洁专业，重点展示您的提示词编写、AI模型交互、以及将复杂概念转化为清晰指令的能力，助您在AI领域脱颖而出，成为连接人类与AI的关键桥梁。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-ai-goutong-qiaoliang-tishi-ci-gongchengshi-jingpin-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出提示词工程核心技能",
+    "强调AI沟通与优化能力",
+    "专业简洁的排版设计",
+    "适应AIGC与AI开发领域"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "提示词工程师"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "提示词工程师",
+  "experience": "未指定",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/470.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-07",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践方面的突出表现。"
+      },
+      {
+        "date": "2021-11",
+        "title": "全国计算机软件设计大赛一等奖",
+        "issuer": "中国计算机学会",
+        "description": "凭借《基于AI的智能代码生成工具》项目获得殊荣，该工具集成了Prompt Engineering技术。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Prompt设计与优化",
+          "思维链（CoT）",
+          "少样本学习（Few-Shot）",
+          "Prompt自动化"
+        ],
+        "category": "Prompt Engineering"
+      },
+      {
+        "items": [
+          "GPT系列",
+          "LLaMA",
+          "文心一言",
+          "模型微调"
+        ],
+        "category": "大型语言模型（LLM）"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "Jupyter Notebook"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "文本生成",
+          "文本理解",
+          "情感分析",
+          "语义搜索"
+        ],
+        "category": "自然语言处理（NLP）"
+      },
+      {
+        "items": [
+          "A/B测试",
+          "模型评估指标",
+          "数据可视化",
+          "统计分析"
+        ],
+        "category": "数据分析与评估"
+      }
+    ],
+    "summary": "作为一名经验丰富的提示词工程师，我专注于通过创新和优化的Prompt工程技术，提升大型语言模型（LLM）的性能与应用效率。我具备深厚的AI技术背景，精通多种Prompt策略和模型调优方法，能够将复杂的业务需求转化为精准高效的AI输出。我致力于构建AI与人类沟通的桥梁，驱动企业在人工智能浪潮中实现卓越的业务增长和创新。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2023-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、机器学习等核心课程，深入理解大模型原理与应用。</li><li>参与多项国家级科研项目，专注于Prompt Engineering、模型微调及AI伦理研究。</li><li>毕业论文《基于对抗训练的Prompt鲁棒性增强研究》获得优秀论文奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级提示词工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责<strong>核心AI产品线</strong>的<strong>Prompt工程</strong>与优化，支撑多款<strong>亿级用户</strong>产品的AI功能迭代，包括智能客服、内容生成和个性化推荐。</li><li>主导设计并实施了<strong>Prompt自动化生成框架</strong>，将新功能AI集成效率提升<strong>30%</strong>，显著缩短了开发周期。</li><li>通过精细化<strong>Prompt调优</strong>，使<strong>内容生成模型</strong>的输出质量提升<strong>25%</strong>，用户满意度提高<strong>15%</strong>。</li><li>创新性地引入<strong>思维链（CoT）</strong>和<strong>少样本学习（Few-Shot Learning）</strong>策略，将复杂推理任务的准确率从<strong>70%</strong>提升至<strong>88%</strong>。</li><li>构建并维护<strong>Prompt库</strong>和<strong>评估体系</strong>，定期对模型性能进行<strong>量化分析</strong>，累计优化超过<strong>500+</strong>条高频Prompt，大幅降低了幻觉和偏见。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "AI研究助理（Prompt方向）",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>参与<strong>飞桨大模型</strong>的<strong>Prompt Engineering</strong>前沿研究，探索多模态Prompt在图像生成和文本理解中的应用。</li><li>协助开发<strong>Prompt评估工具</strong>，对不同Prompt策略下的模型输出进行<strong>量化分析</strong>，识别并修复了<strong>20%</strong>的常见模型偏误。</li><li>撰写并发布了<strong>Prompt Engineering技术白皮书</strong>，获得了内部广泛认可，为团队后续研究提供了重要参考。</li><li>通过对比实验，验证了<strong>Zero-Shot Prompting</strong>在特定任务上可将开发时间缩短<strong>10%</strong>，同时保持<strong>90%</strong>以上的准确率。</li></ul>",
+        "organization": "百度飞桨AI研究院"
+      },
+      {
+        "type": "project",
+        "title": "智能客服Prompt优化项目",
+        "endDate": "2023-03",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对某电商平台智能客服系统，设计并实施了一套<strong>Prompt优化方案</strong>，旨在提升问答准确率和用户满意度。</li><li>采用A/B测试方法，对比不同Prompt策略对用户问答效果的影响，最终使问题解决率提升<strong>18%</strong>，用户满意度提升<strong>12%</strong>。</li><li>利用<strong>结构化Prompt</strong>和<strong>上下文学习</strong>，有效减少了重复提问，平均对话轮次减少<strong>1.5</strong>轮。</li><li>项目成果被该电商平台采纳，并成功应用于其线上客服系统，降低了<strong>10%</strong>的人工客服介入率。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "Google AI Prompt Engineering Specialist",
+        "issuer": "Google",
+        "description": "专注于Prompt设计、优化与评估，掌握大模型应用的最佳实践。"
+      }
+    ]
+  }
+}

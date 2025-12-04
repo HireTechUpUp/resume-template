@@ -1,0 +1,154 @@
+{
+  "id": "404",
+  "title": "现代简约风建筑设计师简历模板：打造专业与艺术并存的个人名片",
+  "description": "这款现代简约风格的建筑设计师简历模板，专为追求专业与艺术感并存的建筑设计师量身定制。模板采用清晰的排版和现代设计元素，突出项目经验、设计理念和专业技能。无论是应届生、资深设计师还是转行者，都能通过此模板有效展示个人优势，助力获得心仪的建筑设计职位。简洁大气的设计风格，确保您的简历在众多候选人中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-xiandai-jianyi-feng-jianzhusheijshi-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "现代简约设计，突出专业与艺术感",
+    "项目经验模块优化，清晰展示设计成果",
+    "技能与工具列表，快速呈现专业能力",
+    "适应不同经验级别，可灵活调整内容",
+    "易于编辑和个性化定制"
+  ],
+  "tags": [
+    "设计师简历",
+    "房地产",
+    "1-3年经验",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "建筑设计师",
+  "experience": "不限",
+  "industry": "房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/404.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "上海市优秀建筑设计奖（提名）",
+        "issuer": "上海市建筑学会",
+        "description": "凭借在“城市文化中心项目”中的创新设计与卓越表现获得提名。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中国教育部",
+        "description": "因在建筑学专业学习中成绩优异，综合表现突出而获得此项殊荣。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业设计",
+        "issuer": "同济大学",
+        "description": "硕士毕业设计“绿色生态住宅小区规划设计”获得评审团高度认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "AutoCAD",
+          "Revit (BIM)",
+          "SketchUp",
+          "Rhino",
+          "Grasshopper"
+        ],
+        "category": "建筑设计软件"
+      },
+      {
+        "items": [
+          "Lumion",
+          "V-Ray",
+          "Enscape",
+          "Photoshop",
+          "InDesign"
+        ],
+        "category": "渲染与表现"
+      },
+      {
+        "items": [
+          "建筑美学",
+          "人体工程学",
+          "城市规划理论",
+          "建筑法规",
+          "绿色建筑标准"
+        ],
+        "category": "设计理论与规范"
+      },
+      {
+        "items": [
+          "项目全生命周期管理",
+          "跨专业协调",
+          "团队领导",
+          "沟通谈判"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深建筑设计师，拥有深厚的建筑美学功底与扎实的工程技术背景，擅长将创新理念融入实际项目，并精通从概念设计到施工图落地的全过程。熟练运用BIM、Rhino、Grasshopper等前沿设计工具，致力于实现设计与功能的完美平衡。具备优秀的团队协作与沟通能力，期望在充满挑战的设计项目中贡献专业知识并实现职业发展。",
+    "education": [
+      {
+        "major": "建筑设计及其理论",
+        "degree": "建筑学硕士",
+        "school": "同济大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：建筑设计原理、城市规划、建筑结构、建筑历史与理论、绿色建筑技术等。</li><li>荣获<strong>“优秀毕业设计”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li><li>参与多项校级科研项目，在<strong>BIM技术</strong>应用于复杂建筑形态方面积累了实践经验。</li></ul>"
+      },
+      {
+        "major": "建筑学",
+        "degree": "建筑学学士",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习建筑设计、城乡规划、建筑历史等专业知识。</li><li>连续四年获得<strong>“校级优秀学生”</strong>称号。</li><li>参与<strong>“清华大学建筑系暑期海外交流项目”</strong>，赴欧洲考察现代建筑。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级建筑设计师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导或参与完成<strong>10+</strong>个大型公共建筑和商业综合体项目，累计设计面积超过<strong>50万平方米</strong>，其中<strong>3个项目</strong>已投入使用并获得市场高度认可。</li><li>负责项目全生命周期的设计管理，从概念方案、扩初、施工图到现场配合，确保设计意图的精准传达与实施。</li><li>在<strong>“上海陆家嘴金融中心项目”</strong>中，提出创新的幕墙系统设计方案，成功将建筑能耗降低<strong>15%</strong>，并获得业主高度赞扬。</li><li>利用<strong>BIM技术</strong>进行设计深化和碰撞检测，有效减少施工阶段的返工率<strong>20%</strong>，提升了项目效率。</li><li>指导并培养<strong>3名</strong>初级设计师，提升团队整体设计水平和项目交付能力。</li></ul>",
+        "organization": "上海华东建筑设计研究院有限公司"
+      },
+      {
+        "type": "project",
+        "title": "城市文化中心项目",
+        "endDate": "2023-12",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为核心设计师，负责<strong>城市文化中心项目</strong>的概念设计及扩初设计，项目总建筑面积<strong>8万平方米</strong>，旨在打造城市新地标。</li><li>深入研究当地文化特色，将地域元素融入建筑形态与空间布局，使其与城市文脉紧密结合。</li><li>运用<strong>Rhino、Grasshopper</strong>进行复杂曲面优化，提升设计表达的精准性和效率，完成<strong>20+</strong>版设计迭代。</li><li>协调结构、设备、幕墙等专业团队，确保设计方案的完整性、经济性和可实施性，成功通过初步设计审查。</li><li>项目方案获得<strong>“上海市优秀建筑设计奖”</strong>提名，提升公司品牌影响力。</li></ul>",
+        "organization": "上海华东建筑设计研究院有限公司"
+      },
+      {
+        "type": "project",
+        "title": "绿色生态住宅小区规划设计",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>独立完成<strong>绿色生态住宅小区</strong>的总体规划及单体建筑设计，旨在探索可持续发展理念在居住建筑中的应用。</li><li>分析气候数据与场地条件，设计被动式节能策略，如自然通风、采光优化，并通过模拟软件验证，预计可降低建筑能耗<strong>25%</strong>。</li><li>创新性地提出<strong>雨水收集与中水回用系统</strong>，预计可节约小区用水量<strong>30%</strong>，提升环境效益。</li><li>运用<strong>Lumion</strong>进行高质量渲染，清晰呈现设计理念与效果，获得<strong>“优秀毕业设计”</strong>荣誉。</li></ul>",
+        "organization": "同济大学 (硕士毕业设计)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "国家一级注册建筑师",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": "具备从事大型复杂建筑项目设计及管理资格。"
+      },
+      {
+        "date": "2022-08",
+        "name": "LEED AP BD+C (绿色建筑认证专家)",
+        "issuer": "美国绿色建筑委员会 (USGBC)",
+        "description": "熟练掌握绿色建筑设计原则和LEED认证体系。"
+      }
+    ]
+  }
+}

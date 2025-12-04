@@ -1,0 +1,151 @@
+{
+  "id": "291",
+  "title": "【大学生专属】应届生/实习生高效求职简历模板",
+  "description": "本模板专为大学生、应届毕业生及实习生设计，版面简洁大气，重点突出项目经验、实习经历和教育背景，助你轻松应对校招和实习申请，展现个人优势，提升求职成功率。特别优化了教育背景和项目经验模块，更符合大学生求职特点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-daxuesheng-zhuan%20shu-yingjiesheng-shixi-qiuzhi-jianli-muban-preview.jpg",
+  "category": "大学生",
+  "features": [
+    "专为大学生优化，突出教育背景与项目经验",
+    "简洁大气设计，适配各类求职场景",
+    "可编辑性强，轻松填充个人信息",
+    "支持多格式导出，方便线上投递"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "工学类",
+    "理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生",
+  "experience": "应届生/实习生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/291.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生会工作中表现突出，积极服务师生，为校园建设做出贡献。"
+      },
+      {
+        "date": "2023-09",
+        "title": "三等奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业上取得优异成绩，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "React.js",
+          "Vue.js"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Flask",
+          "Spring Boot",
+          "Node.js"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "Jupyter Notebook"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Matplotlib"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "作为一名充满活力的大学生，我积极投身于技术学习和实践，尤其在前端开发和数据分析领域展现出浓厚兴趣和扎实基础。我具备快速学习能力、优秀的团队协作精神和解决问题的能力。渴望将所学知识应用于实际项目，通过创新思维和不懈努力，为团队贡献价值，并在此过程中不断提升个人专业技能和职业素养。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、数据库原理、软件工程、人工智能导论等。</li><li>连续两年获得<strong>校级奖学金</strong>，学习成绩位列专业前<strong>10%</strong>。</li><li>积极参与各类学术讲座和研讨会，拓宽专业视野。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能简历生成系统开发",
+        "endDate": "2023-12",
+        "startDate": "2023-10",
+        "description": "<ul><li><strong>项目背景</strong>：针对传统简历制作耗时费力、缺乏个性化的问题，设计并开发了一款基于自然语言处理技术的智能简历生成系统。</li><li><strong>个人角色</strong>：作为核心开发者，负责系统的前后端设计与实现，包括用户界面、数据存储和简历内容生成逻辑。</li><li><strong>技术栈</strong>：前端采用<strong>React.js</strong>和<strong>Ant Design</strong>，后端使用<strong>Python Flask</strong>框架，结合<strong>NLP</strong>模型（如BERT）进行文本分析与生成。</li><li><strong>核心贡献</strong>：<br><ul><li>设计并实现了模块化简历模板引擎，支持用户自定义和动态内容填充，提升了用户体验<strong>30%</strong>。</li><li>集成关键词提取和语法优化功能，使生成简历的专业度提升<strong>25%</strong>，减少了用户修改时间。</li><li>进行了单元测试和集成测试，确保系统稳定性，代码覆盖率达到<strong>85%</strong>。</li></ul></li><li><strong>项目成果</strong>：系统上线后，累计服务用户超过<strong>200</strong>人次，用户反馈积极，平均简历生成时间缩短至<strong>5分钟</strong>内。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部干事",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责学生会官方网站的日常维护与功能迭代，确保网站稳定运行，访问量提升<strong>15%</strong>。</li><li>参与组织并实施了<strong>3</strong>场大型校园技术讲座和编程竞赛，吸引超过<strong>500</strong>名学生参与。</li><li>协助开发和维护学生会内部管理系统，提升了部门间协作效率<strong>20%</strong>。</li><li>积极主动地学习并应用新技术，为学生会的信息化建设贡献力量。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "志愿者",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>参与社区老年人数字技能普及项目，协助<strong>30</strong>余位老年人学习智能手机操作和网络安全知识。</li><li>组织并参与了<strong>5</strong>次社区环保活动，提升了社区居民的环保意识。</li><li>展现出良好的沟通能力和耐心，获得了社区居民的一致好评。</li></ul>",
+        "organization": "社区服务中心"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级C语言",
+        "issuer": "教育部考试中心",
+        "description": "掌握C语言程序设计基础，具备解决一般计算问题的能力。"
+      },
+      {
+        "date": "2022-06",
+        "name": "英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语阅读、听力、口语和写作能力。"
+      }
+    ]
+  }
+}

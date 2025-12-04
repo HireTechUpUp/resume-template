@@ -1,0 +1,144 @@
+{
+  "id": "803",
+  "title": "服务设计师求职优选简历模板：打造用户体验核心竞争力",
+  "description": "本服务设计师简历模板专为追求卓越用户体验和流程优化的专业人士打造。模板设计注重突出服务设计方法论、用户研究、原型构建及跨职能协作能力，帮助求职者清晰展示其在服务蓝图、旅程图绘制和痛点解决方案上的实战经验。排版简洁大气，信息层级分明，确保HR能快速捕捉核心优势，是服务设计师、用户体验设计师和产品设计师转岗的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-fuwu-shejishi-qiuzhi-youxuan-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出服务设计核心技能与方法论",
+    "优化项目经验展示，强调用户体验成果",
+    "简洁专业排版，提升简历阅读效率",
+    "适用于不同经验阶段的服务设计人才",
+    "预留作品集链接入口，方便展示项目细节"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历"
+  ],
+  "primaryTag": "互联网",
+  "position": "服务设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/803.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "蚂蚁金服“年度优秀设计师”",
+        "issuer": "蚂蚁金服",
+        "description": "表彰在“社区服务助手”项目中，通过卓越的服务设计能力，显著提升用户体验和业务指标。"
+      },
+      {
+        "date": "2020-09",
+        "title": "平安科技“创新设计奖”",
+        "issuer": "平安科技",
+        "description": "奖励在“智能投顾”服务设计中，提出创新解决方案并取得良好业务成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "服务蓝图",
+          "用户旅程图",
+          "触点设计",
+          "价值主张设计"
+        ],
+        "category": "服务设计"
+      },
+      {
+        "items": [
+          "定性研究",
+          "定量研究",
+          "用户访谈",
+          "可用性测试"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Miro"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "设计冲刺",
+          "系统思维",
+          "同理心设计",
+          "迭代设计"
+        ],
+        "category": "设计思维"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "SQL",
+          "数据可视化",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "资深服务设计师，在金融与科技领域拥有<strong>5年</strong>以上经验。擅长通过<strong>用户研究</strong>、<strong>服务蓝图绘制</strong>和<strong>系统思维</strong>，将复杂业务流程转化为流畅、高效的用户体验。主导并优化多项服务设计项目，实现用户满意度提升<strong>15%</strong>、运营效率提升<strong>20%</strong>的显著成果。致力于通过创新设计驱动业务增长。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修服务设计、交互设计、用户体验研究等前沿课程，奠定扎实的设计理论基础。</li><li>参与多项校企合作项目，将理论知识应用于实际商业场景，提升解决复杂问题的能力。</li><li>荣获<strong>“优秀毕业论文”</strong>称号，研究方向为<strong>“智慧城市服务设计创新”</strong>。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习工业设计、人机工程学、设计心理学等课程，培养全面的设计素养。</li><li>积极参与各类设计竞赛与实践项目，获得<strong>“全国大学生工业设计大赛”三等奖</strong>。</li><li>担任班级学习委员，组织多次学术分享活动，提升团队协作与沟通能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级服务设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>支付宝“便民生活”</strong>板块的服务设计与体验优化。通过<strong>用户调研</strong>、<strong>数据分析</strong>（如用户行为路径、转化率等），识别用户痛点与业务增长机会。</li><li>主导设计并落地<strong>“社区服务助手”</strong>项目，从<strong>服务蓝图</strong>、<strong>用户旅程</strong>到产品原型全流程负责。上线后，该服务月活用户增长<strong>20%</strong>，用户满意度提升<strong>15%</strong>。</li><li>创新性引入<strong>AI智能客服</strong>与人工服务协同机制，优化线上咨询流程，将用户问题解决效率提升<strong>30%</strong>，同时降低客服人力成本<strong>10%</strong>。</li><li>与产品、技术、运营团队紧密协作，确保设计方案的可行性与落地效果，有效推动跨部门协作效率提升<strong>25%</strong>。</li><li>沉淀服务设计方法论与工具集，组织内部培训，提升团队整体服务设计能力。</li></ul>",
+        "organization": "蚂蚁金服"
+      },
+      {
+        "type": "work",
+        "title": "服务设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>平安银行App</strong>的财富管理服务设计，通过<strong>竞品分析</strong>和<strong>专家访谈</strong>，挖掘潜在服务机会。</li><li>负责<strong>“智能投顾”服务</strong>的用户体验设计，包括用户旅程梳理、信息架构设计、原型与交互设计。上线后，该服务的新增用户转化率提升<strong>12%</strong>。</li><li>通过服务触点优化，将线下网点与线上服务的融合度提升，降低用户办理业务等待时间<strong>18%</strong>。</li><li>协同业务方进行需求评审，确保设计方案与业务目标高度一致，并推动设计成果的顺利交付。</li><li>定期进行设计复盘与效果评估，根据用户反馈和数据指标持续迭代优化服务设计。</li></ul>",
+        "organization": "平安科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "用户体验设计专业认证（CUXD）",
+        "issuer": "国际UXPA",
+        "description": "证明在用户体验设计领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2022-06",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum.org",
+        "description": "掌握敏捷开发方法论，提升在跨职能团队中的协作与项目管理能力。"
+      }
+    ]
+  }
+}

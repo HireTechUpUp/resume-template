@@ -1,0 +1,167 @@
+{
+  "id": "2077",
+  "title": "嵌入式开发工程师精品简历模板：助您锁定高薪职位",
+  "description": "本嵌入式开发工程师简历模板专为求职嵌入式领域的技术人才设计。模板结构清晰，重点突出项目经验、技术栈和解决问题的能力，旨在帮助您高效展示专业技能，吸引招聘官注意，顺利获得面试机会。适用于有一定项目经验的嵌入式软件、硬件或固件开发工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-qianrushi-kaifa-gongchengshi-jingpin-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目经验与成果",
+    "强化技术栈与技能列表",
+    "简洁专业的设计风格",
+    "易于定制与内容填充",
+    "适配多种嵌入式领域职位"
+  ],
+  "tags": [
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "嵌入式开发工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2077.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "华为技术有限公司",
+        "description": "表彰在智能穿戴产品固件开发与低功耗优化方面做出的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "技术创新奖",
+        "issuer": "小米科技有限责任公司",
+        "description": "奖励在BLE Mesh网络通信协议栈优化项目中展现的卓越技术能力和创新思维。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ARM Cortex-M",
+          "STM32",
+          "ESP32",
+          "Arduino"
+        ],
+        "category": "嵌入式平台"
+      },
+      {
+        "items": [
+          "FreeRTOS",
+          "LiteOS",
+          "Linux",
+          "µC/OS"
+        ],
+        "category": "操作系统/RTOS"
+      },
+      {
+        "items": [
+          "UART",
+          "SPI",
+          "I2C",
+          "CAN",
+          "BLE",
+          "Wi-Fi",
+          "MQTT",
+          "TCP/IP"
+        ],
+        "category": "通信协议"
+      },
+      {
+        "items": [
+          "Keil MDK",
+          "IAR Embedded Workbench",
+          "VS Code",
+          "Git",
+          "Jira"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "JTAG/SWD",
+          "逻辑分析仪",
+          "示波器",
+          "万用表"
+        ],
+        "category": "硬件调试"
+      }
+    ],
+    "summary": "资深嵌入式开发工程师，在软硬件协同设计、固件开发和系统优化方面拥有<strong>5年</strong>以上经验。精通C/C++语言，熟练运用主流MCU平台和RTOS，具备从需求分析到���品交付的全栈开发能力。致力于通过技术创新提升产品性能和用户体验，寻求在<strong>嵌入式开发工程师</strong>领域持续突破。过往项目成功提升系统稳定性<strong>20%</strong>并降低功耗<strong>15%</strong>，展现卓越的问题解决和项目管理能力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京理工大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：嵌入式系统原理与应用、操作系统、数据结构与算法、计算机网络、数字信号处理。</li><li>研究方向：基于ARM架构的嵌入式系统性能优化。</li><li>获得<strong>“优秀毕业生”</strong>称号。</li></ul>"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：电路分析、模拟电子技术、数字电子技术、单片机原理与应用。</li><li>参与<strong>“智能家居控制系统”</strong>项目，负责硬件选型与底层驱动开发。</li><li>连续四年获得<strong>“校级奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级嵌入式软件工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>智能穿戴设备</strong>的核心固件开发与优化，主导多款产品的<strong>低功耗设计</strong>与<strong>性能提升</strong>，使设备续航时间平均延长<strong>20%</strong>。</li><li>基于<strong>RTOS（如LiteOS、FreeRTOS）</strong>进行系统级软件架构设计与实现，确保系统高并发、高稳定性，通过优化任务调度和内存管理，系统响应速度提升<strong>15%</strong>。</li><li>深入参与<strong>硬件选型评估</strong>与<strong>驱动开发</strong>，成功适配多种传感器（IMU、心率传感器等）和通信模块（BLE、Wi-Fi），确保硬件功能稳定运行。</li><li>主导解决复杂系统级Bug，通过<strong>JTAG/SWD调试</strong>、<strong>逻辑分析仪</strong>等工具进行问题定位与分析，平均缩短问题解决周期<strong>30%</strong>。</li><li>负责<strong>OTA固件升级模块</strong>的开发与维护，确保升级成功率达到<strong>99.5%</strong>，提升用户体验。</li><li>撰写详细设计文档、测试用例和用户手册，确保项目文档规范化和可追溯性。</li></ul>",
+        "organization": "华为技术有限公司"
+      },
+      {
+        "type": "work",
+        "title": "嵌入式软件工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>智能家居IoT设备</strong>的嵌入式软件开发，负责<strong>MCU（如STM32、ESP32）</strong>的底层驱动编写与应用层逻辑实现。</li><li>完成<strong>BLE Mesh网络</strong>通信协议栈的集成与优化，实现设备间<strong>稳定互联</strong>，降低通信延迟<strong>10%</strong>。</li><li>协助硬件工程师进行<strong>电路板调试</strong>与<strong>功能验证</strong>，发现并解决多项软硬件协同问题，提高产品一次性通过率<strong>25%</strong>。</li><li>负责产品测试工具的开发与维护，使用<strong>Python</strong>编写自动化测试脚本，提升测试效率<strong>40%</strong>。</li><li>维护并优化现有代码库，引入<strong>静态代码分析工具</strong>，减少潜在Bug数量<strong>15%</strong>。</li></ul>",
+        "organization": "小米科技有限责任公司"
+      },
+      {
+        "type": "project",
+        "title": "基于ARM Cortex-M的智能环境监测系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对室内环境质量监控需求，设计并实现一套低成本、高精度的智能环境监测系统。</li><li><strong>个人角色：</strong>独立负责系统硬件选型、固件开发与云端数据交互。</li><li><strong>技术栈：</strong>STM32F4系列MCU，FreeRTOS，MQTT协议，DHT11温湿度传感器，MQ-2气体传感器。</li><li><strong>项目成果：</strong><ul><li>成功实现多传感器数据采集、本地处理与通过MQTT上传至云平台（阿里云IoT）。</li><li>开发了基于FreeRTOS的多任务并发处理机制，确保数据采集与网络通信的实时性与稳定性。</li><li>实现了<strong>低功耗模式</strong>，系统在待机模式下功耗降低<strong>70%</strong>，延长电池使用寿命。</li><li>搭建了简单的数据可视化界面，用户可通过网页实时查看环境数据。</li></ul></li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "ARM Cortex-M开发工程师认证",
+        "issuer": "ARM公司",
+        "description": "证明具备ARM Cortex-M系列微控制器的高级开发与调试技能。"
+      },
+      {
+        "date": "2019-10",
+        "name": "嵌入式系统工程师（高级）",
+        "issuer": "中国电子学会",
+        "description": "国家级认证，涵盖嵌入式系统设计、开发、测试与维护的全面知识体系。"
+      }
+    ]
+  }
+}

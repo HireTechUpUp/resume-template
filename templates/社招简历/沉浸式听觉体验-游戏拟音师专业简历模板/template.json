@@ -1,0 +1,138 @@
+{
+  "id": "1196",
+  "title": "沉浸式听觉体验：游戏拟音师专业简历模板",
+  "description": "此模板专为游戏行业的拟音师量身定制，强调声音设计、音效合成和音频后期处理能力。设计风格简洁专业，突出作品集链接和项目经验，帮助拟音师清晰展示其在游戏音效创作方面的独特才华和技术专长，助力求职者在竞争激烈的游戏行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-you-xi-ni-yin-shi-zhuan-ye-jian-li-mo-ban-preview.jpg",
+  "category": "专业技能类",
+  "features": [
+    "突出作品集展示，直观呈现音效作品",
+    "强调项目经验，细致描述参与游戏项目",
+    "技能专区细分，展现音频软件和技术掌握度",
+    "简洁专业设计，符合游戏行业创意氛围",
+    "易于编辑和定制，快速适应不同公司要求"
+  ],
+  "tags": [
+    "设计师简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏拟音师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1196.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-11",
+        "title": "全国大学生音频设计大赛一等奖",
+        "issuer": "中国音响学会",
+        "description": "凭借原创游戏音频作品《遗迹探秘》获得全国大学生音频设计大赛一等奖。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国传媒大学",
+        "description": "因学业成绩优异及在专业领域的突出表现获得此荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Pro Tools",
+          "Ableton Live",
+          "Reaper",
+          "Audition",
+          "iZotope RX"
+        ],
+        "category": "音频软件与工具"
+      },
+      {
+        "items": [
+          "Wwise",
+          "FMOD Studio",
+          "Unity Audio",
+          "Unreal Engine Audio"
+        ],
+        "category": "游戏音频引擎/中间件"
+      },
+      {
+        "items": [
+          "声音合成",
+          "混音",
+          "母带处理",
+          "环境音设计",
+          "武器音效设计"
+        ],
+        "category": "音效设计与制作"
+      },
+      {
+        "items": [
+          "游戏引擎集成",
+          "版本控制（Git）",
+          "项目管理（Jira）",
+          "跨部门沟通"
+        ],
+        "category": "游戏开发与协作"
+      }
+    ],
+    "summary": "资深游戏拟音师，在游戏音频设计领域拥有五年以上经验，精通音频制作、音效合成与游戏引擎集成。擅长根据游戏世界观和玩法设计独特且富有沉浸感的音效，通过声音叙事提升玩家体验。具备出色的团队协作能力和项目管理能力，致力于为高品质游戏提供卓���的听觉盛宴。",
+    "education": [
+      {
+        "major": "录音艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修声音设计、数字音频工作站（DAW）操作、音效合成与后期制作。</li><li>深入研究游戏音频的理论与实践，包括交互式音效设计、音频引擎集成。</li><li>参与多项校级科研项目，探索虚拟现实（VR）与增强现实（AR）中的空间音频应用。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏拟音师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多款S级移动游戏（如《和平精英》）的整体音频设计与制作，主导核心音效库的构建和优化，有效提升游戏<strong>沉浸感达20%</strong>。</li><li>独立完成从概念到落地的全流程音效制作，包括环境音、武器音效、角色语音处理、UI音效等，确保音效风格与游戏美术高度统一。</li><li>与策划、程序、美术团队紧密协作，将音效精准集成至<strong>Unreal Engine</strong>和<strong>Unity</strong>引擎，并使用<strong>Wwise</strong>和<strong>FMOD</strong>进行音频中间件调试与优化，减少音频资源占用<strong>15%</strong>。</li><li>创新性地引入<strong>程序化音效生成技术</strong>，为特定场景和互动元素实现动态音效，获得玩家广泛好评，用户反馈满意度提升<strong>10%</strong>。</li><li>指导并培训初级拟音师和实习生，建立标准化工作流程，提升团队整体效率<strong>25%</strong>。</li><li>针对游戏版本更新和用户反馈，持续迭代优化音效表现，累计完成<strong>500+</strong>条音效资产的更新与维护。</li></ul>",
+        "organization": "腾讯光子工作室群"
+      },
+      {
+        "type": "project",
+        "title": "《星际探险：失落的文明》音效设计与实现",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为核心音频设计师，负责一款科幻题材独立游戏的全部音效设计与制作，包括宇宙飞船引擎声、外星生物叫声、高科技武器音效等。</li><li>运用<strong>Pro Tools</strong>和<strong>Ableton Live</strong>进行多层音效合成与精细混音，营造出独特的宇宙氛围和紧张刺激的战斗体验。</li><li>通过<strong>Wwise</strong>音频中间件，实现复杂的声音事件系统和交互式音乐系统，根据游戏进程动态调整音效，提升玩家代入感。</li><li>优化音频文件大小，确保在低端设备上也能流畅运行，最终音频包体大小控制在<strong>100MB</strong>以内，比同类游戏减少<strong>30%</strong>。</li><li>项目上线后，音效获得<strong>IGN</strong>等媒体高度评价，被誉为“<strong>年度最佳音效设计</strong>之一”。</li></ul>",
+        "organization": "独立游戏项目"
+      },
+      {
+        "type": "internship",
+        "title": "音频实习生",
+        "endDate": "2021-03",
+        "startDate": "2020-07",
+        "description": "<ul><li>协助高级拟音师进行游戏音效素材的整理、分类与初步编辑，参与《原神》部分场景的环境音录制与后期处理。</li><li>学习并实践<strong>Unity</strong>引擎中音频组件的配置与调试，负责部分UI音效的导入与基础事件绑定。</li><li>参与音频测试与Bug修复，协助定位并解决<strong>10+</strong>个游戏音频异常问题。</li><li>熟悉游戏开发流程，掌握团队协作工具如<strong>Jira</strong>和<strong>Confluence</strong>的使用。</li></ul>",
+        "organization": "米哈游"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Wwise Certificated User",
+        "issuer": "Audiokinetic",
+        "description": "获得Wwise官方认证，具备熟练运用Wwise进行游戏音频集成与优化的能力。"
+      },
+      {
+        "date": "2021-01",
+        "name": "Pro Tools Expert Certification",
+        "issuer": "Avid Technology",
+        "description": "掌握Pro Tools高级操作技巧，包括混音、母带处理及后期制作。"
+      }
+    ]
+  }
+}

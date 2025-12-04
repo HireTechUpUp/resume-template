@@ -1,0 +1,145 @@
+{
+  "id": "2404",
+  "title": "科研突破：医药生物研发科学家专业简历模板",
+  "description": "本模板专为医药/生物领域的研发科学家量身定制，突出科研成果、项目经验和专业技能。布局清晰，强调数据与量化成果，助力您在竞争激烈的生命科学领域脱颖而出，获得心仪的研发职位。适用于药企、生物科技公司、CRO等机构的研发岗位申请。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-35-showcase-yiyao-shengwu-yanfa-kexuejia-jianli-muban-preview.jpg",
+  "category": "行业模板",
+  "features": [
+    "突出科研项目与成果量化展示",
+    "专业学术背景与论文发表专区",
+    "强调实验技能与数据分析能力",
+    "适配医药生物行业招聘偏好"
+  ],
+  "tags": [
+    "医疗行业",
+    "医学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "研发科学家",
+  "experience": "不限",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2404.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "中国教育部",
+        "description": "授予在学业和科研方面表现突出的优秀博士研究生"
+      },
+      {
+        "date": "2020-07",
+        "title": "优秀博士毕业生",
+        "issuer": "中国科学院上海生命科学研究院",
+        "description": "表彰在博士期间取得卓越科研成果和综合表现的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "基因编辑 (CRISPR/Cas9)",
+          "PCR/qPCR",
+          "Western Blot",
+          "ELISA",
+          "流式细胞术"
+        ],
+        "category": "分子生物学"
+      },
+      {
+        "items": [
+          "细胞培养",
+          "细胞功能检测",
+          "原代细胞分离",
+          "高通量筛选"
+        ],
+        "category": "细胞生物学"
+      },
+      {
+        "items": [
+          "药物靶点发现",
+          "药效学评价",
+          "PK/PD研究",
+          "动物模型构建"
+        ],
+        "category": "药理学"
+      },
+      {
+        "items": [
+          "GraphPad Prism",
+          "FlowJo",
+          "R语言 (基础)",
+          "SPSS"
+        ],
+        "category": "数据分析与统计"
+      },
+      {
+        "items": [
+          "实验设计",
+          "项目规划",
+          "团队协作",
+          "报告撰写"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深研发科学家，专注于生物医药领域新药研发与转化研究，具备深厚的分子生物学、细胞生物学及药理学背景。在药物靶点发现、机制研究及临床前候选药物筛选方面拥有丰富的实践经验和突出成果。熟练掌握高通量筛选、基因编辑、动物模型构建等先进技术，致力于将前沿科学发现转化为创新疗法。",
+    "education": [
+      {
+        "major": "分子生物学",
+        "degree": "博士",
+        "school": "中国科学院上海生命科学研究院",
+        "endDate": "2020-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主攻<strong>肿瘤免疫治疗</strong>机制研究，深入探索肿瘤微环境与免疫细胞相互作用</li><li>完成博士论文《新型免疫检查点抑制剂的发现与机制研究》，成果发表于<strong>Nature Medicine</strong>，引用量超过<strong>200次</strong></li><li>获得<strong>国家奖学金</strong>及<strong>优秀博士毕业生</strong>荣誉</li></ul>"
+      },
+      {
+        "major": "生物科学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2015-07",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习生物化学、细胞生物学、遗传学等核心课程，GPA排名<strong>前5%</strong></li><li>参与国家级大学生创新创业项目《基于CRISPR/Cas9的基因编辑技术优化》，成功构建<strong>3种</strong>基因敲除细胞系</li><li>荣获<strong>校级优秀学生干部</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级研发科学家",
+        "endDate": "2024-07",
+        "startDate": "2020-08",
+        "description": "<ul><li>深度参与<strong>3个</strong>肿瘤免疫新药项目的临床前研发，主导其中<strong>1个</strong>项目的靶点验证与早期筛选，成功将<strong>1个</strong>候选药物推进至IND申报阶段，将新药研发周期缩短了<strong>10%</strong>。</li><li>负责高通量筛选平台搭建与优化，引入自动化液体处理系统，将单次筛选通量提升<strong>5倍</strong>，每周可处理<strong>10万+</strong>化合物库。</li><li>设计并执行多项体内外药效学实验，包括PDX模型、人源化小鼠模型等，为药物筛选和优化提供关键数据支持，成功验证<strong>2个</strong>潜在候选分子的体内活性。</li><li>领导跨部门协作，与生物信息学团队紧密合作，利用大数据分析辅助靶点发现和生物标志物鉴定，识别了<strong>5个</strong>潜在生物标志物。</li><li>撰写并发表高质量学术论文<strong>5篇</strong>，其中<strong>3篇</strong>为第一作者或共同第一作者，累计影响因子超过<strong>60</strong>。</li></ul>",
+        "organization": "恒瑞医药"
+      },
+      {
+        "type": "project",
+        "title": "新型肿瘤免疫检查点抑制剂发现与机制研究",
+        "endDate": "2020-06",
+        "startDate": "2017-03",
+        "description": "<ul><li>作为核心研究员，通过<strong>高通量筛选</strong>和<strong>siRNA文库筛选</strong>，发现<strong>1个</strong>具有潜在免疫检查点抑制活性的新型分子。</li><li>利用<strong>CRISPR/Cas9基因编辑技术</strong>，在体外细胞系和体内动物模型中深入解析该分子的作用机制，明确其对T细胞活化和肿瘤微环境的调控作用。</li><li>独立完成所有关键实验设计、数据分析及结果解读，成功在小鼠肿瘤模型中证明该分子的<strong>肿瘤抑制效果达到70%</strong>，为后续药物开发奠定基础。</li><li>项目成果发表于<strong>国际顶级期刊Nature Medicine</strong>，并被引用超过<strong>200次</strong>，为肿瘤免疫治疗领域提供了新的思路。</li></ul>",
+        "organization": "中国科学院上海生命科学研究院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "GLP规范培训认证",
+        "issuer": "中国食品药品检定研究院",
+        "description": "熟练掌握药物非临床研究质量管理规范，确保实验数据的可靠性和合规性"
+      },
+      {
+        "date": "2020-10",
+        "name": "动物实验操作许可证",
+        "issuer": "上海市实验动物管理办公室",
+        "description": "具备在生物安全二级实验室进行动物实验的资质"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "786",
+  "title": "AI产品经理专属简历模板：助您抢占AI时代先机",
+  "description": "本AI产品经理简历模板专为AI领域的产品专家设计，突出您在人工智能、机器学习、大数据等方面的专业能力和项目经验。模板结构清晰，排版专业，旨在帮助您快速吸引招聘官的注意，精准展示您的AI产品规划、需求分析、项目管理和团队协作能力，助您在激烈的AI人才竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-ai-chanpin-jingli-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI专业技能突出展示区",
+    "项目经验量化成果呈现",
+    "产品思维与商业洞察强调",
+    "适应AI行业最新趋势",
+    "简洁专业排版，易于阅读"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AI产品经理",
+  "experience": "未指定",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/786.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司年度优秀员工",
+        "issuer": "某知名互联网公司",
+        "description": "表彰在AI产品研发和业务增长方面的突出贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间学业成绩优异，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "AI技术选型",
+          "产品路线图",
+          "数据驱动",
+          "A/B测试"
+        ],
+        "category": "AI产品设计"
+      },
+      {
+        "items": [
+          "大语言模型(LLM)",
+          "自然语言处理(NLP)",
+          "计算机视觉(CV)",
+          "机器学习",
+          "深度学习"
+        ],
+        "category": "AI技术领域"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "Jira",
+          "Confluence",
+          "SQL"
+        ],
+        "category": "产品管理工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "跨团队协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "数据埋点",
+          "用户行为分析",
+          "Python",
+          "Tableau"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "资深AI产品经理，专注于将复杂的人工智能技术转化为用户友好的产品解决方案。具备从市场调研、需求分析、产品设计到项目落地的全链路管理能力，擅长跨职能团队协作，驱动产品创新与业务增长。在自然语言处理、计算机视觉等领域拥有深厚积累，致���于通过AI赋能提升用户体验和运营效率。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2020-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法、软件工程等核心课程。</li><li>参与多项科研项目，重点研究<strong>深度学习在自然语言处理</strong>中的应用。</li><li>以优异成绩毕业，获得优秀毕业生称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI产品经理",
+        "endDate": "2024-05",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责公司核心AI产品的全生命周期管理，包括市场调研、需求分析、产品设计、研发协调及上线运营。深入分析用户痛点与业务需求，撰写详细产品需求文档（PRD）和用户故事。</li><li>主导开发基于<strong>大语言模型（LLM）</strong>的企业级智能问答系统，通过引入RAG（检索增强生成）技术，将问答准确率提升<strong>25%</strong>，响应时间缩短<strong>15%</strong>，有效降低人工客服成本<strong>20%</strong>。</li><li>规划并落地<strong>AI视觉识别解决方案</strong>，应用于智能审核场景，使得内容审核效率提高<strong>30%</strong>，漏审率降低<strong>10%</strong>，每日处理图片量级超过<strong>100万</strong>。</li><li>与算法、研发、设计团队紧密协作，推动产品迭代与优化，通过A/B测试验证产品改动效果，月活用户增长<strong>15%</strong>，用户满意度提升<strong>8%</strong>。</li><li>持续关注行业前沿技术和竞品动态，撰写多份市场分析报告，为公司AI产品战略提供决策支持。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "work",
+        "title": "AI产品经理",
+        "endDate": "2022-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与负责公司智能推荐系统的产品规划与设计，通过用户画像与行为分析，优化推荐算法策略。</li><li>推动上线个性化内容推荐模块，使用户点击率提升<strong>10%</strong>，内容消费时长增加<strong>7%</strong>。</li><li>协调跨部门资源，确保产品按时高质量交付，累计完成<strong>5</strong>个版本迭代，均提前或按时上线。</li><li>负责产品数据监控与分析，根据数据反馈迭代优化产品功能，识别并解决潜在问题，提升用户体验。</li><li>撰写产品周报和月报，向上级汇报产品进展、数据表现及后续规划。</li></ul>",
+        "organization": "某头部科技公司"
+      },
+      {
+        "type": "project",
+        "title": "智能客服机器人项目",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为提升用户服务效率和满意度，公司决定引入智能客服机器人。</li><li><strong>个人角色：</strong> 产品负责人。负责从0到1构建智能客服机器人产品，包括需求调研、功能设计、技术选型、数据标注规范制定、效果评估及迭代优化。</li><li><strong>项目成果：</strong> 成功上线智能客服机器人，覆盖<strong>80%</strong>的常见用户咨询，有效降低人工客服咨询量<strong>35%</strong>。通过引入意图识别和多轮对话技术，用户问题解决率提升<strong>20%</strong>，用户满意度达到<strong>90%</strong>以上。</li><li><strong>技术亮点：</strong> 融合自然语言处理（NLP）、机器学习、知识图谱等技术，实现高精度语义理解和智能回复。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "基于图像识别的商品分类系统",
+        "endDate": "2020-05",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>项目背景：</strong> 针对电商平台商品图片分类效率低下的问题，研究并开发自动化分类系统。</li><li><strong>个人角色：</strong> 核心研究员与系统设计者。</li><li><strong>项目成果：</strong> 设计并实现基于<strong>卷积神经网络（CNN）</strong>的图像识别模型，在<strong>Fashion-MNIST数据集</strong>上分类准确率达到<strong>92%</strong>，在自建商品图片数据集上准确率达到<strong>88%</strong>。</li><li><strong>技术亮点：</strong> 采用深度学习框架<strong>TensorFlow</strong>，优化模型结构，提升了识别精度和效率。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "证明具备专业的项目管理知识和技能。"
+      },
+      {
+        "date": "2020-11",
+        "name": "高级数据分析师认证",
+        "issuer": "中国统计教育学会",
+        "description": "证明具备高级数据分析和建模能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "984",
+  "title": "转型必备：在线教育课程设计师高效简历模板",
+  "description": "本模板专为希望转型进入在线教育领域的课程设计师精心打造。突出您的学习设计能力、课程开发经验和跨领域知识，帮助您从众多求职者中脱颖而出，成功转型。模板结构清晰，重点突出，助您快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-zhuanxing-zaixian-jiaoyu-kecheng-shejishi-jianli-muban-preview.jpg",
+  "category": "转型求职",
+  "features": [
+    "针对转型者优化：突出可迁移技能和学习能力",
+    "内容设计导向：强调课程开发与学习效果设计",
+    "项目经验模块：详细展示在线课程项目成果",
+    "技能专区：凸显教育技术工具应用能力",
+    "简洁专业排版：提升招聘者阅读体验"
+  ],
+  "tags": [
+    "教育行业",
+    "UI/UX设计师",
+    "转行简历",
+    "运营专员",
+    "教育学类"
+  ],
+  "primaryTag": "转行简历",
+  "position": "在线教育课程设计师",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/984.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "原型设计",
+          "A/B测试",
+          "数据驱动"
+        ],
+        "category": "产品设计与管理"
+      },
+      {
+        "items": [
+          "学习路径设计",
+          "教学内容设计",
+          "评估体系",
+          "项目制学习",
+          "成人学习理论"
+        ],
+        "category": "课程设计与开发"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨部门协作",
+          "里程碑管理",
+          "风险控制"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Google Analytics",
+          "Tableau"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "软件工具"
+      }
+    ],
+    "summary": "资深互联网产品经理，具备<strong>5年+</strong>产品设计与项目管理经验，深刻理解用户需求与产品生命周期。凭借对在线教育行业的浓厚兴趣及<strong>2年</strong>相关项目经验，成功将教育理念与技术创新相结合，致力于设计<strong>高效、引人入胜</strong>的在线学习产品。擅长跨职能团队协作，驱动产品从概念到落地的全流程，旨在通过<strong>创新课程设计</strong>，提升用户学习体验和转化率。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、软件工程、人机交互、人工智能</li><li>参与<strong>“智能学习系统”</strong>研究项目，负责<strong>用户行为数据分析模块</strong>，提升系统推荐准确率<strong>15%</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2023-11",
+        "startDate": "2018-07",
+        "description": "<ul><li>主导<strong>亿级日活</strong>短视频产品核心功能模块迭代，通过<strong>A/B测试</strong>优化用户体验，使<strong>用户停留时长提升8%</strong>，<strong>互动率增加12%</strong>。</li><li>负责从市场调研、需求分析到产品设计、开发跟进、上线推广的全生命周期管理，跨部门协调研发、运营、设计团队，确保项目高质量交付。</li><li>引入<strong>数据驱动</strong>的产品决策流程，搭建用户行为漏斗分析模型，通过精细化运营策略，实现新功能<strong>转化率提升20%</strong>。</li><li>带领3人产品团队，制定产品路线图和版本计划，指导初级产品经理成长。</li></ul>",
+        "organization": "字节跳动（互联网科技）"
+      },
+      {
+        "type": "project",
+        "title": "在线编程学习平台设计（个人项目）",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>独立调研分析<strong>在线编程教育市场</strong>，识别用户痛点与学习习惯，撰写详细竞品分析报告。</li><li>设计并实现了从<strong>初学者到进阶</strong>的系列编程课程大纲，包括交互式代码练习、实时反馈机制和项目实战模块。</li><li>负责<strong>产品原型设计</strong>（Axure），完成用户故事、流程图、线框图，并进行多轮用户测试，收集反馈并迭代优化。</li><li>研究并整合<strong>自适应学习算法</strong>，尝试根据用户学习进度和表现动态调整课程内容，提升学习效率约<strong>15%</strong>。</li><li>规划<strong>社区互动功能</strong>，促进学员间交流与协作，提高学习粘性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "职业技能提升课程体系搭建（外部合作）",
+        "endDate": "2023-10",
+        "startDate": "2023-05",
+        "description": "<ul><li>作为特邀顾问，参与某职业教育机构<strong>“AI与大数据应用”</strong>系列在线课程的体系规划与内容设计。</li><li>协助定义课程目标、受众画像，并基于行业最新发展趋势，梳理核心知识点与技能图谱。</li><li>参与课程<strong>学习路径设计</strong>，确保内容的逻辑性和进阶性，并引入<strong>项目制学习</strong>方法，提升学员实战能力。</li><li>协同教研团队，将复杂技术概念转化为<strong>易于理解的教学内容</strong>，并规划<strong>阶段性评估与反馈机制</strong>。</li><li>成功推动该系列课程上线，首期学员满意度达到<strong>90%以上</strong>。</li></ul>",
+        "organization": "某职业教育机构"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发管理协会"
+      },
+      {
+        "date": "2021-03",
+        "name": "Scrum Master认证（CSM）",
+        "issuer": "Scrum Alliance"
+      }
+    ]
+  }
+}

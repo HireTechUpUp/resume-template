@@ -1,0 +1,144 @@
+{
+  "id": "1104",
+  "title": "《游戏字体设计师简历模板》：创意视觉，彰显专业",
+  "description": "这份游戏字体设计师简历模板专为追求创意与专业的你量身定制。模板设计注重视觉表现力，排版简洁大方，突出设计师的艺术天赋与技术实力。通过合理布局作品集链接、技能树和项目经验，帮助你清晰展示字体设计、排版、视觉传达等核心能力，有效吸引游戏、动漫、数字媒体等行业招聘方的目光。无论你是资深设计师，还是初入行业的新秀，都能通过此模板打造一份令人印象深刻的简历，助你斩获理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-18-showcase-youxi-ziti-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出创意作品集入口，直观展示设计实力",
+    "专业技能模块，细致罗列字体设计相关工具与软件",
+    "项目经验强调设计成果与影响力",
+    "视觉风格独特，符合游戏行业审美",
+    "可定制化版面，适应不同经验层次设计师"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "游戏字体设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1104.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "优秀毕业设计奖",
+        "issuer": "中国美术学院",
+        "description": "凭借《东方神韵游戏字体》项目，获得学院最高荣誉毕业设计奖项。"
+      },
+      {
+        "date": "2021-11",
+        "title": "全国大学生字体设计大赛 一等奖",
+        "issuer": "中国字体设计师协会",
+        "description": "参赛作品《数字墨韵》荣获一等奖，展现了对数字字体艺术的深刻理解与创新应用。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Glyphs",
+          "FontLab",
+          "FontForge",
+          "RoboFont"
+        ],
+        "category": "字体设计软件"
+      },
+      {
+        "items": [
+          "Adobe Illustrator",
+          "Adobe Photoshop",
+          "Sketch",
+          "Figma"
+        ],
+        "category": "图形设计软件"
+      },
+      {
+        "items": [
+          "OpenType特性",
+          "可变字体",
+          "字体排印学",
+          "视觉传达"
+        ],
+        "category": "字体技术与理论"
+      },
+      {
+        "items": [
+          "游戏UI设计",
+          "UX原则",
+          "跨平台兼容性",
+          "美术资产管理"
+        ],
+        "category": "游戏相关技能"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "团队协作",
+          "版本控制"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深游戏字体设计师，精通字体设计与视觉传达，拥有丰富的游戏项目经验。擅长根据游戏风格和文化背景，创造独特且富有表现力的字体，提升游戏视觉品质和用户体验。熟练运用各类设计软件，具备跨部门协作能力，致力于通过字体艺术赋能游戏产品，实现商业与艺术的完美结合。",
+    "education": [
+      {
+        "major": "视觉传达设计",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修字体设计、平面构成、色彩学、品牌形象设计等课程，打下坚实的设计理论基础。</li><li>深入研究<strong>字体排印学</strong>和<strong>数字字体技术</strong>，掌握字体从概念到落地的全流程。</li><li>荣获<strong>“优秀毕业设计”</strong>称号，作品《东方神韵游戏字体》融合传统文化与现代审美，获得高度评价。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "资深字体设计师",
+        "endDate": "2024-05",
+        "startDate": "2022-07",
+        "description": "<ul><li>主导《王者荣耀》<strong>[某新版本/新英雄]</strong>的字体风格设计与优化，确保新内容与游戏整体视觉风格的统一性，提升用户沉浸感。</li><li>负责《和平精英》<strong>UI界面字体</strong>及<strong>游戏内特效字体</strong>的定制与迭代，结合用户反馈进行优化，使核心UI元素的点击率提升<strong>8%</strong>，信息识别效率提高<strong>12%</strong>。</li><li>与研发团队紧密协作，解决字体在不同平台（PC、iOS、Android）上的显示兼容性问题，确保字体的<strong>像素级完美呈现</strong>，减少用户视觉疲劳。</li><li>建立并维护游戏字体设计规范与资源库，标准化设计流程，将团队字体设计效率提升<strong>20%</strong>，缩短新项目字体开发周期<strong>15%</strong>。</li><li>参与多个<strong>S级游戏项目</strong>的字体选型、定制与落地，为产品带来独特的视觉标识，提升游戏品牌辨识度。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《星辰纪元》游戏字体定制项目",
+        "endDate": "2024-03",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景：</strong>为一款科幻题材MMORPG游戏《星辰纪元》设计一套具有未来感和科技感的<strong>专属字体</strong>，以增强游戏的沉浸式体验。</li><li><strong>个人角色：</strong>核心字体设计师，负责字体风格定义、笔画设计、字形优化及最终交付。</li><li><strong>项目执行：</strong><ul><li>深入研究科幻题材游戏视觉风格，提取<strong>未来主义</strong>和<strong>赛博朋克</strong>元素，设计了<strong>3套</strong>不同风格的字体方案供项目组选择。</li><li>运用<strong>Glyphs</strong>和<strong>FontLab</strong>进行字形绘制与优化，确保每个字符的视觉平衡与美观，字符集覆盖<strong>GB2312</strong>标准。</li><li>与UI/UX设计师紧密合作，进行多轮<strong>A/B测试</strong>，根据用户反馈调整字体细节，最终方案的用户接受度高达<strong>90%</strong>。</li><li>与技术团队协作，解决字体在游戏引擎中的渲染问题，确保字体在不同分辨率和设备上的清晰显示。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功设计并交付了符合游戏世界观的<strong>定制字体库</strong>，极大提升了游戏的整体视觉品质。</li><li>该字体在游戏内测中获得玩家高度评价，字体辨识度提升<strong>25%</strong>，为游戏上线提供了独特的视觉卖点。</li></ul></li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《古墓奇兵：遗迹之谜》字体风格探索",
+        "endDate": "2022-05",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景：</strong>基于对经典冒险游戏的热爱，尝试为一款虚构的《古墓奇兵》系列游戏设计一套<strong>复古探险风格的字体</strong>。</li><li><strong>个人角色：</strong>独立字体设计师。</li><li><strong>项目执行：</strong><ul><li>研究<strong>考古学</strong>、<strong>古文明符号</strong>和<strong>探险题材电影海报</strong>的视觉元素，提炼出具有历史感和神秘感的字形特征。</li><li>手绘草图并利用<strong>Adobe Illustrator</strong>进行矢量化，再导入<strong>FontForge</strong>进行字体结构调整和优化。</li><li>设计了包括主标题、UI文本和地图标记在内的<strong>3种</strong>不同粗细和风格的字体变体，以适应不同的游戏场景需求。</li><li>模拟游戏界面进行字体应用效果展示，并通过Behance平台发布，获得<strong>[XX]个</strong>点赞和<strong>[XX]次</strong>分享。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功探索并实践了特定文化背景下的字体设计方法，丰富了个人字体设计作品集。</li><li>项目作品被多个设计博客转载，展示了个人在<strong>主题字体设计</strong>方面的潜力和创造力。</li></ul></li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "Adobe Certified Expert (ACE) - Illustrator",
+        "issuer": "Adobe",
+        "description": "获得Adobe Illustrator专业认证，熟练掌握矢量图形设计技能。"
+      },
+      {
+        "date": "2020-07",
+        "name": "字体排印学高级研修班结业证书",
+        "issuer": "方正字库",
+        "description": "系统学习字体排印历史、理论与实践，提升字体应用与美学鉴赏能力。"
+      }
+    ]
+  }
+}

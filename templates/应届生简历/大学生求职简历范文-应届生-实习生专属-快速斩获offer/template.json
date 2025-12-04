@@ -1,0 +1,154 @@
+{
+  "id": "295",
+  "title": "大学生求职简历范文：应届生/实习生专属，快速斩获Offer",
+  "description": "这份大学生求职简历范文专为广大学子量身定制，无论是应届毕业生还是寻求实习机会的在校生，都能从中找到灵感。模板结构清晰，突出教育背景、实习经历和社会实践，帮助你更好地展示个人能力和潜力，助你快速斩获心仪Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-daxuesheng-qiuzhi-jianli-fanwen-preview.jpg",
+  "category": "通用范文",
+  "features": [
+    "专为大学生定制，突出学生特点",
+    "教育背景重点突出，学术成果一目了然",
+    "实习/实践经验模块化，易于填写",
+    "技能与荣誉展示区，全面体现综合素质",
+    "求职信/自荐信撰写指导，提升求职成功率"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "管理学类",
+    "校招简历",
+    "教育学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生",
+  "experience": "应届生/实习生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/295.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-05",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生会工作中表现突出，为校园活动做出积极贡献。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级奖学金（连续三年）",
+        "issuer": "上海交通大学",
+        "description": "表彰学业成绩优异，综合表现突出，GPA排名专业前5%。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React.js"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "Flask",
+          "Node.js"
+        ],
+        "category": "后端框架"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "IntelliJ IDEA"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "数据结构与算法",
+          "机器学习",
+          "项目管理",
+          "团队协作"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "作为一名充满热情和求知欲的应届毕业生，我具备扎实的专业理论基础和实践能力。在校期间积极参与各类项目和社团活动，培养了出色的团队协作、沟通表达和解决问题能力。渴望在充满挑战和机遇的平台发挥所长，实现个人价值，并为企业发展贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、数据库原理、软件工程、人工智能导论等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名<strong>前5%</strong>。</li><li>积极参与学院创新实践项目，积累了扎实的理论知识和项目开发经验。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于深度学习的智能推荐系统",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有推荐系统冷启动和准确性问题，设计并实现一套基于深度学习的智能推荐系统。</li><li><strong>个人角色：</strong>核心开发人员，负责系统架构设计、数据预处理、模型训练与优化、以及后端接口开发。</li><li><strong>技术栈：</strong>使用Python、TensorFlow/PyTorch实现协同过滤和深度神经网络模型，采用Flask构建后端API，MySQL存储数据。</li><li><strong>关键成果：</strong><br>• 成功构建推荐模型，在A/B测试中，用户点击率提升<strong>12%</strong>，商品转化率提升<strong>8%</strong>。<br>• 完成数据预处理模块，处理<strong>百万级</strong>用户行为数据，处理效率提升<strong>30%</strong>。<br>• 优化模型参数，使推荐准确率（Precision@K）达到<strong>85%</strong>以上。</li></ul>",
+        "organization": "个人项目/课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "科创部部长",
+        "endDate": "2023-09",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>职责定位：</strong>负责组织策划并执行校内<strong>10余项</strong>科技创新类活动，包括“创客马拉松”、“编程挑战赛”等，覆盖<strong>2000余名</strong>学生。</li><li><strong>主要工作：</strong><br>• 成功策划并组织“校级编程大赛”，吸引<strong>500余名</strong>学生参与，项目成果被评为“优秀学生组织活动”。<br>• 建立并管理科创部成员团队，提升团队协作效率<strong>20%</strong>。<br>• 积极与校内外企业及机构合作，争取外部资源赞助，累计获得<strong>5万元</strong>活动经费支持。</li><li><strong>能力提升：</strong>有效提升了组织协调、项目管理和团队领导能力。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "志愿者",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>参与社区老年人服务项目，协助组织社区活动，提供力所能及的帮助。</li><li>负责社区图书馆图书整理与借阅管理，提升图书流转效率<strong>15%</strong>。</li><li>通过志愿服务，培养了社会责任感和奉献精神，提升了沟通能力和耐心。</li></ul>",
+        "organization": "社区服务中心"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "全国计算机等级考试二级 C++",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握C++语言编程及相关基础知识。"
+      },
+      {
+        "date": "2021-06",
+        "name": "英语四级证书 (CET-4)",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语阅读、写作和听力能力。"
+      }
+    ]
+  }
+}

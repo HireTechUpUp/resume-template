@@ -1,0 +1,167 @@
+{
+  "id": "3319",
+  "title": "汽车零部件设计：专业工程师简历模板，精准匹配制造名企需求",
+  "description": "本模板专为汽车零部件设计工程师量身打造，突出项目经验、专业技能和行业知识。版面简洁、信息重点突出，助力求职者在众多简历中脱颖而出，获得制造、汽车行业知名企业的青睐。适用于具有机械设计、汽车工程背景，希望在汽车制造领域深耕的专业人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-qiche-lingbujian-sheji-gongchengshi-jianli-muban-preview.jpg",
+  "category": "专业类",
+  "features": [
+    "突出项目经验与成果",
+    "强化专业技能与工具掌握",
+    "适配制造、汽车行业招聘偏好",
+    "简历排版简洁专业，易读性强",
+    "预留空间展示CAD/CAE软件使用能力"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "1-3年经验",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "汽车零部件设计",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3319.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀工程师",
+        "issuer": "上汽大众汽车有限公司",
+        "description": "表彰在底盘轻量化设计项目中的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "创新设计奖",
+        "issuer": "上海汽车工业协会",
+        "description": "因在汽车内外饰件创新设计方面的卓越表现而获奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "CATIA V5",
+          "UG NX",
+          "SolidWorks"
+        ],
+        "category": "三维设计软件"
+      },
+      {
+        "items": [
+          "ABAQUS",
+          "ANSYS",
+          "Fluent",
+          "CAE",
+          "FEA"
+        ],
+        "category": "仿真与分析"
+      },
+      {
+        "items": [
+          "GD&T",
+          "APQP",
+          "PPAP",
+          "FMEA"
+        ],
+        "category": "工程标准"
+      },
+      {
+        "items": [
+          "汽车底盘系统",
+          "内外饰件设计",
+          "材料选型",
+          "轻量化设计"
+        ],
+        "category": "专业知识"
+      },
+      {
+        "items": [
+          "产品全生命周期管理",
+          "供应商协同",
+          "跨部门沟通"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深汽车零部件设计工程师，拥有<strong>5年</strong>以上整车及零部件开发经验。精通CATIA、UG等三维设计软件，熟悉汽车工程材料及制造工艺。在<strong>底盘系统</strong>、<strong>内外饰件</strong>及<strong>线束布局</strong>方面具备深厚设计能力，擅长从概念到量产的全链路开发。以创新思维和严谨态度，持续优化产品性能与成本，致力于为汽车行业提供卓越的解决方案。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：汽车设计理论、汽车结构与原理、汽车CAD/CAE、工程热力学、材料力学、机械设计</li><li>荣誉奖项：连续三年获得<strong>校级优秀研究生奖学金</strong></li><li>毕业设计：基于轻量化设计的某新能源汽车底盘结构优化研究</li></ul>"
+      },
+      {
+        "major": "机械工程及自动化",
+        "degree": "本科",
+        "school": "吉林大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>主修课程：机械原理、机械设计、工程图学、互换性与测量技术、材料成型原理</li><li>荣誉奖项：获得<strong>国家励志奖学金</strong>一次，<strong>校级优秀学生干部</strong>称号</li><li>参与项目：汽车悬架系统动态特性分析与优化</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级汽车零部件设计工程师",
+        "endDate": "2024-07",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责<strong>底盘系统</strong>（悬架、转向、制动）核心零部件的概念设计、详细设计及工程图绘制，确保符合整车性能要求与法规标准。</li><li>主导某新车型底盘零部件的<strong>轻量化设计</strong>与<strong>材料选型</strong>，通过拓扑优化和材料替代，实现单车减重<strong>15kg</strong>，并降低制造成本<strong>8%</strong>。</li><li>协同供应商进行零部件的开发、验证与量产导入，解决设计与制造过程中的技术难题，确保产品<strong>一次性通过DV/PV测试</strong>。</li><li>应用<strong>GD&T</strong>（几何尺寸与公差）标准对零部件进行公差分析与控制，有效降低装配误差<strong>20%</strong>，提升产品一致性。</li><li>参与多个项目的<strong>设计评审</strong>与<strong>失效模式分析（FMEA）</strong>，识别潜在风险并制定预防措施，将设计缺陷率降低<strong>10%</strong>。</li></ul>",
+        "organization": "上汽大众汽车有限公司"
+      },
+      {
+        "type": "work",
+        "title": "汽车零部件设计工程师",
+        "endDate": "2020-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>内外饰件</strong>（仪表板、门板、座椅骨架）的设计与开发工作，根据造型要求和工程规范进行三维建模与二维出图。</li><li>负责汽车线束的<strong>路径规划</strong>与<strong>固定方案设计</strong>，确保线束布局合理、无干涉，并通过<strong>CAE仿真</strong>验证线束的耐久性，提升可靠性<strong>15%</strong>。</li><li>协助完成零部件的<strong>包装设计</strong>与<strong>运输方案优化</strong>，降低物流成本<strong>5%</strong>。</li><li>进行<strong>竞品分析</strong>，收集行业前沿设计理念和技术趋势，为新产品开发提供参考，提出优化建议<strong>10余项</strong>。</li><li>与制造部门紧密合作，解决生产过程中出现的<strong>设计相关问题</strong>，优化工艺流程，提升生产效率。</li></ul>",
+        "organization": "泛亚汽车技术中心有限公司"
+      },
+      {
+        "type": "project",
+        "title": "新能源汽车底盘轻量化设计项目",
+        "endDate": "2023-09",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>为提升新能源汽车续航里程并降低成本，公司启动底盘系统轻量化设计攻关项目。</li><li><strong>个人角色：</strong>核心设计工程师，负责悬架、副车架等关键零部件的轻量化概念设计与详细设计。</li><li><strong>项目执行：</strong><ul><li>采用<strong>拓扑优化技术</strong>，结合结构强度和刚度要求，对关键零部件进行结构优化设计。</li><li>创新性引入<strong>复合材料</strong>（碳纤维增强塑料）替代传统钢材，并进行材料性能验证与连接工艺研究。</li><li>使用<strong>CATIA</strong>进行三维建模，通过<strong>ABAQUS</strong>进行有限元分析，模拟在不同工况下的受力情况，确保设计安全可靠。</li><li>与供应商紧密合作，推动<strong>一体化压铸工艺</strong>的应用，大幅减少零件数量和焊接点。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功实现底盘系统总重降低<strong>20%</strong>（约<strong>15kg</strong>），有效提升整车续航里程<strong>3%</strong>。</li><li>通过材料替代和工艺优化，单车制造成本降低<strong>8%</strong>，为公司节省年度采购成本超过<strong>500万元</strong>。</li><li>项目成果已成功应用于某量产新能源车型，获得内部高度认可。</li></ul></li></ul>",
+        "organization": "上汽大众汽车有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能驾驶域控制器散热结构设计",
+        "endDate": "2019-10",
+        "startDate": "2019-01",
+        "description": "<ul><li><strong>项目背景：</strong>随着智能驾驶技术的发展，域控制器计算能力提升，散热成为关键挑战。</li><li><strong>个人角色：</strong>散热结构设计负责人，负责域控制器外壳及内部散热路径设计。</li><li><strong>项目执行：</strong><ul><li>分析域控制器内部芯片发热特性，选择合适的<strong>导热材料</strong>和<strong>散热片结构</strong>。</li><li>运用<strong>流体仿真软件（Fluent）</strong>对散热片的气流组织和散热效率进行模拟优化。</li><li>设计并验证了多款散热方案，包括<strong>热管散热</strong>和<strong>主动风扇散热</strong>，并进行样件测试。</li><li>与电子工程师紧密协作，确保散热方案与PCB布局和电子元件兼容。</li></ul></li><li><strong>项目成果：</strong><ul><li>设计的散热结构使域控制器核心芯片温度在极限工况下降低<strong>10℃</strong>，确保了系统稳定性。</li><li>通过优化散热通道，成功将域控制器体积减小<strong>5%</strong>，便于整车集成。</li><li>该散热方案通过了<strong>高低温循环</strong>、<strong>振动冲击</strong>等多项严苛环境测试。</li></ul></li></ul>",
+        "organization": "泛亚汽车技术中心有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-12",
+        "name": "CATIA V5高级工程师认证",
+        "issuer": "达索系统",
+        "description": "证明具备CATIA V5高级建模、曲面设计、装配及工程图绘制能力。"
+      },
+      {
+        "date": "2017-08",
+        "name": "UG NX高级应用工程师",
+        "issuer": "西门子PLM软件",
+        "description": "掌握UG NX在产品设计、模具设计及数控加工方面的应用。"
+      },
+      {
+        "date": "2020-03",
+        "name": "FMEA（失效模式与影响分析）专家认证",
+        "issuer": "国际汽车工程师学会 (SAE)",
+        "description": "掌握FMEA方法论，能够独立进行产品及过程的失效分析。"
+      }
+    ]
+  }
+}

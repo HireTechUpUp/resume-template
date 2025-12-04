@@ -1,0 +1,163 @@
+{
+  "id": "1091",
+  "title": "游戏地图设计师求职优选简历模板：打造你的创意视觉名片",
+  "description": "本简历模板专为游戏地图设计师量身定制，突出视觉设计能力、空间想象力及项目经验。模板版面布局清晰，强调作品集链接与关键技能展示，适用于希望在游戏行业深耕的地图设计师，助你精准投递，迅速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-8-showcase-youxi-ditu-shejishi-qiu-zhi-you-xuan-jian-li-mo-ban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "作品集链接突出展示",
+    "技能树状图可视化",
+    "项目经验重点描述",
+    "专业色彩搭配与排版",
+    "适配游戏行业审美"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏地图设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1091.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《天涯明月刀OL》新资料片地图设计中的卓越贡献。"
+      },
+      {
+        "date": "2021-08",
+        "title": "网易游戏“最佳创新关卡奖”",
+        "issuer": "网易游戏",
+        "description": "表彰在《蛋仔派对》中设计的创新性关卡，深受玩家喜爱。"
+      },
+      {
+        "date": "2020-06",
+        "title": "中国传媒大学优秀毕业设计",
+        "issuer": "中国传媒大学",
+        "description": "表彰毕业设计项目《古墓探险记》在游戏设计与技术应用方面的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unreal Engine 4/5 (UE4/UE5)",
+          "Unity3D",
+          "Lumen & Nanite",
+          "PCG (Procedural Content Generation)"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Maya",
+          "3ds Max",
+          "Substance Painter",
+          "Photoshop",
+          "Figma"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "关卡设计",
+          "场景布局",
+          "环境叙事",
+          "玩家动线分析",
+          "节奏控制",
+          "用户体验 (UX)"
+        ],
+        "category": "设计能力"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Jira",
+          "Confluence",
+          "跨部门协作",
+          "版本控制 (Git)"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "蓝图脚本 (UE4/UE5)",
+          "C# (Unity)",
+          "Python (工具开发)"
+        ],
+        "category": "编程与脚本"
+      }
+    ],
+    "summary": "资深游戏地图设计师，拥有<strong>5年</strong>以上游戏行业经验，精通<strong>UE4/UE5</strong>、<strong>Unity3D</strong>等主流引擎，擅长<strong>关卡设计</strong>、<strong>场景布局</strong>和<strong>氛围营造</strong>。具备从概念到落地的全流程地图设计能力，成功参与并主导多款大型游戏项目，致力于通过创新的设计提升玩家沉浸感和游戏体验，积极拥抱挑战，追求卓越。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2020-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修数字媒体技术、交互设计、游戏设计与理论等课程。</li><li>深入研究<strong>游戏关卡设计</strong>、<strong>虚拟现实（VR）</strong>应用及<strong>用户体验（UX）</strong>。</li><li>毕业设计项目《古墓探险记》获得优秀毕业设计奖，探索了程序化生成地图与叙事结合的可能性。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏地图设计师",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>主导大型MMORPG项目《天涯明月刀OL》的<strong>新资料片地图设计</strong>，负责<strong>概念规划、灰盒搭建、美术资源整合</strong>及<strong>性能优化</strong>。</li><li>负责核心PVE副本“神武门”的关卡设计，通过精心设计的地形与怪物布局，将玩家通关率提升<strong>12%</strong>，同时保持挑战性。</li><li>与美术、策划、程序团队紧密协作，确保设计意图的准确传达与高效落地，在项目周期内成功交付<strong>3个</strong>大型开放世界区域和<strong>5个</strong>独立副本。</li><li>引入并推广<strong>程序化内容生成（PCG）工具</strong>，将地图迭代效率提升了<strong>20%</strong>，缩短了开发周期。</li><li>进行用户反馈分析与游戏数据监测，根据玩家行为调整地图细节，提升用户满意度<strong>15%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏地图设计师",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与休闲竞技手游《蛋仔派对》的<strong>关卡编辑与地图设计</strong>，负责<strong>创意构思、原型制作</strong>及<strong>玩法测试</strong>。</li><li>设计并上线了<strong>超过50个</strong>创新性关卡，其中<strong>10个</strong>关卡被评为玩家最喜爱关卡，累计游玩次数突破<strong>5亿</strong>次。</li><li>专注于<strong>玩家动线、资源分布、节奏控制</strong>等核心要素，确保地图的趣味性和平衡性。</li><li>协助团队进行<strong>地图性能优化</strong>，使游戏在低端设备上的帧率提升<strong>10%</strong>，降低了玩家流失率。</li><li>定期进行竞品分析，提炼优秀设计元素并融入到新地图开发中，为项目带来新的增长点。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏项目《赛博朋克：旧日回响》",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为核心地图设计师，独立完成赛博朋克风格开放世界场景的<strong>概念设计、资源整合与地形搭建</strong>。</li><li>利用<strong>UE5的Lumen和Nanite技术</strong>，打造高细节、沉浸式的未来都市环境，并进行性能调优。</li><li>设计<strong>3个</strong>核心区域的关卡流程，包含解谜、探索和战斗元素，确保玩家体验的流畅性和深度。</li><li>负责<strong>环境叙事</strong>的实现，通过场景细节讲述故事，提升玩家代入感。</li><li>项目Demo在B站发布后，获得<strong>超过10万</strong>次播放，并收到积极反馈，展现了独立开发能力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "毕业设计项目《古墓探险记》",
+        "endDate": "2020-05",
+        "startDate": "2019-09",
+        "description": "<ul><li>主导基于Unity3D的PC端冒险解谜游戏《古墓探险记》的<strong>关卡与场景设计</strong>。</li><li>设计了<strong>5个</strong>风格迥异的古墓场景，包含机关解谜、寻宝和环境叙事元素。</li><li>运用<strong>程序化生成算法</strong>辅助地貌生成，提高了地图迭代效率<strong>30%</strong>。</li><li>负责灯光、音效和特效的整合，营造紧张刺激的探险氛围，提升玩家沉浸感。</li><li>项目最终获得学院<strong>“优秀毕业设计”</strong>荣誉，并在校内展示中获得师生高度评价。</li></ul>",
+        "organization": "中国传媒大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "Unreal Engine 4/5 官方认证关卡设计师",
+        "issuer": "Epic Games",
+        "description": "证明在虚幻引擎关卡设计领域的专业技能和实践能力。"
+      },
+      {
+        "date": "2020-09",
+        "name": "Unity认证游戏开发者",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity3D引擎开发和游戏设计方面的专业知识。"
+      }
+    ]
+  }
+}

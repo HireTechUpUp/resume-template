@@ -1,0 +1,150 @@
+{
+  "id": "1506",
+  "title": "智能客服产品经理专属简历模板：AI时代求职利器",
+  "description": "本模板专为智能客服产品经理量身定制，突出AI、大数据、用户体验等核心能力。结构清晰，内容聚焦，助您精准展现项目经验与技术洞察，提升简历筛选通过率，是您在AI时代求职的理想选择。适用于希望在智能客服领域深耕或转型的产品经理。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-zhineng-kefu-chanpin-jingli-jianli-muban-ai-shidai-preview.jpg",
+  "category": "产品类",
+  "features": [
+    "针对AI产品经理职位优化，突出技术与业务融合能力",
+    "模块化设计，方便快速编辑与内容调整",
+    "强调数据分析、用户研究与产品迭代经验",
+    "视觉简洁专业，符合互联网及科技行业审美",
+    "提供AI项目经验展现范例"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理",
+    "产品经理简历"
+  ],
+  "primaryTag": "产品经理",
+  "position": "智能客服产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1506.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "某头部互联网公司",
+        "description": "表彰在智能客服项目中的突出贡献和卓越表现"
+      },
+      {
+        "date": "2016-09",
+        "title": "国家奖学金",
+        "issuer": "复旦大学",
+        "description": "在校期间学术成绩优异，综合排名位列前5%"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "原型设计",
+          "用户故事",
+          "路线图规划"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "智能客服",
+          "意图识别",
+          "多轮对话",
+          "知识图谱",
+          "ASR/TTS"
+        ],
+        "category": "AI/NLP技术"
+      },
+      {
+        "items": [
+          "SQL",
+          "GA",
+          "用户行为分析",
+          "A/B测试",
+          "数据驱动决策"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "跨团队协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "Sketch",
+          "Confluence",
+          "Visio"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "作为一名资深产品经理，我在智能客服、AI产品规划与落地方面拥有<strong>5年</strong>以上丰富经验。擅长将复杂业务需求转化为清晰的产品方案，主导或深度参与多款AI产品从0到1及持续迭代，实现用户体验和业务效率的<strong>双重提升</strong>。精通用户研究、数据分析和敏捷开发流程，致力于利用AI技术赋能企业数字化转型，驱动业务增长并提升客户满意度。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法、软件工程等课程。</li><li>参与多项科研项目，包括<strong>自然语言处理（NLP）</strong>在智能问答系统中的应用研究。</li><li>获得<strong>“优秀毕业生”</strong>荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责公司核心智能客服平台的产品规划与迭代，覆盖<strong>意图识别、多轮对话、知识图谱</strong>等AI能力，服务<strong>超1亿用户</strong>。</li><li>主导智能外呼机器人产品的设计与上线，通过<strong>AI语音交互</strong>实现高频业务自动化处理，月均处理呼叫量提升<strong>30%</strong>，人工成本降低<strong>15%</strong>。</li><li>通过用户调研和数据分析，优化智能客服流程，客户问题解决率提升<strong>8%</strong>，平均响应时间缩短<strong>20%</strong>。</li><li>与算法、研发团队紧密协作，推动<strong>NLP、ASR、TTS</strong>等技术在产品中的应用落地，确保技术方案的可行性和效果。</li><li>成功将智能客服系统与CRM、工单系统打通，实现<strong>跨系统协同</strong>，提升客服效率<strong>25%</strong>。</li></ul>",
+        "organization": "某头部互联网公司"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2020-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与企业级智能客服SaaS产品的需求分析、功能设计及原型绘制，负责<strong>问答机器人、在线客服</strong>模块的迭代。</li><li>协同业务团队，梳理客户服务流程，将<strong>90%</strong>的常见问题转化为机器人自动回答，显著降低人工客服压力。</li><li>跟进产品上线后的数据表现，通过A/B测试优化会话引导和知识库匹配度，机器人问题解决率提升<strong>5%</strong>。</li><li>负责竞品分析，撰写市场分析报告，为产品路线图提供数据支持。</li></ul>",
+        "organization": "某知名科技公司"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的智能问答系统",
+        "endDate": "2017-09",
+        "startDate": "2017-03",
+        "description": "<ul><li>设计并实现一个基于<strong>Seq2Seq模型</strong>和<strong>注意力机制</strong>的智能问答系统原型。</li><li>收集并清洗<strong>10万+</strong>条问答对数据用于模型训练。</li><li>在测试集上，系统问答准确率达到<strong>85%</strong>，响应时间控制在<strong>2秒</strong>以内。</li><li>熟悉<strong>TensorFlow</strong>深度学习框架，掌握模型训练、评估和优化方法。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "PMP (项目管理专业人士认证)",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升项目规划与执行能力"
+      },
+      {
+        "date": "2021-08",
+        "name": "AI产品经理认证",
+        "issuer": "某AI行业联盟",
+        "description": "专注于AI产品设计、开发与商业化应用"
+      }
+    ]
+  }
+}

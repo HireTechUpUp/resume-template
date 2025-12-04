@@ -1,0 +1,153 @@
+{
+  "id": "475",
+  "title": "提示词工程师核心能力简历：自然语言指令专家进阶模板",
+  "description": "本模板专为提示词工程师设计，重点突出其在自然语言指令、AI模型交互和高效Prompt设计方面的核心能力。通过清晰的结构和专业的语言，帮助求职者展示其在AIGC领域的专业技能和项目经验，适用于希望在AI人工智能、AIGC内容创作等行业寻求提示词工程师职位的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-tishi-ci-gongchengshi-hexin-nengli-jinjie-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出自然语言指令专家核心能力",
+    "强化AI模型交互与Prompt设计经验",
+    "结构清晰，易于展示复杂技术项目",
+    "针对AIGC领域优化，聚焦前沿技术",
+    "强调解决实际问题的能力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "提示词工程师"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "提示词工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/475.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业成绩和综合素质方面的突出表现"
+      },
+      {
+        "date": "2020-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛二等奖",
+        "issuer": "共青团中央、中国科协、教育部等",
+        "description": "凭借“基于深度学习的智能文本摘要系统”项目获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.prompt@example.com",
+      "phone": "+86 188 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Hugging Face Transformers",
+          "Scikit-learn"
+        ],
+        "category": "AI/ML框架"
+      },
+      {
+        "items": [
+          "提示词工程",
+          "LLM微调",
+          "文本生成",
+          "语义理解",
+          "模型评估"
+        ],
+        "category": "自然语言处理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Git",
+          "Jupyter",
+          "Docker",
+          "Linux"
+        ],
+        "category": "数据与工具"
+      },
+      {
+        "items": [
+          "逻辑思维",
+          "问题解决",
+          "沟通协作",
+          "快速学习"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名经验丰富的自然语言指令专家，我专注于通过精炼的提示词工程，最大限度地发挥大型语言模型（LLM）的潜力。我擅长需求分析、模型行为调优、以及创新性应用开发，致力于提升AI交互效率和输出质量。我渴望将我的专业知识应用于前沿AI产品，推动智能技术的边界。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "复旦大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、机器学习、数据结构与算法等核心课程。</li><li>深入研究<strong>大型语言模型（LLM）</strong>的原理与应用，掌握Transformer架构、注意力机制等。</li><li>参与多项科研项目，包括基于LLM的文本生成与摘要、情感分析等，积累了丰富的实践经验。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2021-07",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习软件工程全生命周期管理，包括需求分析、系统设计、编码、测试与维护。</li><li>熟练掌握Python、Java、C++等编程语言，具备扎实的编程基础和问题解决能力。</li><li>曾获<strong>国家奖学金</strong>，GPA排名专业前<strong>5%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级提示词工程师",
+        "endDate": "2024-12",
+        "startDate": "2024-07",
+        "description": "<ul><li>主导构建并优化针对多模态大模型的<strong>提示词库</strong>，提升模型在特定任务上的表现，使内容生成效率提升<strong>25%</strong>。</li><li>负责<strong>A/B测试</strong>不同提示词策略，通过数据分析识别最佳实践，降低无效输出率<strong>18%</strong>。</li><li>与产品经理和研发团队紧密协作，将用户需求转化为可执行的<strong>提示词工程方案</strong>，成功支持上线<strong>3个</strong>AI产品新功能。</li><li>开发并维护自动化提示词生成工具，减少人工干预时间<strong>30%</strong>，提升工作流程效率。</li></ul>",
+        "organization": "智联AI科技有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于LLM的智能客服系统优化项目",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>针对现有智能客服系统响应不准确、用户满意度低的痛点，设计并实施了一套<strong>提示词优化策略</strong>。</li><li>通过<strong>迭代式实验</strong>和<strong>用户反馈</strong>，精炼提示词结构和内容，显著提高了回答的准确率和流畅度。</li><li>成功将客服系统问题解决率从<strong>70%</strong>提升至<strong>85%</strong>，用户满意度评分提升了<strong>0.5</strong>分（满分5分）。</li><li>撰写了详细的<strong>提示词工程最佳实践文档</strong>，供团队内部参考。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "AI研究助理（自然语言处理方向）",
+        "endDate": "2023-01",
+        "startDate": "2022-07",
+        "description": "<ul><li>参与了<strong>ERNIE系列大模型</strong>预训练和微调过程，负责数据清洗、标注和模型评估。</li><li>协助研究员进行<strong>提示词工程实验</strong>，探索不同Prompt范式对模型性能的影响，产出实验报告<strong>5篇</strong>。</li><li>利用Python和PyTorch实现多种NLP任务（如文本分类、命名实体识别），并对模型进行性能优化，模型准确率提升了<strong>3%</strong>。</li><li>熟悉大规模模型训练和部署流程，以及<strong>GPU加速技术</strong>。</li></ul>",
+        "organization": "百度AI研究院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "高级自然语言处理工程师认证",
+        "issuer": "中国人工智能学会"
+      },
+      {
+        "date": "2022-08",
+        "name": "Machine Learning Engineer Nanodegree",
+        "issuer": "Udacity"
+      }
+    ]
+  }
+}

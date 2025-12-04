@@ -1,0 +1,126 @@
+{
+  "id": "3254",
+  "title": "普工优选简历模板：高效求职，突出实践能力",
+  "description": "本普工简历模板专为具有实际操作经验、注重效率和执行力的求职者设计。模板布局简洁明了，突出工作经历、技能专长和项目成果，帮助普工快速展示自身优势，提高面试成功率。适用于各类制造业、物流仓储、生产线等普工职位，助您轻松找到满意工作。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-pugong-youxuan-jianli-muban-gaoxiao-qiuzhi-tuchu-shijian-nengli-preview.jpg",
+  "category": "基础通用",
+  "features": [
+    "简洁明了，突出核心信息",
+    "侧重技能与实践经验展示",
+    "优化排版，易于HR快速浏览",
+    "可快速编辑，节省求职时间",
+    "适合无复杂项目经验的求职者"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "普工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3254.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.user@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "流水线操作",
+          "机械设备操作",
+          "SOP执行"
+        ],
+        "category": "生产操作"
+      },
+      {
+        "items": [
+          "质量检验",
+          "缺陷识别",
+          "5S管理"
+        ],
+        "category": "质量管理"
+      },
+      {
+        "items": [
+          "日常点检",
+          "简单故障排除",
+          "清洁保养"
+        ],
+        "category": "设备维护"
+      },
+      {
+        "items": [
+          "安全规章",
+          "应急处理",
+          "PPE使用"
+        ],
+        "category": "安全生产"
+      },
+      {
+        "items": [
+          "沟通协调",
+          "任务执行",
+          "新员工辅导"
+        ],
+        "category": "团队协作"
+      },
+      {
+        "items": [
+          "测量工具",
+          "电动工具",
+          "气动工具"
+        ],
+        "category": "工具使用"
+      }
+    ],
+    "summary": "资深普工，拥有<strong>3年</strong>以上制造业生产线操作经验，熟悉各类机械设备操作与维护，具备严谨的质量意识和出色的团队协作能力。致力于通过高效的工作表现，确保生产流程的顺畅运行和产品质量的稳定提升，为企业创造更大价值。",
+    "education": [
+      {
+        "major": "机械制造与自动化",
+        "degree": "中专",
+        "school": "地方职业技术学校",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>熟练掌握机械制图、机械加工等基础理论知识</li><li>参与学校实训项目，包括<strong>车床、铣床</strong>等设备的实际操作与维护</li><li>获得“优秀实习生”称号，实践操作得分<strong>90%</strong>以上</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "生产操作员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责电子产品组装线<strong>10+</strong>个工位的日常操作，确保生产流程的顺畅高效</li><li>严格按照生产SOP和质量标准进行操作，产品一次性合格率稳定保持在<strong>98.5%</strong>以上</li><li>定期对生产设备进行日常点检和简单维护，有效减少设备故障率<strong>8%</strong></li><li>积极参与班组质量改进活动，提出合理化建议<strong>3项</strong>，其中<strong>1项</strong>被采纳并应用于实际生产，提升了<strong>5%</strong>的生产效率</li><li>协助新员工进行岗前培训，分享操作经验和安全规范，确保团队整体效率和安全生产</li></ul>",
+        "organization": "XX电子科技有限公司"
+      },
+      {
+        "type": "extracurricular",
+        "title": "生产实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-07",
+        "description": "<ul><li>在指导下学习并参与机械零部件的加工、打磨、质检等环节</li><li>熟悉生产车间的安全规章制度，严格遵守操作规范</li><li>协助完成日常生产任务，按时按量完成分配的工作，无任何安全事故发生</li></ul>",
+        "organization": "YY机械制造有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "特种作业操作证（电工）",
+        "issuer": "当地安监局",
+        "description": "掌握基础电路知识及设备安全操作规范"
+      },
+      {
+        "date": "2022-05",
+        "name": "叉车操作证",
+        "issuer": "当地质量技术监督局",
+        "description": "熟练掌握叉车安全驾驶与货物搬运技能"
+      }
+    ]
+  }
+}

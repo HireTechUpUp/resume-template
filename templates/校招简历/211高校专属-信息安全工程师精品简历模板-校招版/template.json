@@ -1,0 +1,183 @@
+{
+  "id": "2728",
+  "title": "211高校专属：信息安全工程师精品简历模板（校招版）",
+  "description": "本模板专为211高校信息安全相关专业的应届毕业生和校招生设计。模板结构清晰，突出信息安全领域的专业技能、项目经验和学术背景，帮助求职者精准匹配热门岗位，提升简历筛选通过率。内容侧重于网络安全、系统安全、数据加密、安全攻防等核心能力，并强调在校期间的科研成果、竞赛获奖和实习经历。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-211-gaoxiao-xinxi-anquan-gongchengshi-jingpin-jianli-moban-xiaozhaoban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对信息安全岗位的专业技能模块",
+    "突出校招优势的学术与项目经验布局",
+    "简洁高效的设计风格，易于信息呈现",
+    "兼容主流简历筛选系统，提高识别度",
+    "提供专业术语指导，帮助完善内容"
+  ],
+  "tags": [
+    "计算机类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "信息安全工程师",
+  "experience": "应届生",
+  "industry": "IT互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2728.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-08",
+        "title": "全国大学生信息安全竞赛一等奖",
+        "issuer": "教育部高等学校信息安全专业教学指导委员会",
+        "description": "在“华中大杯”网络安全攻防赛中，作为核心成员，团队获得第一名。"
+      },
+      {
+        "date": "2022-12",
+        "title": "上海交通大学校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "因在学生工作中表现突出，被评为校级优秀学生干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "渗透测试",
+          "漏洞挖掘",
+          "Web安全",
+          "移动安全",
+          "代码审计",
+          "逆向工程"
+        ],
+        "category": "安全攻防"
+      },
+      {
+        "items": [
+          "风险评估",
+          "应急响应",
+          "安全合规",
+          "安全架构",
+          "安全策略制定"
+        ],
+        "category": "安全管理"
+      },
+      {
+        "items": [
+          "Python",
+          "GoLang",
+          "Java",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Wireshark",
+          "Burp Suite",
+          "Nmap",
+          "Metasploit",
+          "IDA Pro",
+          "Ghidra"
+        ],
+        "category": "安全工具"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "TCP/IP",
+          "VPN",
+          "防火墙",
+          "IDS/IPS"
+        ],
+        "category": "操作系统与网络"
+      },
+      {
+        "items": [
+          "AWS安全",
+          "Docker安全",
+          "Kubernetes安全"
+        ],
+        "category": "云计算安全"
+      }
+    ],
+    "summary": "作为一名经验丰富的信息安全工程师，我专注于构建和维护安全系统，具备深厚的网络安全、数据加密、漏洞分析与防御能力。擅长运用安全技术保障企业信息资产安全，有效识别并应对各类安全威胁。我致力于通过创新安全解决方案，实现业务的持续稳定与数据合规性，为企业提供坚实的安全保障。",
+    "education": [
+      {
+        "major": "信息安全",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>核心课程：密码学、网络攻防、数据安全与隐私保护、操作系统安全、云计算安全。</li><li>研究方向：专注于基于机器学习的异常流量检测与威胁情报分析。</li><li>GPA：<strong>3.8/4.0</strong>，多次获得校级奖学金。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程：计算机网络、数据结构、算法设计与分析、操作系统、数据库原理。</li><li>参与校级科研项目：基于区块链的分布式数据安全存储系统。</li><li>荣获“<strong>优秀毕业生</strong>”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "信息安全工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>深度参与公司核心业务系统的安全架构设计与评审，确保产品从开发初期即融入安全考量，有效规避潜在风险，并通过安全评审，将系统漏洞数量降低了<strong>15%</strong>。</li><li>负责<strong>Web应用</strong>、<strong>API接口</strong>及<strong>移动应用</strong>的安全测试与漏洞挖掘，使用<strong>SAST/DAST</strong>工具和人工审计，累计发现并修复高危漏洞<strong>50+</strong>项，将生产环境安全漏洞密度降低了<strong>20%</strong>。</li><li>设计并实施<strong>入侵检测系统（IDS）</strong>和<strong>入侵防御系统（IPS）</strong>的规则优化，提升威胁告警准确率至<strong>90%</strong>，有效减少误报，处理安全事件响应时间缩短了<strong>10%</strong>。</li><li>参与应急响应团队，处理多起安全事件，包括<strong>DDoS攻击</strong>、<strong>数据泄露</strong>等，通过快速响应和取证分析，将事件影响范围控制在最低，平均恢复时间（MTTR）缩短了<strong>25%</strong>。</li><li>编写并维护安全规范、操作手册及安全培训材料，为内部开发和运维团队提供安全意识培训，提升员工整体安全意识水平<strong>30%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "安全研究实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>漏洞情报分析</strong>与<strong>0day漏洞</strong>研究，协助团队复现并验证新型攻击技术，成功分析并提交<strong>3个</strong>潜在高危漏洞至内部安全平台。</li><li>负责<strong>恶意软件分析</strong>与逆向工程，利用<strong>IDA Pro</strong>、<strong>OllyDbg</strong>等工具，对新型病毒样本进行深入分析，撰写分析报告<strong>10+</strong>份。</li><li>协助开发安全自动化扫描工具，优化扫描效率<strong>20%</strong>，提升对新兴威胁的发现能力。</li><li>参与安全沙龙技术分享，向团队成员介绍最新的安全研究成果。</li></ul>",
+        "organization": "腾讯安全玄武实验室"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的网络异常流量检测系统",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<ul><li>项目背景：针对传统网络安全设备对新型攻击识别滞后问题，设计并实现一套高效的异常流量检测系统。</li><li>个人职责：负责系统架构设计、核心算法选型与实现（如<strong>LSTM</strong>、<strong>Isolation Forest</strong>），以及模型的训练与优化。</li><li>技术栈：<strong>Python</strong>、<strong>TensorFlow/Keras</strong>、<strong>Scikit-learn</strong>、<strong>Kafka</strong>、<strong>Spark Streaming</strong>。</li><li>项目成果：系统在实际网络流量数据集中，异常流量检测准确率达到<strong>95%</strong>，误报率低于<strong>2%</strong>，相比传统规则引擎，检测效率提升了<strong>40%</strong>。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计项目）"
+      },
+      {
+        "type": "project",
+        "title": "安全攻防演练平台开发",
+        "endDate": "2020-12",
+        "startDate": "2020-03",
+        "description": "<ul><li>项目背景：为提升学生网络攻防实战能力，开发一个模拟真实环境的攻防演练平台。</li><li>个人职责：负责平台后端API开发、靶场环境容器化部署（<strong>Docker</strong>、<strong>Kubernetes</strong>）以及安全漏洞靶场场景的构建。</li><li>技术栈：<strong>GoLang</strong>、<strong>Django</strong>、<strong>MySQL</strong>、<strong>Docker</strong>、<strong>Kubernetes</strong>。</li><li>项目成果：平台支持<strong>10+</strong>种主流Web漏洞类型模拟，成功支撑校内<strong>500+</strong>人次的安全攻防竞赛，有效提升学生实战能力。</li></ul>",
+        "organization": "校内网络安全实验室"
+      },
+      {
+        "type": "organization",
+        "title": "网络安全协会会长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>组织并策划<strong>10+</strong>场网络安全技术交流活动及讲座，邀请行业专家分享最新安全趋势与技术，参与人数累计超过<strong>1000</strong>人次。</li><li>负责协会日常运营管理，协调团队成员，成功举办校级网络安全竞赛，吸引<strong>200+</strong>名学生参与，提升校园网络安全氛围。</li><li>建立并维护协会技术博客，定期发布安全技术文章，累计访问量超过<strong>10万+</strong>。</li></ul>",
+        "organization": "华中科技大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-06",
+        "name": "CISP-PTE（注册信息安全专业人员-渗透测试专家）",
+        "issuer": "中国信息安全测评中心",
+        "description": "证明在渗透测试领域的专业知识和实践技能。"
+      },
+      {
+        "date": "2022-09",
+        "name": "CompTIA Security+",
+        "issuer": "CompTIA",
+        "description": "证明在信息安全基础知识、威胁管理、风险管理等方面的能力。"
+      }
+    ]
+  }
+}

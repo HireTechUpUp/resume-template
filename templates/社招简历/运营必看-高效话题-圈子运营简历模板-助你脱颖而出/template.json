@@ -1,0 +1,128 @@
+{
+  "id": "839",
+  "title": "运营必看：高效话题/圈子运营简历模板，助你脱颖而出！",
+  "description": "这份话题/圈子运营简历模板专为社交媒体、社区平台及内容运营领域专业人士设计。模板布局清晰，重点突出运营策略、用户增长、社区活跃度提升等核心能力，并强调数据分析与内容策划经验。助你精准展示在用户运营、活动策划、圈子维护方面的实战成果，轻松吸引招聘方眼球，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-huati-quanzi-yunying-jianli-muban-preview.jpg",
+  "category": "运营类",
+  "features": [
+    "聚焦运营核心能力，突出用户增长与社区活跃度。",
+    "强调数据分析与内容策划，量化运营成果。",
+    "排版简洁专业，信息一目了然。",
+    "支持个性化内容定制，灵活适应不同岗位需求。",
+    "提供专业用语指导，提升简历专业度。"
+  ],
+  "tags": [
+    "互联网",
+    "新媒体",
+    "运营专员",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "话题/圈子运营",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/839.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在社区运营与用户增长方面的突出贡献。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "在校期间学习成绩优异，综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "社区运营",
+          "话题策划",
+          "用户增长",
+          "内容生态建设",
+          "UGC激励"
+        ],
+        "category": "运营管理"
+      },
+      {
+        "items": [
+          "数据洞察",
+          "用户行为分析",
+          "Google Analytics",
+          "SQL"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "敏捷开发",
+          "需求管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "文案撰写",
+          "活动策划",
+          "社交媒体运营"
+        ],
+        "category": "内容创作"
+      }
+    ],
+    "summary": "资深话题/圈子运营专家，精通社区内容生态搭建与用户活跃度提升。擅长结合用户洞察与数据分析，策划并执行创新运营活动，有效提升用户粘性与UGC质量。具备出色的跨部门协作能力和项目管理经验，致力于打造高价值、高活跃度的垂直社区。",
+    "education": [
+      {
+        "major": "传播学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修<strong>新媒体传播</strong>、<strong>用户行为分析</strong>、<strong>社区理论与实践</strong>等课程，奠定扎实的理论基础。</li><li>参与多项<strong>互联网产品传播策略研究</strong>，发表核心期刊论文1篇。</li><li>获评“<strong>优秀毕业生</strong>”、“<strong>国家奖学金</strong>”等荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级社区运营经理",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，负责<strong>垂直兴趣圈子</strong>的搭建与运营策略制定。</li><li>主导策划并执行<strong>10+</strong>场大型线上话题活动，累计吸引<strong>500万+</strong>用户参与，话题曝光量突破<strong>1亿</strong>，新用户留存率提升<strong>15%</strong>。</li><li>建立并完善社区UGC激励体系与内容审核机制，使高质量内容产出率提升<strong>25%</strong>，社区内容丰富度与用户活跃度显著增强。</li><li>通过<strong>数据分析</strong>（如用户行为路径、内容互动率等）与<strong>用户调研</strong>，优化圈子功能与用户体验，有效降低用户流失率<strong>8%</strong>。</li><li>协同产品、技术、市场团队，推动社区功能迭代与运营工具开发，成功上线<strong>3</strong>项核心运营工具，提升运营效率<strong>20%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "社区运营",
+        "endDate": "2022-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>腾讯某社交产品</strong>的日常话题运营与用户管理，日常维护<strong>50+</strong>热门话题，确保社区内容健康与活跃。</li><li>独立策划并执行<strong>5</strong>场小型线上互动活动，平均每场活动参与用户超过<strong>10万</strong>，有效提升用户互动频次。</li><li>负责<strong>KOL/KOC</strong>挖掘与合作，成功引入<strong>20+</strong>核心内容贡献者，带动社区氛围与内容质量提升。</li><li>定期进行<strong>竞品分析</strong>与<strong>用户反馈收集</strong>，为产品优化提供数据支持和运营建议。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-11",
+        "name": "高级社区运营师认证",
+        "issuer": "中国互联网协会",
+        "description": "掌握社区运营高级理论与实践技能。"
+      },
+      {
+        "date": "2021-08",
+        "name": "Google Analytics 数据分析师",
+        "issuer": "Google",
+        "description": "熟练运用数据分析工具进行用户行为分析与效果评估。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "2769",
+  "title": "讲师求职优选：双一流高校热门讲师岗简历模板",
+  "description": "本模板专为有志于在双一流高校担任讲师的求职者设计。模板布局清晰，突出教学经验、科研成果和学术背景，旨在帮助您在众多竞争者中脱颖而出，直击高校招聘官的关注点。适用于各学科背景、具备一定教学或科研经验的讲师或研究员。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-18-showcase-jiangshi-qiuzhi-youxuan-shuangyiliao-gaoxiao-remen-jiangshi-gang-jianli-muban-preview.jpg",
+  "category": "高校",
+  "features": [
+    "突出教学与科研能力，契合高校招聘需求",
+    "预留学术成果展示区，方便罗列论文、项目",
+    "简洁专业的设计，符合高校学术氛围",
+    "强化教育背景与师资优势",
+    "支持个性化定制，适应不同学科特点"
+  ],
+  "tags": [
+    "教育行业",
+    "校招简历",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "讲师",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2769.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工",
+        "issuer": "某互联网公司",
+        "description": "因工作表现出色获得年度优秀员工称号"
+      }
+    ],
+    "basics": {
+      "name": "UP简历",
+      "email": "example@mail.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "具有3年软件开发经验的工程师，熟练掌握前端和后端技术栈，有丰富的项目开发经验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "主修计算机科学与技术专业，掌握扎实的计算机基础知识和编程技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "前端工程师",
+        "endDate": "至今",
+        "startDate": "2022-07",
+        "description": "负责公司核心产品的前端开发，使用React技术栈完成多个重要功能模块。",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "CCNA网络工程师认证",
+        "issuer": "Cisco",
+        "description": "通过思科网络工程师认证考试"
+      }
+    ]
+  }
+}

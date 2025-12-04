@@ -1,0 +1,174 @@
+{
+  "id": "273",
+  "title": "2025免费通用简历模板：应届生/个人求职优选",
+  "description": "本模板专为2025年应届生及个人求职者设计，提供简洁、专业的简历排版，突出个人优势和求职意向。完全免费，易于编辑和下载，助您轻松打造一份令人印象深刻的简历，提升面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-2025-mianfei-tongyong-jianli-muban-preview.jpg",
+  "category": "通用",
+  "features": [
+    "完全免费，无隐藏费用",
+    "简洁专业设计，突出个人亮点",
+    "易于编辑和自定义，适配多种求职场景",
+    "支持快速下载，多种格式可选",
+    "适用于各类职位及行业"
+  ],
+  "tags": [
+    "应届生简历",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "个人",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/273.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级一等奖学金",
+        "issuer": "清华大学",
+        "description": "表彰在学术表现上的卓越成就，GPA排名<strong>前5%</strong>"
+      },
+      {
+        "date": "2021-10",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰品学兼优、自强不息的优秀大学生"
+      },
+      {
+        "date": "2022-07",
+        "title": "优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在校期间全面发展的优秀毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "Beijing, China"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript",
+          "Go"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "Pandas",
+          "NumPy",
+          "数据分析"
+        ],
+        "category": "数据科学与机器学习"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Hadoop",
+          "Spark",
+          "SQL"
+        ],
+        "category": "数据库与大数据"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "React",
+          "Vue.js",
+          "前端开发"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Kubernetes",
+          "Linux",
+          "VS Code"
+        ],
+        "category": "软件开发工具"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Agile",
+          "Scrum",
+          "沟通协调"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "作为一名积极进取、全面发展的专业人士，我致力于在多元化环境中发挥我的跨领域技能和学习能力。我具备卓越的沟通协调能力、快速学习新知识的适应性以及解决复杂问题的创新思维。期待能在一个充满活力的团队中贡献我的力量，实现个人价值并助力组织发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2025-07",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>高级算法设计</strong>、<strong>机器学习</strong>、<strong>数据结构</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong></li><li>连续两年获得<strong>校级一等奖学金</strong>，GPA排名<strong>前5%</strong></li><li>参与多项科研项目，发表<strong>SCI论文1篇</strong>，<strong>EI论文2篇</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2022-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>Java编程</strong>、<strong>数据库系统</strong>、<strong>离散数学</strong>、<strong>线性代数</strong></li><li>获得<strong>国家励志奖学金</strong>，并荣获<strong>优秀毕业生</strong>称号</li><li>参与<strong>校级创新创业项目</strong>，负责前端开发与数据可视化</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发工程师实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与抖音短视频推荐算法优化项目，负责<strong>数据预处理</strong>和<strong>模型特征工程</strong>，将模型召回率提升<strong>8%</strong></li><li>使用Python和TensorFlow实现新的推荐模型模块，并进行A/B测试，使用户点击率提升<strong>1.2%</strong></li><li>独立完成推荐系统日志分析工具的开发，处理每日<strong>10TB+</strong>日志数据，显著提升数据分析效率<strong>15%</strong></li><li>与团队成员紧密协作，参与代码评审和技术讨论，确保项目按时高质量交付</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的图像识别系统",
+        "endDate": "2024-01",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立设计并实现一个基于<strong>卷积神经网络（CNN）</strong>的图像识别系统，用于识别<strong>100种</strong>不同类别的物体</li><li>使用<strong>PyTorch</strong>框架，在<strong>ImageNet数据集</strong>上进行模型训练和优化，最终准确率达到<strong>92.5%</strong></li><li>采用数据增强和迁移学习技术，有效缓解数据量不足问题，并提升模型泛化能力</li><li>撰写详细项目报告并开源代码至GitHub，获得<strong>100+</strong>星标和积极反馈</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "副主席",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>策划并组织<strong>10余场</strong>大型校园活动，包括迎新晚会和科技文化节，累计参与人数超过<strong>5000人次</strong></li><li>负责学生会内部<strong>20人</strong>团队的协调与管理，确保各部门高效协作，提升整体工作效率<strong>20%</strong></li><li>作为学生代表，积极与校方沟通，成功推动<strong>3项</strong>学生福利政策的落地实施</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 - 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发和项目管理能力"
+      },
+      {
+        "date": "2020-12",
+        "name": "英语六级证书（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩优秀，证明具备熟练的英语听说读写能力"
+      }
+    ]
+  }
+}

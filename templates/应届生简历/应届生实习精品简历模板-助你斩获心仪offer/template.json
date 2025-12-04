@@ -1,0 +1,155 @@
+{
+  "id": "332",
+  "title": "应届生实习精品简历模板：助你斩获心仪Offer",
+  "description": "本模板专为应届生及在校学生求职实习设计，简洁大气，重点突出项目经验、实习经历和教育背景，帮助你快速吸引招聘官眼球，提升面试机会。适用于各类行业实习岗位申请。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-yingjiesheng-shixi-jingpin-jianli-muban-preview.jpg",
+  "category": "实习生",
+  "features": [
+    "突出项目与实习经验，弥补工作经验不足",
+    "简洁专业排版，阅读体验友好",
+    "高效信息组织，快速展示个人亮点",
+    "可定制化模块，适应不同岗位需求"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "计算机类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/332.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得，表彰学业成绩优异及综合表现突出。"
+      },
+      {
+        "date": "2022-11",
+        "title": "全国大学生数学建模竞赛二等奖",
+        "issuer": "中国工业与应用数学学会",
+        "description": "团队合作解决实际问题，展现数据分析和建模能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Vue.js",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "数据结构",
+          "算法设计",
+          "机器学习",
+          "深度学习",
+          "TensorFlow",
+          "Pandas",
+          "NumPy"
+        ],
+        "category": "数据与算法"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "SQL"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "VS Code",
+          "PyCharm",
+          "Linux"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "学习能力",
+          "问题解决",
+          "团队协作",
+          "沟通表达"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名充满热情和求知欲的应届毕业生，我具备扎实的计算机科学基础和通过多个项目实践积累的开发经验。我熟练掌握Python、Java等编程语言，并熟悉数据结构与算法、前端开发技术。我渴望将所学知识应用于实际，通过实习机会快速学习并为团队贡献价值。我具备优秀的学习能力、问题解决能力和团队协作精神，期待在贵公司开启职业生涯。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2024-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构与算法、操作系统、计算机网络、数据库原理、面向对象程序设计、人工智能导论、机器学习、前端开发技术。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与各类学术讲座与研讨会，拓展专业视野，培养批判性思维。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能推荐系统（毕业设计）",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景</strong>：针对传统推荐系统存在的冷启动和数据稀疏问题，设计并实现一个基于深度学习的智能推荐系统，旨在提高推荐的准确性和用户满意度。</li><li><strong>个人角色</strong>：项目负责人，负责系统整体架构设计、核心算法实现与性能优化。</li><li><strong>核心贡献</strong>：<ul><li>采用<strong>Python</strong>和<strong>TensorFlow</strong>框架，基于协同过滤和深度神经网络（DNN）融合模型，实现用户行为预测和物品推荐。</li><li>数据预处理阶段，利用<strong>Pandas</strong>和<strong>NumPy</strong>对大规模用户行为数据进行清洗、特征工程，处理<strong>100万+</strong>用户交互数据。</li><li>通过A/B测试，系统推荐准确率（Precision@K）提升<strong>18%</strong>，召回率（Recall@K）提升<strong>15%</strong>，用户点击率提升<strong>12%</strong>。</li><li>撰写并提交毕业论文，获得“优秀毕业设计”称号。</li></ul></li></ul>",
+        "organization": "北京大学"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台前端开发",
+        "endDate": "2022-08",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景</strong>：为提升用户学习体验，自主设计并开发一个响应式在线教育平台前端界面，旨在提供流畅的课程浏览和互动功能。</li><li><strong>个人角色</strong>：独立开发者，负责前端界面的设计、开发与优化。</li><li><strong>核心贡献</strong>：<ul><li>使用<strong>Vue.js</strong>框架和<strong>Element UI</strong>组件库，从零开始搭建项目，实现课程展示、用户登录/注册、个人中心等核心模块。</li><li>优化页面加载速度，通过代码分割和懒加载技术，将首屏加载时间缩短<strong>25%</strong>。</li><li>实现自适应布局，确保在不同设备（PC、平板、手机）上均能提供良好的用户体验，兼容性测试通过率达<strong>98%</strong>。</li><li>集成后端API接口，实现数据动态渲染和用户交互功能。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "北京大学学生会技术部成员",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>参与学生会官方网站的日常维护与功能迭代，负责前端页面优化和部分后端接口对接。</li><li>协助组织策划多场校园技术分享会和编程竞赛，吸引超过<strong>500名</strong>学生参与。</li><li>负责技术支持，确保各类线上活动的顺利进行，期间处理紧急技术故障<strong>10余次</strong>。</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩580分，具备良好的英语阅读、写作和沟通能力。"
+      },
+      {
+        "date": "2021-09",
+        "name": "全国计算机等级考试三级（数据库技术）",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握数据库基本理论和应用开发。"
+      }
+    ]
+  }
+}

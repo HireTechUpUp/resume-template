@@ -1,0 +1,190 @@
+{
+  "id": "2198",
+  "title": "985热门-软件测试工程师-校招求职简历模板",
+  "description": "本模板专为985高校计算机、软件工程等相关专业毕业生设计，旨在帮助应届生和校招求职者突出在校项目、实习经历和专业技能，精准匹配软件测试工程师岗位需求。模板排版清晰，重点突出，助您在众多求职者中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-985-remen-ruanjian-ceshi-gongchengshi-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "专为985高校学生优化设计",
+    "突出项目经验与技术栈",
+    "简洁专业，易于HR快速筛选",
+    "适配校招求职场景",
+    "可快速编辑和个性化"
+  ],
+  "tags": [
+    "计算机类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "软件测试工程师",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2198.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在性能测试自动化和质量保障方面的突出贡献。"
+      },
+      {
+        "date": "2020-12",
+        "title": "腾讯年度优秀新人奖",
+        "issuer": "腾讯科技（深圳）有限公司",
+        "description": "表彰在微信支付测试项目中展现的快速学习能力和卓越贡献。"
+      },
+      {
+        "date": "2017-09",
+        "title": "华中科技大学一等奖学金",
+        "issuer": "华中科技大学",
+        "description": "连续两年获得校级一等奖学金，表彰学术成绩优异。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "软件测试全流程",
+          "测试策略制定",
+          "测试用例设计",
+          "缺陷管理",
+          "性能测试",
+          "自动化测试",
+          "敏捷测试",
+          "兼容性测试",
+          "安全测试"
+        ],
+        "category": "测试方法论"
+      },
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "Playwright",
+          "Robot Framework",
+          "Pytest",
+          "TestNG",
+          "Junit"
+        ],
+        "category": "自动化测试"
+      },
+      {
+        "items": [
+          "JMeter",
+          "LoadRunner",
+          "Postman",
+          "Swagger",
+          "Fiddler",
+          "Charles"
+        ],
+        "category": "性能/接口测试"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Shell Scripting",
+          "SQL"
+        ],
+        "category": "编程语言/脚本"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Git",
+          "Jenkins",
+          "Docker",
+          "Linux",
+          "MySQL",
+          "Redis",
+          "Kafka"
+        ],
+        "category": "工具/平台"
+      },
+      {
+        "items": [
+          "AWS",
+          "阿里云",
+          "微服务架构",
+          "容器化技术"
+        ],
+        "category": "云平台/技术"
+      }
+    ],
+    "summary": "资深软件测试工程师，具备<strong>5年</strong>以上软件测试全流程经验，精通<strong>测试策略制定</strong>、<strong>测试用例设计</strong>、<strong>自动化测试框架搭建</strong>与<strong>性能测试优化</strong>。熟练运用Python、Selenium、JMeter等工具，致力于提升产品质量与用户体验。过往项目经验涵盖金融、电商、AI等多个领域，成功驱动<strong>多项核心业务系统</strong>的稳定上线与高效运行，有效降低了缺陷率并显著提升了测试效率。具备出色的问题分析与解决能力，追求卓越的产品交付。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修软件工程、数据结构、操作系统、计算机网络等核心课程。</li><li>参与多项科研项目，积累了扎实的理论基础与实践经验。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次校级一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习软件开发生命周期、质量管理、测试方法论。</li><li>积极参与各类编程竞赛与项目实践，培养了严谨的逻辑思维能力。</li><li>荣获<strong>“校级优秀学生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级软件测试工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心<strong>推荐算法平台</strong>与<strong>用户增长系统</strong>的测试工作，深度参与需求分析、测试计划制定、测试用例设计与执行，确保系统高质量交付。</li><li>主导构建并优化<strong>自动化测试框架</strong>（基于<strong>Python + Selenium/Appium</strong>），实现了核心业务流程的自动化覆盖，将<strong>回归测试效率提升了40%</strong>，并<strong>减少了20%</strong>的人工测试成本。</li><li>引入并实施<strong>性能测试策略</strong>（使用<strong>JMeter</strong>），对亿级日活产品进行<strong>高并发压力测试</strong>，发现并定位多处性能瓶颈，指导开发团队优化后，系统并发处理能力提升<strong>30%</strong>，响应时间降低<strong>15%</strong>。</li><li>负责线上缺陷的跟踪、分析与回归验证，通过引入<strong>缺陷管理工具Jira</strong>和<strong>持续集成/持续部署（CI/CD）流程</strong>，使缺陷闭环效率提升了<strong>25%</strong>。</li><li>参与<strong>灰度发布策略</strong>的制定与验证，保障新功能平稳上线，<strong>上线事故率降低至0.5%以下</strong>。</li><li>指导初级测试工程师进行测试技能提升与项目实践，提升团队整体测试能力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "软件测试工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责微信支付核心业务模块的功能测试、集成测试与系统测试，确保支付流程的稳定性和安全性。</li><li>参与设计并执行<strong>支付核心链路的自动化测试用例</strong>，通过<strong>Jenkins</strong>集成自动化脚本，实现了每日自动化回归，<strong>累计发现并修复高优先级缺陷20+个</strong>。</li><li>协助团队进行<strong>接口测试</strong>（使用<strong>Postman/JMeter</strong>），验证后端API的正确性与数据一致性，有效提升了测试覆盖率。</li><li>编写详细的测试报告与缺陷报告，与开发、产品团队紧密协作，推动问题快速解决。</li><li>参与构建和维护<strong>测试环境</strong>，确保测试数据的准确性和测试环境的稳定性。</li><li>学习并实践<strong>敏捷开发模式</strong>下的测试流程，积极参与Scrum会议，提升了迭代交付效率。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的智能缺陷分析系统",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对大型项目中缺陷报告数量庞大、分析耗时的问题，旨在利用AI技术提高缺陷分析效率。</li><li><strong>个人角色：</strong>项目负责人兼核心开发，负责系统架构设计、算法选型与实现、测试与部署。</li><li><strong>技术栈：</strong>Python、TensorFlow/PyTorch、NLP技术（BERT）、Flask、MySQL。</li><li><strong>项目成果：</strong>开发了一套能够自动识别缺陷报告中的关键信息、分类缺陷类型并推荐相关解决方案的智能系统。系统上线后，将缺陷分析的平均耗时<strong>缩短了30%</strong>，缺陷分类的准确率达到<strong>90%以上</strong>，显著提升了测试团队的工作效率。</li></ul>",
+        "organization": "独立项目"
+      },
+      {
+        "type": "project",
+        "title": "电商平台性能优化项目",
+        "endDate": "2022-06",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景：</strong>某大型电商平台在大促期间频繁出现性能瓶颈，导致用户体验下降。</li><li><strong>个人角色：</strong>性能测试专家，负责性能测试方案设计、测试执行、瓶颈分析与调优建议。</li><li><strong>技术栈：</strong>JMeter、LoadRunner、Grafana、Prometheus。</li><li><strong>项目成果：</strong>通过对注册、登录、商品浏览、下单等核心链路进行<strong>负载测试、压力测试和稳定性测试</strong>，定位了数据库慢查询、GC频繁等性能瓶颈。提交详细分析报告并提出优化建议，协助开发团队完成优化后，系统在并发用户数提升<strong>50%</strong>的情况下，平均响应时间<strong>降低了25%</strong>，为“双11”大促提供了稳定保障。</li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "软件测试工程师（高级）",
+        "issuer": "中国计算机技术职业资格考试",
+        "description": "国家级软件测试高级认证，证明具备全面的软件测试理论知识和实践能力。"
+      },
+      {
+        "date": "2020-08",
+        "name": "ISTQB Certified Tester Foundation Level",
+        "issuer": "ISTQB",
+        "description": "国际认证软件测试资质，掌握国际通用的软件测试标准和最佳实践。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "2730",
+  "title": "211高校专属：产品运营热门岗位简历模板（应届生/校招版）",
+  "description": "专为211高校应届生及校招求职者量身打造的产品运营岗位简历模板。该模板深度优化，突出项目经验、实习经历和数据分析能力，旨在帮助211名校毕业生在竞争激烈的产品运营岗位中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-211-gaoxiao-chanpin-yunying-jiaozhao-muban-preview.jpg",
+  "category": "高校定制",
+  "features": [
+    "突出项目与实习经验，强化产品思维展现",
+    "数据分析与用户洞察能力专项区域",
+    "简洁专业设计，符合互联网行业审美",
+    "针对211高校学生背景优化，提升匹配度",
+    "提供产品运营热门技能关键词指导"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "产品经理",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "产品运营",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2730.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间学业成绩优异，综合表现突出"
+      },
+      {
+        "date": "2018-09",
+        "title": "学业优秀奖学金",
+        "issuer": "上海交通大学",
+        "description": "因在专业学习中表现卓越而获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户增长",
+          "活动策划",
+          "数据分析",
+          "用户留存",
+          "社群运营"
+        ],
+        "category": "产品运营"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Python (Pandas)",
+          "Tableau",
+          "Google Analytics"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "A/B测试",
+          "产品生命周期管理"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "沟通协作",
+          "解决问题",
+          "创新思维",
+          "项目管理"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深产品运营专家，在用户增长、活动策划及数据分析领域拥有<strong>5年+</strong>丰富经验。擅长通过创新的运营策略和精细化用户管理，实现产品关键业务指标的显著提升。具备卓越的跨部门协作能力和市场洞察力，致力于驱动产品商业价值最大化，持续为企业创造增长。对新兴技术和市场趋势保持高度敏感，快速适应并引领行业变革。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、数据库原理、网络编程、人工智能、机器学习等</li><li>参与导师的<strong>大数据分析</strong>项目，负责数据清洗与模型构建，提升数据处理效率<strong>20%</strong></li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“学业优秀奖学金”</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品运营经理",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导并落地多项创新运营策略，<strong>实现用户日活增长15%，月活增长10%</strong>。</li><li>负责<strong>A/B测试</strong>和数据分析，通过用户行为画像与漏斗分析，优化产品核心转化路径，<strong>使新用户转化率提升8%</strong>。</li><li>策划并执行<strong>大型线上活动10+场</strong>，引入多元化玩法，有效提升用户活跃度和留存率，其中一次UGC活动<strong>吸引超500万用户参与，内容生产量增长200%</strong>。</li><li>推进<strong>用户社群运营体系搭建</strong>，通过精细化分层运营，提升高价值用户粘性，<strong>核心用户留存率提升12%</strong>。</li><li>与产品、研发、市场团队紧密协作，确保运营策略与产品迭代高效衔接，并成功推动<strong>2项核心功能上线</strong>，有效满足用户需求。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品运营专员",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>微信小程序生态</strong>的运营与推广，针对不同行业特性制定<strong>个性化运营方案</strong>，协助客户小程序<strong>日均访问量提升30%</strong>。</li><li>进行用户反馈收集与分析，定期输出<strong>用户洞察报告</strong>，为产品迭代提供有力数据支撑，<strong>采纳率达到70%</strong>。</li><li>协助组织<strong>行业交流会和线上培训</strong>，提升用户对产品功能的理解和使用效率，<strong>累计触达用户超10,000人次</strong>。</li><li>参与竞品分析，关注市场动态，及时调整运营策略，<strong>确保产品在细分市场保持竞争力</strong>。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能学习平台用户行为分析项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>背景：为优化智能学习平台的用户体验和学习效果，主导开展用户行为分析项目。</li><li>职责：负责从日志数据中提取用户学习路径、互动行为、内容偏好等关键信息。</li><li>行动：利用<strong>Python和SQL</strong>进行数据清洗、整合与分析，构建用户行为漏斗模型。</li><li>结果：识别出<strong>3个主要的用户流失节点</strong>，并提出针对性优化建议，预计可<strong>提升用户完成率5%</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "证明具备国际认可的产品管理知识体系"
+      },
+      {
+        "date": "2021-08",
+        "name": "SQL数据分析师认证",
+        "issuer": "DataCamp",
+        "description": "掌握SQL数据查询、分析与报表制作技能"
+      }
+    ]
+  }
+}

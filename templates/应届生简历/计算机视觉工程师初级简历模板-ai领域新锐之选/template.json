@@ -1,0 +1,156 @@
+{
+  "id": "939",
+  "title": "计算机视觉工程师初级简历模板：AI领域新锐之选",
+  "description": "本模板专为初级计算机视觉工程师设计，突出AI算法、图像处理和机器学习项目经验。简洁专业的设计风格，帮助应届生或1-3年经验的求职者快速吸引招聘官的注意，展现技术实力与发展潜力。适用于AI、互联网、科技等领域的计算机视觉岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-jisuan-ji-shi-jue-gong-cheng-shi-chu-ji-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目经验与算法能力",
+    "优化AI领域关键词，提升ATS匹配度",
+    "简洁专业的设计，一页纸展现核心竞争力",
+    "强调学习能力与潜力",
+    "兼容主流简历排版工具"
+  ],
+  "tags": [
+    "AI人工智能",
+    "应届生简历",
+    "计算机类",
+    "程序员简历",
+    "1-3年经验",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "计算机视觉工程师",
+  "experience": "应届生/1-3年经验",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/939.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "优秀研究生",
+        "issuer": "上海交通大学",
+        "description": "基于在学术研究和课程学习中的突出表现，获得校级“优秀研究生”荣誉称号。"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级一等奖学金",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩优异，综合排名位列专业前5%，获得校级一等奖学金。"
+      },
+      {
+        "date": "2021-10",
+        "title": "国家励志奖学金",
+        "issuer": "华中科技大学",
+        "description": "在本科期间，因学业突出且积极参与各类实践活动，获得国家级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "OpenCV",
+          "PIL",
+          "Scikit-image"
+        ],
+        "category": "计算机视觉库"
+      },
+      {
+        "items": [
+          "ONNX",
+          "TensorRT",
+          "Flask"
+        ],
+        "category": "模型部署与优化"
+      },
+      {
+        "items": [
+          "NumPy",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "category": "数据处理与分析"
+      }
+    ],
+    "summary": "作��一名初级计算机视觉工程师，我专注于图像处理、模式识别和机器学习在计算机视觉领域的应用。熟练掌握Python、C++等编程语言，熟悉OpenCV、TensorFlow、PyTorch等主流框架。具备扎实的理论基础和丰富的项目实践经验，渴望在充满挑战的环境中，将所学知识应用于实际问题解决，推动技术创新并实现个人职业发展。我擅长算法开发与优化，致力于通过技术提升产品性能和用户体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>高级图像处理</strong>、<strong>深度学习</strong>、<strong>模式识别</strong>、<strong>机器学习</strong>、<strong>计算机图形学</strong></li><li>参与实验室<strong>“智能图像分析与识别”</strong>项目，负责数据预处理和模型训练部分</li><li>获得<strong>“优秀研究生”</strong>称号，并荣获<strong>校级一等奖学金</strong></li><li>毕业论文方向：<strong>基于Transformer的医学图像分割</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>人工智能导论</strong></li><li>参与<strong>“智能交通系统”</strong>校级创新项目，负责核心算法模块开发</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>国家励志奖学金</strong></li><li>担任班级学习委员，协助组织多场学术交流活动</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "计算机视觉算法实习生",
+        "endDate": "2024-09",
+        "startDate": "2024-03",
+        "description": "<ul><li>参与<strong>智能安防监控系统</strong>的研发，负责目标检测与跟踪算法的优化，将<strong>检测精度提升了8%</strong>，并使<strong>帧率提高了15%</strong>，有效降低了误报率。</li><li>协助团队完成<strong>人脸识别模块</strong>的开发与测试，优化模型推理速度，使其在嵌入式设备上的<strong>处理时间缩短了20%</strong>。</li><li>负责收集、清洗和标注大规模图像数据集，为模型训练提供高质量数据支持，累计处理<strong>超过5万张图像</strong>。</li><li>撰写并维护算法设计文档和实验报告，为团队知识沉淀贡献了<strong>3篇技术文档</strong>。</li><li>独立调研并评估<strong>最新计算机视觉模型（如YOLOv8、SAM）</strong>在特定场景下的应用潜力，并提交了详细的技术分析报告。</li></ul>",
+        "organization": "某知名AI科技公司"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的缺陷检测系统",
+        "endDate": "2024-01",
+        "startDate": "2023-10",
+        "description": "<ul><li>针对工业生产线中的产品缺陷检测需求，设计并实现了一套基于<strong>YOLOv7</strong>和<strong>U-Net</strong>的深度学习缺陷检测系统。</li><li>负责从数据采集、预处理到模型训练、部署的全流程，数据集包含<strong>约2000张带缺陷图像</strong>，通过数据增强将数据集扩充至<strong>8000张</strong>。</li><li>模型在测试集上实现了<strong>92%的检测准确率</strong>和<strong>88%的召回率</strong>，相较于传统图像处理方法，性能提升了<strong>25%</strong>。</li><li>系统采用<strong>Python</strong>和<strong>PyTorch</strong>开发，并集成<strong>OpenCV</strong>进行图像预处理，最终部署在<strong>Flask</strong>框架上，提供Web界面进行实时检测。</li><li>通过此项目，深入理解了深度学习模型在实际工业场景中的应用挑战与优化策略。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "手势识别与交互系统",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>与团队合作，开发了一款基于<strong>MediaPipe</strong>和<strong>OpenCV</strong>的手势识别与交互系统，可识别<strong>10种</strong>常见手势。</li><li>利用摄像头实时捕捉手部关键点，通过<strong>SVM</strong>和<strong>KNN</strong>分类器对手势进行识别，平均<strong>识别准确率达到90%</strong>。</li><li>实现了手势控制PPT翻页、音量调节等功能，提升了用户交互体验。</li><li>负责系统架构设计和核心算法的实现，并通过反复测试和优化，将系统<strong>响应时间控制在100ms以内</strong>。</li><li>项目报告获得课程<strong>“优秀设计”</strong>评价。</li></ul>",
+        "organization": "课程设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 - 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "通过软件设计师级别考试，证明具备扎实的软件工程理论知识和实践能力。"
+      },
+      {
+        "date": "2024-01",
+        "name": "TensorFlow Developer Certificate",
+        "issuer": "Google",
+        "description": "获得Google TensorFlow开发者认证，熟练掌握TensorFlow框架的使用和深度学习模型开发。"
+      }
+    ]
+  }
+}

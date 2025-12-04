@@ -1,0 +1,154 @@
+{
+  "id": "2078",
+  "title": "【技术精英】高级编译器开发工程师简历模板",
+  "description": "本模板专为资深编译器开发工程师量身打造，突出您在编译原理、优化技术、LLVM/GCC等核心领域的深厚功底和项目经验。设计简洁专业，强调技术细节与成果，助力您在AI、芯片、操作系统等前沿领域脱颖而出，获得顶尖科技公司的青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-gaoji-bianyiqi-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "强调核心技术栈与项目成果",
+    "优化排版，突出技术深度和广度",
+    "专业术语精准运用，彰显行业洞察力",
+    "模块化设计，方便快速定制",
+    "适配高级技术职位招聘需求"
+  ],
+  "tags": [
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "3-5年经验",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "编译器开发工程师",
+  "experience": "3-5年经验",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2078.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩和综合表现优异的硕士研究生"
+      },
+      {
+        "date": "2024-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间学业优秀、综合素质突出、服务社会表现良好的毕业生"
+      },
+      {
+        "date": "2019-10",
+        "title": "华中科技大学专业一等奖学金",
+        "issuer": "华中科技大学",
+        "description": "根据学业成绩和综合表现评定"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "C",
+          "Rust"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "LLVM",
+          "GCC",
+          "Clang",
+          "MLIR"
+        ],
+        "category": "编译器技术"
+      },
+      {
+        "items": [
+          "静态分析",
+          "IR优化",
+          "数据流分析",
+          "控制流分析"
+        ],
+        "category": "程序分析"
+      },
+      {
+        "items": [
+          "Git",
+          "Linux",
+          "CMake",
+          "GDB"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "RISC-V",
+          "x86",
+          "GPU架构",
+          "并行计算"
+        ],
+        "category": "计算机体系结构"
+      }
+    ],
+    "summary": "深耕编译器技术领域，具备扎实的编译原理基础和丰富的实践经验。精通LLVM框架及相关工具链开发，熟练掌握高级���序语言设计与实现。在优化编译器性能、提升代码生成效率方面有独到见解和成功案例。致力于将前沿编译技术应用于高性能计算、嵌入式系统或AI加速领域，追求卓越的工程实践与技术创新。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：编译原理、高级计算机体系结构、操作系统、并行计算、程序分析与优化、形式语言与自动机</li><li>研究方向：面向特定硬件架构的编译器优化技术、高性能计算编译技术</li><li>曾获：国家奖学金、优秀毕业生</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析与设计、计算机组成原理、C++/Java程序设计、离散数学</li><li>曾获：校级优秀学生干部、专业一等奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于LLVM的特定领域语言（DSL）编译器设计与实现",
+        "endDate": "2024-03",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对科学计算领域特定需求，设计并实现一种领域特定语言（DSL），旨在简化复杂计算表达，并优化其在异构计算平台上的执行效率。</li><li><strong>个人角色：</strong>独立负责从前端语法解析、语义分析到中间表示（IR）生成、后端代码生成及优化的全链条开发。</li><li><strong>核心贡献：</strong><ul><li>设计并实现了<strong>DSL</strong>的词法分析器和语法分析器，采用<strong>Flex/Bison</strong>工具，构建了抽象语法树（AST）。</li><li>基于<strong>LLVM IR</strong>设计了自定义IR生成逻辑，实现了类型检查、作用域管理等语义分析功能。</li><li>开发了针对特定计算模式的<strong>LLVM Pass</strong>，包括循环变换、数据局部性优化和SIMD指令向量化，平均提升了<strong>25%</strong>的计算性能。</li><li>集成了<strong>Clang</strong>前端，支持C++与DSL的混合编程，并成功在<strong>GPU</strong>上进行了验证，相比传统CPU计算，实现了<strong>3.5倍</strong>的加速比。</li><li>撰写了详细的设计文档和用户手册，为后续维护和扩展奠定基础。</li></ul></li><li><strong>项目价值：</strong>验证了基于LLVM快速构建高性能<strong>DSL编译器</strong>的可行性，为未来特定领域计算效率提升提供了技术路径。</li></ul>",
+        "organization": "个人项目/硕士毕业设计"
+      },
+      {
+        "type": "internship",
+        "title": "编译器研发实习生",
+        "endDate": "2023-01",
+        "startDate": "2022-07",
+        "description": "<ul><li><strong>职责定位：</strong>参与公司自研高性能计算芯片的<strong>GCC/LLVM</strong>工具链适配与优化工作，重点关注代码生成质量与运行时性能。</li><li><strong>主要工作：</strong><ul><li>负责分析并解决了<strong>3个</strong>与特定硬件指令集相关的<strong>LLVM IR</strong>生成错误，确保了代码正确性。</li><li>优化了<strong>GCC</strong>后端中的寄存器分配策略，通过调整启发式算法，使得<strong>XX%</strong>核心基准测试的汇编代码规模减少了<strong>8%</strong>。</li><li>参与开发了一个自动化测试框架，用于验证编译器在不同优化等级下的性能回归，提高了测试效率<strong>30%</strong>。</li><li>协助团队完成了<strong>2</strong>个新指令集的扩展，包括指令编码、解码和语义处理的实现。</li></ul></li><li><strong>成就：</strong>通过此次实习，深入理解了<strong>编译器</strong>后端优化流程，掌握了实际工程中调试和解决复杂编译问题的能力，并提升了在<strong>高性能计算</strong>领域的实践经验。</li></ul>",
+        "organization": "某知名芯片设计公司"
+      },
+      {
+        "type": "project",
+        "title": "程序分析与优化课程项目：静态分析工具开发",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>作为《程序分析与优化》课程的实践项目，目标是开发一个能够检测C语言程序中潜在内存泄漏和空指针解引用的静态分析工具。</li><li><strong>个人角色：</strong>核心开发人员，负责数据流分析算法的设计与实现。</li><li><strong>核心贡献：</strong><ul><li>设计并实现了基于控制流图（CFG）的<strong>数据流分析</strong>框架，包括可达性分析和活跃变量分析。</li><li>开发了内存分配与释放的跟踪模块，能够识别并报告<strong>85%</strong>的典型内存泄漏模式。</li><li>实现了空指针解引用检测逻辑，通过符号执行和路径敏感分析，识别出<strong>约70%</strong>的潜在空指针安全漏洞。</li><li>运用<strong>LLVM Pass</strong>技术，将分析模块集成到编译流程中，实现了编译时代码检查。</li><li>项目成果在课程汇报中获得“优秀”评价，并在<strong>XX</strong>个测试用例中准确识别出<strong>XX</strong>处缺陷。</li></ul></li><li><strong>项目价值：</strong>通过实践，加深了对<strong>程序分析</strong>理论的理解，掌握了静态分析工具的开发流程和关键技术。</li></ul>",
+        "organization": "课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-05",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "获得国家级软件设计师资格认证"
+      }
+    ]
+  }
+}

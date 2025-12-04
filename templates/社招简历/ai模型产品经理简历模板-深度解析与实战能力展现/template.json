@@ -1,0 +1,140 @@
+{
+  "id": "1489",
+  "title": "AI模型产品经理简历模板：深度解析与实战能力展现",
+  "description": "本AI模型产品经理简历模板专为AI领域产品经理设计，突出其在AI模型设计、开发流程管理、数据驱动决策及跨团队协作方面的核心能力。模板结构清晰，强调量化成果，帮助候选人有效展示其在AI产品生命周期中的关键贡献，适用于寻求AI产品经理、AI策略师等职位的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-ai-moxing-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI模型项目经验与成果",
+    "强化数据分析与决策能力展现",
+    "优化跨职能团队协作能力描述",
+    "量化项目成就与影响力",
+    "清晰展示AI产品全生命周期管理经验"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AI产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1489.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "公司年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在抖音推荐系统优化项目中的突出贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "创新产品奖",
+        "issuer": "百度",
+        "description": "表彰在百度大脑开放平台AI能力产品化方面的创新性工作。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "大模型（LLM）",
+          "自然语言处理（NLP）",
+          "推荐系统",
+          "计算机视觉",
+          "机器学习"
+        ],
+        "category": "AI/ML技术"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python数据分析",
+          "A/B测试",
+          "用户行为分析",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Figma",
+          "Jira",
+          "Confluence",
+          "Google Analytics",
+          "Tableau"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深AI模型产品经理，拥有<strong>5年</strong>以上AI产品规划与落地经验，精通从需求分析到模型迭代的全生命周期管理。擅长将复杂技术转化为用户价值，通过数据驱动实现产品增长。曾主导多个亿级用户规模的AI产品研发，在<strong>大模型</strong>、<strong>自然语言处理（NLP）</strong>及<strong>推荐系统</strong>领域有深入理解与实践，致力于用AI赋能业务创新。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法、软件工程等核心课程</li><li>参与<strong>国家重点研发计划</strong>“智能推荐系统”子项目，负责算法原型设计与实验验证</li><li>荣获<strong>“校级优秀毕业生”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>抖音短视频推荐系统</strong>的算法产品规划与优化，通过A/B测试验证，实现核心指标提升。优化推荐策略，使用户日均使用时长提升<strong>8%</strong>，内容消费量增长<strong>12%</strong>。</li><li>主导并落地<strong>大规模语言模型（LLM）</strong>在内容创作与审核场景的应用，从零搭建产品框架，协调研发团队完成模型训练与部署。上线后，内容生成效率提升<strong>60%</strong>，审核成本降低<strong>25%</strong>。</li><li>深入分析用户行为数据和模型表现，迭代优化<strong>用户画像系统</strong>与<strong>内容标签体系</strong>，提升推荐精准度。用户反馈满意度提升<strong>15%</strong>，误推率下降<strong>10%</strong>。</li><li>管理跨职能团队，包括算法工程师、数据科学家和研发工程师，确保产品按时高质量交付。</li><li>撰写详细的产品需求文档（PRD）和用户故事，进行竞品分析和市场调研，确保产品竞争力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI产品经理",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>百度大脑开放平台</strong>的AI能力产品化，负责<strong>图像识别</strong>和<strong>自然语言处理（NLP）API</strong>的产品设计与推广。API调用量在一年内增长<strong>200%</strong>，营收贡献提升<strong>30%</strong>。</li><li>协调算法团队进行模型效果优化，推动算法模型从实验室到商业化落地。负责客户需求沟通与技术方案对接，成功服务<strong>20+</strong>企业客户，累计创造<strong>数百万</strong>营收。</li><li>开展用户调研与反馈收集，持续迭代产品功能，提升用户体验和满意度。用户满意度评分达到<strong>4.5/5.0</strong>。</li><li>负责产品上线后的数据监控与分析，根据数据表现调整产品策略，实现产品价值最大化。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "智能客服机器人项目",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>为提升客户服务效率，降低人工成本，公司决定开发一款基于大模型的智能客服机器人。</li><li><strong>个人角色：</strong>项目负责人，负责从需求定义、技术选型到产品上线后的效果评估。</li><li><strong>项目执行：</strong><ul><li>市场调研与竞品分析，明确产品定位与核心功能。</li><li>与算法团队协作，确定<strong>大模型（LLM）</strong>技术路线，并参与模型训练与调优。</li><li>设计对话流程、意图识别与回复策略，优化用户交互体验。</li><li>组织内外部测试，收集用户反馈，迭代优化产品功能，确保用户体验流畅。</li></ul></li><li><strong>项目成果与业务影响：</strong>上线后，机器人独立解决用户问题比例达到<strong>85%</strong>，人工客服转接量下降<strong>40%</strong>，每年节省客服成本约<strong>150万元</strong>。用户对机器人服务的满意度提升<strong>20%</strong>。</li></ul>",
+        "organization": "内部项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-09",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系与实践方法。"
+      },
+      {
+        "date": "2020-03",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "具备在AWS上设计和部署可扩展、高可用、容错且经济高效系统的能力。"
+      }
+    ]
+  }
+}

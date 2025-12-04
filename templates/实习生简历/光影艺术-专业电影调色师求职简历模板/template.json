@@ -1,0 +1,144 @@
+{
+  "id": "3017",
+  "title": "光影艺术：专业电影调色师求职简历模板",
+  "description": "这款电影调色师简历模板专为追求视觉艺术极致的专业人士设计。模板布局简洁大气，突出作品集和技术能力展示，强调对色彩、光影的深刻理解和运用。无论是资深调色师寻求更高平台，还是有潜力的行业新人，都能通过此模板清晰呈现其在电影、电视剧、广告等领域的调色经验和艺术风格。特别适用于需要展示创意作品、技术栈和项目成果的电影调色师、后期制作人员。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-guang-ying-yi-shu-dian-ying-tiao-se-shi-jian-li-mo-ban-preview.jpg",
+  "category": "艺术设计",
+  "features": [
+    "突出作品集链接与缩略图展示",
+    "强调色彩理论与软件技能",
+    "艺术与技术并重的内容布局",
+    "可定制的项目成果展示区",
+    "适合创意行业审美"
+  ],
+  "tags": [
+    "实习生简历",
+    "AI助手开发",
+    "设计师简历",
+    "转行简历",
+    "社招简历"
+  ],
+  "primaryTag": "实习生简历",
+  "position": "电影调色师",
+  "experience": "不限",
+  "industry": "影视传媒",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3017.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "金鸡奖最佳美术片提名（调色团队成员）",
+        "issuer": "中国电影金鸡奖组委会",
+        "description": "参与调色的动画电影《星辰大海》获得金鸡奖最佳美术片提名。"
+      },
+      {
+        "date": "2016-09",
+        "title": "中国电影电视技术学会优秀论文奖",
+        "issuer": "中国电影电视技术学会",
+        "description": "硕士毕业论文《电影色彩叙事在当代电影中的应用研究》荣获优秀论文奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "DaVinci Resolve",
+          "Baselight",
+          "Nuke Studio"
+        ],
+        "category": "专业调色软件"
+      },
+      {
+        "items": [
+          "ACES色彩管理",
+          "HDR调色",
+          "LUT制作",
+          "色彩空间转换"
+        ],
+        "category": "色彩管理与技术"
+      },
+      {
+        "items": [
+          "电影美学",
+          "摄影构图",
+          "光影设计",
+          "数字影像技术"
+        ],
+        "category": "影视制作与理论"
+      },
+      {
+        "items": [
+          "Adobe Premiere Pro",
+          "Adobe After Effects",
+          "Final Cut Pro"
+        ],
+        "category": "后期制作工具"
+      },
+      {
+        "items": [
+          "团队协作",
+          "客户沟通",
+          "项目规划",
+          "时间管理"
+        ],
+        "category": "项目管理与沟通"
+      }
+    ],
+    "summary": "资深电影调色师，拥有超过8年电影、电视剧及广告项目的调色经验。精通DaVinci Resolve、Baselight等专业调色软件，擅长通过色彩叙事，提升影片艺术表现力。主导完成多部院线电影及头部网剧的调色工作，对色彩心理学和光影美学有深刻理解。致力于将导演的创作意图通过精准的色彩语言完美呈现，为观众带来极致视觉体验。",
+    "education": [
+      {
+        "major": "电影学",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2016-07",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修<strong>电影美学</strong>、<strong>数字影像技术</strong>、<strong>色彩科学与应用</strong>等课程，奠定扎实的理论基础。</li><li>参与多部学生短片创作，负责<strong>后期调色</strong>与<strong>视觉风格设计</strong>，荣获校内最佳后期制作奖。</li><li>毕业论文《电影色彩叙事在当代电影中的应用研究》获得优秀论文称号。</li></ul>"
+      },
+      {
+        "major": "摄影系",
+        "degree": "学士",
+        "school": "北京电影学院",
+        "endDate": "2013-07",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习<strong>电影摄影</strong>、<strong>灯光设计</strong>、<strong>后期制作</strong>等专业知识，对影像创作全流程有深刻理解。</li><li>多次参与校内外影视剧组实践，担任<strong>摄影助理</strong>、<strong>DIT</strong>等职务，积累丰富实战经验。</li><li>掌握<strong>影视制作流程</strong>，为后续调色工作打下坚实基础。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级调色师",
+        "endDate": "2024-06",
+        "startDate": "2018-08",
+        "description": "<ul><li>负责<strong>院线电影</strong>、<strong>头部网剧</strong>及<strong>商业广告片</strong>的<strong>后期调色</strong>工作，根据导演和摄影指导的创意意图，确定并实现影片的整体视觉风格。</li><li>主导完成<strong>5部院线电影</strong>（总票房超<strong>30亿</strong>人民币）和<strong>8部S级网剧</strong>的调色任务，确保最终画面质量达到行业顶级标准，提升了作品的市场竞争力。</li><li>与导演、摄影指导及后期团队紧密协作，参与前期<strong>色彩预设</strong>和<strong>DIT流程设计</strong>，有效优化工作流程，将调色周期平均缩短<strong>15%</strong>。</li><li>运用<strong>DaVinci Resolve</strong>、<strong>Baselight</strong>等专业调色系统，精通<strong>ACES色彩管理流程</strong>，确保画面色彩准确性和一致性。</li><li>负责团队内部的<strong>调色技术培训</strong>与<strong>流程优化</strong>，提升团队整体效率和专业水平，团队调色效率提升<strong>20%</strong>。</li></ul>",
+        "organization": "光影工坊影视后期制作公司"
+      },
+      {
+        "type": "work",
+        "title": "调色助理",
+        "endDate": "2018-07",
+        "startDate": "2016-07",
+        "description": "<ul><li>协助资深调色师完成<strong>电影</strong>、<strong>电视剧</strong>项目的<strong>初级调色</strong>、<strong>素材管理</strong>与<strong>色彩匹配</strong>工作，熟练掌握<strong>调色软件操作</strong>。</li><li>负责<strong>DIT数据管理</strong>与<strong>现场色彩校准</strong>，确保素材的原始质量和色彩准确性，降低后期处理风险<strong>10%</strong>。</li><li>参与<strong>色彩风格研究</strong>与<strong>参考LUT制作</strong>，为项目提供多样化的视觉方案，提高工作效率<strong>5%</strong>。</li><li>与客户进行沟通，理解其调色需求并提供专业建议，客户满意度保持在<strong>90%</strong>以上。</li></ul>",
+        "organization": "华艺数字影像中心"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "DaVinci Resolve高级调色师认证",
+        "issuer": "Blackmagic Design",
+        "description": "通过Blackmagic Design官方认证，证明在DaVinci Resolve软件操作及高级调色技术方面达到专业水准。"
+      },
+      {
+        "date": "2020-07",
+        "name": "ACES色彩管理专家认证",
+        "issuer": "Academy Software Foundation",
+        "description": "获得ACES（Academy Color Encoding System）色彩管理专家认证，熟练掌握跨平台色彩工作流程。"
+      }
+    ]
+  }
+}

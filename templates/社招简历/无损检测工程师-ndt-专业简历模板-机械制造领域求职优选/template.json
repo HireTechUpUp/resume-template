@@ -1,0 +1,173 @@
+{
+  "id": "2686",
+  "title": "无损检测工程师（NDT）专业简历模板：机械制造领域求职优选",
+  "description": "这款无损检测工程师（NDT）简历模板专为机械制造及相关行业求职者设计。模板突出NDT专业技能、项目经验和质量管理能力，简洁明了的布局有助于招聘经理快速获取关键信息。适用于初中高级无损检测工程师、质量检验员等岗位，助您在竞争激烈的机械行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-wusun-jiance-gongchengshi-ndt-jianli-muban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "突出NDT各类检测方法与认证",
+    "强化机械制造行业项目经验展示",
+    "优化技能与资质模块，一目了然",
+    "简洁专业设计，提升简历可读性",
+    "适配各类无损检测相关岗位"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "无损检测工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2686.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励学业成绩优异及综合表现突出的研究生。"
+      },
+      {
+        "date": "2019-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间表现卓越，综合素质全面发展的毕业生。"
+      },
+      {
+        "date": "2015-05",
+        "title": "校级科技创新竞赛一等奖",
+        "issuer": "哈尔滨工业大学",
+        "description": "表彰在科技创新项目中的突出贡献及创新成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "超声检测 (UT)",
+          "射线检测 (RT)",
+          "磁粉检测 (MT)",
+          "渗透检测 (PT)",
+          "涡流检测 (ET)",
+          "相控阵超声 (PAUT)"
+        ],
+        "category": "无损检测技术"
+      },
+      {
+        "items": [
+          "机械设计",
+          "材料科学",
+          "结构力学",
+          "焊接工艺",
+          "失效分析"
+        ],
+        "category": "机械工程专业知识"
+      },
+      {
+        "items": [
+          "ISO 9001",
+          "ASNT",
+          "API",
+          "GB/T",
+          "缺陷评估",
+          "质量控制"
+        ],
+        "category": "质量管理与标准"
+      },
+      {
+        "items": [
+          "Python",
+          "MATLAB",
+          "TensorFlow",
+          "PyTorch",
+          "数据可视化",
+          "图像处理"
+        ],
+        "category": "数据分析与编程"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "SolidWorks",
+          "ANSYS",
+          "NDT���备操作软件"
+        ],
+        "category": "软件工具"
+      }
+    ],
+    "summary": "资深无损检测（NDT）工程师，在机械工程领域拥有<strong>5年</strong>以上丰富经验。精通多种NDT方法，包括<strong>超声检测（UT）</strong>、<strong>射线检测（RT）</strong>、<strong>磁粉检测（MT）</strong>和<strong>渗透检测（PT）</strong>，并持有相关<strong>高级资质证书</strong>。擅长缺陷评估、质量控制及检测流程优化，成功主导并参与多个大型项目，确保产品质量与安全，致力于为企业提供<strong>高效可靠的无损检测解决方案</strong>。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修机械设计、材料科学、无损检测技术、有限元分析等课程。</li><li>深入研究<strong>超声波在复杂结构中的传播特性</strong>，完成毕业论文《复杂几何构件超声检测方法优化研究》。</li><li>获得<strong>国家奖学金</strong>及<strong>优秀毕业生</strong>称号。</li></ul>"
+      },
+      {
+        "major": "材料成型及控制工程",
+        "degree": "本科",
+        "school": "哈尔滨工业大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习材料科学基础、金属材料学、焊接工艺、无损检测原理等专业知识。</li><li>参与校级科研项目“金属材料疲劳裂纹扩展规律研究”，负责数据采集与分析。</li><li>多次荣获<strong>校级奖学金</strong>，积极参与学科竞赛，提升实践能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级无损检测工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责航空航天关键零部件的<strong>无损检测方案设计与实施</strong>，确保产品质量符合最高标准，累计完成<strong>5000+</strong>份检测报告。</li><li>主导引进并优化<strong>相控阵超声检测（PAUT）</strong>技术，将复杂构件的检测效率提升<strong>30%</strong>，缺陷检出率提升<strong>15%</strong>。</li><li>建立并维护NDT实验室质量管理体系，通过<strong>CNAS认证</strong>，确保检测结果的准确性和可追溯性。</li><li>提供技术支持与培训，指导初级工程师进行检测操作与报告撰写，团队成员能力提升<strong>20%</strong>。</li><li>参与重大项目如“<strong>长征系列运载火箭</strong>”的检测任务，成功发现并定位<strong>10余处</strong>潜在缺陷，避免了重大安全隐患。</li></ul>",
+        "organization": "中国航天科技集团有限公司"
+      },
+      {
+        "type": "work",
+        "title": "无损检测工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责油气管道、压力容器等设备的日常<strong>无损检测工作</strong>，包括<strong>UT、RT、MT、PT</strong>等多种方法应用。</li><li>独立完成<strong>80+</strong>公里油气管道的定期检测任务，准确评估腐蚀、裂纹等缺陷，为设备安全运行提供数据支撑。</li><li>参与编写并修订NDT检测规程和技术标准，确保操作规范化，将检测流程标准化程度提升<strong>25%</strong>。</li><li>分析检测数据，出具专业检测报告，为工程决策提供可靠依据，报告准确率达到<strong>99%</strong>。</li><li>协助解决现场检测难题，优化检测工艺，有效降低了<strong>10%</strong>的检测成本。</li></ul>",
+        "organization": "中国石油天然气集团有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的自动化缺陷识别系统开发",
+        "endDate": "2024-03",
+        "startDate": "2023-03",
+        "description": "<ul><li>针对传统NDT图像判读效率低、易受主观影响的痛点，自主开发基于<strong>卷积神经网络（CNN）</strong>的自动化缺陷识别系统。</li><li>收集并标注<strong>10000+</strong>张NDT图像（包括超声C扫图、射线胶片等），构建高质量数据集。</li><li>采用<strong>TensorFlow/PyTorch</strong>框架训练模型，通过数据增强、模型剪枝等优化，使缺陷识别准确率达到<strong>92%</strong>。</li><li>系统可将图像判读时间缩短<strong>70%</strong>，显著提升检测效率，并降低人工误判率。</li><li>未来计划将该系统应用于实际生产线，进一步提升无损检测的智能化水平。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "ASNT NDT Level III (UT, RT, MT, PT)",
+        "issuer": "美国无损检测学会 (ASNT)",
+        "description": "国际认可的无损检测高级资质证书，涵盖超声、射线、磁粉、渗透检测方法。"
+      },
+      {
+        "date": "2020-03",
+        "name": "特种设备无损检测人员资格证 (RT II, UT II, MT II, PT II)",
+        "issuer": "国家市场监督管理总局",
+        "description": "中国境内从事特种设备无损检测的必备资质，具备二级操作与评定能力。"
+      },
+      {
+        "date": "2023-01",
+        "name": "注册机械工程师 (PE)",
+        "issuer": "中国机械工程学会",
+        "description": "机械工程领域专业技术资格认证。"
+      }
+    ]
+  }
+}

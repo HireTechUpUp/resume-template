@@ -1,0 +1,149 @@
+{
+  "id": "331",
+  "title": "【应届生优选】实习生精准求职简历模板",
+  "description": "本模板专为应届毕业生及在校大学生设计，助力获取心仪的实习机会。版面简洁大方，突出教育背景、项目经验和社会实践，强调学习能力和发展潜力。通过结构化排版，让HR快速捕捉关键信息，是初入职场、寻找实习岗位的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-yingjiesheng-shixi-jingzhun-qiuzhi-jianli-muban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "突出教育背景和学术成就",
+    "强调实习与项目经验",
+    "优化技能和个人特质展示",
+    "简洁明了，易于HR浏览",
+    "适配多种实习岗位需求"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/331.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，表彰学业成绩和综合表现优异的学生。"
+      },
+      {
+        "date": "2022-11",
+        "title": "“挑战杯”大学生课外学术科技作品竞赛校级二等奖",
+        "issuer": "上海交通大学",
+        "description": "凭借“智能推荐系统”项目获得，体现了创新能力和实践能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "HTML/CSS",
+          "JavaScript",
+          "Flask",
+          "Django"
+        ],
+        "category": "Web开发"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "沟通协作",
+          "问题解决",
+          "快速学习"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名积极进取、学习能力强的应届生，我渴望在实习中将所学理论知识付诸实践。我熟悉[相关专业领域]基础知识，具备良好的团队协作和沟通能力，善于分析问题和解决问题。我希望能通过实习，快速融入职场，为团队贡献价值，并在此过程中不断提升专业技能和职业素养。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>等。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与学院组织的各类学术讲座和技术沙龙，拓宽专业视野。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于机器学习的智能推荐系统",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>背景：针对电商平台用户个性化推荐需求，设计并实现一套智能推荐系统，旨在提升用户体验和商品转化率。</li><li>角色：核心开发成员，负责<strong>数据预处理</strong>、<strong>模型选择与优化</strong>、<strong>后端接口开发</strong>。</li><li>过程：<br><ul><li>收集并清洗了<strong>10万+</strong>用户行为数据（包括浏览、点击、购买记录），进行特征工程构建。</li><li>基于<strong>Python</strong>和<strong>TensorFlow</strong>，实现了<strong>协同过滤</strong>、<strong>矩阵分解</strong>（SVD）、<strong>深度学习</strong>（DNN）等多种推荐算法模型。</li><li>通过交叉验证和A/B测试，对比不同模型的推荐效果，最终选择性能最优的模型进行部署。</li><li>开发了基于<strong>Flask</strong>的后端API接口，支持实时推荐请求，响应时间优化至<strong>50ms</strong>以内。</li></ul></li><li>成果：<br><ul><li>在模拟环境中，系统推荐准确率提升了<strong>15%</strong>，用户点击率提升了<strong>8%</strong>。</li><li>项目被评为课程<strong>优秀设计</strong>，并作为案例展示。</li></ul></li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各类活动的<strong>技术支持与保障</strong>，包括网站维护、海报设计、设备调试等。</li><li>组织并主导了<strong>3次</strong>技术培训活动，培训成员<strong>50+</strong>人次，提升团队整体技术能力。</li><li>成功策划并实施了“新生入学指南”<strong>微信小程序</strong>开发项目，服务<strong>3000+</strong>新生，获得广泛好评。</li><li>培养了良好的<strong>团队协作</strong>和<strong>项目管理</strong>能力。</li></ul>",
+        "organization": "上海交通大学学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "志愿者",
+        "endDate": "2022-12",
+        "startDate": "2022-01",
+        "description": "<ul><li>定期前往敬老院，陪伴老人聊天、读书、散步，提供生活帮助。</li><li>参与组织<strong>5场</strong>大型社区公益活动，负责物资搬运和现场协调，服务<strong>200+</strong>社区居民。</li><li>增强了<strong>社会责任感</strong>和<strong>奉献精神</strong>，锻炼了<strong>沟通协调</strong>能力。</li></ul>",
+        "organization": "社区敬老院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试（NCRE）二级C++",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握C++语言编程及常用数据结构与算法。"
+      },
+      {
+        "date": "2021-06",
+        "name": "英语四级（CET-4）",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语阅读和理解能力。"
+      }
+    ]
+  }
+}

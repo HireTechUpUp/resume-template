@@ -1,0 +1,151 @@
+{
+  "id": "855",
+  "title": "专业本地化测试工程师简历模板：精准适配国际化项目",
+  "description": "本简历模板专为本地化测试工程师量身定制，突出候选人在多语言环境下的测试经验、文化敏感性以及对国际化标准的理解。模板结构清晰，强调测试流程、缺陷管理和跨文化沟通能力，助力求职者在游戏、软件、互联网等国际化业务领域脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-bendihua-ceshi-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出多语言和文化敏感性",
+    "强调测试流程与缺陷管理经验",
+    "优化国际化项目经验呈现",
+    "简洁专业的设计风格",
+    "易于个性化编辑"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "本地化测试工程师",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/855.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京语言大学",
+        "description": "表彰在校期间学业成绩优异、综合表现突出"
+      },
+      {
+        "date": "2019-09 至 2021-09",
+        "title": "学业奖学金 (连续三年)",
+        "issuer": "北京语言大学",
+        "description": "因学业成绩名列前茅而获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "Selenium",
+          "Appium",
+          "Postman"
+        ],
+        "category": "测试工具与技术"
+      },
+      {
+        "items": [
+          "CAT工具",
+          "TMS系统",
+          "i18n",
+          "l10n",
+          "多语言测试"
+        ],
+        "category": "本地化与国际化"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Shell Scripting",
+          "XML",
+          "JSON"
+        ],
+        "category": "编程语言与脚本"
+      },
+      {
+        "items": [
+          "Windows",
+          "macOS",
+          "Linux",
+          "SQL",
+          "MySQL"
+        ],
+        "category": "操作系统与数据库"
+      },
+      {
+        "items": [
+          "功能测试",
+          "回归测试",
+          "兼容性测试",
+          "性能测试",
+          "敏捷测试"
+        ],
+        "category": "测试方法与流程"
+      }
+    ],
+    "summary": "作为一名经验丰富的本地化测试工程师，我专注于确保软件产品在多语言和多文化环境下的质量与准确性。我精通测试流程、缺陷管理和自动化测试，并擅长识别和解决与语言、文化、区域设置相关的复杂问题。在过去的职业生涯中，我成功地交付了多个项目的本地化测试，有效提升了产品国际化兼容性，并优化了测试效率。我致力于通过严谨的测试工作，助力产品无缝拓展全球市场。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京语言大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、编译原理、自然语言处理等</li><li>荣获校级“优秀学生”称号，连续三年获得学业奖学金</li><li>积极参与校内科研项目，提升了团队协作和问题解决能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "本地化测试工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责公司核心产品的<strong>多语言本地化测试</strong>，包括<strong>UI/UX文本、功能、兼容性、性能</strong>等方面，确保产品在<strong>20+种语言</strong>环境下的准确性与一致性。</li><li>熟练运用<strong>CAT工具 (如Trados、MemoQ)、TMS系统</strong>进行测试资源管理与版本控制，优化测试流程，将测试周期缩短了<strong>15%</strong>。</li><li>独立设计并执行<strong>测试用例</strong>，识别并提交<strong>本地化相关缺陷</strong>，平均每季度提交<strong>80+个高质量缺陷报告</strong>，缺陷修复率达<strong>95%</strong>。</li><li>与<strong>开发、翻译、产品团队</strong>紧密协作，有效沟通<strong>本地化问题和需求</strong>，提升跨部门协作效率。</li><li>参与<strong>自动化测试脚本</strong>的编写与维护，使用<strong>Selenium</strong>等工具，将重复性测试任务的自动化覆盖率提升了<strong>30%</strong>，显著提高了测试效率。</li><li>对<strong>国际化（i18n）和本地化（l10n）标准</strong>有深入理解，确保产品符合全球市场要求，帮助产品成功进入<strong>5个新市场</strong>。</li><li>进行<strong>竞品分析</strong>与<strong>用户反馈分析</strong>，为产品的本地化策略提供数据支持，提升用户满意度<strong>10%</strong>。</li></ul>",
+        "organization": "全球科技公司"
+      },
+      {
+        "type": "project",
+        "title": "多语言文档管理系统本地化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景</strong>：为提升内部文档管理系统在全球分支机构的使用效率，需对其进行多语言本地化。</li><li><strong>个人角色</strong>：核心本地化测试工程师。</li><li><strong>项目价值</strong>：确保系统在不同语言环境下的可用性和用户体验，提升全球团队协作效率。</li><li><strong>项目执行</strong>：<ul><li>负责系统<strong>中文、英文、日文、德文</strong>四个主要语言版本的<strong>本地化测试</strong>，包括界面文本、帮助文档、错误信息等。</li><li>设计并执行了<strong>200+条</strong>本地化测试用例，涵盖<strong>文本溢出、字符编码、日期时间格式、货币符号</strong>等关键点。</li><li>使用<strong>Jira</strong>进行缺陷跟踪与管理，共提交<strong>50余个</strong>本地化相关缺陷，并协助开发团队进行修复验证，确保缺陷修复率达<strong>98%</strong>。</li><li>与翻译供应商紧密合作，提供<strong>术语表和风格指南</strong>的反馈，确保翻译质量和一致性。</li></ul></li><li><strong>项目成果</strong>：系统成功上线并应用于全球<strong>10+个</strong>分支机构，用户反馈本地化质量显著提升，用户满意度提高<strong>15%</strong>。</li></ul>",
+        "organization": "全球科技公司（内部项目）"
+      },
+      {
+        "type": "internship",
+        "title": "软件测试实习生",
+        "endDate": "2022-01",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与公司<strong>移动端应用</strong>的功能测试、兼容性测试和回归测试，协助测试团队完成日常测试任务。</li><li>根据测试计划和测试用例执行手动测试，发现并记录<strong>200+个</strong>软件缺陷，熟练使用<strong>禅道</strong>进行缺陷管理。</li><li>协助进行<strong>测试报告</strong>的编写与整理，提供测试数据和缺陷分析，为团队决策提供支持。</li><li>学习并实践了基本的<strong>自动化测试脚本</strong>编写，协助维护测试环境和测试数据。</li><li>通过实习，对软件测试流程和质量保证体系有了初步的认识和实践经验。</li></ul>",
+        "organization": "创新科技公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "ISTQB 认证测试工程师",
+        "issuer": "ISTQB",
+        "description": "国际软件测试资质认证委员会颁发"
+      },
+      {
+        "date": "2020-12",
+        "name": "国家大学英语六级",
+        "issuer": "教育部考试中心",
+        "description": "成绩达到优秀水平"
+      }
+    ]
+  }
+}

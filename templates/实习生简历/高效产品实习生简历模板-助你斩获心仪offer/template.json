@@ -1,0 +1,144 @@
+{
+  "id": "779",
+  "title": "高效产品实习生简历模板：助你斩获心仪Offer",
+  "description": "本模板专为产品实习生量身定制，突出项目经验、产品思维和数据分析能力。简洁明了的版式设计，帮助你快速吸引招聘官眼球，展现作为未来产品经理的潜力。适用于互联网、科技等行业的初级产品岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-gaoxiao-chanpin-shixisheng-jianli-muban-preview.jpg",
+  "category": "实习生",
+  "features": [
+    "突出产品思维和项目经验",
+    "简洁专业的设计风格",
+    "可灵活调整模块顺序",
+    "支持在线编辑与下载"
+  ],
+  "tags": [
+    "实习生简历",
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "实习生简历",
+  "position": "产品实习生",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/779.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得校级奖学金，表彰学业优秀。"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校内选拔赛 三等奖",
+        "issuer": "上海交通大学",
+        "description": "参与“智能学习助手App”项目，荣获校内选拔赛三等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "原型设计",
+          "用户调研"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "数据可视化",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "XMind"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Agile",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "一名对产品充满热情的创新型产品实习生，具备扎实的产品思维、用户研究能力和数据分析基础。熟悉产品从需求到落地的全生命周期，致力于通过深入洞察用户需求和市场趋势，协同团队打造卓越的产品体验。期待在实践中不断学习与成长，为产品发展贡献价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>、<strong>数据库系统</strong>、<strong>人机交互</strong>、<strong>产品设计与开发</strong>。</li><li>连续两年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与<strong>创新创业项目</strong>，培养了解决复杂问题的能力和团队合作精神。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品助理实习生",
+        "endDate": "2024-06",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与字节跳动某亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，协助产品经理进行<strong>用户调研</strong>、<strong>竞品分析</strong>，撰写了<strong>5份</strong>详细竞品分析报告，为产品迭代提供数据支持。</li><li>负责<strong>产品需求文档（PRD）</strong>的撰写与维护，清晰定义功能逻辑，确保开发团队对需求的准确理解，协助推动<strong>3个</strong>核心功能模块顺利上线。</li><li>通过<strong>A/B测试</strong>和数据分析，优化用户注册流程，使新用户转化率提升了<strong>8%</strong>，每周收集并分析<strong>200+条</strong>用户反馈，及时发现并解决产品问题。</li><li>协助组织跨部门沟通会议，确保产品开发、测试、运营等环节的顺畅协作，提升项目效率<strong>15%</strong>。</li></ul>",
+        "organization": "字节跳动（虚拟）"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手App开发",
+        "endDate": "2023-12",
+        "startDate": "2023-09",
+        "description": "<ul><li>主导设计并开发一款针对大学生群体的<strong>智能学习助手App</strong>，旨在解决学习效率低下和资源分散的问题。</li><li>负责从<strong>用户需求收集</strong>、<strong>原型设计（Axure/Figma）</strong>到<strong>UI/UX设计</strong>、功能逻辑梳理的全流程产品工作。</li><li>实现了番茄工作法、错题本、学习社区等核心功能，并引入<strong>AI推荐算法</strong>，个性化推荐学习资料，提升用户粘性<strong>20%</strong>。</li><li>通过用户测试和迭代，App在小范围用户中获得<strong>85%</strong>的满意度，累计用户超过<strong>500人</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部干事",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责学生会<strong>各类活动的海报设计与文案撰写</strong>，累计完成<strong>30余份</strong>宣传材料，有效提升活动影响力。</li><li>协助组织并执行<strong>10余场</strong>校园大型活动，包括迎新晚会、文化节等，确保活动顺利进行。</li><li>参与学生会公众号运营，撰写并发布<strong>20余篇</strong>推文，平均阅读量达到<strong>800+</strong>，提升学生会品牌形象。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2024-01",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品经理国际资格认证协会"
+      },
+      {
+        "date": "2023-07",
+        "name": "数据分析师（CDA）",
+        "issuer": "中国商业统计学会"
+      }
+    ]
+  }
+}

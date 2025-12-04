@@ -1,0 +1,134 @@
+{
+  "id": "808",
+  "title": "UX文案简历模板：打造用户体验的语言大师",
+  "description": "这份UX文案简历模板专为UX Writer设计，强调用户体验、内容策略和文案撰写能力。模板结构清晰，突出项目经验和用户研究能力，旨在帮助求职者展现如何通过文字提升产品可用性和用户满意度。适用于希望在互联网、科技等注重用户体验的行业发展的UX文案专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-ux-wenan-jianli-muban-yuyan-dashi-preview.jpg",
+  "category": "文案类",
+  "features": [
+    "突出用户体验设计思维",
+    "强调内容策略与用户研究能力",
+    "优化项目案例展示方式",
+    "简洁专业，易于阅读",
+    "适配多种UX文案岗位要求"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "UX文案",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/808.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户界面文案",
+          "微文案",
+          "内容策略",
+          "品牌调性",
+          "信息架构"
+        ],
+        "category": "UX文案"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "可用性测试",
+          "A/B测试",
+          "用户画像",
+          "数据分析"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Jira",
+          "Confluence",
+          "Google Analytics"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "文案风格指南",
+          "术语库管理",
+          "内容本地化",
+          "SEO文案"
+        ],
+        "category": "内容管理"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨职能协作",
+          "需求分析",
+          "版本迭代"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深UX文案，在用户体验文案和内容策略方面拥有<strong>5年</strong>经验。擅长将复杂的产品信息转化为清晰、直观的用户界面文本，提升用户满意度和产品转化率。具备卓越的沟通能力和跨职能团队协作经验，致力于通过精准的语言设计优化用户旅程，驱动业务增长。熟悉敏捷开发流程，能独立完成用户研究、竞品分析及内容迭代。",
+    "education": [
+      {
+        "major": "新闻学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修新闻理论、传播学、新媒体传播等课程，为<strong>UX文案</strong>工作奠定坚实的文字功底和用户洞察基础。</li><li>参与多项<strong>用户研究</strong>项目，深入分析用户行为与心理，提升内容策略制定能力。</li><li>以优异成绩获得校级<strong>“优秀毕业生”</strong>称号。</li></ul>"
+      },
+      {
+        "major": "汉语言文学",
+        "degree": "学士",
+        "school": "中国人民大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习文学理论、语言学、写作技巧，培养了深厚的文字驾驭能力和逻辑思维。</li><li>积极参与校报编辑工作，负责内容策划与文案撰写，提升了<strong>内容创作</strong>与<strong>编辑</strong>能力。</li><li>多次荣获校级<strong>“三好学生”</strong>奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级UX文案",
+        "endDate": "2024-03",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责字节跳动核心产品（如抖音、飞书）的用户界面文案、通知、错误信息、引导文案等内容的撰写与优化，确保文案的<strong>清晰度</strong>、<strong>一致性</strong>和<strong>品牌调性</strong>。</li><li>深度参与产品迭代，通过<strong>用户研究</strong>、<strong>A/B测试</strong>和<strong>数据分析</strong>，优化产品文案，使关键流程转化率平均提升<strong>15%</strong>，用户理解度提高<strong>20%</strong>。</li><li>与产品经理、设计师、研发团队紧密协作，参与用户旅程设计和产品原型评审，将文案融入产品设计早期，避免后期返工，提升团队协作效率<strong>10%</strong>。</li><li>建立了产品文案风格指南和术语库，确保多产品线文案的<strong>标准化</strong>与<strong>统一性</strong>，降低了新版本发布后的用户困惑反馈<strong>25%</strong>。</li><li>主导了某新功能的用户引导文案设计，通过精炼的语言和有效的提示，将用户首次使用该功能的成功率提升了<strong>30%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "UX文案",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责腾讯某社交应用的用户界面文案、营销文案及帮助中心内容的撰写与优化，确保文案符合用户习惯和产品目标。</li><li>参与用户调研与可用性测试，根据用户反馈迭代优化文案，有效降低用户操作失误率<strong>10%</strong>。</li><li>协助产品团队制定内容策略，参与产品发布前的文案校对和本地化工作，确保产品在全球市场的文案质量。</li><li>撰写并维护产品内嵌的<strong>FAQ</strong>和<strong>帮助文档</strong>，减少用户服务咨询量<strong>18%</strong>。</li><li>通过优化新手引导文案，将新用户注册后的<strong>7天留存率</strong>提升了<strong>5%</strong>。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-05",
+        "name": "用户体验设计专业证书",
+        "issuer": "Coursera (加州大学圣迭戈分校)"
+      },
+      {
+        "date": "2020-03",
+        "name": "内容策略与用户体验文案专项课程",
+        "issuer": "UX Writing Hub"
+      }
+    ]
+  }
+}

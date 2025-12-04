@@ -1,0 +1,160 @@
+{
+  "id": "2930",
+  "title": "海尔集团2026校招研发项目工程师（硬件研发）应届生专属简历模板",
+  "description": "本模板专为海尔集团2026年校园招聘研发项目工程师职位（硬件研发方向）的应届生量身定制。模板设计简洁专业，突出项目经验和专业技能，强调智家定制等核心技术能力，助力应届生在激烈的竞争中脱颖而出，获得心仪的Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-haier-yanfa-xiangmu-gongchengshi-yingjiesheng-jianli-preview.jpg",
+  "category": "研发技术类",
+  "features": [
+    "突出项目经验与成果：重点展示硬件研发项目，量化项目贡献",
+    "技能模块化展示：清晰罗列硬件、嵌入式、智家定制等相关技能",
+    "教育背景与荣誉强化：适合应届生突出学术优势和潜力",
+    "简洁专业排版：符合大型企业招聘偏好，ATS友好",
+    "智家定制方向优化：针对海尔特色业务场景进行内容引导"
+  ],
+  "tags": [
+    "应届生简历",
+    "电子信息类",
+    "机械类",
+    "制造业",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "研发项目工程师",
+  "experience": "应届生",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2930.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-10",
+        "title": "校级优秀研究生奖学金",
+        "issuer": "中国海洋大学",
+        "description": "奖励学业成绩优异、科研表现突出的研究生。"
+      },
+      {
+        "date": "2021-11",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励品学兼优、家庭经济困难的本科生。"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级三好学生",
+        "issuer": "中国海洋大学",
+        "description": "连续三年获得此荣誉，表彰在思想、学习、身体各方面全面发展的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "青岛, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "电路原理图设计",
+          "PCB布局",
+          "Protel/Altium Designer",
+          "EMC/EMI优化"
+        ],
+        "category": "硬件设计"
+      },
+      {
+        "items": [
+          "STM32",
+          "ESP32",
+          "FreeRTOS",
+          "RT-Thread",
+          "裸机开发"
+        ],
+        "category": "嵌入式开发"
+      },
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Verilog"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "示波器",
+          "逻辑分析仪",
+          "万用表",
+          "软件仿真"
+        ],
+        "category": "测试与调试"
+      },
+      {
+        "items": [
+          "需求分析",
+          "系统集成",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "应届毕业生，拥有扎实的电子信息工程专业背景，对智能家电硬件研发充满热情。熟悉电路设计、嵌入式系统开发与测试，具备独立解决问题的能力。在校期间积极参与科研项目，具备良好的团队协作与沟通能力，渴望加入海尔集团，为智能家居定制化产品研发贡献力量。",
+    "education": [
+      {
+        "major": "电子信息工程",
+        "degree": "硕士",
+        "school": "中国海洋大学",
+        "endDate": "2026-06",
+        "startDate": "2023-09",
+        "description": "<ul><li>主修课程：<strong>数字信号处理</strong>、<strong>嵌入式系统</strong>、<strong>FPGA原理与应用</strong>、<strong>智能感知技术</strong>、<strong>通信原理</strong></li><li>荣获<strong>校级优秀研究生奖学金</strong>（2024年），GPA <strong>3.8/4.0</strong></li><li>参与<strong>智能家居系统</strong>相关科研项目，负责<strong>硬件模块选型与测试</strong></li></ul>"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "学士",
+        "school": "中国海洋大学",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：<strong>模拟电子技术</strong>、<strong>数字电子技术</strong>、<strong>单片机原理及应用</strong>、<strong>C语言程序设计</strong>、<strong>电路分析</strong></li><li>荣获<strong>国家励志奖学金</strong>（2021年），连续三年获得<strong>校级三好学生</strong>称号</li><li>参与<strong>大学生创新创业项目</strong>，负责<strong>智能控制模块设计</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于多模态传感器融合的智能家居环境监测系统",
+        "endDate": "2025-05",
+        "startDate": "2024-03",
+        "description": "<ul><li>项目背景：针对传统家居环境监测系统数据单一、精度不足的问题，设计并实现一套融合温湿度、光照、PM2.5、VOCs等多种传感器的<strong>智能家居环境监测系统</strong>。</li><li>个人角色：核心<strong>硬件研发工程师</strong>，负责<strong>传感器选型与集成</strong>、<strong>数据采集模块设计</strong>及<strong>嵌入式固件开发</strong>。</li><li>项目执行：<br><ul><li>完成<strong>STM32F4系列微控制器</strong>的硬件电路设计，包括电源管理、ADC接口、通信接口（I2C、SPI、UART）等，并成功制版与调试。</li><li>集成<strong>Bosch BME680</strong>（温湿度/气压/VOCs）、<strong>Sharp GP2Y1010AU0F</strong>（PM2.5）等传感器，优化信号调理电路，确保数据采集精度提升<strong>20%</strong>。</li><li>开发基于<strong>FreeRTOS</strong>的嵌入式固件，实现多任务并发处理传感器数据，优化数据采集频率至<strong>100ms/次</strong>。</li><li>通过<strong>MQTT协议</strong>将实时环境数据上传至云平台，并提供<strong>API接口</strong>供前端应用调用，系统稳定性达到<strong>99.5%</strong>。</li></ul></li><li>项目成果：成功构建原型系统，监测数据与专业设备对比误差率控制在<strong>5%以内</strong>。为后续智能家居环境自适应控制算法提供了可靠的数据基础。</li></ul>",
+        "organization": "中国海洋大学 智能感知实验室"
+      },
+      {
+        "type": "project",
+        "title": "低功耗无线智能门锁控制模块开发",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：为提升智能家居安全性与便捷性，设计一款<strong>低功耗无线智能门锁控制模块</strong>，支持远程控制与状态监测。</li><li>个人角色：主要<strong>硬件及固件设计师</strong>，负责<strong>主控芯片选型</strong>、<strong>电源管理</strong>及<strong>无线通信协议</strong>实现。</li><li>项目执行：<br><ul><li>选用<strong>ESP32芯片</strong>作为主控，设计基于<strong>蓝牙BLE</strong>和<strong>Wi-Fi双模通信</strong>的硬件电路，实现远程与近程控制。</li><li>优化电源管理方案，采用<strong>休眠模式</strong>和<strong>低功耗组件</strong>，使模块待机功耗降低<strong>30%</strong>，电池续航时间延长至<strong>6个月</strong>。</li><li>利用<strong>Arduino IDE</strong>开发固件，实现<strong>OTA（Over-The-Air）固件升级功能</strong>，提升后期维护便利性。</li><li>完成电磁兼容性（EMC）初步测试，确保在复杂电磁环境下稳定运行。</li></ul></li><li>项目成果：成功实现智能门锁的远程开关、状态查询及多用户管理功能，模块成本控制在<strong>150元以内</strong>，具备较好的市场应用潜力。</li></ul>",
+        "organization": "中国海洋大学 嵌入式系统课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "学习部部长",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>负责策划并组织学院各项<strong>学术交流活动</strong>，包括考研经验分享会、专业技能讲座等，累计服务学生<strong>超过1000人次</strong>。</li><li>协调资源，成功举办<strong>“电子设计竞赛”</strong>校内选拔赛，吸引<strong>50余支队伍</strong>参赛，提升了学生实践能力。</li><li>管理部门日常事务，带领团队成员<strong>5人</strong>，确保活动顺利进行并取得良好反馈，获得“<strong>优秀学生干部</strong>”称号。</li></ul>",
+        "organization": "电子工程学院学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-05",
+        "name": "全国计算机等级考试（NCRE）二级C语言",
+        "issuer": "教育部考试中心",
+        "description": "掌握C语言程序设计基础，具备软件开发能力。"
+      },
+      {
+        "date": "2021-06",
+        "name": "英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "具备扎实的英语阅读、写作和听力能力。"
+      }
+    ]
+  }
+}

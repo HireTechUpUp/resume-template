@@ -1,0 +1,157 @@
+{
+  "id": "3147",
+  "title": "【稀缺岗位】技术文档工程师专属简历模板：结构化呈现，精准匹配冷门高薪机会",
+  "description": "本模板专为技术文档工程师（Technical Writer）量身定制，尤其适合寻求冷门高薪岗位的专业人士。模板采用清晰的结构化布局，突出技术写作、信息架构、内容管理和跨团队协作能力，帮助您高效展示项目经验和专业技能。无论是初入职场还是资深专家，都能通过此模板精准匹配企业需求，有效提升面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-jishu-wendang-gongchengshi-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性内容模块，突出技术写作核心能力",
+    "项目经验结构化展示，清晰呈现成果与贡献",
+    "技能专长分类，凸显信息架构与工具掌握",
+    "适应冷门岗位招聘特点，提升简历筛选率"
+  ],
+  "tags": [
+    "1-3年经验",
+    "3-5年经验",
+    "转行简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "技术文档工程师",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3147.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在技术文档体系建设和效率提升方面的突出贡献"
+      },
+      {
+        "date": "2020-06",
+        "title": "年度最佳贡献奖",
+        "issuer": "腾讯科技",
+        "description": "认可在云计算产品文档质量和用户满意度提升方面的卓越表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Markdown",
+          "reStructuredText",
+          "Sphinx",
+          "Confluence",
+          "GitBook"
+        ],
+        "category": "技术文档工具"
+      },
+      {
+        "items": [
+          "Git",
+          "GitHub",
+          "GitLab",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "版本控制与协作"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "OpenAPI/Swagger",
+          "JSON",
+          "XML"
+        ],
+        "category": "编程语言与规范"
+      },
+      {
+        "items": [
+          "DITA",
+          "XML",
+          "HTML",
+          "CSS",
+          "CI/CD"
+        ],
+        "category": "内容管理与发布"
+      },
+      {
+        "items": [
+          "信息架构",
+          "用户研究",
+          "跨团队协作",
+          "项目管理",
+          "沟通表达"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深技术文档工程师，拥有超过5年软件产品技术文档创作和管理经验。精通API文档、用户手册、SDK文档等多种技术文档撰写，熟悉Markdown、reStructuredText等标记语言及Git、Sphinx等文档工具。具备出色的技术理解能力、跨团队协作能力和用户思维，致力于通过清晰准确的文档提升用户体验和产品易用性。曾主导或参与多个大型软件项目文档体系建设，有效提升开发效率和用户满意度。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修软件工程、数据结构、算法分析、人工智能等课程，奠定坚实计算机科学基础。</li><li>参与“智能推荐系统”科研项目，负责数据预处理与模型评估，提升<strong>推荐准确率10%</strong>。</li><li>获得“优秀毕业生”荣誉称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习软件开发生命周期、编程语言（Java, Python）、数据库等核心知识。</li><li>担任班级学习委员，组织技术分享活动<strong>10余次</strong>，提升整体学习氛围。</li><li>荣获“国家奖学金”及“三好学生”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级技术文档工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导负责核心<strong>AI平台</strong>产品线技术文档的规划、设计与撰写，包括<strong>API文档</strong>、<strong>SDK文档</strong>、<strong>开发者指南</strong>、<strong>用户手册</strong>等，确保文档内容与产品迭代同步，发布及时性达<strong>99%</strong>。</li><li>建立并优化文档编写规范与流程，引入<strong>Git</strong>版本控制和<strong>CI/CD</strong>自动化发布流程，将文档更新和发布效率提升<strong>30%</strong>，显著减少人工错误。</li><li>与产品、研发、测试团队紧密协作，深度参与产品设计评审，将文档需求前置，有效降低后期沟通成本<strong>20%</strong>。</li><li>通过用户调研和反馈分析，持续优化文档结构和表达，使开发者对文档满意度提升<strong>15%</strong>，减少了<strong>25%</strong>的用户咨询量。</li><li>负责团队内部技术文档工程师的培训与指导，分享最佳实践，提升团队整体技术文档撰写水平。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "技术文档工程师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>云计算产品</strong>（如<strong>云存储</strong>、<strong>云函数</strong>）的<strong>技术文档</strong>撰写与维护，包括<strong>RESTful API文档</strong>、<strong>快速入门指南</strong>、<strong>FAQ</strong>等，确保文档准确性和易用性。</li><li>使用<strong>Markdown</strong>和<strong>reStructuredText</strong>等标记语言进行文档编写，并基于<strong>Sphinx</strong>构建文档网站，提高了文档的可读性和可维护性。</li><li>协助搭建文档协作平台，推广<strong>Docs-as-Code</strong>理念，促进开发与文档团队的顺畅沟通和协同效率。</li><li>定期收集用户反馈，分析文档使用数据，优化文档内容和呈现方式，提升文档访问量<strong>20%</strong>。</li><li>负责产品版本的文档发布管理，确保文档与产品版本号<strong>100%</strong>匹配，避免版本混乱。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能文档生成工具研发",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对<strong>API文档</strong>重复性高、维护成本大的痛点，设计并开发一款基于<strong>Python</strong>和<strong>Jinja2</strong>模板的智能文档生成工具。</li><li>工具能够解析<strong>OpenAPI/Swagger</strong>规范文件，自动生成结构化、格式统一的API参考文档，并支持多语言输出。</li><li>项目上线后，将API文档的初始创建时间缩短了<strong>50%</strong>，日常更新维护效率提升了<strong>40%</strong>，极大地减轻了人工撰写负担。</li><li>集成了<strong>Git Hook</strong>，实现代码提交时自动触发文档更新，保证了文档的实时性与准确性。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级信息架构师认证",
+        "issuer": "国际信息架构学会",
+        "description": "掌握信息分类、导航设计、内容组织等高级信息架构技能"
+      },
+      {
+        "date": "2019-09",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum Alliance",
+        "description": "掌握敏捷开发方法论，提升跨职能团队协作效率"
+      }
+    ]
+  }
+}

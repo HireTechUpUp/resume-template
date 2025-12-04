@@ -1,0 +1,151 @@
+{
+  "id": "951",
+  "title": "初级数据产品经理专属：数据驱动型简历模板",
+  "description": "本简历模板专为初级数据产品经理设计，强调数据分析能力、产品思维和项目实践经验。模板结构清晰，突出量化成果，帮助求职者快速吸引招聘方眼球，是初级数据产品经理求职的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-chuji-shuju-chanpinjingli-zhuanshu-shujuqudongxing-jianli-muban-preview.jpg",
+  "category": "产品经理",
+  "features": [
+    "突出数据分析和产品思维",
+    "量化项目成果，强化说服力",
+    "针对初级岗位优化结构",
+    "简洁专业的设计风格",
+    "易于编辑和个性化定制"
+  ],
+  "tags": [
+    "应届生简历",
+    "产品经理",
+    "产品经理简历",
+    "数据分析师",
+    "1-3年经验"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "数据产品经理",
+  "experience": "应届生/1-3年经验",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/951.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在学业、科研和社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "优秀研究生奖学金",
+        "issuer": "北京大学",
+        "description": "连续两年获得，表彰学业成绩优异和科研表现突出的研究生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy, SciPy)",
+          "Excel",
+          "数据可视化 (Tableau, Power BI)",
+          "A/B测试"
+        ],
+        "category": "数据分析与建模"
+      },
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品设计",
+          "PRD撰写",
+          "产品路线图",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "推荐系统",
+          "用户画像",
+          "聚类分析",
+          "分类算法",
+          "回归算法"
+        ],
+        "category": "机器学习"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Figma",
+          "Sketch",
+          "Git",
+          "Google Analytics"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "作为一名初级数据产品经理，我具备扎实的数据分析能力和产品思维，熟悉产品全生命周期管理。我擅长将业务需求转化为数据产品解决方案，通过数据驱动优化用户体验和业务增长。具备优秀的沟通协作能力，渴望在数据驱动型团队中贡献价值，与团队共同成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：数据结构、算法设计与分析、数据库系统、机器学习、深度学习、数据挖掘、产品管理</li><li>荣誉奖项：连续两年获得<strong>“优秀研究生奖学金”</strong>，并荣获<strong>“校级优秀毕业生”</strong>称号</li><li>参与<strong>“智能推荐系统”</strong>项目，负责数据预处理和模型评估，提升推荐准确率<strong>15%</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京邮电大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：软件工程、数据分析、Python编程、Java编程、操作系统、计算机网络</li><li>荣誉奖项：连续三年获得<strong>“校级三好学生”</strong>荣誉称号</li><li>参与<strong>“智慧校园”</strong>项目开发，负责用户模块设计与实现，提高系统稳定性<strong>10%</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "数据产品经理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>抖音电商用户增长</strong>项目，负责用户行为数据分析，挖掘用户流失原因，提出<strong>3项</strong>优化建议，采纳并上线后用户留存率提升<strong>2.5%</strong>。</li><li>协助产品经理进行需求调研与竞品分析，撰写<strong>20+</strong>份详细产品需求文档（PRD），确保需求清晰、逻辑严谨。</li><li>参与数据后台产品设计，优化数据报表展示逻辑，提升业务方数据查询效率<strong>15%</strong>，减少人工统计时间<strong>10小时/周</strong>。</li><li>与研发、数据团队紧密协作，跟踪产品开发进度，进行功能测试与验收，确保产品质量与按时交付。</li><li>通过A/B测试验证新功能效果，根据数据反馈持续迭代优化，累计完成<strong>5次</strong>迭代，推动核心指标持续增长。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于用户画像的智能推荐系统",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对电商平台用户数据，设计并实现一个能够根据用户行为和偏好进行个性化商品推荐的系统。</li><li><strong>我的角色：</strong>项目负责人兼核心算法实现者。</li><li><strong>核心贡献：</strong><ul><li>负责用户行为数据（点击、购买、收藏）的清洗、特征工程与用户画像构建，处理<strong>百万级</strong>用户数据。</li><li>设计并实现基于协同过滤与深度学习（DNN）的混合推荐算法，构建推荐模型，有效提升推荐准确性。</li><li>搭建推荐系统原型，通过离线评估和模拟在线测试，推荐准确率（Precision@K）达到<strong>80%</strong>，召回率（Recall@K）达到<strong>75%</strong>。</li><li>撰写项目报告和技术文档，详细记录项目设计思路、实现细节与效果评估过程。</li></ul></li><li><strong>项目价值：</strong>验证了数据驱动的个性化推荐在提升用户体验和潜在商业价值方面的可行性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>20+</strong>项大型活动的宣传策划与执行，包括海报设计、文案撰写、新媒体运营等。</li><li>带领<strong>5人</strong>团队，每周产出<strong>3-5篇</strong>微信公众号推文，平均阅读量提升<strong>20%</strong>。</li><li>成功策划并执行<strong>“校园文化节”</strong>线上宣传活动，吸引<strong>5000+</strong>学生参与，提升活动影响力。</li><li>协调各部门宣传需求，确保信息传递及时准确，提升学生会整体形象。</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品经理国际资格认证协会",
+        "description": "证明具备国际认可的产品管理知识体系与实践能力。"
+      },
+      {
+        "date": "2022-11",
+        "name": "SQL数据分析师认证",
+        "issuer": "数据分析师联盟",
+        "description": "掌握SQL高级查询与数据分析技能。"
+      }
+    ]
+  }
+}

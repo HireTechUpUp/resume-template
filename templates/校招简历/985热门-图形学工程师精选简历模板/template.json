@@ -1,0 +1,187 @@
+{
+  "id": "2196",
+  "title": "985热门-图形学工程师精选简历模板",
+  "description": "本模板专为985高校背景的图形学工程师量身定制，突出算法、编程和项目经验，旨在帮助候选人高效展示技术实力和学术背景，提升在游戏、影视、VR/AR、CAD等领域的竞争力。模板设计简洁专业，重点突出核心技能与项目成果，助力快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-985-remen-tuxue-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性突出图形学核心技能与项目经验",
+    "优化排版，强调985高校背景和学术成就",
+    "专业设计，适用于游戏、VR/AR、CAD等领域",
+    "简洁明了，易于HR快速捕捉关键信息",
+    "可定制化模块，灵活适应不同项目展示需求"
+  ],
+  "tags": [
+    "程序员简历",
+    "游戏行业",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "图形学工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2196.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合素质方面的突出表现"
+      },
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间学习成绩优异、社会实践突出、综合表现全面的毕业生"
+      },
+      {
+        "date": "2019-11",
+        "title": "ACM国际大学生程序设计竞赛区域赛铜奖",
+        "issuer": "ACM ICPC组委会",
+        "description": "在算法设计与编程能力竞赛中取得优异成绩"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "GLSL",
+          "HLSL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "OpenGL",
+          "Vulkan",
+          "DirectX",
+          "Metal"
+        ],
+        "category": "图形API"
+      },
+      {
+        "items": [
+          "PBR",
+          "全局光照",
+          "实时阴影",
+          "GPU渲染管线",
+          "Shader开发"
+        ],
+        "category": "渲染技术"
+      },
+      {
+        "items": [
+          "三维重建",
+          "几何处理",
+          "点云处理",
+          "物理模拟",
+          "计算几何"
+        ],
+        "category": "三维几何与算法"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity 3D",
+          "Blender",
+          "Visual Studio",
+          "Git"
+        ],
+        "category": "引擎与工具"
+      },
+      {
+        "items": [
+          "线性代数",
+          "微积分",
+          "数值优化",
+          "经典力学"
+        ],
+        "category": "数学与物理"
+      }
+    ],
+    "summary": "作为一名具备扎实计算机图形学理论基础与丰富实践经验的工程师，我精通C++/Python、图形API（OpenGL/Vulkan/DirectX）和渲染技术。在三维重建、实时渲染和物理模拟等领域积累了深厚技术功底，并成功优化多个复杂图形算法。我热衷于探索前沿技术，致力于通过创新方案提升产品视觉体验和性能。期待在图形学领域持续深耕，为团队带来卓越贡献。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>计算机图形学</strong>、<strong>实时渲染</strong>、<strong>三维视觉</strong>、<strong>数字图像处理</strong>、<strong>GPU编程</strong>、<strong>机器学习</strong>。</li><li>参与多个科研项目，专注于<strong>物理渲染</strong>与<strong>点云处理</strong>，发表会议论文1篇。</li><li>获得<strong>国家奖学金</strong>及<strong>校级优秀毕业生</strong>称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>面向对象程序设计</strong>。</li><li>连续四年获得<strong>校级一等奖学金</strong>，积极参与学科竞赛，获得<strong>ACM国际大学生程序设计竞赛区域赛铜奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "图形学工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责核心产品线的<strong>实时渲染引擎</strong>研发与优化，针对<strong>移动端GPU架构</strong>，实现<strong>PBR材质系统</strong>与<strong>全局光照</strong>，使渲染效率提升<strong>15%</strong>。</li><li>主导开发<strong>三维资产管线工具</strong>，简化美术工作流，将模型加载时间缩短<strong>20%</strong>，并支持<strong>PBR材质</strong>自动转换。</li><li>参与<strong>VR/AR内容开发</strong>，优化<strong>点云渲染算法</strong>，将百万级点云的渲染帧率从<strong>30fps</strong>提升至<strong>60fps</strong>，显著改善用户体验。</li><li>独立完成<strong>物理模拟模块</strong>的重构，采用<strong>基于GPU的并行计算</strong>，将模拟精度提升<strong>25%</strong>，同时降低CPU占用<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "图形渲染实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>次世代游戏引擎</strong>的研发，负责<strong>后处理特效</strong>（如SSAO、Bloom、DOF）的实现与性能调优，使整体渲染性能提升<strong>10%</strong>。</li><li>协助开发<strong>基于Vulkan的渲染器</strong>，实现<strong>多线程渲染</strong>和<strong>异步计算</strong>，有效利用GPU资源，提升渲染吞吐量<strong>18%</strong>。</li><li>负责<strong>Shader代码</strong>的优化与维护，通过<strong>降低指令数</strong>和<strong>优化纹理采样</strong>，减少<strong>5%</strong>的GPU渲染时间。</li><li>深入研究<strong>实时阴影技术</strong>，实现<strong>PCF</strong>和<strong>CSM</strong>算法，并在复杂场景下达到<strong>稳定60fps</strong>。</li></ul>",
+        "organization": "腾讯互动娱乐事业群 (IEG)"
+      },
+      {
+        "type": "project",
+        "title": "基于NeRF的三维场景重建与渲染",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>设计并实现了一个基于<strong>神经辐射场 (NeRF)</strong> 的三维场景重建与渲染系统，能够从多视角图像中生成高质量的<strong>新视角合成</strong>。</li><li>采用<strong>PyTorch</strong>框架，结合<strong>CUDA编程</strong>优化训练速度，将模型训练时间缩短<strong>30%</strong>，同时保持<strong>PSNR 30+dB</strong>的渲染质量。</li><li>实现了<strong>交互式WebGL渲染器</strong>，允许用户在浏览器中实时探索重建的三维场景，提升用户体验。</li><li>撰写项目报告，详细阐述算法原理、实现细节与实验结果，并在GitHub上开源，获得<strong>200+星标</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "GPU加速的流体模拟系统",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>独立设计并实现了一个基于<strong>SPH (Smoothed Particle Hydrodynamics)</strong> 的流体模拟系统，利用<strong>OpenGL</strong>和<strong>GLSL</strong>进行<strong>GPU并行计算</strong>。</li><li>优化了粒子搜索算法和碰撞检测，使模拟速度提升<strong>5倍</strong>以上，能够实时模拟<strong>10万个粒子</strong>。</li><li>实现了<strong>表面重建算法</strong>，通过<strong>Marching Cubes</strong>生成光滑的流体表面网格，提供更真实的视觉效果。</li><li>展示了模拟在<strong>交互式粒子系统</strong>和<strong>实时视觉效果</strong>中的应用潜力，获得课程项目<strong>特等奖</strong>。</li></ul>",
+        "organization": "课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2020-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>组织并指导协会成员进行<strong>算法竞赛训练</strong>，成功带领团队获得多项<strong>省级及以上奖项</strong>。</li><li>定期举办<strong>编程技术分享会</strong>，内容涵盖<strong>数据结构、算法优化、C++高级特性</strong>等，累计培训<strong>200余名</strong>学生。</li><li>搭建并维护协会的<strong>在线判题系统</strong>，确保系统稳定运行，支持<strong>500+并发用户</strong>。</li></ul>",
+        "organization": "校ACM协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "NVIDIA CUDA编程专业能力认证",
+        "issuer": "NVIDIA",
+        "description": "证明在CUDA并行计算方面的专业技能"
+      },
+      {
+        "date": "2022-08",
+        "name": "OGRE 3D引擎高级开发工程师认证",
+        "issuer": "OGRE Foundation",
+        "description": "证明在OGRE 3D引擎开发与优化方面的专业能力"
+      }
+    ]
+  }
+}

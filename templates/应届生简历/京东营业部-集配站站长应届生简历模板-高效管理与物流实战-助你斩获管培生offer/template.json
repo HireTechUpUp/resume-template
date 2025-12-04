@@ -1,0 +1,141 @@
+{
+  "id": "2970",
+  "title": "京东营业部/集配站站长应届生简历模板：高效管理与物流实战，助你斩获管培生Offer",
+  "description": "此模板专为应届生设计，致力于帮助有志于加入京东或其他电商物流行业，并担任营业部/集配站站长或相关管理岗位的毕业生。模板突出应届生在校期间的领导力、项目管理、数据分析和团队协作能力，通过模块化设计，清晰展现实习经历、社团活动及专业技能，强调对物流管理、仓储运营的理解与热情，助你脱颖而出，获得京东等知名企业的管培生或初级管理岗位的青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-jingdong-yingyebu-jipeizhan-zhangzhang-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "电商物流",
+  "features": [
+    "突出项目管理和运营能力",
+    "强化团队协作与领导力展示",
+    "优化数据分析与问题解决模块",
+    "电商物流行业术语与关键词融入",
+    "简洁专业的设计，适合应届生"
+  ],
+  "tags": [
+    "应届生简历",
+    "电商行业",
+    "运营专员",
+    "项目经理",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "京东营业部/集配站站长",
+  "experience": "应届生",
+  "industry": "电商行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2970.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-05",
+        "title": "校级优秀学生干部",
+        "issuer": "北京交通大学"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级二等奖学金",
+        "issuer": "北京交通大学"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@upresume.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "仓储管理",
+          "运输调度",
+          "供应链优化",
+          "末端配送"
+        ],
+        "category": "物流管理"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "Python",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "项目策划",
+          "进度控制",
+          "团队协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "客户服务",
+          "团队领导",
+          "问题解决"
+        ],
+        "category": "沟通协作"
+      },
+      {
+        "items": [
+          "Office Suite",
+          "WMS系统",
+          "TMS系统"
+        ],
+        "category": "计算机技能"
+      }
+    ],
+    "summary": "作为一名充满活力的应届毕业生，我具备出色的组织协调能力、高效的执行力以及对物流运营的深刻理解。渴望将所学知识与实践经验应用于京东营业部/集配站站长岗位，通过精细化管理和创新性思维，优化运营效率，提升客户满意度，助力团队实现卓越业绩。",
+    "education": [
+      {
+        "major": "物流管理",
+        "degree": "学士",
+        "school": "北京交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括：<strong>供应链管理</strong>、<strong>仓储管理</strong>、<strong>运输管理</strong>、<strong>物流信息系统</strong>、<strong>经济学</strong>、<strong>统计学</strong>等。</li><li>掌握了现代物流理论知识及运营管理技能，对物流运作流程及优化有深入理解。</li><li>学业成绩优秀，多次获得<strong>校级奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "运营实习生",
+        "endDate": "2023-10",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助分拨中心日常运营管理，包括<strong>快件分拣</strong>、<strong>装卸</strong>及<strong>调度</strong>。</li><li>参与数据分析，<strong>优化分拣路线</strong>，将分拣效率提升了<strong>8%</strong>，有效缩短了快件中转时间。</li><li>负责异常件处理及客户沟通，<strong>妥善处理了50余起</strong>客户投诉，提升客户满意度。</li><li>熟悉物流操作流程及安全规范，保障作业区域的<strong>零事故</strong>发生，确保运营安全。</li></ul>",
+        "organization": "顺丰速运某分拨中心"
+      },
+      {
+        "type": "project",
+        "title": "基于大数据的物流配送路径优化研究",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，利用<strong>Python</strong>和<strong>GIS技术</strong>，对某城市物流配送数据进行分析。</li><li>建立了<strong>数学模型</strong>，设计并实现了<strong>遗传算法</strong>，旨在解决“最后一公里”配送效率问题。</li><li>通过模拟验证，提出的优化方案可将配送总里程<strong>缩短12%</strong>，预计可降低燃油成本<strong>10%</strong>。</li><li>项目成果在校级学术交流会上获得<strong>优秀论文奖</strong>。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "organization",
+        "title": "物流协会组织部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责组织和协调协会各类活动，包括<strong>物流行业讲座</strong>、<strong>企业参观</strong>、<strong>职业分享会</strong>等<strong>10余场</strong>。</li><li>成功策划并执行了“智慧物流创新大赛”，吸引了<strong>200余名</strong>学生参与，显著提升了协会影响力。</li><li>负责招募和培训新成员，团队管理能力得到锻炼，确保组织活动的顺利进行。</li><li>与<strong>5家</strong>知名物流企业建立了合作关系，为协会活动争取了赞助和资源支持。</li></ul>",
+        "organization": "北京交通大学学生物流协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心"
+      },
+      {
+        "date": "2023-01",
+        "name": "物流师职业资格证书",
+        "issuer": "中国物流与采购联合会"
+      }
+    ]
+  }
+}

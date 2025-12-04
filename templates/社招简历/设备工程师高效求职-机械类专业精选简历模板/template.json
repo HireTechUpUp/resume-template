@@ -1,0 +1,91 @@
+{
+  "id": "2653",
+  "title": "设备工程师高效求职：机械类专业精选简历模板",
+  "description": "本模板专为设备工程师和机械类专业求职者精心打造。设计简洁专业，重点突出项目经验、技术能力和问题解决能力。适用于制造业、工业自动化等领域，帮助求职者快速锁定目标职位，提升面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-shebei-gongchengshi-jixie-zhuanye-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "专业排版，突出工程背景",
+    "强化项目经验和技术专长",
+    "强调解决问题和优化能力",
+    "适配制造业/工业领域招聘需求",
+    "可快速编辑，提升投递效率"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "设备工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2653.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工",
+        "issuer": "某互联网公司",
+        "description": "因工作表现出色获得年度优秀员工称号"
+      }
+    ],
+    "basics": {
+      "name": "UP简历",
+      "email": "example@mail.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "具有3年软件开发经验的工程师，熟练掌握前端和后端技术栈，有丰富的项目开发经验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "主修计算机科学与技术专业，掌握扎实的计算机基础知识和编程技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "前端工程师",
+        "endDate": "至今",
+        "startDate": "2022-07",
+        "description": "负责公司核心产品的前端开发，使用React技术栈完成多个重要功能模块。",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "CCNA网络工程师认证",
+        "issuer": "Cisco",
+        "description": "通过思科网络工程师认证考试"
+      }
+    ]
+  }
+}

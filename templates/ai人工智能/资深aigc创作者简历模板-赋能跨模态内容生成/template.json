@@ -1,0 +1,147 @@
+{
+  "id": "464",
+  "title": "资深AIGC创作者简历模板：赋能跨模态内容生成",
+  "description": "本模板专为资深AIGC创作者设计，突出其在图像、文本、视频等跨模态内容生成方面的专业能力和项目经验。版面设计简洁大气，重点突出作品集和技术栈，帮助求职者快速吸引招聘方目光，展现其在AIGC领域的创新能力和实践成果。尤其适合在AI艺术、智能写作、虚拟现实等前沿领域寻求发展的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-zhishen-aigc-chuangzuozhe-jianli-muban-kuamodai-preview.jpg",
+  "category": "AIGC",
+  "features": [
+    "突出跨模态内容生成能力",
+    "强化作品集展示区域",
+    "专业AIGC工具与技术栈呈现",
+    "适配AI艺术、智能写作、虚拟现实等前沿领域",
+    "简历内容深度优化，精准匹配AIGC岗位需求"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "提示词工程师",
+    "3-5年经验"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "资深AIGC创作者",
+  "experience": "3-5年经验",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/464.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合素质方面的突出表现"
+      },
+      {
+        "date": "2023-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间学习成绩优异、综合表现突出的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "跨模态内容生成",
+          "文生图/视频/文本",
+          "Prompt Engineering",
+          "模型微调"
+        ],
+        "category": "AIGC技术"
+      },
+      {
+        "items": [
+          "Diffusion Models",
+          "GANs",
+          "Transformer",
+          "PyTorch",
+          "TensorFlow"
+        ],
+        "category": "AI模型与框架"
+      },
+      {
+        "items": [
+          "Python",
+          "JavaScript",
+          "Google Colab",
+          "Jupyter Notebook"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "内容营销",
+          "品牌传播",
+          "数字艺术",
+          "数据分析",
+          "用户研究"
+        ],
+        "category": "内容创作与策略"
+      }
+    ],
+    "summary": "资深AIGC创作者，专注于跨模态内容生成与创新应用。精通各类AI工具及主流AIGC平台，具备从概念设计到最终落地的全栈能力。在内容营销、品牌传播及数字艺术领域拥有丰富实践经验，擅长结合市场趋势与用户需求，产出高转化、高互动性的AI生成内容，助力业务增长与品牌影响力提升。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理、计算机视觉等核心课程，理论与实践并重。</li><li>参与多项国家级科研项目，深入研究<strong>深度学习模型在内容生成领域的应用</strong>。</li><li>荣获<strong>优秀毕业生</strong>称号，并获得<strong>国家奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>系统学习软件开发、数据结构、算法设计等基础知识，为AI技术打下坚实编程基础。</li><li>积极参与<strong>创新创业项目</strong>，多次在校级编程竞赛中获奖。</li><li>毕业设计项目《基于GAN的图像生成系统》被评为<strong>优秀毕业设计</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容专家",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责公司核心<strong>短视频产品AIGC内容策略的制定与执行</strong>，通过AI生成技术提升内容生产效率与用户互动。</li><li>主导开发<strong>跨模态内容生成</strong>工具链，包括文生图、文生视频、图生文等，将内容生产效率提升<strong>30%</strong>，缩短内容迭代周期<strong>25%</strong>。</li><li>成功策划并实施多个<strong>AI营销战役</strong>，利用AI生成视频、海报等素材，使活动转化率平均提升<strong>18%</strong>，用户参与度增长<strong>20%</strong>。</li><li>深入研究<strong>用户行为数据</strong>，利用AIGC技术实现个性化内容推荐，有效提升用户留存率<strong>5%</strong>，日均使用时长增加<strong>10%</strong>。</li><li>培训并指导团队成员掌握前沿AIGC工具与技术，构建高效内容生产协作流程。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "多模态情感内容生成系统",
+        "endDate": "2022-12",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有AIGC内容情感表达单一，缺乏深度共鸣的问题，旨在开发一个能够理解并生成带有特定情感的多模态内容系统。</li><li><strong>个人角色：</strong>项目负责人及核心算法工程师。</li><li><strong>项目价值：</strong>探索AIGC在情感互动和个性化内容创作领域的潜力。</li><li><strong>项目执行：</strong><ul><li>设计并实现了基于Transformer架构的<strong>多模态情感识别模型</strong>，准确率达到<strong>92%</strong>。</li><li>融合<strong>GAN和Diffusion模型</strong>，实现文案、图片、音乐三位一体的情感一致性生成，有效提升内容感染力。</li><li>构建了超过<strong>10万条</strong>的中文情感标注多模态数据集，用于模型训练与优化。</li></ul></li><li><strong>项目成果：</strong><ul><li>系统成功生成符合预设情感基调的<strong>文案、图像和背景音乐</strong>，在内部测试中，用户对生成内容的<strong>情感共鸣度提升了40%</strong>。</li><li>该项目成果发表于《计算机学报》，并被引用<strong>30余次</strong>。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "AIGC算法实习生",
+        "endDate": "2022-01",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与<strong>文心一言</strong>等大模型的内容生成算法研究与优化，协助提升模型在特定领域的生成质量。</li><li>负责<strong>数据预处理和特征工程</strong>，清洗并标注了超过<strong>5万条</strong>高质量文本数据，为模型训练提供支持。</li><li>协助进行模型推理加速，优化了<strong>20%</strong>的模型部署效率。</li><li>独立完成<strong>小样本学习</strong>在内容生成中的应用探索，将生成效率提高了<strong>15%</strong>。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "腾讯云人工智能工程师认证",
+        "issuer": "腾讯云",
+        "description": "证明在AI开发和部署方面的专业能力"
+      },
+      {
+        "date": "2021-03",
+        "name": "Python高级编程证书",
+        "issuer": "Python Software Foundation",
+        "description": "掌握Python高级特性和编程范式"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "1055",
+  "title": "高效教师优选：信息技术/计算机教师专业简历模板",
+  "description": "本模板专为信息技术/计算机教师量身定制，简洁的布局和专业的版式设计，能够突出您的教学经验、技术专长和教育理念。无论是K12教育、职业培训还是高等院校，都能帮助您快速展示核心竞争力，获得理想教职。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-xinxi-jishu-jisuanji-jiaoshi-zhuan-ye-jianli-muban-preview.jpg",
+  "category": "教育类",
+  "features": [
+    "突出教学成果和项目经验",
+    "强化信息技术专业技能展示",
+    "简洁专业的设计，易于阅读",
+    "支持个性化内容定制，灵活适应不同学校要求"
+  ],
+  "tags": [
+    "计算机类",
+    "教育行业",
+    "校招简历",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "信息技术/计算机教师",
+  "experience": "未指定",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1055.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "北京市优秀教师",
+        "issuer": "北京市教育委员会",
+        "description": "表彰在教育教学工作中的突出贡献和优异成绩。"
+      },
+      {
+        "date": "2022-08",
+        "title": "全国青少年信息学奥林匹克优秀指导教师",
+        "issuer": "中国计算机学会",
+        "description": "因指导学生在全国信息学竞赛中取得优异成绩而获得。"
+      },
+      {
+        "date": "2021-01",
+        "title": "校级骨干教师",
+        "issuer": "北京市第一中学",
+        "description": "因在教学创新和教研引领方面的突出表现而评选。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java",
+          "Scratch"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "线性表",
+          "树",
+          "图",
+          "排序",
+          "查找"
+        ],
+        "category": "数据结构与算法"
+      },
+      {
+        "items": [
+          "项目式学习",
+          "PBL",
+          "翻转课堂",
+          "探究式教学"
+        ],
+        "category": "教学方法"
+      },
+      {
+        "items": [
+          "机器学习基础",
+          "数据分析",
+          "AI伦理",
+          "Keras"
+        ],
+        "category": "人工智能与大数据"
+      },
+      {
+        "items": [
+          "Office Suite",
+          "Moodle",
+          "Python IDLE",
+          "CodeBlocks",
+          "Jupyter Notebook"
+        ],
+        "category": "教学软件与平台"
+      },
+      {
+        "items": [
+          "校本课程设计",
+          "教学评估",
+          "教学资源开发",
+          "信息学奥赛辅导"
+        ],
+        "category": "课程开发与评估"
+      }
+    ],
+    "summary": "资深信息技术教育者，拥有8年高中信息技术教学经验，精通Python、C++、数据结构与算法及人工智能基础。致力于通过创新的教学方法和实践项目，激发学生学习兴趣，培养计算思维和创新能力。教学成果显著，辅导学生在信息学竞赛中多次获奖，并成功构建校本课程体系。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京师范大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、操作系统、计算机网络、<strong>人工智能导论</strong>、<strong>教育技术学</strong>。</li><li>参与“<strong>智能教学系统</strong>”研究项目，负责<strong>数据分析模块</strong>，提升系统<strong>识别学生学习模式的准确率15%</strong>。</li><li>获得“<strong>优秀硕士毕业生</strong>”称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2012-06",
+        "startDate": "2008-09",
+        "description": "<ul><li>主修课程：<strong>程序设计基础（C++/Python）</strong>、离散数学、<strong>计算机组成原理</strong>、数据库系统、软件工程导论。</li><li>参与“<strong>校园智能导航系统</strong>”开发，负责<strong>前端界面设计与实现</strong>，提升用户体验<strong>20%</strong>。</li><li>荣获“<strong>国家奖学金</strong>”及“<strong>三好学生</strong>”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "信息技术高级教师",
+        "endDate": "2024-05",
+        "startDate": "2019-09",
+        "description": "<ul><li>核心职责：负责高中信息技术课程教学与备课，包括算法与数据结构、人工智能基础、编程实践等内容，年均教授<strong>200+名学生</strong>。</li><li>课程创新：主导开发并实施了“<strong>Python数据分析与AI入门</strong>”校本选修课程，吸引了<strong>150余名学生</strong>参与，学生选课率提升<strong>30%</strong>。</li><li>竞赛指导：作为信息学奥赛辅导老师，指导学生荣获<strong>全国青少年信息学奥林匹克竞赛（NOI）省级一等奖3人次</strong>，市级奖项<strong>8人次</strong>，显著提升学校在信息学领域的竞争力。</li><li>教学研究：积极参与教育教学改革，撰写并发表<strong>2篇教学论文</strong>于核心期刊，分享“<strong>项目式学习在信息技术教学中的应用</strong>”经验，被多所学校借鉴。</li><li>技术应用：引入<strong>在线编程平台</strong>和<strong>虚拟仿真实验</strong>，提升学生实践能力，学生编程错误率降低<strong>25%</strong>，代码提交量增加<strong>40%</strong>。</li></ul>",
+        "organization": "北京市第一中学"
+      },
+      {
+        "type": "work",
+        "title": "信息技术教师",
+        "endDate": "2019-08",
+        "startDate": "2015-09",
+        "description": "<ul><li>教学任务：承担高中信息技术必修课程教学，年均完成<strong>16个班级</strong>的教学任务，学生信息技术会考通过率连续<strong>四年达到100%</strong>。</li><li>教研参与：积极参与学校和区级信息技术教研活动，共同开发了<strong>3套教学资源包</strong>，被区教育局评为“<strong>优秀教学资源</strong>”。</li><li>社团指导：创立并指导学校“<strong>编程俱乐部</strong>”，定期组织编程挑战赛和技术分享会，吸引<strong>50余名学生</strong>参与，培养了学生的兴趣和团队协作能力。</li><li>成绩提升：通过差异化教学和个性化辅导，所带班级学生信息技术学科平均成绩提升<strong>10%</strong>。</li><li>家长沟通：定期与家长沟通学生学习情况，提供学习建议，家长满意度达到<strong>95%以上</strong>。</li></ul>",
+        "organization": "北京市第二中学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2015-07",
+        "name": "高级中学教师资格证",
+        "issuer": "中华人民共和国教育部",
+        "description": "信息技术学科"
+      },
+      {
+        "date": "2020-03",
+        "name": "Python程序设计能力认证",
+        "issuer": "中国计算机学会",
+        "description": ""
+      },
+      {
+        "date": "2021-11",
+        "name": "人工智能基础教育培训证书",
+        "issuer": "中国人工智能学会",
+        "description": ""
+      }
+    ]
+  }
+}

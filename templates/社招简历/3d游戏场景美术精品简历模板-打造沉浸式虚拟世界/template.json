@@ -1,0 +1,137 @@
+{
+  "id": "1088",
+  "title": "3D游戏场景美术精品简历模板：打造沉浸式虚拟世界",
+  "description": "本模板专为3D游戏场景美术设计师精心打造，突出展示您在场景构建、模型渲染、材质贴图等方面的专业技能和项目经验。设计风格现代、专业，能够有效呈现您的艺术作品集，助力您在竞争激烈的游戏行业脱颖而出，获得心仪的3D游戏场景美术职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-3d-youxi-changjing-meishu-jingpin-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "作品集模块优化：支持大图展示，突出视觉冲击力",
+    "技能树状图：清晰展现专业技能与熟练度",
+    "项目经验深挖：详细描述项目职责与成就",
+    "艺术风格匹配：设计与游戏美术领域高度契合",
+    "模块化布局：可根据个人作品灵活调整"
+  ],
+  "tags": [
+    "设计师简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "3D游戏场景美术",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1088.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业设计奖",
+        "issuer": "中国传媒大学",
+        "description": "表彰在游戏艺术毕业设计项目中取得的优异表现和创新成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "ZBrush",
+          "Blender",
+          "Substance Painter",
+          "Substance Designer"
+        ],
+        "category": "3D软件"
+      },
+      {
+        "items": [
+          "Unreal Engine (UE4/UE5)",
+          "Unity3D",
+          "PBR渲染"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "次世代场景制作",
+          "模型拓扑",
+          "UV拆分",
+          "材质绘制",
+          "灯光设计",
+          "场景优化"
+        ],
+        "category": "美术技能"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "PureRef"
+        ],
+        "category": "图像处理"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "版本控制(Perforce/Git)"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深3D游戏场景美术师，拥有<strong>5年</strong>以上游戏行业经验，精通次世代游戏场景制作流程与PBR材质表现。擅长UE、Maya、Substance Painter等主流工具，具备卓越的艺术审美和团队协作能力。致力于通过精细化场景设计与高效工作流，打造沉浸式游戏世界，提升玩家体验。成功参与多款知名MMORPG及开放世界项目，显著提升项目视觉品质与用户满意度。",
+    "education": [
+      {
+        "major": "动画（游戏艺术方向）",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "主修游戏美术设计、三维动画制作、数字雕塑与渲染技术，深入学习游戏场景、角色、道具的艺术创作与技术实现。在校期间积极参与多项游戏开发实践项目，为后续职业发展奠定坚实基础。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级3D场景美术师",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与大型MMORPG项目《天涯明月刀》的<strong>次世代场景制作</strong>与优化，负责核心主城、野外区域及副本场景的搭建、模型制作、PBR材质绘制与灯光烘焙。</li><li>主导开发并优化场景美术资产标准与工作流，将<strong>场景制作效率提升了15%</strong>，同时保证视觉效果达到业界领先水平。</li><li>负责<strong>UE4/UE5引擎</strong>内场景效果的最终呈现与性能优化，通过LOD、合批、遮挡剔除等技术，使复杂场景<strong>帧率提升10%以上</strong>，确保流畅的游戏体验。</li><li>指导并培训初级场景美术师，协助团队成员解决技术难题，提升团队整体专业技能水平。</li><li>与策划、程序团队紧密协作，确保场景设计与玩法、技术实现的高度统一，成功支持多个版本迭代上线。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "3D场景美术师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与开放世界项目《逆水寒》的场景美术制作，包括场景概念图解析、高模雕刻、低模拓扑、UV拆分与贴图绘制。</li><li>熟练运用<strong>Maya</strong>、<strong>ZBrush</strong>、<strong>Substance Painter/Designer</strong>等工具制作高质量次世代场景模型与材质。</li><li>负责场景物件的<strong>PBR材质</strong>制作与渲染，确保材质表现符合项目风格与真实感要求。</li><li>配合主美完成场景风格的统一与视觉调优，根据反馈进行迭代修正，<strong>累计完成50+个</strong>场景模块的制作与优化。</li><li>积极探索新工具与新技术，如程序化生成工具，<strong>缩短了部分重复性工作时间10%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "个人项目：废弃工业区场景设计与制作",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>独立完成一个废弃工业区场景的完整制作流程，从概念设计到最终UE5引擎内表现。</li><li>运用<strong>Blender</strong>进行场景搭建与模型制作，结合<strong>Substance Painter</strong>绘制PBR纹理，并使用<strong>Quixel Megascans</strong>资源丰富细节。</li><li>在UE5中进行<strong>灯光、体积雾、后处理</strong>等氛围营造，并进行性能优化，最终渲染出高质量的场景展示视频。</li><li>项目重点突出废土艺术风格与环境叙事，展现个人在次世代场景制作与引擎运用方面的综合能力。</li><li>该作品在ArtStation平台获得<strong>超过2000次</strong>浏览和<strong>300次</strong>点赞，获得广泛认可。</li></ul>",
+        "organization": "个人作品"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-03",
+        "name": "Adobe Certified Professional (ACP) - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明在Photoshop图像处理方面的专业技能。"
+      },
+      {
+        "date": "2017-10",
+        "name": "Autodesk Maya Certified User",
+        "issuer": "Autodesk",
+        "description": "证明在Maya三维软件操作方面的熟练程度。"
+      }
+    ]
+  }
+}

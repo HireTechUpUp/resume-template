@@ -1,0 +1,156 @@
+{
+  "id": "2335",
+  "title": "用户体验设计师UX/UI简历模板：打造卓越设计作品集",
+  "description": "此用户体验设计师（UX/UI）简历模板专为渴望在互联网、科技或设计行业取得成功的UX/UI设计师量身定制。模板设计简洁现代，突出您的设计思维、研究能力、原型制作技能和项目成果。通过清晰的模块化布局，帮助您有效展示作品集链接、用户研究方法、产品迭代经验，以及您对用户体验和界面设计的深刻理解。适用于初级到资深各级别UX/UI设计师，助您在众多求职者中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-yonghu-tiyan-shejishi-ux-ui-jianli-muban-dazao-zhuoyue-sheji-zuopinji-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出作品集链接和项目成果",
+    "强化设计思维和用户研究能力展示",
+    "适配UX/UI行业前沿趋势",
+    "简洁现代，视觉突出",
+    "易于定制，快速生成专业简历"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "科技行业"
+  ],
+  "primaryTag": "互联网",
+  "position": "用户体验设计师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2335.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-07",
+        "title": "校级优秀毕业生",
+        "issuer": "北京航空航天大学",
+        "description": "表彰在学业成绩、社会实践和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2017-11",
+        "title": "全国大学生创新设计大赛 二等奖",
+        "issuer": "中国工业设计协会",
+        "description": "作品“智能健康监测穿戴设备”因其创新性、实用性和用户体验获得认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Adobe XD",
+          "Principle"
+        ],
+        "category": "UX设计工具"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "可用性测试",
+          "问卷设计",
+          "竞品分析",
+          "A/B测试"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "设计思维",
+          "人机交互",
+          "信息架构",
+          "设计系统",
+          "服务设计"
+        ],
+        "category": "设计理论与方法"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "SQL",
+          "产品数据分析",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深用户体验设计师，在产品设计和用户研究领域拥有丰富经验。擅长通过用户研究、竞品分析、原型设计和可用性测试，将复杂的用户需求转化为直观、高效的解决方案。致力于提升用户满意度和产品商业价值，曾主导多个项目的设计迭代，成功优化用户体验并实现业务增长。",
+    "education": [
+      {
+        "major": "人机交互",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>交互设计原理</strong>、<strong>用户体验研究方法</strong>、<strong>信息可视化</strong>、<strong>可用性工程</strong>、<strong>认知心理学</strong></li><li>参与多个校级科研项目，深入研究<strong>情感化设计</strong>在智能产品中的应用</li><li>毕业论文：《基于眼动追踪技术的移动应用界面可用性评估研究》</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>核心课程：<strong>产品设计</strong>、<strong>设计心理学</strong>、<strong>人机工程学</strong>、<strong>产品建模与渲染</strong></li><li>获得<strong>校级优秀毕业生</strong>称号，多次荣获<strong>学业奖学金</strong></li><li>参与校级创新设计大赛，负责概念设计及原型制作，作品获得<strong>二等奖</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级用户体验设计师",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，负责用户体验设计与迭代。</li><li>主导并执行<strong>用户研究</strong>（包括用户访谈、问卷调查、可用性测试等），深入挖掘用户痛点和需求，形成<strong>10+</strong>份详细的用户研究报告，为产品决策提供数据支持。</li><li>负责产品从概念到落地的全链路设计，包括<strong>用户画像</strong>、<strong>用户旅程图</strong>、<strong>信息架构</strong>、<strong>线框图</strong>、<strong>高保真原型</strong>及<strong>设计规范</strong>制定，确保设计一致性与用户体验的连贯性。</li><li>通过A/B测试验证设计方案，成功将核心功能的用户转化率提升了<strong>15%</strong>，新用户留存率提高了<strong>8%</strong>。</li><li>与产品经理、研发团队紧密协作，确保设计方案的可行性与落地质量，推动<strong>30+</strong>项功能模块的顺利上线。</li><li>引入并推广<strong>设计系统</strong>，提升团队设计效率<strong>20%</strong>，并确保跨平台设计语言的统一。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制中心UX设计",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对市面上智能家居APP操作复杂、用户体验割裂的问题，旨在设计一款直观、高效的统一控制中心。</li><li><strong>个人角色：</strong>独立完成项目，负责从用户研究到最终UI界面设计的全过程。</li><li><strong>设计方法：</strong><br/>  - 进行了<strong>15</strong>次用户访谈和<strong>200+</strong>份问卷调查，总结出用户对智能家居的真实需求和痛点。<br/>  - 绘制了<strong>用户旅程图</strong>和<strong>信息架构图</strong>，优化设备管理和场景设置流程。<br/>  - 采用Figma进行<strong>高保真原型设计</strong>，并进行了<strong>5</strong>轮可用性测试，根据测试结果迭代优化界面和交互流程。</li><li><strong>项目成果：</strong><br/>  - 设计出包含设备管理、智能场景、数据分析等模块的完整APP原型，操作路径平均缩短<strong>30%</strong>。<br/>  - 实现了场景设置的模块化和自动化，用户满意度评分达到<strong>4.5/5</strong>分。<br/>  - 获得了行业设计竞赛的“最具创新设计奖”。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "用户体验设计实习生",
+        "endDate": "2021-01",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与微信小程序平台的用户体验优化项目，协助资深设计师进行用户研究和竞品分析。</li><li>负责收集并整理用户反馈，参与<strong>用户访谈</strong>及<strong>可用性测试</strong>的组织与执行，撰写测试报告<strong>10+</strong>份。</li><li>协助完成<strong>线框图</strong>和<strong>低保真原型</strong>的绘制，支持设计团队进行视觉设计和交互规范制定。</li><li>参与设计走查和设计评审，提出改进建议，协助优化了<strong>3</strong>个核心功能的用户体验。</li><li>通过实习，深刻理解了大型互联网产品的设计流程和协同工作模式。</li></ul>",
+        "organization": "腾讯（微信事业群）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "用户体验设计专业认证",
+        "issuer": "Nielsen Norman Group",
+        "description": "系统学习并掌握用户研究、交互设计、可用性测试等UX核心知识体系。"
+      },
+      {
+        "date": "2021-10",
+        "name": "敏捷项目管理认证（CSM）",
+        "issuer": "Scrum Alliance",
+        "description": "掌握敏捷开发方法论，提升与研发团队的协作效率。"
+      }
+    ]
+  }
+}

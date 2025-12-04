@@ -1,0 +1,145 @@
+{
+  "id": "1092",
+  "title": "沉浸式游戏植被场景美术简历模板：打造生动虚拟世界",
+  "description": "本模板专为游戏植被场景美术师量身定制，突出展示您在三维植被建模、纹理绘制、场景布局、PBR材质应用及引擎内资产优化等方面的专业技能。采用视觉冲击力强的设计，强调作品集链接和团队协作能力，助您在游戏行业脱颖而出，为玩家创造逼真的游戏环境。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-youxi-zhibei-changjing-meishu-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出作品集展示，直观呈现美术功底",
+    "强化技术栈与工具掌握，彰显专业性",
+    "优化排版，强调项目经验与团队协作能力",
+    "色彩搭配沉稳，符合游戏美术行业审美",
+    "预留空间展示个人风格与创新能力"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏植被场景美术",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1092.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校内游戏设计大赛“最佳美术表现奖”",
+        "issuer": "中国传媒大学",
+        "description": "因在《尘封秘境》项目中贡献的优秀植被生态系统设计与实现。"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家励志奖学金",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学业和综合素质方面的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity 3D",
+          "PBR渲染"
+        ],
+        "category": "引擎技术"
+      },
+      {
+        "items": [
+          "Maya",
+          "ZBrush",
+          "SpeedTree",
+          "3ds Max"
+        ],
+        "category": "DCC软件"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "Photoshop",
+          "PBR材质"
+        ],
+        "category": "材质与贴图"
+      },
+      {
+        "items": [
+          "次世代植被资产制作",
+          "场景搭建",
+          "美术资源优化",
+          "风格化植被"
+        ],
+        "category": "美术能力"
+      },
+      {
+        "items": [
+          "游戏美术管线",
+          "团队协作",
+          "流程优化",
+          "版本控制 (Perforce)"
+        ],
+        "category": "流程与协作"
+      }
+    ],
+    "summary": "作为一名资深游戏植被场景美术，我精通PBR流程和次世代植被资产制作，擅长运用各类引擎和DCC工具，从概念到落地全方位打造真实、富有生命力的游戏场景。我具备深厚的美术功底与创新思维，致力于通过极致的细节和高效的工作流，为玩家带来沉浸式的视觉体验。期待在富有挑战性的项目中，持续贡献我的专业技能和对游戏艺术的热情。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程包括游戏美术基础、三维动画制作、数字雕刻、游戏场景设计、渲染技术等。</li><li>深入学习了游戏美术管线、PBR材质理论及次世代资产制作流程。</li><li>积极参与多项校内游戏开发项目，积累了丰富的团队协作与项目实战经验。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏植被场景美术",
+        "endDate": "2024-06",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责多个<strong>次世代开放世界项目</strong>的<strong>植被资产制作与场景搭建</strong>，包括草地、树木、花卉等多样化生态系统，为《原神》和《崩坏：星穹铁道》等核心产品提供高质量美术支持。</li><li>主导开发并优化<strong>PBR流程下的植被材质系统</strong>，通过<strong>自定义着色器和材质参数</strong>，将<strong>视觉真实感提升了25%</strong>，同时确保了跨平台性能表现。</li><li>与策划、程序团队紧密协作，根据游戏世界观和玩法需求，设计并实现<strong>动态天气、昼夜循环对植被的表现影响</strong>，提升了<strong>场景的沉浸感和环境叙事能力</strong>。</li><li>独立完成<strong>多种风格化植被资产</strong>的<strong>高模雕刻、拓扑、UV、贴图绘制及引擎集成</strong>，平均<strong>单体资产面数控制在5000面以内</strong>，并在<strong>Unity和Unreal Engine</strong>中进行<strong>性能优化</strong>，使<strong>场景渲染帧率提升了约10%</strong>。</li><li>参与<strong>美术资源规范制定</strong>和<strong>流程改进</strong>，引入<strong>SpeedTree、Substance Designer</strong>等高效工具，将<strong>植被资产制作效率提高了约20%</strong>。</li><li>指导初级美术师，分享<strong>植被生态设计理念和技术实践经验</strong>，提升团队整体专业水平。</li></ul>",
+        "organization": "米哈游"
+      },
+      {
+        "type": "project",
+        "title": "《尘封秘境》- 植被生态系统设计与实现",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>作为核心美术成员，负责为一款风格化<strong>开放世界RPG游戏</strong>设计并实现<strong>多样化的植被生态系统</strong>，包括森林、湿地、沙漠等<strong>五种主要生物群落</strong>。</li><li>运用<strong>SpeedTree制作复杂树木模型</strong>，并通过<strong>LOD技术和风力系统</strong>，优化了<strong>植被的性能表现和动态效果</strong>，实现了<strong>植被面数降低30%</strong>的同时，保持了视觉质量。</li><li>在<strong>Unreal Engine 4</strong>中搭建<strong>场景地形和植被分布</strong>，利用<strong>程序化生成工具</strong>和<strong>美术手动调整</strong>相结合的方式，确保了场景的<strong>自然过渡和艺术表现力</strong>。</li><li>设计并实现了<strong>季节交替对植被颜色和形态的影响</strong>，通过<strong>材质参数和贴图的动态切换</strong>，使场景在不同季节呈现出<strong>独特的视觉氛围</strong>。</li><li>项目最终获得<strong>校内游戏设计大赛“最佳美术表现奖”</strong>，并获得了<strong>超过1000次</strong>的线上试玩下载量。</li></ul>",
+        "organization": "独立游戏项目"
+      },
+      {
+        "type": "project",
+        "title": "《古城遗迹》- 次世代场景资产制作",
+        "endDate": "2022-05",
+        "startDate": "2022-01",
+        "description": "<ul><li>独立负责一个<strong>次世代废弃古城场景</strong>的所有<strong>植被和环境资产制作</strong>，包括藤蔓、苔藓、风化树木、灌木等，旨在展现<strong>自然侵蚀文明的视觉效果</strong>。</li><li>从<strong>概念设计到最终引擎集成</strong>，全程采用<strong>PBR工作流</strong>，高模雕刻使用<strong>ZBrush</strong>，低模拓扑和UV在<strong>Maya</strong>中完成，贴图绘制则结合了<strong>Substance Painter和Substance Designer</strong>，实现了<strong>材质细节的极致表达</strong>。</li><li>深入研究<strong>自然侵蚀的视觉特征</strong>，通过<strong>自定义的智能材质和蒙版系统</strong>，在<strong>植被上模拟了风化、水渍、灰尘堆积等效果</strong>，极大地提升了<strong>场景的真实感和叙事性</strong>。</li><li>最终作品在<strong>Unity引擎</strong>中演示，获得了<strong>毕业设计答辩的优秀评价</strong>，并被选为<strong>学院优秀作品展示</strong>。</li></ul>",
+        "organization": "课程毕业设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-12",
+        "name": "Adobe Certified Professional (ACP) Maya",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Maya三维建模、动画、渲染等核心功能。"
+      },
+      {
+        "date": "2020-08",
+        "name": "Autodesk Certified Professional (ACP) 3ds Max",
+        "issuer": "Autodesk",
+        "description": "证明熟练掌握3ds Max基本操作及高级应用。"
+      }
+    ]
+  }
+}

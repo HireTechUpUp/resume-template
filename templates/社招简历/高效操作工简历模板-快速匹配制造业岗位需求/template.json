@@ -1,0 +1,128 @@
+{
+  "id": "3255",
+  "title": "高效操作工简历模板：快速匹配制造业岗位需求",
+  "description": "此操作工简历模板专为制造业、生产线等领域的操作工设计，突出您的操作技能、安全意识和团队协作能力。简洁明了的排版，帮助您在众多求职者中脱颖而出，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-gaoxiao-caozuogong-jianli-muban-preview.jpg",
+  "category": "职业通用",
+  "features": [
+    "突出操作技能与经验",
+    "强调安全生产意识",
+    "展现团队协作精神",
+    "简洁排版，易于阅读",
+    "快速匹配制造业岗位"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "工学类",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "操作工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3255.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "自动化生产线",
+          "设备操作",
+          "工艺流程",
+          "安全生产"
+        ],
+        "category": "生产操作"
+      },
+      {
+        "items": [
+          "日常点检",
+          "一级维护",
+          "故障排除",
+          "设备保养"
+        ],
+        "category": "设备维护"
+      },
+      {
+        "items": [
+          "产品检验",
+          "不良品控制",
+          "ISO9001",
+          "质量标准"
+        ],
+        "category": "质量管理"
+      },
+      {
+        "items": [
+          "PLC基础",
+          "机械制图",
+          "测量工具",
+          "数据记录"
+        ],
+        "category": "工具与技术"
+      },
+      {
+        "items": [
+          "团队协作",
+          "问题解决",
+          "学习能力",
+          "沟通能力"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深操作工，拥有5年以上生产线操作和设备维护经验，精通自动化生产流程，熟悉ISO9001质量管理体系。具备优秀的团队协作能力和问题解决能力，致力于通过精细化操作和持续优化，提升生产效率和产品质量，为企业创造更大价值。",
+    "education": [
+      {
+        "major": "机电一体化",
+        "degree": "大专",
+        "school": "上海职业技术学院",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>机械制图</strong>、<strong>电工电子技术</strong>、<strong>可编程控制器（PLC）</strong>、<strong>自动化生产线</strong>、<strong>质量管理</strong>等。</li><li>通过理论学习与实践操作相结合，掌握了机械、电气和自动化控制的基础知识与应用技能。</li><li>在校期间积极参与<strong>实训项目</strong>，熟练操作常用生产设备，为未来从事操作工岗位打下坚实基础。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "生产线操作工",
+        "endDate": "2024-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>自动化生产线</strong>的日常操作与监控，确保设备高效稳定运行，日均产能提升<strong>15%</strong>。</li><li>严格遵守<strong>生产操作规程</strong>和<strong>安全规范</strong>，近<strong>5年</strong>内无任何安全事故发生，保障生产过程安全。</li><li>执行设备日常点检、清洁和<strong>一级维护</strong>，及时发现并排除<strong>轻微故障</strong>，减少停机时间<strong>10%</strong>。</li><li>对产品进行<strong>质量检验</strong>，识别并隔离不合格品，将产品不良率控制在<strong>0.5%</strong>以下。</li><li>参与生产工艺<strong>优化改进</strong>，提出合理化建议<strong>3项</strong>，有效降低物料损耗<strong>5%</strong>。</li><li>培训新入职操作工<strong>5名</strong>，使其迅速掌握操作技能和安全规范。</li></ul>",
+        "organization": "上海精工制造有限公司"
+      },
+      {
+        "type": "project",
+        "title": "生产线效率提升项目",
+        "endDate": "2022-08",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心成员参与生产线<strong>效率提升项目</strong>，旨在优化操作流程，缩短单件产品生产周期。</li><li>通过对现有操作流程进行<strong>时间动作分析</strong>，识别瓶颈工序和冗余操作。</li><li>提出并实施了<strong>工位优化方案</strong>和<strong>工具改进建议</strong>，如引入辅助夹具，优化物料摆放。</li><li>项目实施后，单件产品生产周期缩短<strong>8%</strong>，生产效率提升<strong>7%</strong>，为公司节约成本约<strong>10万元</strong>。</li><li>协助团队完成<strong>标准化作业指导书</strong>的修订，确保优化成果的长期固化。</li></ul>",
+        "organization": "上海精工制造有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-10",
+        "name": "电工操作证",
+        "issuer": "国家安监局"
+      },
+      {
+        "date": "2019-06",
+        "name": "叉车操作许可证",
+        "issuer": "特种设备安全监督管理部门"
+      },
+      {
+        "date": "2021-11",
+        "name": "ISO9001内部审核员证书",
+        "issuer": "国际认证机构"
+      }
+    ]
+  }
+}

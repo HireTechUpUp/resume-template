@@ -1,0 +1,141 @@
+{
+  "id": "1105",
+  "title": "沉浸式游戏开发：资深游戏程序员简历模板",
+  "description": "本模板专为资深游戏程序员设计，突出技术深度与项目经验。版面布局清晰，重点强调游戏引擎开发、图形渲染、物理模拟等核心技能，并提供项目案例展示区，助您在众多求职者中脱颖而出，直击一线游戏公司。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-35-showcase-you-xi-cheng-xu-yuan-gao-ji-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "专业技能模块，突出游戏开发核心能力",
+    "项目经验详情化，展现实际开发成果",
+    "技术栈清晰罗列，匹配游戏公司招聘需求",
+    "简洁大气设计，提升专业形象",
+    "适应不同经验级别，可灵活调整内容"
+  ],
+  "tags": [
+    "程序员简历",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1105.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-05",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在社团活动和学生工作中表现突出，具有较强组织领导和协调能力。"
+      },
+      {
+        "date": "2021-11",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校内选拔赛二等奖",
+        "issuer": "上海交通大学",
+        "description": "凭借“基于深度学习的图像风格迁移系统”项目，在创新性和实用性方面获得认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python",
+          "Lua"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 4 (UE4)",
+          "Cocos2d-x"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "DirectX",
+          "OpenGL",
+          "ShaderLab",
+          "PhysX",
+          "Box2D"
+        ],
+        "category": "图形与物理"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Visual Studio",
+          "Rider",
+          "Perforce"
+        ],
+        "category": "版本控制与工具"
+      },
+      {
+        "items": [
+          "游戏AI",
+          "网络同步",
+          "性能优化",
+          "渲染管线",
+          "工具开发"
+        ],
+        "category": "游戏开发领域"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏程序员，我专注于游戏开发领域，熟练掌握C++、Unity3D等核心技术，并对游戏物理、图形渲染和网络通信有深入理解。我具备出色的问题解决能力和快速学习能力，渴望在创新驱动的团队中贡献力量，打造沉浸式、高性能的游戏体验，追求技术卓越与产品成功。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构与算法</strong>、<strong>计算机图形学</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>游戏引擎原理</strong>等。</li><li>深入学习<strong>C++</strong>、<strong>Python</strong>等编程语言，夯实计算机科学基础。</li><li>积极参与各类编程竞赛与项目实践，培养<strong>团队协作</strong>和<strong>问题解决能力</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "3D动作角色扮演游戏《遗迹守卫者》开发",
+        "endDate": "2022-12",
+        "startDate": "2022-03",
+        "description": "<ul><li>背景：为提升个人游戏开发能力与技术栈，独立设计并开发一款基于<strong>Unity3D</strong>引擎的<strong>3D动作角色扮演游戏</strong>。</li><li>职责：独立负责游戏从<strong>概念设计</strong>、<strong>原型开发</strong>到<strong>核心玩法实现</strong>、<strong>性能优化</strong>的全部环节。</li><li>技术实现：</li><ul><li>使用<strong>C#</strong>和<strong>Unity3D</strong>实现<strong>角色控制器</strong>、<strong>战斗系统</strong>（包括Combo系统、技能施放、受击反馈）、<strong>AI行为树</strong>（怪物寻路、攻击模式切换）。</li><li>设计并实现了<strong>背包系统</strong>、<strong>装备系统</strong>、<strong>任务系统</strong>等RPG核心模块，确保数据结构的高效与可扩展性。</li><li>优化<strong>渲染管线</strong>与<strong>Shader</strong>，提升游戏画面表现，平均帧率稳定在<strong>60FPS</strong>以上，场景加载时间缩短<strong>20%</strong>。</li><li>集成并调试<strong>NavMesh寻路系统</strong>，优化AI路径规划，减少<strong>15%</strong>的寻路计算开销。</li></ul><li>成果：成功完成游戏核心玩法与主要系统开发，并发布<strong>Demo版本</strong>，获得独立游戏社区积极反馈，累计下载量超过<strong>1000次</strong>，验证了扎实的游戏开发全流程能力。</li></ul>",
+        "organization": "个人独立项目"
+      },
+      {
+        "type": "project",
+        "title": "基于PhysX的物理引擎模拟器",
+        "endDate": "2021-12",
+        "startDate": "2021-09",
+        "description": "<ul><li>背景：为深入理解游戏物理引擎原理及应用，在《高级计算机图形学》课程中承担物理引擎模拟器开发项目。</li><li>职责：作为核心开发者，负责基于<strong>NVIDIA PhysX SDK</strong>构建<strong>物理模拟环境</strong>，实现<strong>刚体动力学</strong>和<strong>碰撞检测</strong>。</li><li>技术实现：</li><ul><li>利用<strong>C++</strong>封装<strong>PhysX API</strong>，实现了球体、立方体、胶囊体等基本几何体的<strong>碰撞检测</strong>与<strong>响应</strong>。</li><li>开发了<strong>力学模拟模块</strong>，支持重力、摩擦力、弹力等物理效果，模拟真实世界物体运动。</li><li>实现了简单的<strong>软体物理</strong>模拟（如布料模拟），通过<strong>质点-弹簧系统</strong>构建网格，展示了复杂物理效果。</li></ul><li>成果：成功构建高精度物理模拟器，模拟结果与真实物理现象高度吻合，项目报告获得课程<strong>A+</strong>评价，并被选为优秀范例展示。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "游戏开发社团技术组负责人",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>背景：在校期间积极参与社团活动，旨在推广游戏开发技术，孵化学生游戏项目。</li><li>职责：负责社团<strong>技术方向规划</strong>，组织<strong>技术分享会</strong>、<strong>编程工作坊</strong>，并指导社员进行游戏项目开发。</li><li>活动组织：</li><ul><li>策划并主导了<strong>10余场</strong>技术分享活动，涵盖<strong>Unity3D/UE4引擎入门</strong>、<strong>C++游戏编程</strong>、<strong>Shader编程</strong>等主题，累计参与人数超过<strong>500人次</strong>。</li><li>指导<strong>5个</strong>学生游戏项目从概念到原型开发，其中<strong>2个项目</strong>在校内游戏设计大赛中获奖。</li><li>搭建并维护社团<strong>代码仓库</strong>和<strong>技术文档库</strong>，提升社员学习效率<strong>30%</strong>。</li></ul><li>成果：成功培养了一批有潜力的游戏开发爱好者，显著提升了社团整体技术氛围和影响力，社团成员活跃度提升<strong>25%</strong>。</li></ul>",
+        "organization": "上海交通大学游戏开发社团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "全国计算机等级考试二级C++",
+        "issuer": "教育部考试中心",
+        "description": "证明具备C++语言程序设计的基本能力和应用能力。"
+      }
+    ]
+  }
+}

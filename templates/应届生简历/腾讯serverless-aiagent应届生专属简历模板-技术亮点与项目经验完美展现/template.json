@@ -1,0 +1,172 @@
+{
+  "id": "2959",
+  "title": "腾讯Serverless/AIAgent应届生专属简历模板：技术亮点与项目经验完美展现",
+  "description": "此模板专为投递腾讯Serverless或AIAgent职位的应届毕业生设计。突出技术栈、项目经验和学习能力，通过清晰的模块划分和重点强调，帮助应届生在众多简历中脱颖而出，直击招聘官需求。特别优化了项目描述和技能展示区域，确保技术深度和广度兼顾，是您进入腾讯等头部科技公司的利器。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-tengxun-serverless-aiagent-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对腾讯技术栈优化，突出Serverless/AIAgent相关技能",
+    "强化项目经验展示，提供详细的项目背景、职责、技术栈和成果模板",
+    "突出学习能力与潜力，适合无正式工作经验的应届生",
+    "简洁专业的设计风格，符合大厂招聘审美",
+    "提供AI辅助优化建议，提升简历匹配度"
+  ],
+  "tags": [
+    "AI人工智能",
+    "应届生简历",
+    "互联网",
+    "AI助手开发",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "Serverless工程师, AIAgent开发工程师",
+  "experience": "应届生",
+  "industry": "AI人工智能, 互联网, 科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2959.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励品学兼优的优秀本科生"
+      },
+      {
+        "date": "2025-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华南理工大学",
+        "description": "（预计）表彰在校期间综合表现优异的学生"
+      },
+      {
+        "date": "2023-09",
+        "title": "学业奖学金一等奖",
+        "issuer": "华南理工大学",
+        "description": "表彰在学业上取得突出成绩的学生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "深圳市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Go",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Tencent Cloud SCF",
+          "AWS Lambda",
+          "API Gateway",
+          "COS",
+          "Kubernetes"
+        ],
+        "category": "云计算与Serverless"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "NLP",
+          "大模型",
+          "AI Agent"
+        ],
+        "category": "人工智能与机器学习"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis",
+          "Elasticsearch"
+        ],
+        "category": "数据库与存储"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "CI/CD",
+          "Linux"
+        ],
+        "category": "开发工具与DevOps"
+      },
+      {
+        "items": [
+          "分布式系统",
+          "高并发",
+          "数据结构",
+          "算法设计"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "作为一名充满激情的应届生，我专注于Serverless架构和AI Agent开发，具备扎实的编程基础与项目实践经验。我渴望在腾讯Serverless/AI Agent团队中，运用我的技术能力与创新思维，参与构建高性能、可扩展的智能应用。我具备快速学习能力、优秀的团队协作精神，并致力于通过技术创新为产品带来实际价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华南理工大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>人工智能</strong>、<strong>分布式系统</strong>、<strong>云计算</strong>、<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>算法设计与分析</strong>、<strong>软件工程</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号（预计）。</li><li>多次获得<strong>学业奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华南理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>Java程序设计</strong>、<strong>Python编程</strong>。</li><li>获得<strong>国家励志奖学金</strong>。</li><li>参与多个省级创新创业项目，培养了扎实的<strong>编程实践能力</strong>和<strong>团队协作精神</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于Serverless的智能AI客服系统",
+        "endDate": "2024-06",
+        "startDate": "2024-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统客服系统响应慢、成本高的问题，设计并开发了一套基于Serverless架构的智能AI客服系统，旨在提升用户服务效率和降低运营成本。</li><li><strong>个人角色：</strong>核心开发者，负责系统架构设计、核心模块开发与部署。</li><li><strong>技术实现：</strong><br>  - 利用<strong>腾讯云Serverless Cloud Function (SCF)</strong> 和 <strong>API Gateway</strong> 搭建后端服务，处理用户请求和AI模型调用，实现了<strong>秒级弹性伸缩</strong>。<br>  - 集成<strong>腾讯混元大模型</strong>（或类似AI能力），实现用户的意图识别、多轮对话管理和知识库问答，提升了智能问答的准确性达<strong>90%</strong>。<br>  - 采用<strong>COS</strong>存储会话记录和知识库文件，并通过<strong>TencentDB for MongoDB</strong>存储用户数据，确保数据的高可用性和一致性。<br>  - 设计并实现了基于<strong>WebSocket</strong>的实时通信模块，确保用户与AI客服的低延迟交互体验，响应时间平均缩短<strong>30%</strong>。</li><li><strong>项目成果：</strong>系统成功部署并进行内部测试，模拟真实场景下能够处理<strong>每秒500+并发请求</strong>，相较于传统方案，运营成本预计降低<strong>40%</strong>，用户满意度提升<strong>25%</strong>。</li></ul>",
+        "organization": "个人项目/课程设计"
+      },
+      {
+        "type": "project",
+        "title": "基于多模态大模型的智能推荐Agent",
+        "endDate": "2024-02",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统推荐系统难以理解复杂用户意图和多模态信息的问题，探索并实现了一种结合多模态大模型的智能推荐Agent，以提供更精准、个性化的推荐。</li><li><strong>个人角色：</strong>核心算法工程师，负责Agent框架设计、多模态数据处理与模型融合。</li><li><strong>技术实现：</strong><br>  - 基于<strong>Python</strong>和<strong>PyTorch</strong>框架，设计并训练了融合文本、图像特征的<strong>多模态编码器</strong>，将不同模态信息统一表示。<br>  - 利用<strong>Transformer</strong>架构构建Agent的核心决策模块，使其能够理解用户自然语言描述的复杂偏好，并结合视觉特征进行商品推荐，推荐准确率提升了<strong>18%</strong>。<br>  - 引入<strong>强化学习</strong>机制，通过用户反馈进行在线学习优化Agent的推荐策略，使得推荐效果在迭代<strong>1000次</strong>后提升了额外<strong>5%</strong>。<br>  - 实现Agent与用户交互的语音/文本接口，提供更自然、沉浸式的推荐体验，用户交互时长平均增加<strong>15%</strong>。</li><li><strong>项目成果：</strong>该Agent在内部测试集上表现优异，相较于基线模型，CTR（点击率）提升了<strong>12%</strong>，用户满意度评分提高了<strong>0.8分</strong>（满分5分），为实验室后续研究提供了有力支撑。</li></ul>",
+        "organization": "实验室科研项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "腾讯云开发者社区技术分享志愿者",
+        "endDate": "2023-12",
+        "startDate": "2023-01",
+        "description": "<ul><li>积极参与腾讯云开发者社区活动，协助组织线上技术分享会<strong>5场</strong>，累计吸引<strong>3000+</strong>开发者参与。</li><li>撰写并发布关于<strong>Serverless应用开发</strong>、<strong>AI模型部署</strong>等技术博客文章<strong>8篇</strong>，其中<strong>2篇</strong>被评为社区精选文章，累计阅读量超过<strong>10000次</strong>。</li><li>解答社区用户关于腾讯云产品和技术问题的<strong>50+</strong>次，帮助开发者解决实际困难，提升了社区活跃度和用户粘性。</li></ul>",
+        "organization": "腾讯云"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-07",
+        "name": "腾讯云开发者认证 (Tencent Cloud Certified Developer)",
+        "issuer": "腾讯云",
+        "description": "证明具备使用腾讯云产品进行应用开发的能力"
+      },
+      {
+        "date": "2022-03",
+        "name": "Python程序设计能力认证",
+        "issuer": "中国计算机学会",
+        "description": "证明具备扎实的Python编程基础和解决实际问题的能力"
+      }
+    ]
+  }
+}

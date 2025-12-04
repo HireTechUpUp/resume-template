@@ -1,0 +1,141 @@
+{
+  "id": "795",
+  "title": "交互设计专家简历模板：打造用户体验的黄金标准",
+  "description": "此模板专为资深交互设计专家量身定制，强调用户体验、设计思维和项目落地能力。采用简洁大方的布局，突出设计作品集链接和关键项目成果，帮助您在众多求职者中脱颖而出，直击招聘官眼球。适合寻求职业晋升或跳槽的资深交互设计师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-2-showcase-jiaohu-sheji-zhuanjia-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出设计思维和用户研究能力",
+    "预留作品集展示空间，强化视觉冲击力",
+    "强调跨部门协作和项目管理经验",
+    "简洁专业布局，易于阅读和HR筛选",
+    "适配多种交互设计领域，通用性强"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "交互设计专家",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/795.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀设计师",
+        "issuer": "字节跳动",
+        "description": "表彰在核心产品线用户体验提升及设计创新方面的杰出贡献。"
+      },
+      {
+        "date": "2018-06",
+        "title": "腾讯产品设计奖",
+        "issuer": "腾讯",
+        "description": "嘉奖在微信支付功能优化项目中，通过创新交互设计显著提升用户体验。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Adobe XD",
+          "Principle"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "可用性测试",
+          "信息架构",
+          "交互流程设计",
+          "设计系统构建"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "Mixpanel",
+          "SQL",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Agile",
+          "Jira",
+          "跨职能协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "前端技术理解"
+        ],
+        "category": "编程与技术理解"
+      }
+    ],
+    "summary": "资深交互设计专家，拥有超过8年用户体验设计经验，精通从用户研究、需求分析到原型设计、可用性测试的全链路设计流程。擅长整合商业目标与用户需求，通过创新设计驱动产品增长和用户满意度提升。曾主导多个亿级用户产品的交互设计，具备卓越的跨团队协作与项目管理能力。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2015-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修人机交互、用户体验设计、服务设计等课程，打下扎实理论基础。</li><li>参与多项国家级科研项目，探索智能硬件与交互设计的前沿应用。</li><li>毕业设计《智能家居控制系统交互范式研究》获得<strong>优秀毕业设计</strong>奖。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2012-07",
+        "startDate": "2008-09",
+        "description": "<ul><li>系统学习数据结构、算法、软件工程等计算机专业知识，为交互设计提供技术理解。</li><li>多次获得<strong>校级奖学金</strong>，积极参与学科竞赛，培养逻辑思维与问题解决能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级交互设计专家",
+        "endDate": "2024-05",
+        "startDate": "2019-08",
+        "description": "<ul><li>深度参与公司核心产品（日活用户超<strong>1亿</strong>）的用户增长与体验优化项目，负责从用户研究、路径规划到原型设计、可用性测试的全链路交互设计。</li><li>主导设计改版，通过优化注册登录流程和内容推荐机制，使新用户转化率提升<strong>12%</strong>，用户留存率提高<strong>8%</strong>。</li><li>负责产品创新功能模块的设计，如短视频互动、直播电商体验优化，推动产品商业化营收增长<strong>15%</strong>。</li><li>构建并维护设计系统和组件库，提升设计效率<strong>30%</strong>，确保跨平台产品体验一致性。</li><li>对设计团队进行内部分享和指导，培养初中级设计师，提升团队整体设计水平。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "交互设计师",
+        "endDate": "2019-07",
+        "startDate": "2015-07",
+        "description": "<ul><li>参与微信、QQ等亿级用户产品的UI/UX设计，负责模块功能迭代与体验优化。</li><li>通过A/B测试和数据分析，优化社交、支付等核心功能交互，提升用户满意度<strong>10%</strong>。</li><li>与产品经理、研发团队紧密协作，确保设计方案的有效落地和高质量实现。</li><li>负责用户调研和竞品分析，撰写用户体验报告，为产品决策提供数据支持。</li><li>参与构建和维护设计规范，确保产品界面的统一性和易用性。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2016-09",
+        "name": "用户体验设计师（CXD）认证",
+        "issuer": "国际用户体验专业协会（UXPA）",
+        "description": "证明在用户体验设计领域的专业知识和实践能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "1464",
+  "title": "医疗保险精算师专业简历模板：洞悉风险，设计未来",
+  "description": "本模板专为医疗保险精算师设计，突出其在保险产品设计、定价、风险评估和数据分析方面的专业能力。模板结构清晰，强调量化成果和复杂模型应用经验，助力精算师清晰展示其在医疗健康领域的策略洞察和商业价值。适用于希望在保险公司、再保险公司或咨询机构发展的精算专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-yiliao-baoxian-jingsuanshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "金融行业",
+  "features": [
+    "突出量化成果和数据分析能力",
+    "强调保险产品设计与定价经验",
+    "优化精算模型和风险管理模块",
+    "融入医疗健康行业专业词汇",
+    "简洁专业，易于HR快速识别核心竞争力"
+  ],
+  "tags": [
+    "金融行业",
+    "数据分析师",
+    "1-3年经验",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "医疗保险精算师",
+  "experience": "不限",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1464.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工",
+        "issuer": "某互联网公司",
+        "description": "因工作表现出色获得年度优秀员工称号"
+      }
+    ],
+    "basics": {
+      "name": "UP简历",
+      "email": "example@mail.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "具有3年软件开发经验的工程师，熟练掌握前端和后端技术栈，有丰富的项目开发经验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "主修计算机科学与技术专业，掌握扎实的计算机基础知识和编程技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "前端工程师",
+        "endDate": "至今",
+        "startDate": "2022-07",
+        "description": "负责公司核心产品的前端开发，使用React技术栈完成多个重要功能模块。",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "CCNA网络工程师认证",
+        "issuer": "Cisco",
+        "description": "通过思科网络工程师认证考试"
+      }
+    ]
+  }
+}

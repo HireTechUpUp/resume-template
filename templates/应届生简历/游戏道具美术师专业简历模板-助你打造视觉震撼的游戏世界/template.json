@@ -1,0 +1,137 @@
+{
+  "id": "1096",
+  "title": "游戏道具美术师专业简历模板：助你打造视觉震撼的游戏世界",
+  "description": "此模板专为游戏行业道具美术师量身定制，突出展示美术功底、三维建模与贴图绘制能力。版面设计注重作品集链接的直观呈现，并预留大量空间展示项目经验和技术栈，助你快速吸引游戏公司HR的目光，成功步入梦想的团队。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-youxi-daoju-meishushi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出作品集链接与展示区",
+    "强化美术技能与软件熟练度",
+    "适配游戏项目经验描述",
+    "视觉化设计，符合美术行业审美",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "应届生简历",
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "游戏道具美术师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1096.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "学院优秀毕业设计奖",
+        "issuer": "中国美术学院",
+        "description": "凭借毕业设计项目《幻境回廊》中独特的场景与道具美术设计获得此荣誉。"
+      },
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《星穹遗迹》项目中对核心道具制作和材质优化做出的突出贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "3ds Max",
+          "Maya",
+          "ZBrush",
+          "Substance Painter",
+          "Substance Designer",
+          "Marmoset Toolbag"
+        ],
+        "category": "三维软件"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity 3D"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "次世代道具建模",
+          "PBR材质渲染",
+          "高模雕刻",
+          "低模拓扑",
+          "UV展开",
+          "手绘贴图"
+        ],
+        "category": "美术技能"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "PureRef"
+        ],
+        "category": "图像处理"
+      }
+    ],
+    "summary": "资深游戏道具美术师，拥有<strong>5年</strong>以上游戏行业经验，精通PBR流程、次世代道具建模与贴图绘制。擅长在<strong>Unity</strong>和<strong>Unreal Engine</strong>等主流游戏引擎中还原材质表现，确保美术资产在游戏中的高质量呈现。具备独立完成从概念设计到最终资产导入的全流程能力，致力于通过精湛的技艺提升游戏视觉品质和玩家沉浸感。",
+    "education": [
+      {
+        "major": "动画与数字艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修数字媒体艺术、游戏美术设计、三维动画等课程，为游戏美术打下坚实基础。</li><li>深入学习<strong>素描</strong>、<strong>色彩</strong>、<strong>构成</strong>等传统美术理论，并将其应用于<strong>数字艺术创作</strong>。</li><li>毕业设计项目《幻境回廊》获得<strong>学院优秀毕业设计奖</strong>，负责场景与道具美术设计。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏道具美术师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导《星穹遗迹》项目中<strong>核心道具</strong>和<strong>武器</strong>的次世代制作，涵盖从高模雕刻、拓扑、UV、烘焙到PBR贴图绘制的全流程，确保<strong>100%</strong>符合美术规范。</li><li>负责<strong>材质库</strong>的创建与维护，优化<strong>PBR材质表现</strong>，使道具在<strong>Unreal Engine 5</strong>中达到主机级视觉效果，提升游戏整体美术品质<strong>15%</strong>。</li><li>与策划、程序紧密协作，解决美术资产在引擎中的技术问题，优化资源加载和渲染效率，使道具面数和贴图内存占用降低<strong>20%</strong>，同时保持视觉效果。</li><li>参与制定<strong>美术规范和流程</strong>，指导初级美术师完成道具制作，提升团队整体效率<strong>10%</strong>。</li><li>成功交付<strong>500+</strong>高品质游戏道具，其中<strong>3款</strong>核心道具被选为宣传主视觉。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏道具美术师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与《玄武纪元》MMORPG项目，负责<strong>场景道具</strong>和<strong>角色挂件</strong>的建模与贴图制作，包括<strong>低模</strong>、<strong>中模</strong>、<strong>手绘贴图</strong>等，累计完成<strong>300+</strong>道具资产。</li><li>根据原画概念图，独立完成道具设计稿的<strong>三维转化</strong>，确保美术风格的统一性。</li><li>熟练运用<strong>3ds Max</strong>、<strong>ZBrush</strong>、<strong>Substance Painter</strong>等工具进行高效制作。</li><li>与引擎组协作，将制作完成的道具导入<strong>Unity 3D</strong>引擎，并进行<strong>LOD</strong>和<strong>碰撞体</strong>设置，确保游戏运行流畅。</li><li>参与美术资产的<strong>bug修复</strong>和<strong>优化迭代</strong>，提升道具在游戏中的表现力，获得团队<strong>2次</strong>嘉奖。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "《远古遗迹》项目道具组长",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为道具组长，负责协调<strong>3名</strong>美术师完成项目所需的<strong>200+</strong>遗迹风格道具制作。</li><li>制定<strong>PBR流程规范</strong>和<strong>风格指南</strong>，确保所有道具风格统一且符合次世代标准。</li><li>负责<strong>高模雕刻</strong>、<strong>拓扑</strong>、<strong>贴图绘制</strong>等核心环节的质量把控，并对团队成员进行技术指导。</li><li>通过资源整合与优化，将整体制作周期缩短<strong>15%</strong>，并成功将所有道具导入<strong>Unreal Engine 5</strong>。</li><li>项目Demo在IndiePlay游戏展上获得<strong>“最佳视觉奖”提名</strong>，道具美术细节受到评委高度赞扬。</li></ul>",
+        "organization": "独立游戏工作室"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Autodesk Maya国际认证专家",
+        "issuer": "Autodesk",
+        "description": "证明在Maya软件操作和三维建模方面的专业能力。"
+      },
+      {
+        "date": "2020-08",
+        "name": "PBR材质渲染高级课程结业证书",
+        "issuer": "CGMA",
+        "description": "深入学习PBR材质原理和制作流程，提升次世代美术技能。"
+      }
+    ]
+  }
+}

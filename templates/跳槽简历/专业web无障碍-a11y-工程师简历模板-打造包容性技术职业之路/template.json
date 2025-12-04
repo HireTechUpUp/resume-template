@@ -1,0 +1,152 @@
+{
+  "id": "2006",
+  "title": "专业Web无障碍(A11y)工程师简历模板：打造包容性技术职业之路",
+  "description": "此模板专为Web无障碍(A11y)工程师量身定制，强调在前端开发、用户体验和残障人士辅助技术方面的专业技能。模板设计简洁现代，突出项目经验和无障碍标准遵循能力，助力您在科技行业中脱颖而出，展示您对构建包容性网络的承诺。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-web-wuzhangai-a11y-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出无障碍标准（WCAG）遵循能力",
+    "强化前端技术与A11y结合的经验",
+    "强调用户体验和包容性设计理念",
+    "优化项目经验展示，突出无障碍实践成果",
+    "现代简约设计，专业且易读"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "跳槽简历",
+    "前端工程师"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "Web无障碍(A11y)工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2006.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀工程师",
+        "issuer": "字节跳动",
+        "description": "表彰在Web无障碍领域做出的突出贡献及对团队的积极影响。"
+      },
+      {
+        "date": "2022-06",
+        "title": "技术创新奖",
+        "issuer": "字节跳动",
+        "description": "奖励在内部无障碍组件库开发中的创新性和实用性。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript (ES6+)",
+          "TypeScript",
+          "React.js",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术栈"
+      },
+      {
+        "items": [
+          "WCAG 2.1 (AA/AAA)",
+          "ARIA Roles/Properties",
+          "键盘导航",
+          "屏幕阅读器 (NVDA, JAWS, VoiceOver)",
+          "无障碍测试 (自动化/人工)"
+        ],
+        "category": "无障碍（A11y）"
+      },
+      {
+        "items": [
+          "设计系统",
+          "Figma",
+          "Axure",
+          "Lighthouse A11y",
+          "Axe-core",
+          "Storybook"
+        ],
+        "category": "UI/UX与工具"
+      },
+      {
+        "items": [
+          "性能优化",
+          "代码审查",
+          "Git",
+          "敏捷开发",
+          "组件化开发"
+        ],
+        "category": "工程实践"
+      }
+    ],
+    "summary": "资深Web前端开发工程师，专注于Web无障碍（A11y）领域，拥有丰富的语义化HTML、ARIA属性、键盘导航及屏幕阅读器兼容性实践经验。精通前端主流技术栈，具备从设计、开发到测试全链路无障碍优化能力。致力于提升用户体验，确保产品符合WCAG标准，为各类用户提供包容性的数字服务。善于跨团队协作，能有效推动无障碍最佳实践落地。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、人机交互、Web开发技术。</li><li>参与多项科研项目，重点研究<strong>人机交互</strong>与<strong>用户体验</strong>优化，为后续Web无障碍领域发展奠定坚实基础。</li><li>获得<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件开发生命周期、编程范式、数据库原理等核心知识。</li><li>积极参与学院组织的<strong>编程竞赛</strong>和<strong>创新项目</strong>，培养了扎实的编程基础和解决问题的能力。</li><li>荣获<strong>“校级优秀学生干部”</strong>，组织并参与多项校园技术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端开发工程师 (Web无障碍专家)",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>核心产品线的Web无障碍（A11y）规划、设计与实施</strong>，确保产品符合WCAG 2.1 AA级标准，提升<strong>用户体验</strong>和产品可用性。</li><li>主导开发内部<strong>无障碍组件库</strong>，提供可复用的无障碍UI组件，显著提升开发效率<strong>30%</strong>，降低无障碍问题发生率<strong>25%</strong>。</li><li>通过引入<strong>自动化无障碍检测工具</strong>（如Axe-core, Lighthouse A11y），并结合<strong>人工测试</strong>（屏幕阅读器NVDA/JAWS/VoiceOver，键盘导航），将无障碍缺陷修复率提升至<strong>95%</strong>。</li><li>组织并实施<strong>内部无障碍培训</strong>，提升团队成员的无障碍意识和技能，累计培训<strong>50+</strong>名前端工程师。</li><li>成功将某日活过亿产品的关键页面无障碍评分从<strong>60分提升至95分</strong>，显著改善了视障用户和键盘用户的访问体验，用户反馈满意度提升<strong>15%</strong>。</li><li>深度参与<strong>前端架构设计</strong>，确保新的技术选型和开发流程充分考虑无障碍需求，避免后期返工，节省项目成本约<strong>XX万元</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "企业级后台管理系统无障碍改造项目",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对公司内部核心后台管理系统，由于历史原因存在大量无障碍缺陷，影响内部员工工作效率，特别是残障员工使用体验极差。</li><li><strong>个人角色：</strong>项目负责人兼核心开发，负责整体无障碍改造方案制定及关键模块实现。</li><li><strong>项目目标：</strong>将系统无障碍符合度提升至WCAG 2.1 AA级，提高员工工作效率。</li><li><strong>关键技术与方法：</strong><ul><li>全面审计现有系统，识别键盘导航、焦点管理、ARIA属性、颜色对比度等缺陷，生成<strong>详细缺陷报告</strong>。</li><li>采用<strong>渐进增强</strong>策略，改造复杂数据表格、表单组件、图表组件，确保屏幕阅读器能正确解析内容。</li><li>引入<strong>React Aria/Radix UI</strong>等无障碍友好的组件库，并进行二次封装以适应业务需求。</li><li>通过<strong>定制化键盘快捷键</strong>和<strong>焦点管理策略</strong>，优化复杂操作流程，减少用户操作步骤<strong>20%</strong>。</li></ul></li><li><strong>项目成果：</strong>系统无障碍评分从改造前的<strong>45分提升至90分</strong>，显著提升了内部员工的工作效率，尤其是视障员工的使用满意度提升了<strong>30%</strong>，为公司节省了潜在的合规风险和培训成本。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "移动端H5页面无障碍优化",
+        "endDate": "2022-07",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>公司某电商H5活动页面在移动端存在严重的无障碍问题，导致部分用户无法正常参与活动，影响用户覆盖面。</li><li><strong>个人角色：</strong>核心无障碍优化工程师，负责移动端H5页面的无障碍技术选型与实现。</li><li><strong>项目目标：</strong>优化移动端H5页面的屏幕阅读器兼容性、触摸目标大小、手势交互等，确保所有用户都能流畅参与。</li><li><strong>关键技术与方法：</strong><ul><li>针对移动端特性，优化<strong>触摸目标区域</strong>，确保符合WCAG 2.1标准（最小<strong>44x44px</strong>）。</li><li>使用Vue.js结合<strong>Vue-A11y</strong>插件，实现动态内容更新的实时无障碍通知。</li><li>优化<strong>图片alt属性</strong>和<strong>链接文本</strong>，提供清晰的语义信息。</li><li>解决移动端焦点丢失、手势冲突等问题，确保<strong>VoiceOver/TalkBack</strong>操作流畅。</li></ul></li><li><strong>项目成果：</strong>活动页面无障碍体验显著提升，用户参与度增加了<strong>10%</strong>，有效扩大了用户触达范围，活动期间页面跳出率降低了<strong>5%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-01",
+        "name": "Web Content Accessibility Guidelines (WCAG) 2.1 Certificate",
+        "issuer": "World Wide Web Consortium (W3C)",
+        "description": "证明对WCAG 2.1标准及其应用有深入理解。"
+      },
+      {
+        "date": "2023-05",
+        "name": "Certified Professional in Accessibility Core Competencies (CPACC)",
+        "issuer": "International Association of Accessibility Professionals (IAAP)",
+        "description": "国际认证的无障碍专业核心能力证书。"
+      }
+    ]
+  }
+}

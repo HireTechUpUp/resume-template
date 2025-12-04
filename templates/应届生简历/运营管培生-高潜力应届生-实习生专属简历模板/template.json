@@ -1,0 +1,145 @@
+{
+  "id": "2101",
+  "title": "【运营管培生】高潜力应届生/实习生专属简历模板",
+  "description": "专为运营管培生量身定制，突出应届生和实习生的高潜力和学习能力。模板结构清晰，强调项目经验、实习经历和个人特长，助力您在众多求职者中脱颖而出，获得心仪的运营管培生职位。无论是互联网、电商还是新媒体行业，本模板都能助您一臂之力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-yunying-guanpeisheng-yingjiesheng-shixisheng-jianli-muban-preview.jpg",
+  "category": "管培生",
+  "features": [
+    "突出潜力与学习能力",
+    "优化项目与实习经历展示",
+    "简洁专业的设计风格",
+    "快速适应多行业需求",
+    "引导式内容填充建议"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "互联网",
+    "运营专员",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "运营管培生",
+  "experience": "应届生/实习生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2101.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "优秀学生干部",
+        "issuer": "北京大学",
+        "description": "表彰在学生工作中的突出贡献和领导能力"
+      },
+      {
+        "date": "2023-09",
+        "title": "社会实践优秀个人",
+        "issuer": "北京大学",
+        "description": "表彰在社会实践活动中的积极参与和显著成果"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户增长",
+          "社群运营",
+          "内容营销",
+          "活动策划",
+          "品牌推广"
+        ],
+        "category": "运营与营销"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Google Analytics",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "需求分析",
+          "团队协作",
+          "敏捷开发",
+          "时间管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "飞书",
+          "企业微信",
+          "Canva",
+          "XMind"
+        ],
+        "category": "工具应用"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (流利)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名充满激情和潜力的运营管培生，UP简历 小U具备出色的学习能力、数据分析能力和跨文化沟通能力。在校期间积极参与各类项目和社团活动，积累了丰富的项目管理和团队协作经验。善于从数据中发现问题并提出解决方案，期望在运营领域深耕，通过持续学习和实践，为企业带来实际价值，实现个人与组织的共同成长。",
+    "education": [
+      {
+        "major": "市场营销",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修市场营销、消费者行为学、数据分析与应用、品牌管理等课程，GPA <strong>3.8/4.0</strong>。</li><li>荣获<strong>“优秀学生干部”</strong>称号 (2022年)，展现卓越的领导与组织能力。</li><li>参与<strong>“数字营销策略研究”</strong>项目，深入分析社交媒体营销趋势，撰写研究报告。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "市场运营实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责抖音平台KOL合作与内容推广，协助策划并执行<strong>5</strong>场线上营销活动，累计曝光量超过<strong>1000万</strong>。</li><li>参与用户数据分析，通过SQL提取用户行为数据，优化A/B测试方案，提升内容点击率<strong>15%</strong>。</li><li>协助运营团队进行竞品分析，撰写市场分析报告<strong>3</strong>份，为产品功能迭代提供决策支持。</li><li>负责社群运营与维护，组织线上活动<strong>20+</strong>次，有效提升社群活跃度<strong>20%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "“智慧校园”APP推广项目",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为项目负责人，主导<strong>“智慧校园”APP</strong>的校园推广策划与执行，组建并管理<strong>5</strong>人团队。</li><li>通过线上线下多渠道推广（社团合作、校园宣讲、社交媒体），实现APP注册用户增长<strong>300%</strong>，达到<strong>10000+</strong>用户量。</li><li>收集用户反馈并进行市场调研，提交优化建议<strong>10+</strong>条，其中<strong>5</strong>条被采纳并应用于APP迭代。</li><li>成功举办<strong>2</strong>场校园推广活动，提升了APP在学生群体中的知名度和使用率。</li></ul>",
+        "organization": "北京大学"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会所有宣传材料的策划、设计与发布，包括海报、推文、视频等，提升宣传效率<strong>20%</strong>。</li><li>组织并管理<strong>8</strong>人宣传团队，协调各部门宣传需求，确保信息准确及时传达。</li><li>成功策划并执行<strong>10+</strong>场校园大型活动的宣传工作，有效提升活动参与度平均<strong>30%</strong>。</li><li>创新引入新媒体宣传渠道，使学生会微信公众号粉丝增长<strong>50%</strong>。</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "分数 <strong>580</strong>"
+      },
+      {
+        "date": "2023-08",
+        "name": "Google Analytics Individual Qualification (GAIQ)",
+        "issuer": "Google",
+        "description": "证明具备使用Google Analytics进行数据分析和报告的能力"
+      }
+    ]
+  }
+}

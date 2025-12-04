@@ -1,0 +1,150 @@
+{
+  "id": "2189",
+  "title": "985热门-搜索算法工程师简历模板（985、AI、互联网）",
+  "description": "本模板专为985高校背景，目标为搜索算法工程师的求职者量身定制。模板设计简洁专业，突出技术能力与项目经验，尤其适合应届生及1-3年经验的算法工程师。强调算法设计、数据结构、机器学习等核心技能，助您在AI和互联网行业脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-985-remen-sousuo-suanfagongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出985高校背景优势",
+    "强化算法与机器学习项目经验展示",
+    "简洁专业的设计风格，聚焦技术能力",
+    "针对搜索算法岗位优化关键词",
+    "易于定制，快速适配不同公司要求"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "互联网",
+    "计算机类",
+    "程序员简历",
+    "1-3年经验",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "搜索算法工程师",
+  "experience": "应届生, 1-3年经验",
+  "industry": "AI人工智能, 互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2189.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "优秀研究生奖学金",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究和综合表现方面突出的研究生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续两次获得，表彰学业成绩优异，综合素质高的本科生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost"
+        ],
+        "category": "机器学习与深度学习"
+      },
+      {
+        "items": [
+          "信息检索",
+          "排序学习（Learning to Rank）",
+          "召回算法",
+          "推荐系统"
+        ],
+        "category": "搜索与推荐"
+      },
+      {
+        "items": [
+          "BERT",
+          "Transformer",
+          "文本分类",
+          "命名实体识别"
+        ],
+        "category": "自然语言处理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Hadoop",
+          "Spark",
+          "Git",
+          "Linux"
+        ],
+        "category": "数据与工具"
+      }
+    ],
+    "summary": "作为一名专注于搜索算法的工程师，我具备扎实的机器学习、深度学习基础，精通信息检索、自然语言处理技术。在多个项目中成功优化搜索排序、提升推荐准确性，对海量数据处理和模型部署有丰富实践经验。我追求技术创新，致力于通过算法提升产品用户体验和商业价值，期待在搜索算法领域持续深耕，迎接挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>自然语言处理</strong>、<strong>信息检索</strong>、数据挖掘、高级算法设计与分析。</li><li>研究方向：专注于<strong>搜索排序算法</strong>和<strong>用户意图理解</strong>，参与多个实验室项目，发表高质量学术论文<strong>1篇</strong>。</li><li>荣获<strong>优秀研究生奖学金</strong>，积极参与学术交流，积累了扎实的理论基础和实践能力。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：数据结构、算法、操作系统、计算机网络、数据库原理、C++、Java。</li><li>多次荣获<strong>校级优秀学生奖学金</strong>，积极参与学科竞赛，培养了扎实的编程基础和解决问题的能力。</li><li>毕业设计项目：基于<strong>深度学习的图像识别系统</strong>，实现了<strong>92%</strong>的识别准确率。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "搜索算法工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>百度搜索核心排序算法</strong>的研发与优化，主要负责<strong>用户查询意图理解</strong>和<strong>召回策略</strong>改进。</li><li>基于海量用户行为数据，构建并优化了<strong>多模态召回模型</strong>，通过A/B测试，使搜索结果的点击率（CTR）提升了<strong>3.5%</strong>，用户满意度提升了<strong>2.1%</strong>。</li><li>负责<strong>知识图谱实体链接</strong>和<strong>语义匹配算法</strong>的实现，将长尾查询的准确率提高了<strong>8%</strong>。</li><li>使用Python、TensorFlow和PyTorch进行模型开发，深入理解<strong>大规模分布式系统</strong>下的算法部署和性能调优。</li><li>定期进行<strong>算法效果评估</strong>和<strong>数据分析</strong>，撰写技术报告并提出优化建议，推动算法迭代。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "基于BERT的智能问答系统",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>独立设计并开发了基于<strong>BERT模型</strong>的智能问答系统，旨在提升用户获取信息的效率和准确性。</li><li>采用<strong>Transformer架构</strong>进行文本编码，实现了对复杂自然语言问题的理解和答案抽取。</li><li>利用Wikipedia和SQuAD数据集进行模型训练和微调，最终系统在SQuAD 2.0测试集上的F1分数达到了<strong>88.5%</strong>，EM分数达到了<strong>85.2%</strong>。</li><li>系统支持<strong>实时问答</strong>，响应时间控制在<strong>200ms</strong>以内，显著提升用户体验。</li><li>项目代码已开源至GitHub，并持续进行优化和维护。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "Kaggle数据科学竞赛",
+        "endDate": "2022-07",
+        "startDate": "2022-05",
+        "description": "<ul><li>参与<strong>Kaggle电影推荐系统挑战赛</strong>，负责特征工程、模型选择与融合。</li><li>利用<strong>协同过滤</strong>、<strong>矩阵分解</strong>和<strong>深度学习模型（如Wide&Deep）</strong>构建推荐算法，提升预测准确性。</li><li>通过交叉验证和超参数调优，模型最终排名进入前<strong>10%</strong>，验证了在<strong>大规模数据集</strong>上构建和优化复杂模型的能力。</li><li>深入分析用户行为数据，挖掘潜在特征，有效提升了模型泛化能力。</li></ul>",
+        "organization": "Kaggle"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发和管理方面的专业能力。"
+      }
+    ]
+  }
+}

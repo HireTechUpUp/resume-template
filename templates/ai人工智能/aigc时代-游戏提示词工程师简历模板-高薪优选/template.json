@@ -1,0 +1,141 @@
+{
+  "id": "1363",
+  "title": "AIGC时代：游戏提示词工程师简历模板（高薪优选）",
+  "description": "本模板专为游戏行业提示词工程师量身定制，融合AIGC前沿技术趋势，突出您在游戏AI互动设计、提示词优化及内容生成方面的核心竞争力。设计风格简洁专业，重点突出项目经验和技术栈，助您在竞争激烈的游戏市场中脱颖而出，获得高薪职位。适合对AIGC、游戏AI有深入理解的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-youxi-tishici-gongchengshi-jianli-muban-preview.jpg",
+  "category": "AIGC简历",
+  "features": [
+    "AIGC技能突出：专设AIGC技能模块，强调提示词工程能力",
+    "项目经验导向：强化项目案例展示，体现游戏AI实战成果",
+    "专业术语集成：融入游戏及AI领域专业词汇，符合行业标准",
+    "简洁专业设计：排版清晰，信息一目了然，提升阅读体验",
+    "高薪职位匹配：针对高薪游戏AI岗位优化内容结构"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "提示词工程师",
+    "游戏行业"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "游戏提示词工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1363.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面表现突出的毕业生。"
+      },
+      {
+        "date": "2022-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "因卓越的学术表现而获得，GPA排名专业前<strong>5%</strong>。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Prompt Engineering",
+          "LLM应用",
+          "AI内容策略",
+          "游戏叙事设计"
+        ],
+        "category": "核心技能"
+      },
+      {
+        "items": [
+          "Python",
+          "自然语言处理(NLP)",
+          "机器学习",
+          "深度学习框架(PyTorch)"
+        ],
+        "category": "技术能力"
+      },
+      {
+        "items": [
+          "ChatGPT/GPT-4",
+          "Midjourney",
+          "Stable Diffusion",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "游戏机制",
+          "用户心理",
+          "数据分析",
+          "A/B测试"
+        ],
+        "category": "领域知识"
+      },
+      {
+        "items": [
+          "跨团队协作",
+          "创新思维",
+          "问题解决",
+          "沟通表达"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深游戏提示词工���师，在大型语言模型（LLM）驱动的内容生成领域拥有丰富经验。精通Prompt Engineering、AI内容策略及游戏叙事设计，擅长通过创新Prompt技术提升游戏内容生产效率与用户体验。致力于将前沿AI技术应用于游戏产品，驱动内容创新与业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、机器学习、游戏设计原理等课程。</li><li>参与多项国家级科研项目，在<strong>自然语言生成</strong>和<strong>人机交互</strong>领域积累了扎实理论基础与实践经验。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏提示词工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责核心自研游戏项目（代号：<strong>「星尘幻境」</strong>）的<strong>Prompt Engineering</strong>，主导设计和优化LLM（大型语言模型）在游戏剧情、角色对话、任务描述等方面的生成策略。通过迭代优化<strong>Prompt模板</strong>，使内容生成效率提升<strong>30%</strong>，文本质量满意度提升<strong>20%</strong>。</li><li>构建并维护<strong>Prompt知识库</strong>和<strong>评估体系</strong>，定期对生成内容进行<strong>A/B测试</strong>和用户反馈分析，确保AI生成内容符合游戏世界观和用户预期。成功将无效Prompt比例降低<strong>15%</strong>。</li><li>与策划、开发、美术团队紧密协作，将AI生成内容无缝集成到游戏引擎中，确保生成内容的<strong>上下文连贯性</strong>和<strong>表现力</strong>。上线后，玩家对AI生成剧情的互动参与度提升<strong>10%</strong>。</li><li>探索并实践<strong>多模态Prompt</strong>技术，将文本Prompt与视觉、音频元素结合，提升AI生成内容的艺术表现力。</li><li>参与制定游戏AI内容生产的<strong>质量标准和伦理规范</strong>，确保生成内容符合平台政策和用户价值观。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "基于LLM的游戏对话系统研究与实现",
+        "endDate": "2023-05",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并实现了一套基于<strong>GPT-3.5</strong>和<strong>BERT</strong>的<strong>游戏智能对话系统原型</strong>，旨在提升NPC对话的自然度和多样性。</li><li>通过精心设计的<strong>Prompt链</strong>和<strong>Few-shot Learning</strong>方法，使系统在特定游戏场景下的对话流畅度达到<strong>95%</strong>，情感表达准确率提升<strong>25%</strong>。</li><li>开发了自定义的<strong>对话状态追踪模块</strong>，有效管理对话上下文，避免AI回复出现逻辑跳跃。</li><li>项目成果在校级创新创业大赛中荣获<strong>一等奖</strong>，并在<strong>国际学术会议</strong>发表论文，被引用<strong>10余次</strong>。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      },
+      {
+        "type": "internship",
+        "title": "AI内容策略实习生",
+        "endDate": "2022-08",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助团队进行AI生成内容的<strong>策略研究和实验</strong>，参与设计针对不同游戏类型（RPG、SLG）的<strong>Prompt优化方案</strong>。</li><li>负责收集、整理和标注<strong>高质量Prompt数据集</strong>，为模型训练和Prompt迭代提供数据支持，共处理<strong>10000+条</strong>数据。</li><li>参与分析用户对AI生成内容的反馈，撰写<strong>分析报告</strong>并提出改进建议，帮助团队优化内容生成流程。</li><li>通过参与多个实际项目，对<strong>Prompt Engineering</strong>的实践应用和<strong>AI内容生产管线</strong>有了深入理解。</li></ul>",
+        "organization": "字节跳动（游戏部门）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "高级Prompt Engineering证书",
+        "issuer": "DeepLearning.AI",
+        "description": "涵盖Prompt设计、优化、评估及大模型应用的最佳实践。"
+      }
+    ]
+  }
+}

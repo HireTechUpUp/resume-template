@@ -1,0 +1,154 @@
+{
+  "id": "314",
+  "title": "【大学应届生优选】高效率简历模板，助你斩获心仪Offer",
+  "description": "本模板专为大学应届生量身定制，简洁大气的设计风格，突出个人潜力与实践经历。优化排版，帮助应届生清晰展示教育背景、实习经历、项目经验和技能特长，有效规避无经验简历的常见问题，提升简历筛选通过率，助力快速找到理想工作。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-daxue-yingjiesheng-youxuan-gaoxiaolv-jianli-muban-preview.jpg",
+  "category": "通用求职",
+  "features": [
+    "针对应届生优化内容结构，突出潜力",
+    "简洁专业排版，提升阅读体验",
+    "可快速填写入学、实习、项目等关键信息",
+    "提供应届生常见问题解答与撰写建议",
+    "适配多行业通用求职场景"
+  ],
+  "tags": [
+    "应届生简历",
+    "经济学类",
+    "管理学类",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/314.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得此荣誉，表彰在学业成绩和综合表现方面的突出成就。"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校内选拔赛二等奖",
+        "issuer": "上海交通大学",
+        "description": "凭借“智能校园导航系统”项目获得此奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "React",
+          "HTML",
+          "CSS",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Flask",
+          "Node.js",
+          "RESTful API"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "IntelliJ IDEA"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "Scikit-learn",
+          "Pandas"
+        ],
+        "category": "机器学习"
+      }
+    ],
+    "summary": "作为一名充满激情和求知欲的应届毕业生，我具备扎实的计算机科学基础和出色的学习能力。在校期间，我积极参与多个软件开发项目，熟练掌握Java、Python等编程语言，并在数据结构与算法、前端开发、数据库管理等方面积��了实践经验。我渴望将所学知识应用于实际工作，通过持续学习和不懈努力，为团队带来创新价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名前<strong>10%</strong>。</li><li>积极参与学院组织的<strong>创新创业实践项目</strong>，培养了解决复杂问题的能力和团队协作精神。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能校园导航系统开发",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对校园内复杂的建筑布局和路线，设计并开发一款基于<strong>Web</strong>的智能导航系统，旨在提升师生在校内的通行效率和体验。</li><li><strong>个人角色：</strong>核心开发成员，主要负责<strong>前端界面设计</strong>与<strong>后端数据接口开发</strong>。</li><li><strong>技术栈：</strong>前端采用<strong>Vue.js</strong>、<strong>Element UI</strong>，后端使用<strong>Python (Flask)</strong>，数据库为<strong>MySQL</strong>。</li><li><strong>核心贡献：</strong><ul><li>独立设计并实现了导航路径规划算法，结合<strong>Dijkstra算法</strong>优化了最短路径计算，使路径规划时间缩短了<strong>20%</strong>。</li><li>负责开发了地图信息展示模块，实现了建筑信息、POI（兴趣点）的动态加载与渲染，提升了用户交互体验。</li><li>完成了用户认证与权限管理模块的开发，确保数据安全性与用户隐私，并通过压力测试，系统并发处理能力达到<strong>1000+次/秒</strong>。</li></ul></li><li><strong>项目成果：</strong>系统在校内小范围测试中获得师生一致好评，平均寻路时间降低了<strong>30%</strong>，预计未来将推广至全校使用。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>职责定位：</strong>负责学生会技术支持与创新，管理并指导技术部成员完成各项技术任务。</li><li><strong>核心贡献：</strong><ul><li>主导开发并维护了学院官网及活动报名系统，支持<strong>10+场</strong>大型活动在线报名，累计服务师生超过<strong>5000人次</strong>。</li><li>组织并指导技术部成员学习<strong>Web开发</strong>、<strong>算法竞赛</strong>等技术，成功举办<strong>5次</strong>技术分享会，提升了部门成员的整体技术水平。</li><li>负责学院各类线上活动的<strong>技术保障</strong>，确保直播、投票等系统稳定运行，保障了<strong>99.9%</strong>的活动顺利进行。</li></ul></li><li><strong>价值体现：</strong>通过高效的技术支持，显著提升了学生会的工作效率和对外形象，培养了团队协作和项目管理能力。</li></ul>",
+        "organization": "计算机学院学生会"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的股票价格预测模型",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>探索机器学习在金融领域的应用，旨在构建一个能够预测股票价格趋势的模型。</li><li><strong>个人角色：</strong>独立完成项目的所有环节，包括数据收集、预处理、模型选择与训练、结果评估。</li><li><strong>技术栈：</strong>主要使用<strong>Python</strong>，结合<strong>Pandas</strong>进行数据处理，<strong>Scikit-learn</strong>和<strong>TensorFlow</strong>构建模型。</li><li><strong>核心贡献：</strong><ul><li>从公开金融数据库中收集并清洗了<strong>5年</strong>的股票历史数据，处理了<strong>100000+条</strong>数据记录，确保数据质量。</li><li>对比分析了<strong>LSTM</strong>、<strong>ARIMA</strong>、<strong>Random Forest</strong>等多种模型，最终选定<strong>LSTM</strong>模型进行深度学习训练。</li><li>通过交叉验证和超参数调优，模型在测试集上的<strong>R²分数达到0.75</strong>，预测准确率高于<strong>65%</strong>。</li></ul></li><li><strong>项目成果：</strong>验证了机器学习在股票预测中的潜力，加深了对<strong>时间序列分析</strong>和<strong>深度学习</strong>的理解。</li></ul>",
+        "organization": "个人研究项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩550分，具备良好的英语阅读和写作能力。"
+      },
+      {
+        "date": "2021-06",
+        "name": "全国计算机等级考试二级C语言",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握C语言编程基础。"
+      }
+    ]
+  }
+}

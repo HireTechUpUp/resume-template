@@ -1,0 +1,148 @@
+{
+  "id": "517",
+  "title": "教育科技产品经理简历：赋能智慧教育，构建未来学习新范式",
+  "description": "本简历模板专为教育科技领域的产品经理量身定制，突出其在智慧教育产品规划、设计与落地方面的核心能力。模板版面简洁专业，强调项目经验和数据成果，助力求职者清晰展示其赋能智慧教育的愿景与实践，适用于希望在教育科技行业深耕的产品经理。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-jiaoyu-keji-chanpin-jingli-fuhun-zhihui-jiaoyu-preview.jpg",
+  "category": "教育科技",
+  "features": [
+    "突出教育科技行业背景与专业知识",
+    "强化智慧教育产品设计与项目管理经验",
+    "强调数据驱动的产品优化能力",
+    "展示跨职能团队协作与沟通能力",
+    "彰显对未来教育的深刻理解与创新思维"
+  ],
+  "tags": [
+    "产品经理",
+    "教育行业",
+    "产品经理简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "教育科技产品经理",
+  "experience": "未指定",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/517.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "学而思网校",
+        "description": "表彰在产品创新和团队协作方面的突出贡献"
+      },
+      {
+        "date": "2019-09",
+        "title": "优秀学生奖学金",
+        "issuer": "清华大学",
+        "description": "连续两年获得校级优秀学生奖学金"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "产品规划",
+          "原型设计",
+          "数据分析",
+          "Scrum/敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "智慧课堂",
+          "自适应学习",
+          "AI教育应用",
+          "在线教育",
+          "STEAM教育"
+        ],
+        "category": "教育科技"
+      },
+      {
+        "items": [
+          "Axure",
+          "Sketch",
+          "SQL",
+          "Google Analytics",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "技术工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "沟通协调",
+          "用户研究",
+          "问题解决",
+          "演讲能力"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深产品经理，深耕教育科技领域多年，具备从0到1构建智慧教育产品的全生命周期管理经验。擅长用户需求挖掘、产品规划与设计、跨部门协作及数据驱动的迭代优化。致力于将前沿科技与教育深度融合，提升教学效率与学习体验，赋能智慧教育转型升级。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、软件工程、人工智能、机器学习、教育技术学</li><li>参与多项校级科研项目，掌握扎实的计算机理论基础与实践能力</li><li>连续三年获得“优秀学生”奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责智慧课堂SaaS产品的产品规划与迭代，深入分析K12教育市场需求及竞品动态，主导完成了<strong>3个</strong>核心模块的0到1设计与上线，覆盖<strong>50万+</strong>师生用户。</li><li>通过用户调研、数据分析及可用性测试，持续优化产品功能。在任期间，用户活跃度提升<strong>15%</strong>，教师备课效率提升<strong>20%</strong>。</li><li>协同研发、运营、销售团队，制定并推动产品路线图落地，确保产品按时高质量交付。成功上线新功能<strong>10余项</strong>，用户满意度达<strong>90%</strong>。</li><li>引入AI批改、自适应学习等技术，提升教学智能化水平，将AI辅助学习模块的准确率提升至<strong>95%</strong>，用户使用时长增加<strong>18%</strong>。</li><li>构建数据分析体系，定期输出产品数据报告，为决策提供量化依据。基于数据洞察，成功优化<strong>2个</strong>核心转化漏斗，转化率平均提升<strong>8%</strong>。</li></ul>",
+        "organization": "学而思网校"
+      },
+      {
+        "type": "project",
+        "title": "AI智能作业批改系统",
+        "endDate": "2023-10",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>为解决教师批改作业效率低、学生反馈不及时问题，响应智慧教育需求。</li><li><strong>个人角色：</strong>核心产品经理，负责系统需求定义、功能设计及用户体验优化。</li><li><strong>项目价值：</strong>赋能教师，提升学生学习效率。</li><li>深入分析教师批改痛点及学生学习习惯，撰写详细产品需求文档（PRD）和原型图。</li><li>与AI算法团队紧密协作，定义批改规则和反馈机制，确保批改准确性和反馈及时性。系统上线后，教师批改效率提升<strong>30%</strong>，学生作业完成率提升<strong>12%</strong>。</li><li>组织用户测试和反馈收集，迭代优化系统功能及用户界面，用户满意度达到<strong>92%</strong>。</li><li>引入自然语言处理（NLP）技术，支持多学科作业批改，首期上线语数外三科，覆盖<strong>10万+</strong>学生，为学校教育信息化建设提供有力支持。</li></ul>",
+        "organization": "学而思网校"
+      },
+      {
+        "type": "project",
+        "title": "个性化学习路径推荐引擎",
+        "endDate": "2021-06",
+        "startDate": "2020-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统教育“一刀切”模式，探索基于数据驱动的个性化学习方案。</li><li><strong>个人角色：</strong>项目负责人，独立完成需求分析、算法设计与原型开发。</li><li><strong>项目价值：</strong>提升学生学习效率与兴趣。</li><li>研究国内外个性化学习理论与实践，设计基于知识图谱和协同过滤算法的学习路径推荐模型。</li><li>利用Python和TensorFlow构建原型系统，并在模拟数据集上进行验证。模型推荐准确率达到<strong>85%</strong>，用户学习效率模拟提升<strong>10%</strong>。</li><li>撰写毕业论文，成果被评为“优秀毕业设计”，并成功申请一项相关软件著作权。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "PMP (项目管理专业人士认证)",
+        "issuer": "PMI"
+      },
+      {
+        "date": "2021-03",
+        "name": "产品经理（高级）",
+        "issuer": "中国产品经理联盟"
+      }
+    ]
+  }
+}

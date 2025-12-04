@@ -1,0 +1,162 @@
+{
+  "id": "297",
+  "title": "应届生求职优选：大学校招实习简历模板",
+  "description": "本简历模板专为在校大学生和应届毕业生设计，简洁大气，突出教育背景、实习经历和项目实践，帮助您在激烈的校招和实习竞争中脱颖而出。模板结构清晰，易于修改，是大学毕业生求职的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-daxue-xiaozhao-shixi-jianli-muban-preview.jpg",
+  "category": "通用",
+  "features": [
+    "专为应届生优化，突出学术与实践",
+    "排版简洁，信息一目了然",
+    "可灵活调整模块，适应不同专业",
+    "提供简历填写指导，助力高效求职",
+    "适配校招、实习等多场景"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "计算机类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/297.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级二等奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业上取得的优异成绩"
+      },
+      {
+        "date": "2023-06",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学学生会",
+        "description": "表彰在学生工作中的突出贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Flask",
+          "Spring Boot",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "VS Code"
+        ],
+        "category": "开发工具与平台"
+      },
+      {
+        "items": [
+          "团队协作",
+          "问题解决",
+          "沟通表达",
+          "快速学习"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名积极进取的大学生，我致力于将理论知识与实践经验相结合。在校期间，我不仅取得了优异的学业成绩，更通过参与多项课程项目和社团活动，锻炼了团队协作、问题解决和沟通表达能力。我渴望在未来职业生涯中，持续学习和成长，为组织贡献我的热情和潜力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>、<strong>软件工程</strong>等。</li><li>连续两年荣获<strong>校级奖学金</strong>，GPA达到<strong>3.8/4.0</strong>。</li><li>积极参与学院组织的各类学术讲座和技术沙龙，拓宽专业视野。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能家居控制系统开发",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：针对传统家居控制不便的问题，设计并开发一套基于<strong>Python</strong>和<strong>Raspberry Pi</strong>的智能家居控制系统。</li><li>个人角色：核心开发成员，负责系统架构设计、<strong>传感器数据采集模块</strong>和<strong>Web控制界面</strong>的开发。</li><li>项目执行：利用<strong>MQTT协议</strong>实现设备间通信，通过<strong>Flask框架</strong>构建用户友好的Web操作界面。完成系统集成测试，确保各模块协同工作。</li><li>项目成果：成功实现远程控制灯光、空调等设备，并支持环境数据（温度、湿度）实时监测。系统响应速度提升<strong>20%</strong>，用户操作便捷性提高<strong>30%</strong>。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的股票趋势预测模型",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>项目背景：探索利用机器学习技术预测股票市场走势的可能性。</li><li>个人角色：独立完成项目，负责数据收集、模型选择、训练与评估。</li><li>项目执行：收集<strong>历史股票数据</strong>，使用<strong>Pandas</strong>进行数据清洗和特征工程。尝试<strong>LSTM</strong>、<strong>XGBoost</strong>等多种机器学习模型进行训练，并进行参数调优。</li><li>项目成果：构建的模型在回测中，对未来<strong>5日</strong>股票涨跌趋势的预测准确率达到<strong>65%</strong>，相较于随机猜测提升了<strong>15%</strong>。</li></ul>",
+        "organization": "个人研究项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部干事",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责校学生会官方网站的日常维护与更新，确保网站稳定运行，累计处理<strong>50余次</strong>网站内容更新请求。</li><li>参与组织策划<strong>3场</strong>大型校园技术讲座和编程竞赛，吸引超过<strong>300名</strong>学生参与，提升了学生会的技术影响力。</li><li>协助部门负责人进行技术文档撰写和活动宣传材料制作，提高部门工作效率<strong>10%</strong>。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "organization",
+        "title": "班级学习委员",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责收集同学们的学习反馈和建议，并定期向授课老师汇报，促进教学质量提升。</li><li>组织<strong>10余次</strong>课后学习小组和答疑活动，帮助同学们解决学习难题，班级平均成绩提升<strong>5%</strong>。</li><li>协助班主任管理班级事务，确保信息传达及时准确，增强班级凝聚力。</li></ul>",
+        "organization": "计算机科学与技术专业2班"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩：<strong>580分</strong>"
+      },
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级证书",
+        "issuer": "教育部考试中心",
+        "description": "C语言程序设计"
+      }
+    ]
+  }
+}

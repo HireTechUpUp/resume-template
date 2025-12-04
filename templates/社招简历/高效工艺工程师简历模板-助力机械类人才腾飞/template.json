@@ -1,0 +1,155 @@
+{
+  "id": "2646",
+  "title": "高效工艺工程师简历模板：助力机械类人才腾飞",
+  "description": "本工艺工程师简历模板专为机械类背景的专业人士设计，突出制造工艺优化、质量控制和生产效率提升方面的核心能力。模板结构清晰，内容专业，帮助您精准展示技术专长和项目成就，是您在制造业、机械行业求职的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-gongyi-gongchengshi-jiali-muban-jixielei-rencai-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出工艺流程优化能力",
+    "强调质量控制与成本节约成果",
+    "专业机械工程术语展示",
+    "项目经验与数据化成就展示",
+    "适用于各类制造企业"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "工学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "工艺工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2646.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "年度优秀员工",
+        "issuer": "上海电气集团股份有限公司",
+        "description": "表彰在工艺创新与效率提升方面的突出贡献"
+      },
+      {
+        "date": "2021-08",
+        "title": "技术创新奖",
+        "issuer": "上海电气集团股份有限公司",
+        "description": "嘉奖在新材料加工工艺研发中的突破性成果"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "机械加工工艺",
+          "自动化生产线",
+          "精益生产",
+          "质量管理",
+          "MES系统"
+        ],
+        "category": "工艺工程"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "SolidWorks",
+          "Ansys",
+          "Pro/E",
+          "Minitab"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "SPC",
+          "FMEA",
+          "APQP",
+          "PPAP",
+          "8D"
+        ],
+        "category": "质量管理"
+      },
+      {
+        "items": [
+          "FANUC G/M代码",
+          "Python (数据分析)",
+          "MATLAB",
+          "有限元分析"
+        ],
+        "category": "编程与仿真"
+      },
+      {
+        "items": [
+          "Microsoft Project",
+          "敏捷方法",
+          "跨部门协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (CET-6)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "资深工艺工程师，具备8年机械制造行业经验，专注于生产工艺优化、效率提升及质量控制。精通各类机械加工工艺、自动化设备集成与MES系统管理。擅长通过数据分析和创新方法解决复杂生产难题，实现成本节约和显著的产能提升。致力于将工程技术与精益生产理念相结合，推动智能制造转型升级。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>机械制造工艺学</strong>、<strong>先进制造技术</strong>、<strong>自动化生产线设计</strong>、<strong>质量管理与可靠性工程</strong></li><li>参与国家级科研项目“高性能合金精密铸造工艺优化”，负责<strong>有限元仿真与工艺参数验证</strong>，研究成果发表于《材料科学与工程学报》</li><li>荣获<strong>优秀硕士毕业生</strong>称号，并获得<strong>国家奖学金</strong></li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2012-06",
+        "startDate": "2008-09",
+        "description": "<ul><li>核心课程：<strong>机械原理</strong>、<strong>机械设计</strong>、<strong>材料力学</strong>、<strong>工程热力学</strong>、<strong>数控技术</strong></li><li>担任班级学习委员，组织多次学术交流活动，助力班级整体成绩提升<strong>10%</strong></li><li>参与校级创新项目“<strong>智能搬运机器人设计与制造</strong>”，负责<strong>结构设计与部件选型</strong>，项目成果在校级科技作品竞赛中获二等奖</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级工艺工程师",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责核心产品线的生产工艺规划、设计与优化，主导实施<strong>5条</strong>自动化生产线的升级改造，将生产效率平均提升<strong>25%</strong>，废品率降低<strong>10%</strong></li><li>牵头引入并优化<strong>MES系统</strong>，实现生产数据实时采集与分析，通过数据驱动的工艺改进，年度节约制造成本<strong>150万元</strong></li><li>主导新材料、新工艺的研发与导入，成功开发<strong>2项</strong>具备自主知识产权的精密加工工艺，应用于关键零部件生产，提升产品精度<strong>20%</strong></li><li>参与制定并完善公司工艺标准、操作规范及质量控制体系，确保产品质量符合<strong>ISO9001</strong>标准，连续<strong>3年</strong>通过外部审计无重大缺陷</li><li>为生产一线提供技术支持与指导，解决复杂工艺难题<strong>50余项</strong>，培训技术人员<strong>30余名</strong>，提升团队整体技术水平</li></ul>",
+        "organization": "上海电气集团股份有限公司"
+      },
+      {
+        "type": "work",
+        "title": "工艺工程师",
+        "endDate": "2020-02",
+        "startDate": "2015-07",
+        "description": "<ul><li>负责汽车零部件核心生产线的工艺制定与优化，通过<strong>工装夹具优化</strong>和<strong>切削参数调整</strong>，使关键工序的加工周期缩短<strong>8%</strong></li><li>参与新产品导入，负责工艺路线规划、设备选型与调试，确保新产品在<strong>3个月内</strong>顺利量产，并达到设计指标</li><li>实施<strong>精益生产</strong>和<strong>TQM（全面质量管理）</strong>理念，通过<strong>5S管理</strong>和<strong>PDCA循环</strong>，将生产线不良品率降低<strong>1.5%</strong>，累计为公司节约成本<strong>80万元</strong></li><li>负责生产现场工艺纪律监督与执行，定期进行工艺符合性检查，及时发现并纠正不规范操作，保障生产稳定运行</li><li>撰写工艺文件、作业指导书及工艺改进报告，累计完成<strong>30余份</strong>技术文档，为后续生产提供标准化依据</li></ul>",
+        "organization": "苏州博世汽车部件有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-06",
+        "name": "注册高级工艺工程师",
+        "issuer": "中国机械工程学会",
+        "description": ""
+      },
+      {
+        "date": "2018-03",
+        "name": "六西格玛绿带认证",
+        "issuer": "美国质量协会 (ASQ)",
+        "description": ""
+      }
+    ]
+  }
+}

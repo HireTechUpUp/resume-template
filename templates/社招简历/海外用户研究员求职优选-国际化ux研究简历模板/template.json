@@ -1,0 +1,144 @@
+{
+  "id": "861",
+  "title": "海外用户研究员求职优选：国际化UX研究简历模板",
+  "description": "本模板专为志向海外工作的用户研究员设计，突出国际化视野和跨文化研究能力。通过清晰的模块划分和专业的版面布局，有效展示您的用户研究方法、数据分析能力和项目成果，助力您在激烈的国际人才竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-haiwai-yonghu-yanjiuyuan-jianli-muban-preview.jpg",
+  "category": "通用",
+  "features": [
+    "国际化简历排版，符合海外招聘习惯",
+    "突出用户研究方法论与实践经验",
+    "强调跨文化沟通与协作能力",
+    "数据驱动型成果展示，量化研究影响力",
+    "可定制化 sections，适应不同国家招聘要求"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "转行简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "用户研究员",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/861.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在海外用户研究领域做出的突出贡献，尤其在用户增长策略创新方面的卓越表现。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术研究、社会实践和综合素质方面的优异表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "定性研究",
+          "定量研究",
+          "可用性测试",
+          "问卷设计",
+          "深度访谈"
+        ],
+        "category": "用户研究方法"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Excel",
+          "SQL",
+          "Google Analytics"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure"
+        ],
+        "category": "设计与原型工具"
+      },
+      {
+        "items": [
+          "英语（流利）",
+          "多语言背景",
+          "文化敏感性"
+        ],
+        "category": "跨文化沟通"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深海外用户研究专家，在产品全生命周期中提供深度的用户洞察。精通定性与定量研究方法，擅长跨文化用户行为分析，能有效将研究发现转化为可落地的产品策略。具备出色的沟通协调能力，致力于通过用户驱动提升产品在全球市场的竞争力。",
+    "education": [
+      {
+        "major": "心理学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修认知心理学、社会心理学、实验心理学、统计学等核心课程，为用户研究奠定坚实理论基础。</li><li>参与多项科研项目，重点研究跨文化背景下的用户决策行为，发表学术论文<strong>1</strong>篇。</li><li>获评“优秀毕业生”荣誉称号。</li></ul>"
+      },
+      {
+        "major": "社会学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习社会调查方法、数据分析、文化社会学等课程，掌握扎实的定性定量研究技能。</li><li>担任学生会学习部部长，组织多场学术讲座和学习交流活动，覆盖学生超过<strong>500</strong>人次。</li><li>荣获“校级优秀学生干部”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级用户研究员",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>抖音国际版（TikTok）</strong>及其他海外核心产品的用户研究工作，覆盖北美、欧洲、东南亚等<strong>3</strong>大区域，为产品迭代与市场拓展提供深度用户洞察。</li><li>主导设计并执行了<strong>20+</strong>项海外用户研究项目，包括用户画像构建、需求探索、可用性测试、A/B测试设计等，研究成果直接支持了<strong>5+</strong>个核心功能优化与上线。</li><li>成功识别并解决了某新兴市场用户增长瓶颈，通过深度访谈与问卷调研，发现当地用户对内容形式的偏好差异，推动产品团队调整推荐算法，使该市场用户活跃度提升了<strong>12%</strong>。</li><li>构建并维护海外用户研究知识库，沉淀研究方法与数据资产，为团队提供了可复用的研究框架与工具，提升了整体研究效率<strong>15%</strong>。</li><li>与产品经理、设计师、数据分析师紧密协作，将研究发现转化为具体的产品需求和设计方案，确保产品决策的用户导向性，提升用户满意度<strong>8%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "海外短视频社交APP用户增长策略研究",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对某海外新兴市场短视频社交APP用户增长停滞问题，旨在通过深入用户研究，挖掘增长潜力。</li><li><strong>个人角色：</strong>项目负责人，全面负责研究方案设计、执行及成果转化。</li><li><strong>项目价值：</strong>为产品团队提供了明确的增长方向和可落地的产品优化建议。</li><li><strong>执行过程：</strong></li><ul><li>设计并开展了跨文化用户深度访谈<strong>50+</strong>例，结合在线问卷收集<strong>2000+</strong>份有效数据，全面分析当地用户的内容偏好、社交习惯及痛点。</li><li>运用卡片分类、眼动追踪等方法，对竞品进行可用性测试，识别产品在用户体验上的优势与劣势。</li><li>与数据分析团队合作，整合用户行为数据与定性研究洞察，构建用户UGC及消费行为模型。</li></ul><li><strong>项目成果：</strong></li><ul><li>识别出该市场用户对本地化内容和互动玩法的强需求，推动产品新增<strong>3</strong>项本地化功能，上线后用户留存率提升了<strong>7%</strong>。</li><li>提交详细研究报告<strong>1</strong>份，包含<strong>15+</strong>条可执行的产品优化建议，其中<strong>80%</strong>的建议已被采纳并进入开发排期。</li><li>研究成果被评为公司年度优秀研究项目，为后续区域拓展提供了宝贵经验。</li></ul></ul>",
+        "organization": "（公司内部项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "用户体验设计专业认证（UX Certified）",
+        "issuer": "Nielsen Norman Group",
+        "description": "系统学习了用户研究、可用性测试、信息架构等UX核心知识体系。"
+      },
+      {
+        "date": "2021-03",
+        "name": "国际市场研究分析师（CMRA）",
+        "issuer": "中国市场研究协会",
+        "description": "掌握市场研究的理论知识、方法论和实践技能，具备独立开展市场研究项目的能力。"
+      }
+    ]
+  }
+}

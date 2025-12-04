@@ -1,0 +1,165 @@
+{
+  "id": "2525",
+  "title": "推荐算法工程师简历模板：精准匹配AI大厂，突出项目经验与数据能力",
+  "description": "此推荐算法工程师简历模板专为寻求AI、互联网大厂职位的候选人设计。模板强调项目经验、算法设计与优化能力，以及大数据处理和机器学习技能。结构清晰，内容聚焦，帮助您在众多求职者中脱颖而出，直击招聘官痛点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-27-showcase-tuijian-suanfa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出算法项目经验：设有专门模块展示核心算法项目，如推荐系统、排序模型等",
+    "强调数据分析与处理能力：内置模块展现大数据处理、特征工程和模型优化能力",
+    "适配AI互联网大厂风格：简洁专业的设计，符合科技公司招聘偏好",
+    "可定制化模块：灵活调整，适应不同经验水平和侧重点",
+    "优化关键词呈现：助力简历通过ATS筛选，增加面试机会"
+  ],
+  "tags": [
+    "AI人工智能",
+    "技术开发",
+    "程序员简历",
+    "数据分析师",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "推荐算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2525.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "因在推荐系统核心算法上的突出贡献，获得公司年度优秀员工奖。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "清华大学",
+        "description": "因学术成绩优异和科研表现突出，获得国家级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Scala",
+          "Golang"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "XGBoost",
+          "Scikit-learn"
+        ],
+        "category": "机器学习框架"
+      },
+      {
+        "items": [
+          "Spark",
+          "Hadoop",
+          "Hive",
+          "Kafka",
+          "Flink"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "召回",
+          "排序",
+          "多目标优化",
+          "冷启动",
+          "强化学习推荐"
+        ],
+        "category": "推荐系统"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "HBase",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Git"
+        ],
+        "category": "云平台与部署"
+      }
+    ],
+    "summary": "资深推荐算法工程师，专注于大规模推荐系统架构设计、算法研发与优化。精通深度学习、机器学习及强化学习在推荐场景的应用，具备从数据挖掘到模型部署落地的全栈能力。在用户增长、点击率提升和商业化变现方面取得显著成果，驱动业务核心指标实现<strong>[XX]%</strong>增长。致力于通过创新算法和工程实践，提升用户体验和平台价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：机器学习、深度学习、数据挖掘、自然语言处理、推荐系统原理与应用</li><li>硕士论文：基于多模态信息的个性化推荐算法研究</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、数据库原理、计算机网络</li><li>荣获<strong>“校级优秀学生干部”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级推荐算法工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li><p>负责<strong>核心推荐系统</strong>的架构设计与算法迭代，服务于亿级日活用户产品。主导<strong>召回、排序、粗排、精排</strong>等多个模块的优化，构建多目标优化框架，有效平衡用户体验与商业化目标。</p></li><li><p>深度参与新一代<strong>深度学习推荐模型（如Transformer、Graph Neural Networks）</strong>的研发与落地，将用户点击率（CTR）提升了<strong>[XX]%</strong>，用户停留时长增加了<strong>[XX]%</strong>。</p></li><li><p>设计并实现<strong>多臂老虎机（MAB）</strong>和<strong>强化学习（RL）</strong>算法，优化冷启动和探索利用策略，提升新内容曝光效率和用户留存，新用户首日留存率提升<strong>[XX]%</strong>。</p></li><li><p>构建<strong>实时特征工程平台</strong>，引入用户行为序列、上下文信息等<strong>[XX]</strong>维特征，特征覆盖率提升<strong>[XX]%</strong>，为模型提供高质量输入，降低特征计算延迟<strong>[XX]%</strong>。</p></li><li><p>带领<strong>3人</strong>团队进行A/B实验平台建设和效果评估，确保算法迭代的科学性与稳定性，累计完成<strong>[XX]</strong>次线上实验，发现并解决了<strong>[XX]</strong>个核心算法瓶颈。</p></li><li><p>参与<strong>模型服务化部署与性能优化</strong>，确保推荐服务在高并发场景下（QPS达<strong>[XX]万</strong>）的低延迟（P99延迟低于<strong>[XX]ms</strong>）和高可用性，系统稳定性达到<strong>99.99%</strong>。</p></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "个性化短视频推荐系统优化项目",
+        "endDate": "2023-09",
+        "startDate": "2023-01",
+        "description": "<ul><li><p><strong>项目背景：</strong>针对短视频平台用户兴趣多变、内容消费速度快的特点，优化现有推荐系统以提升用户满意度和平台粘性。</p></li><li><p><strong>个人角色：</strong>核心算法负责人，负责模型设计、实验验证及上线部署。</p></li><li><p><strong>关键技术与方法：</strong></p><ul><li>引入<strong>多模态特征融合</strong>技术（结合视频内容、音频、文本信息），提升内容理解深度。</li><li>设计并实现基于<strong>知识图谱的推荐算法</strong>，挖掘用户兴趣的深层语义关联。</li><li>采用<strong>离线预训练+在线精调</strong>策略，提升模型对实时行为的响应速度。</li></ul></li><li><p><strong>项目成果：</strong></p><ul><li>用户次日留存率提升<strong>1.5%</strong>，日均观看时长增加<strong>8%</strong>。</li><li>推荐多样性指标（如基尼系数）提升<strong>10%</strong>，有效缓解信息茧房问题。</li><li>通过算法优化，为平台带来额外<strong>[XX]万元/月</strong>的商业化收入增长潜力。</li></ul></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "电商平台商品推荐算法重构",
+        "endDate": "2022-11",
+        "startDate": "2022-03",
+        "description": "<ul><li><p><strong>项目背景：</strong>针对电商平台商品种类繁多、用户购买决策链长的问题，重构商品推荐算法以提高转化率和客单价。</p></li><li><p><strong>个人角色：</strong>算法核心开发者，负责召回策略与排序模型优化。</p></li><li><p><strong>关键技术与方法：</strong></p><ul><li>构建<strong>基于用户行为序列的深度召回模型（如DSSM、Youtube DNN）</strong>，扩展召回源和召回精度。</li><li>设计并实现<strong>多任务学习排序模型</strong>，同时优化点击、购买、收藏等多个目标，提升模型综合效果。</li><li>引入<strong>GNN（图神经网络）</strong>技术挖掘商品间、用户与商品间的复杂关系，提升长尾商品曝光。</li></ul></li><li><p><strong>项目成果：</strong></p><ul><li>商品点击转化率提升<strong>12%</strong>，商品详情页访问量增加<strong>15%</strong>。</li><li>人均购买商品数量提升<strong>5%</strong>，直接带动GMV增长<strong>[XX]%</strong>。</li><li>优化推荐链路，系统资源消耗降低<strong>8%</strong>。</li></ul></li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "高级数据分析师认证",
+        "issuer": "中国大数据协会",
+        "description": "证明在数据分析、统计建模和数据可视化方面的专业能力。"
+      },
+      {
+        "date": "2021-03",
+        "name": "AWS认证解决方案架构师 - 助理级",
+        "issuer": "Amazon Web Services",
+        "description": "证明具备在AWS上设计和部署可扩展、高可用、容错和成本效益系统架构的能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "2334",
+  "title": "数据产品经理求职优选：打造高转化率数据产品经理简历模板",
+  "description": "本数据产品经理简历模板专为期望在互联网、科技等行业发展的求职者设计。模板突出数据分析、产品规划与项目管理能力，强调数据驱动决策的思维。结构清晰，内容专业，旨在帮助数据产品经理有效展示其在数据洞察、产品迭代和用户增长方面的核心竞争力，助力求职者快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-shuju-chanpin-jingli-qiuzhi-youxuan-gaozhuanhualv-jianli-muban-preview.jpg",
+  "category": "职业模板",
+  "features": [
+    "突出数据分析及建模能力",
+    "强化产品生命周期管理经验展示",
+    "优化项目成果量化表达",
+    "兼容多种数据产品业务场景",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "数据分析师",
+    "数据分析师"
+  ],
+  "primaryTag": "互联网",
+  "position": "数据产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2334.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在数据产品创新与业务贡献方面的突出表现"
+      },
+      {
+        "date": "2019-06",
+        "title": "腾讯产品之星",
+        "issuer": "腾讯",
+        "description": "认可在小程序数据产品设计与用户增长方面的卓越贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "数据中台",
+          "BI系统",
+          "用户行为分析",
+          "数据埋点",
+          "数据可视化"
+        ],
+        "category": "数据产品"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "Excel",
+          "A/B测试",
+          "数据建模"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "PRD",
+          "Axure RP",
+          "Figma",
+          "Scrum",
+          "产品生命周期管理"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "用户增长",
+          "电商",
+          "内容推荐",
+          "广告投放",
+          "风控"
+        ],
+        "category": "业务领域"
+      },
+      {
+        "items": [
+          "Hadoop",
+          "Spark",
+          "Hive",
+          "Kafka",
+          "Tableau"
+        ],
+        "category": "技术栈"
+      }
+    ],
+    "summary": "资深数据产品经理，在数据分析、产品规划与用户增长领域拥有<strong>5年+</strong>丰富经验。擅长将复杂数据转化为商业洞察，主导并落地多项数据驱动型产品，实现业务指标显著提升。精通数据中台、BI系统、用户行为分析，致力于通过数据赋能业务决策，持续优化用户体验与产品价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修数据结构、算法、数据库原理、机器学习等核心课程</li><li>参与多项科研项目，重点研究<strong>大数据处理与分析</strong>技术</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次</strong>国家奖学金</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习软件开发生命周期、面向对象编程、操作系统等</li><li>积极参与校级编程竞赛并获奖，培养了扎实的<strong>编程基础和逻辑思维能力</strong></li><li>担任班级学习委员，获得<strong>校级三好学生</strong>荣誉</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级数据产品经理",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责<strong>核心短视频产品</strong>的数据中台建设与数据产品规划，支撑亿级用户数据分析需求。主导设计并落地<strong>用户行为分析平台</strong>，提升数据查询效率<strong>40%</strong>，支持业务方自助取数，减少数据分析师<strong>20%</strong>重复工作量。</li><li>主导开发<strong>内容推荐算法效果评估系统</strong>，通过A/B测试框架与指标体系搭建，实现推荐算法迭代效率提升<strong>30%</strong>，助力核心指标（如用户停留时长、互动率）增长<strong>6%</strong>。</li><li>深度参与<strong>用户增长策略制定与产品落地</strong>，通过数据驱动优化新用户引入、激活和留存路径。设计并实施多项增长实验，使新用户次日留存率提升<strong>1.8个百分点</strong>，月活用户增长<strong>15%</strong>。</li><li>与研发、运营、算法团队紧密协作，推动数据产品从需求到上线全流程管理，确保产品质量与业务价值。组织并完成了<strong>50+</strong>次跨部门需求沟通与方案评审，保证产品迭代顺畅。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "数据产品经理",
+        "endDate": "2020-02",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>微信小程序生态</strong>的数据产品规划与迭代，负责商家数据报表与用户画像产品的设计与实现。优化数据加载速度<strong>30%</strong>，提升商家运营效率。</li><li>负责构建<strong>用户标签体系</strong>，通过多维度数据源整合，构建<strong>200+</strong>用户标签，为精准营销提供数据支持，助力营销活动转化率提升<strong>10%</strong>。</li><li>进行市场与竞品分析，撰写产品需求文档（PRD），协调UI/UE设计与开发团队，确保产品按时高质量交付。累计完成<strong>10+</strong>个核心版本迭代，均按计划上线。</li><li>对产品数据进行深度挖掘与分析，发现潜在问题与优化机会，为产品决策提供数据依据。定期输出数据分析报告，为业务团队提供决策支持，识别并解决了<strong>3个</strong>关键用户流失点。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "CDMP (Certified Data Management Professional)",
+        "issuer": "DAMA International",
+        "description": "数据管理专业人士认证"
+      },
+      {
+        "date": "2021-03",
+        "name": "PMP (Project Management Professional)",
+        "issuer": "PMI",
+        "description": "国际项目管理专业人士资格认证"
+      }
+    ]
+  }
+}

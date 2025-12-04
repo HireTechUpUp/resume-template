@@ -1,0 +1,135 @@
+{
+  "id": "2381",
+  "title": "自动驾驶算法工程师简历模板：突出核心竞争力，加速求职成功",
+  "description": "本模板专为自动驾驶算法工程师量身定制，突出候选人在感知、决策、控制、机器学习等核心领域的专业技能与项目经验。排版简洁专业，内容聚焦技术细节与实际成果，助力求职者在竞争激烈的自动驾驶行业中脱颖而出，快速获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-zidong-jiashi-suanfa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性强调自动驾驶核心算法能力",
+    "优化项目经验展示，突出技术贡献与成果",
+    "专业排版，清晰呈现复杂技术内容",
+    "预留创新性技术模块，展示前瞻性研究",
+    "突出解决实际问题能力，体现工程实践价值"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "技术开发",
+    "程序员简历"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "自动驾驶算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2381.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学"
+      },
+      {
+        "date": "2019-09",
+        "title": "校级一等奖学金",
+        "issuer": "清华大学"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "CUDA"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "ROS",
+          "Apollo",
+          "多传感器融合",
+          "感知算法",
+          "决策规划",
+          "控制算法"
+        ],
+        "category": "自动驾驶技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Linux",
+          "Docker",
+          "Gazebo"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "OpenCV",
+          "NumPy",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "category": "数据处理与分析"
+      }
+    ],
+    "summary": "资深自动驾驶算法工程师，在感知、决策规划和控制领域拥有深厚理论基础与丰富实践经验。专注于多传感器融合、轨迹预测与路径规划，熟练掌握C++/Python、ROS、PyTorch等工具。具备将复杂算法落地于实际场景的能力，致力于通过技术创新推动自动驾驶商业化进程，期望在自动驾驶前沿领域持续贡献价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：高级数据结构、机器学习、深度学习、计算机视觉、机器人学、自动驾驶系统设计</li><li>参与多项机器人与人工智能相关科研项目，如“基于深度学习的交通场景理解”</li><li>多次获得校级奖学金，积极参与学术交流，发表相关论文<strong>1</strong>篇</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "自动驾驶算法工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与<strong>Apollo自动驾驶平台</strong>的感知模块研发，负责激光雷达与毫米波雷达融合感知算法的开发与优化，将障碍物检测精度提升<strong>12%</strong>，降低虚警率<strong>8%</strong></li><li>主导多传感器（视觉、激光雷达、毫米波雷达）融合定位算法的迭代，在复杂城市场景下将定位精度提升至厘米级，系统鲁棒性提高<strong>15%</strong></li><li>负责决策规划算法的研发，包括基于强化学习的驾驶行为预测和路径规划，使车辆在复杂交通流中行为更自然，平均通行效率提升<strong>10%</strong></li><li>参与车辆控制算法的调优与实车测试，优化横向与纵向控制策略，确保车辆在高速和低速场景下的平稳性和安全性</li><li>熟练运用<strong>C++</strong>、<strong>Python</strong>进行算法开发，基于<strong>ROS</strong>进行系统集成与调试，并使用<strong>PyTorch</strong>进行模型训练与部署</li><li>撰写技术文档与专利申请，贡献了<strong>2</strong>项核心技术专利</li></ul>",
+        "organization": "百度Apollo"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的交通场景理解与行为预测",
+        "endDate": "2021-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>项目背景：针对自动驾驶车辆对复杂交通场景理解不足和行人车辆行为预测不准确的问题</li><li>个人角色：项目负责人，负责算法设计、模型训练与评估、系统集成</li><li>项目价值：提升自动驾驶系统对动态环境的理解能力与预测精度</li><li>项目过程：<ul><li>设计并实现基于<strong>Transformer</strong>的<strong>多模态融合网络</strong>，融合图像、激光点云数据，对交通参与者进行分类和三维检测，检测精度达到<strong>92%</strong></li><li>开发<strong>时序行为预测模型</strong>，结合历史轨迹和环境上下文，预测未来<strong>3-5秒</strong>内行人、车辆的轨迹，预测误差降低<strong>18%</strong></li><li>在<strong>NuScenes</strong>数据集上进行模型验证与性能评估，模型推理速度满足实时性要求</li></ul></li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      },
+      {
+        "type": "internship",
+        "title": "自动驾驶感知算法实习生",
+        "endDate": "2020-08",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>点云分割算法</strong>的研发与优化，提升算法在恶劣天气（如雨雾）下的鲁棒性，错误率降低<strong>5%</strong></li><li>协助进行<strong>目标检测模型</strong>的训练与数据标注，优化数据集，提高模型对小目标的检测能力</li><li>学习并应用<strong>C++</strong>和<strong>CUDA</strong>进行算法加速，将部分核心模块的计算效率提升<strong>20%</strong></li><li>参与实车路测数据分析与问题排查，积累了自动驾驶系统调试经验</li></ul>",
+        "organization": "Momenta"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-11",
+        "name": "高级驾驶辅助系统（ADAS）工程师认证",
+        "issuer": "中国汽车工程学会"
+      }
+    ]
+  }
+}

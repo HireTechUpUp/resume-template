@@ -1,0 +1,169 @@
+{
+  "id": "2957",
+  "title": "腾讯iOS开发应届生专属简历模板：技术亮点突出，助力校招脱颖而出",
+  "description": "本简历模板专为腾讯iOS开发应届生职位量身定制，强调技术实力与项目经验，采用简洁专业的排版，突出核心竞争力，帮助应届毕业生在激烈的校招竞争中脱颖而出，直击腾讯等一线互联网公司招聘官的眼球。模板注重技术细节展示，方便快速填写。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-tengxun-ios-kaifa-yingjiesheng-jianli-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈与项目经验",
+    "针对性优化应届生内容布局",
+    "简洁专业的设计风格",
+    "适配腾讯等大厂招聘偏好",
+    "易于填写与修改，提高效率"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "iOS开发工程师",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2957.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华中科技大学"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级一等奖学金",
+        "issuer": "华中科技大学"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级一等奖学金",
+        "issuer": "华中科技大学"
+      },
+      {
+        "date": "2019-09",
+        "title": "国家励志奖学金",
+        "issuer": "华中科技大学"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "深圳市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Objective-C",
+          "Swift",
+          "Python",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "UIKit",
+          "SwiftUI",
+          "Core Data",
+          "多线程",
+          "网络编程",
+          "性能优化"
+        ],
+        "category": "iOS开发"
+      },
+      {
+        "items": [
+          "Xcode",
+          "Git",
+          "Jira",
+          "Postman"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "MVC",
+          "MVVM",
+          "设计模式",
+          "组件化"
+        ],
+        "category": "设计模式与架构"
+      },
+      {
+        "items": [
+          "数据结构",
+          "算法分析",
+          "SQL"
+        ],
+        "category": "数据与算法"
+      }
+    ],
+    "summary": "应届毕业生，具备扎实的iOS开发基础和丰富的项目实践经验。熟练掌握Objective-C/Swift语言，熟悉iOS UI开发、多线程、网络编程等核心技术。对新技术充满热情，具备优秀的学习能力和问题解决能力。期望在腾讯iOS开发岗位上贡献力量，与团队共同成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科���大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>、<strong>移动应用开发</strong>、<strong>机器学习</strong>等。</li><li>荣获<strong>校级优秀毕业生</strong>称号（2024）。</li><li>连续两年获得<strong>校级一等奖学金</strong>（2022、2023）。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>JavaEE开发</strong>、<strong>数据库系统</strong>、<strong>算法设计与分析</strong>、<strong>软件测试</strong>等。</li><li>获得<strong>国家励志奖学金</strong>（2019）。</li><li>毕业设计项目《基于深度学习的图像识别系统》被评为<strong>优秀毕业设计</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "iOS开发实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>抖音短视频App</strong>核心模块的开发与优化，主要负责用户评论区和直播互动功能的迭代。</li><li>独立完成评论区<strong>UI布局优化</strong>和<strong>性能提升</strong>，使页面加载速度提升<strong>15%</strong>，卡顿率降低<strong>10%</strong>。</li><li>协助开发直播间礼物赠送动画效果，优化动画渲染流程，提升用户体验。</li><li>参与<strong>多线程编程</strong>和<strong>网络请求优化</strong>，有效减少数据延迟，提升直播互动流畅性。</li><li>熟练运用<strong>Git</strong>进行版本控制和团队协作，参与代码Review，确保代码质量。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统App (iOS)",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并开发一款基于<strong>SwiftUI</strong>的智能家居控制App，实现了设备发现、连接、状态监控和远程控制功能。</li><li>集成<strong>MQTT协议</strong>进行设备通信，实现设备状态的实时同步和指令下发，平均响应时间低于<strong>200ms</strong>。</li><li>应用<strong>Core Data</strong>进行本地数据存储，优化数据读写效率，支持离线操作。</li><li>通过<strong>多设备适配</strong>和<strong>响应式布局</strong>，确保在不同iOS设备上均有良好的用户体验。</li><li>项目上线至<strong>TestFlight</strong>进行内测，获得<strong>10+</strong>用户反馈，并根据反馈持续迭代优化。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "校园二手交易平台App (iOS)",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心开发者，负责App的整体架构设计和核心功能模块（商品发布、浏览、聊天、个人中心）的实现。</li><li>使用<strong>Objective-C</strong>语言开发，结合<strong>MVVM架构模式</strong>，提升代码可维护性和模块化程度。</li><li>实现图片上传和展示功能，利用<strong>SDWebImage</strong>优化图片加载性能，平均加载时间缩短<strong>30%</strong>。</li><li>与后端团队紧密协作，完成<strong>RESTful API</strong>接口对接，确保数据交互的顺畅与安全。</li><li>项目通过验收，获得课程<strong>A+</strong>评级，并在班级内推广使用，用户反馈良好。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责学生会各类活动的<strong>技术支持与系统维护</strong>，包括官网管理、在线报名系统开发等。</li><li>主导开发并上线“校园活动管理系统”，支持<strong>50+</strong>场校园活动的在线报名与签到，累计服务师生超过<strong>10000人次</strong>。</li><li>组织并指导部门成员进行技术培训，提升团队整体技术水平，培养了<strong>5名</strong>优秀的新成员。</li><li>有效提升部门工作效率<strong>20%</strong>，确保各项活动顺利进行，获得学生会“<strong>优秀部门</strong>”称号。</li></ul>",
+        "organization": "华中科技大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心"
+      },
+      {
+        "date": "2020-05",
+        "name": "软件设计师（中级）",
+        "issuer": "工业和信息化部"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "2638",
+  "title": "暖通工程师专业简历模板：机械类求职优选",
+  "description": "本暖通工程师简历模板专为机械类岗位设计，突出项目经验、专业技能与行业资质。布局清晰，内容详实，助力求职者精准展现核心竞争力，提升面试成功率。适用于暖通、建筑设备、能源管理等领域的工程师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-nuantong-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "专业技能模块：突出暖通设计、施工、BIM等核心技能",
+    "项目经验清单：详细罗列参与项目，量化成果",
+    "资质证书展示：清晰呈现注册暖通工程师、PMP等证书",
+    "机械类通用：兼容各类机械工程相关岗位需求",
+    "简洁专业排版：确保简历易读性与专业度"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "暖通工程师",
+  "experience": "不限经验",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2638.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩优异及科研突出贡献获得此荣誉。"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级一等奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于优异的学业表现和综合素质评定。"
+      },
+      {
+        "date": "2018-06",
+        "title": "优秀毕业设计",
+        "issuer": "华中科技大学",
+        "description": "本科毕业设计项目《基于热回收技术的新风系统设计》获得校级优秀评定。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "暖通空调系统设计",
+          "负荷计算",
+          "设备选型",
+          "节能技术"
+        ],
+        "category": "专业技能"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "Revit",
+          "BIM",
+          "PKPM"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "CFD模拟",
+          "能耗模拟",
+          "MATLAB",
+          "Python"
+        ],
+        "category": "分析与模拟"
+      },
+      {
+        "items": [
+          "施工管理",
+          "成本控制",
+          "技术支持",
+          "质量把控"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名资深暖通工程师，我拥有扎实的理论基础和丰富的项目实践经验。我精通暖通空调系统设计、施工管理及优化，擅长运用节能技术和BIM工具提升项目效率和经济效益。我致力于通过专业技术解决复杂问题，确保项目高质量交付，并曾成功将多个项目的能耗降低15%以上，有效提升了用户舒适度和运营效率。",
+    "education": [
+      {
+        "major": "供热、供燃气、通风及空调工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：传热学、流体力学、建筑环境学、暖通空调系统设计、建筑节能技术、室内空气品质控制等。</li><li>参与导师的科研项目，研究方向为<strong>高效热泵系统</strong>与<strong>智慧楼宇控制</strong>。</li><li>获得<strong>优秀毕业生</strong>称号及<strong>校级一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "建筑环境与能源应用工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习暖通空调专业基础知识，掌握<strong>AutoCAD</strong>、<strong>Revit</strong>等设计软件。</li><li>担任班级学习委员，组织多次专业技能竞赛。</li><li>毕业设计项目获评<strong>优秀毕业设计</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "暖通工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责大型商业综合体、数据中心及高端住宅项目的暖通空调系统设计，包括负荷计算、设备选型、管线布局及施工图绘制，确保设计符合国家标准及节能要求。</li><li>主导多个项目的<strong>BIM模型建立与协同设计</strong>，通过碰撞检测减少施工阶段返工率<strong>20%</strong>，缩短设计周期<strong>10%</strong>。</li><li>深度参与项目前期技术交流与方案评审，针对复杂工况提出创新性解决方案，成功将某数据中心PUE值从<strong>1.6</strong>降低至<strong>1.45</strong>。</li><li>负责施工现场技术支持与问题解决，确保设计意图的准确实现，并对项目成本进行有效控制，累计为公司节约<strong>XX万元</strong>工程造价。</li><li>利用<strong>能耗模拟软件</strong>对设计方案进行优化，在多个项目中实现综合能耗降低<strong>15%</strong>以上，获得业主高度认可。</li></ul>",
+        "organization": "某知名设计院"
+      },
+      {
+        "type": "project",
+        "title": "智慧楼宇能源管理系统研发",
+        "endDate": "2020-12",
+        "startDate": "2019-03",
+        "description": "<ul><li>作为核心成员，参与基于人工智能的智慧楼宇能源管理系统研发，旨在优化暖通空调系统运行策略。</li><li>负责系统需求分析、数据采集模块设计与算法验证，收集并处理了<strong>超过1TB</strong>的楼宇运行数据。</li><li>开发了基于<strong>机器学习</strong>的负荷预测模型，预测精度达到<strong>92%</strong>，有效指导设备启停与负荷调节。</li><li>通过自适应控制算法，实现了系统能耗的动态优化，实验室环境下验证可节约能耗<strong>18%</strong>。</li><li>撰写并发表相关学术论文<strong>1篇</strong>，被EI收录。</li></ul>",
+        "organization": "上海交通大学（硕士期间）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-12",
+        "name": "注册公用设备工程师（暖通空调）",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": "国家专业技术人员职业资格证书。"
+      },
+      {
+        "date": "2022-08",
+        "name": "BIM高级工程师",
+        "issuer": "中国建筑科学研究院有限公司",
+        "description": "掌握BIM技术在建筑全生命周期中的应用。"
+      }
+    ]
+  }
+}

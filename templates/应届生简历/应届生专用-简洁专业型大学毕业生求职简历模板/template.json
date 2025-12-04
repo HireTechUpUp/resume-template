@@ -1,0 +1,133 @@
+{
+  "id": "315",
+  "title": "【应届生专用】简洁专业型大学毕业生求职简历模板",
+  "description": "专为大学应届毕业生量身定制，此简历模板采用简洁大方的设计风格，突出教育背景、实习经历和项目经验。模块化布局清晰展示个人优势，助力应届生在激烈的求职竞争中脱颖而出，获得心仪的面试机会。特别强调校内实践、奖项荣誉和技能掌握，让HR快速捕捉亮点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-ying-jie-sheng-da-xue-bi-ye-sheng-qiu-zhi-jian-li-mo-ban-preview.jpg",
+  "category": "通用类",
+  "features": [
+    "突出教育背景和学术成就",
+    "清晰展示实习与项目经验",
+    "简洁专业的设计风格",
+    "强调个人技能与获奖荣誉",
+    "HR友好型排版，易于快速浏览"
+  ],
+  "tags": [
+    "应届生简历",
+    "管理学类",
+    "校招简历",
+    "教育学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学应届生",
+  "experience": "应届生",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/315.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩和综合表现，授予学业突出、全面发展的学生"
+      },
+      {
+        "date": "2023-11",
+        "title": "全国大学生数学建模竞赛二等奖",
+        "issuer": "中国工业与应用数学学会",
+        "description": "在全国大学生数学建模竞赛中，团队协作完成建模与论文撰写，获得国家级奖项"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "JavaScript",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "MyBatis",
+          "MySQL",
+          "Redis",
+          "RESTful API"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Maven",
+          "Linux",
+          "Docker",
+          "Junit"
+        ],
+        "category": "开发工具与其他"
+      }
+    ],
+    "summary": "应届毕业生，具备扎实的计算机科学理论基础，熟练掌握Java、Python等编程语言，熟悉Spring Boot、Vue.js等主流开发框架。在校期间积极参与多个项目开发与社团活动，积累了丰富的团队协作和问题解决经验。渴望加入创新型企业，在软件开发领域持续学习与成长，为公司带来实际价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、数据库原理、软件工程、人工智能</li><li>获得<strong>“优秀学生”奖学金</strong>（2021-2022学年），综合成绩排名<strong>前10%</strong></li><li>积极参与学院组织的<strong>创新创业实践项目</strong>，提升理论与实践结合能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于Spring Boot的在线学习平台开发",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：针对传统学习方式的痛点，设计并开发一个集课程管理、在线答疑、学习进度追踪于一体的在线学习平台，提升用户学习效率。</li><li>个人角色：核心开发成员，负责后端架构设计、用户模块及课程模块的开发。</li><li>项目执行：<br><ul><li>采用<strong>Spring Boot</strong>框架构建后端服务，使用<strong>MySQL</strong>进行数据存储，实现用户认证、课程发布、学习记录等核心功能。</li><li>利用<strong>Redis</strong>实现课程热点数据缓存，将查询响应时间缩短了<strong>20%</strong>。</li><li>设计并实现了<strong>RESTful API接口</strong>，支持前端Vue.js进行数据交互，确保前后端分离开发。</li><li>通过<strong>Junit</strong>进行单元测试，覆盖率达到<strong>85%</strong>，有效保障代码质量。</li></ul></li><li>项目成果：<br><ul><li>搭建了一个功能完善的在线学习平台原型，支持<strong>5000+</strong>用户同时在线学习。</li><li>优化了课程加载机制，使页面加载速度提升了<strong>15%</strong>。</li><li>积累了从需求分析到系统部署的全栈开发经验，提升了解决复杂问题的能力。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于Python的数据可视化分析工具",
+        "endDate": "2022-12",
+        "startDate": "2022-10",
+        "description": "<ul><li>项目背景：为解决传统数据分析报告图表生成效率低、交互性差的问题，开发一个基于Python的可视化分析工具。</li><li>个人角色：主要开发人员，负责数据处理模块和图表生成模块的实现。</li><li>项目执行：<br><ul><li>使用<strong>Pandas</strong>库进行数据清洗、整合与预处理，处理了<strong>10000+</strong>行数据，确保数据质量。</li><li>利用<strong>Matplotlib</strong>和<strong>Seaborn</strong>库实现多种图表（如柱状图、折线图、散点图）的动态生成与导出。</li><li>开发了基于<strong>Streamlit</strong>的简易Web界面，支持用户上传CSV文件并选择分析维度，实现交互式数据探索。</li></ul></li><li>项目成果：<br><ul><li>成功开发出一款具备基本数据处理和可视化功能的工具，可将数据分析报告的图表生成效率提升<strong>30%</strong>。</li><li>加深了对数据处理流程和可视化原理的理解，提升了使用Python进行数据分析的能力。</li></ul></li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>参与校内技术活动策划与执行，协助组织<strong>10余场</strong>技术分享会和编程比赛，累计服务学生<strong>2000+人次</strong>。</li><li>负责学生会官方网站的日常维护和功能优化，解决<strong>20+</strong>线上问题，确保网站稳定运行。</li><li>协助开发并维护学生会内部管理系统，提升了部门工作效率<strong>15%</strong>。</li><li>培养了良好的团队协作能力和项目管理意识。</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩达到<strong>550分</strong>"
+      }
+    ]
+  }
+}

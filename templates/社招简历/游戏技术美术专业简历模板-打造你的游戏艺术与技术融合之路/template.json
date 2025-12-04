@@ -1,0 +1,156 @@
+{
+  "id": "1084",
+  "title": "游戏技术美术专业简历模板：打造你的游戏艺术与技术融合之路",
+  "description": "此模板专为游戏行业的技术美术职位设计，融合了艺术创意与技术实现能力，突出候选人在游戏引擎、3D软件、着色器开发、性能优化等方面的专业技能与项目经验。版面布局清晰，强调作品集链接，助力技术美术人才精准展示核心竞争力，获得心仪的Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-youxi-jishu-meishu-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出技术与艺术融合能力",
+    "强调项目经验与作品集展示",
+    "优化技能列表，匹配游戏行业需求",
+    "简洁专业的设计风格",
+    "可定制化模块，灵活适配个人亮点"
+  ],
+  "tags": [
+    "设计师简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏技术美术",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1084.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《幻世之境》项目技术美术工作中的突出贡献，特别是在渲染优化和效率提升方面的显著成果。"
+      },
+      {
+        "date": "2020-08",
+        "title": "公司技术创新奖",
+        "issuer": "网易游戏",
+        "description": "因在Shader编写和特殊视觉效果实现上的创新性工作，荣获公司级技术创新奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "PBR渲染",
+          "实时渲染",
+          "Shader开发（HLSL/GLSL）",
+          "渲染管线优化",
+          "后处理特效"
+        ],
+        "category": "渲染技术"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity 3D",
+          "C++",
+          "Blueprints"
+        ],
+        "category": "引擎工具"
+      },
+      {
+        "items": [
+          "Maya",
+          "Substance Painter/Designer",
+          "ZBrush",
+          "Python",
+          "C#"
+        ],
+        "category": "DCC工具与脚本"
+      },
+      {
+        "items": [
+          "移动端优化",
+          "Draw Call优化",
+          "LOD",
+          "内存管理",
+          "GPU Profiling"
+        ],
+        "category": "性能优化"
+      },
+      {
+        "items": [
+          "美术流程规范",
+          "自动化工具开发",
+          "资产优化",
+          "材质系统"
+        ],
+        "category": "美术资产管理"
+      }
+    ],
+    "summary": "资深游戏技术美术，拥有<strong>5年</strong>以上游戏开发经验，精通<strong>PBR材质</strong>、<strong>渲染管线优化</strong>及<strong>DCC工具脚本开发</strong>。擅长美术与技术之间的桥梁搭建，致力于提升项目视觉品质与开发效率。主导多款<strong>3A级游戏项目</strong>的技术美术工作，成功实现<strong>移动端性能优化30%</strong>，并推动团队实现<strong>美术资产标准化</strong>，有效降低开发成本<strong>15%</strong>。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修数字媒体理论、游戏设计与开发、三维动画与特效、交互设计等课程，理论与实践并重。</li><li>参与多项校级科研项目，深入研究<strong>实时渲染技术</strong>与<strong>PBR材质系统</strong>，为后续职业发展奠定坚实基础。</li><li>毕业设计《虚拟现实沉浸式体验系统》获得<strong>校级优秀毕业设计</strong>，展示了在创新技术应用方面的潜力。</li></ul>"
+      },
+      {
+        "major": "动画",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习动画理论、角色设计、场景绘制、三维建模与渲染等核心课程，打下扎实美术功底。</li><li>积极参与学院动画短片制作项目，负责角色建模与材质贴图工作，提升团队协作与项目执行能力。</li><li>荣获<strong>校级一等奖学金</strong>，并被评为<strong>优秀毕业生</strong>，展现出卓越的学习能力和专业素养。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级技术美术",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>3A级动作RPG手游《幻世之境》</strong>的技术美术工作，深度参与项目从立项到上线的全过程。</li><li>主导开发并优化游戏<strong>渲染管线</strong>，针对移动平台进行性能调优，成功将游戏<strong>帧率提升25%</strong>，同时保持高质量视觉效果。</li><li>设计并实现了<strong>PBR材质工作流</strong>，制定美术资产规范，通过自动化工具批量处理材质，提升美术制作效率<strong>20%</strong>。</li><li>开发<strong>DCC工具（Maya/Substance Painter）</strong>的Python/C#脚本插件，自动化重复性任务，如模型拓扑优化、UV布局、贴图烘焙，为美术团队节省<strong>15%</strong>的工作时间。</li><li>与引擎组紧密合作，解决美术资源在引擎中的表现问题，确保最终视觉效果符合设计预期，并协助美术团队解决技术难题<strong>200+项</strong>。</li><li>指导初级技术美术，分享行业最新技术与实践经验，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "技术美术",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>MMORPG端游《山海经：起源》</strong>的研发，负责场景、角色美术资源的引擎导入与优化。</li><li>协助美术团队搭建<strong>PBR材质库</strong>，确保材质表现一致性，并优化材质参数，使渲染性能提升<strong>10%</strong>。</li><li>负责<strong>Shader编写与调试</strong>，实现特殊视觉效果，如水体波纹、火焰特效、植被风动等，丰富游戏画面表现力。</li><li>参与<strong>性能瓶颈分析与定位</strong>，协助程序团队进行渲染优化，通过合批、LOD等技术，有效降低Draw Call数量<strong>18%</strong>。</li><li>撰写技术美术规范文档，指导美术人员遵循引擎限制和性能要求进行内容创作，减少后期返工率<strong>12%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研渲染器项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立开发基于<strong>DirectX 12</strong>的<strong>物理渲染（PBR）引擎</strong>原型，深入理解渲染管线各阶段工作原理。</li><li>实现了<strong>基于图像的照明（IBL）</strong>、<strong>屏幕空间环境光遮蔽（SSAO）</strong>、<strong>后期处理特效（Bloom、Tone Mapping）</strong>等高级渲染技术。</li><li>掌握<strong>Shader编写（HLSL）</strong>、渲染状态管理、资源上传与管理等核心技能，提升底层渲染技术能力。</li><li>通过该项目，验证了多种渲染算法的效率与效果，为解决实际游戏项目中的渲染问题提供了理论与实践基础。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Unreal Engine 4高级技术美术认证",
+        "issuer": "Epic Games",
+        "description": "通过Epic Games官方认证，证明在Unreal Engine 4技术美术领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2020-11",
+        "name": "Unity Certified Expert: Technical Artist",
+        "issuer": "Unity Technologies",
+        "description": "获得Unity官方高级技术美术专家认证，掌握Unity引擎高性能渲染与美术工作流优化技能。"
+      }
+    ]
+  }
+}

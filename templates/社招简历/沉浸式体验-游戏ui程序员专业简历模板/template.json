@@ -1,0 +1,163 @@
+{
+  "id": "1117",
+  "title": "沉浸式体验：游戏UI程序员专业简历模板",
+  "description": "本模板专为游戏UI程序员精心设计，突出您的用户界面设计能力、游戏引擎经验和编程技能。采用现代扁平化设计风格，强调项目经验和技术栈，助您在竞争激烈的游戏行业脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-youxi-ui-chengxuyuan-zhuanye-jianli-muban-preview.jpg",
+  "category": "程序员简历",
+  "features": [
+    "突出游戏UI/UX设计与实现经验",
+    "强化游戏引擎与开发工具熟练度",
+    "清晰展示编程语言与脚本能力",
+    "项目经验模块化，易于阅读",
+    "现代扁平化设计，视觉效果专业"
+  ],
+  "tags": [
+    "技术开发",
+    "UI/UX设计师",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏UI程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1117.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》UI系统重构项目中做出的卓越贡献。"
+      },
+      {
+        "date": "2020-07",
+        "title": "网易游戏技术创新奖",
+        "issuer": "网易游戏",
+        "description": "奖励在UI组件库优化和性能提升方面的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Lua",
+          "Python",
+          "C#"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unity UGUI",
+          "Unreal Engine (Slate/UMG)",
+          "Cocos2d-x",
+          "Qt"
+        ],
+        "category": "游戏引擎与UI框架"
+      },
+      {
+        "items": [
+          "UI渲染优化",
+          "内存管理",
+          "DrawCall合批",
+          "Shader编程"
+        ],
+        "category": "性能优化"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce",
+          "Visual Studio",
+          "Profiler"
+        ],
+        "category": "工具与版本控制"
+      },
+      {
+        "items": [
+          "Windows",
+          "Linux",
+          "iOS",
+          "Android"
+        ],
+        "category": "操作系统"
+      },
+      {
+        "items": [
+          "游戏UI开发",
+          "用户体验(UX)",
+          "UI架构设计",
+          "跨平台开发"
+        ],
+        "category": "核心技能"
+      }
+    ],
+    "summary": "资深游戏UI程序员，专注于游戏界面开发、性能优化及用户体验提升。精通C++、Lua及多种UI框架，具备从概念到实现的全栈UI开发能力。近<strong>5年</strong>游戏行业经验，成功主导并交付多个大型游戏项目UI系统，有效提升用户满意度和产品竞争力。致力于通过技���创新，打造极致流畅且富有沉浸感的游戏UI体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：高级数据结构、算法设计与分析、计算机图形学、人机交互、游戏引擎原理</li><li>研究方向：游戏UI系统架构与性能优化</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次</strong><strong>“学业优秀奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "浙江大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：C++程序设计、数据结构、操作系统、计算机网络、软件工程导论</li><li>参与<strong>“ACM程序设计竞赛”</strong>，获得<strong>省级二等奖</strong></li><li>连续<strong>三年</strong>获得<strong>“校级优秀学生奖学金”</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏UI程序员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导<strong>《王者荣耀》</strong>新版本UI系统重构与优化，将UI渲染效率提升<strong>20%</strong>，内存占用降低<strong>15%</strong>，显著改善了低端设备的游戏流畅度。</li><li>负责核心战斗UI、社交系统UI、商城UI等关键模块的开发与维护，确保了界面的稳定性和用户体验。</li><li>引入并推广<strong>Lua-C++</strong>混合编程技术，优化UI逻辑层开发流程，使UI迭代周期缩短<strong>25%</strong>。</li><li>深度参与<strong>UI性能分析与瓶颈定位</strong>，利用<strong>Shader优化</strong>、<strong>DrawCall合批</strong>等技术手段，实现了复杂UI场景下的<strong>60FPS</strong>稳定帧率。</li><li>与策划、美术团队紧密协作，将设计稿高效转化为游戏内UI，确保了<strong>100%</strong>还原度并满足用户交互需求。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏UI开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>周年庆UI活动模块的开发，独立完成了活动面板、奖励领取界面的逻辑与表现层实现。</li><li>负责游戏内<strong>UI组件库的维护与扩展</strong>，提升了组件复用率达<strong>30%</strong>，有效降低了新UI开发的成本和时间。</li><li>协助团队完成<strong>UI资源加载优化</strong>，通过<strong>纹理压缩</strong>和<strong>动态加载</strong>策略，将UI初始加载时间缩短<strong>10%</strong>。</li><li>处理日常UI Bug修复及版本迭代需求，确保了线上UI的稳定运行和用户反馈的及时响应。</li><li>学习并实践了<strong>Unity UGUI</strong>和<strong>Unreal Slate/UMG</strong>等主流游戏UI框架，为项目选型提供了技术支持。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研游戏UI框架优化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对现有游戏UI框架的痛点，设计并实现了一套<strong>基于多线程渲染的UI优化方案</strong>，将UI更新效率提升<strong>40%</strong>。</li><li>引入<strong>脏矩形渲染</strong>和<strong>UI元素剔除</strong>技术，显著减少了不必要的渲染开销，提升了性能。</li><li>编写详细的技术文档和测试用例，验证了新框架的稳定性和兼容性，并在团队内部进行了分享。</li><li>运用<strong>C++</strong>和<strong>OpenGL</strong>实现底层渲染逻辑，确保了高性能和跨平台兼容性。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-03",
+        "name": "C++高级程序设计认证",
+        "issuer": "Microsoft",
+        "description": "验证对C++语言高级特性和设计模式的掌握。"
+      },
+      {
+        "date": "2019-11",
+        "name": "Unity Certified Developer",
+        "issuer": "Unity Technologies",
+        "description": "证明具备使用Unity引擎进行游戏开发的能力，包括UI开发。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "2166",
+  "title": "供应链管培生求职优选：高分简历模板助你脱颖而出",
+  "description": "本模板专为志在供应链管培生职位的应届毕业生及职场新人设计。采用结构化布局，突出实习经验、项目经历和专业技能，助力求职者清晰展示其在供应链管理、物流优化、数据分析等方面的潜力与优势。简洁专业的风格，确保内容重点突出，助力您在众多简历中脱颖而出，赢得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-gongyinglian-guanpeisheng-youxuan-gaofen-jianli-muban-preview.jpg",
+  "category": "管培生",
+  "features": [
+    "专业化内容模块，精准匹配供应链管培生要求",
+    "突出项目经历与实习成果，强化实践能力展示",
+    "简洁清晰的排版设计，提升简历可读性",
+    "优化关键词布局，提高简历筛选通过率",
+    "数据化呈现成就，量化个人贡献"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "制造业",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "供应链管培生",
+  "experience": "应届生/实习生",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2166.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩和综合表现，获得校级奖学金"
+      },
+      {
+        "date": "2023-05",
+        "title": "全国大学生供应链设计大赛三等奖",
+        "issuer": "中国物流与采购联合会",
+        "description": "团队合作完成供应链设计方案，获得全国三等奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "库存管理",
+          "物流优化",
+          "采购管理",
+          "供应商管理",
+          "WMS/ERP系统"
+        ],
+        "category": "供应链管理"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "Python",
+          "数据可视化",
+          "Power BI"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Microsoft Project",
+          "团队协作",
+          "沟通协调",
+          "问题解决"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "英语（流利）",
+          "普通话（母语）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "积极主动、具备卓越学习能力和团队协作精神的供应链管培生，对全球供应链管理和物流优化充满热情。熟练掌握数据分析工具，擅长通过流程优化提升效率和降低成本。渴望在快节奏的全球化企业中，运用专业知识和创新思维，为供应链效能提升和业务增长贡献价值。",
+    "education": [
+      {
+        "major": "物流管理",
+        "degree": "管理学学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：供应链战略与管理、运营管理、物流系统设计、采购与库存管理、国际贸易实务、数据分析与决策</li><li>荣获<strong>“优秀学生奖学金”</strong>，总成绩排名前<strong>10%</strong></li><li>参与<strong>“智能物流系统优化”</strong>课题研究，负责数据采集与模型构建，提出优化方案使配送效率理论提升<strong>8%</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "供应链实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助部门进行供应链数据分析，利用Excel和SQL对库存周转率、订单履行率等指标进行追踪和报告，发现<strong>3个</strong>潜在的效率瓶颈</li><li>参与<strong>“智能仓储流程优化”</strong>项目，负责收集一线操作数据，提出<strong>2项</strong>流程改进建议，预计可节省<strong>15%</strong>的人力成本</li><li>协助采购团队进行供应商管理，整理供应商资料、进行初步的市场调研，为<strong>3项</strong>新产品采购提供数据支持</li><li>负责日常物流单据的审核与归档，确保数据准确性达<strong>99.5%</strong>，协助处理客户投诉，提升客户满意度</li></ul>",
+        "organization": "京东物流（上海）"
+      },
+      {
+        "type": "project",
+        "title": "智能仓储拣货路径优化",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，负责基于<strong>遗传算法</strong>设计并实现一套智能拣货路径优化系统，旨在提高仓库拣货效率</li><li>收集并分析某大型电商仓库的真实订单数据，构建拣货路径数学模型，模拟不同算法下的效率表现</li><li>通过Python编程实现算法原型，并在模拟环境中进行测试，结果显示拣货效率平均提升<strong>12%</strong>，拣货时间缩短<strong>10%</strong></li><li>撰写项目报告，提出将该系统应用于实际仓储作业的可行性方案，获得导师高度评价</li></ul>",
+        "organization": "上海交通大学（校内项目）"
+      },
+      {
+        "type": "organization",
+        "title": "组织部干事",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>参与组织并协调<strong>5场</strong>大型校园活动，包括迎新晚会和毕业典礼，累计服务师生超过<strong>2000人次</strong></li><li>负责活动物资的采购、调度与管理，确保物资供应及时准确，有效降低活动成本<strong>8%</strong></li><li>通过团队协作和沟通，保证了每次活动流程顺畅，获得参与师生一致好评</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "供应链管理师（初级）",
+        "issuer": "中国物流与采购联合会",
+        "description": ""
+      },
+      {
+        "date": "2022-06",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      }
+    ]
+  }
+}

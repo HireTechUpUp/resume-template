@@ -1,0 +1,161 @@
+{
+  "id": "1409",
+  "title": "学习产品经理：0经验快速入门高薪岗位的简历模板",
+  "description": "本模板专为渴望转行或应届毕业生设计，帮助您从零开始，系统性地展示学习产品经理所需的核心能力和潜力。模板聚焦项目经验、学习成果和软技能，通过清晰的结构和专业的排版，让您的简历在众多求职者中脱颖而出，直击招聘官痛点，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-xuexi-chanpinjingli-0jingyan-kuaisu-rumen-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出项目经验与学习成果",
+    "强化产品思维与用户研究能力展示",
+    "优化软技能和沟通协作能力表述",
+    "提供针对性产品案例分析模块",
+    "简洁专业的设计，易于阅读和HR筛选"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "产品经理",
+    "产品经理简历",
+    "转行简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "产品经理",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1409.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京师范大学",
+        "description": "连续三年获得此荣誉，表彰在学业成绩和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2020-06",
+        "title": "国家级大学生创新创业项目二等奖",
+        "issuer": "教育部",
+        "description": "参与AI在教育中应用的项目，获得国家级认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "原型设计",
+          "用户体验(UX)",
+          "产品生命周期管理"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python(Pandas, NumPy)",
+          "Google Analytics",
+          "Mixpanel",
+          "A/B测试",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "学习科学",
+          "教育心理学",
+          "在线学习平台",
+          "AI教育应用",
+          "课程设计"
+        ],
+        "category": "教育技术"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Agile",
+          "Jira",
+          "跨部门协作",
+          "沟通协调",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure RP",
+          "Sketch",
+          "Visio"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "作为一名充满激情和创新精神的学习产品经理，我致力于通过深度用户洞察和数据驱动的产品迭代，优化学习体验，提升教育产品的市场竞争力。我具备从需求分析到产品上线全生命周期的管理能力，善于跨部门协作，并能有效利用技术赋能教育，期待在新的平台创造更大的价值。",
+    "education": [
+      {
+        "major": "教育技术学",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>学习科学</strong>、<strong>教育心理学</strong>、<strong>人机交互设计</strong>、<strong>数据分析与可视化</strong>、<strong>产品管理</strong></li><li>参与多个教育信息化项目，深入理解<strong>在线学习平台</strong>的设计与开发流程</li><li>硕士论文方向：基于<strong>大数据</strong>的个性化学习路径推荐系统研究</li></ul>"
+      },
+      {
+        "major": "教育学",
+        "degree": "本科",
+        "school": "北京师范大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>连续<strong>三年</strong>荣获校级<strong>优秀学生奖学金</strong></li><li>担任学生会<strong>学习部部长</strong>，组织多场学术讲座和学习交流活动，覆盖学生超过<strong>500人次</strong></li><li>参与<strong>国家级大学生创新创业项目</strong>，研究<strong>AI在教育中的应用</strong>，项目成果获得校级<strong>二等奖</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<p>深度参与好未来旗下K12在线教育产品的迭代与优化，负责<strong>小学数学</strong>学习模块的产品功能设计与用户体验提升。</p><ul><li>负责<strong>用户需求调研</strong>与<strong>竞品分析</strong>，撰写了<strong>10+份</strong>详细的产品需求文档（PRD）和原型图，推动<strong>2个</strong>核心功能模块的上线，包括<strong>AI智能批改</strong>和<strong>个性化错题本</strong>功能。</li><li>通过数据分析工具（如<strong>Google Analytics</strong>、<strong>Mixpanel</strong>）追踪用户行为数据，协助团队识别用户痛点，优化产品流程，使对应模块的用户<strong>活跃度提升12%</strong>，用户<strong>满意度提升8%</strong>。</li><li>协同研发、设计、运营团队，确保产品开发进度与质量，在<strong>3个月内</strong>完成了<strong>2个版本</strong>的迭代，并成功进行灰度测试与全量发布。</li><li>组织并执行<strong>50+次</strong>用户访谈和可用性测试，收集反馈并转化为可落地的产品改进点，有效降低用户投诉率<strong>15%</strong>。</li></ul>",
+        "organization": "好未来教育集团"
+      },
+      {
+        "type": "project",
+        "title": "个性化学习路径推荐系统",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<p>独立负责并完成了基于<strong>机器学习</strong>的个性化学习路径推荐系统设计与实现，旨在提高学生的学习效率和兴趣。</p><ul><li>负责系统<strong>需求分析</strong>、<strong>架构设计</strong>与<strong>技术选型</strong>，采用Python作为主要开发语言，并使用<strong>TensorFlow</strong>构建推荐算法模型。</li><li>收集并清洗<strong>10,000+条</strong>学生学习行为数据和课程内容数据，构建用户画像与知识图谱，为推荐算法提供高质量数据基础。</li><li>开发并部署推荐算法模型，通过A/B测试验证，推荐准确率达到<strong>85%</strong>，用户学习路径完成率<strong>提升20%</strong>。</li><li>设计并实现了用户前端界面和后端API接口，确保系统稳定运行和数据交互流畅，成功在小范围用户群体中进行内测并获得良好反馈。</li></ul>",
+        "organization": "硕士毕业设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "产品部核心成员",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<p>作为产品部核心成员，参与协会内部孵化项目的立项、规划与执行，培养创新思维与团队协作能力。</p><ul><li>参与<strong>2个</strong>校园创新项目的孵化，从市场调研、用户访谈到产品原型设计，积累<strong>产品从0到1</strong>的实践经验。</li><li>组织并指导<strong>3场</strong>产品设计工作坊，吸引<strong>100+名</strong>学生参与，提升团队成员的产品思维和设计技能。</li><li>负责协会内部<strong>知识管理系统</strong>的需求分析与功能设计，提升协会内部<strong>信息共享效率30%</strong>。</li></ul>",
+        "organization": "校级创新创业协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-12",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品研发管理协会（PDMA）",
+        "description": "掌握产品管理知识体系与最佳实践。"
+      },
+      {
+        "date": "2022-08",
+        "name": "数据分析师（CDA）",
+        "issuer": "中国商业统计学会",
+        "description": "具备数据采集、处理、分析和可视化能力。"
+      }
+    ]
+  }
+}

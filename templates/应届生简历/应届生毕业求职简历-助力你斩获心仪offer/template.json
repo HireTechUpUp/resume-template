@@ -1,0 +1,156 @@
+{
+  "id": "304",
+  "title": "应届生毕业求职简历：助力你斩获心仪offer",
+  "description": "本模板专为即将毕业或刚刚毕业的大学生设计，简洁专业的布局突出教育背景、实习经历和项目成果，帮助应届生快速构建一份有竞争力的简历，迈出职业生涯成功的第一步。模板排版清晰，重点突出，助你轻松应对校招和社招。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-ying-jie-sheng-bi-ye-qiu-zhi-jian-li-preview.jpg",
+  "category": "毕业求职",
+  "features": [
+    "专为应届生优化，突出教育背景与实践经验",
+    "简洁专业设计，易于HR快速浏览",
+    "可灵活调整模块，适应不同专业和求职方向",
+    "提供简历填写指引，帮助应届生完善内容",
+    "支持多种导出格式，方便线上投递"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "1-3年经验",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "毕业",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/304.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "国家级大学生创新创业训练计划优秀结题项目",
+        "issuer": "教育部",
+        "description": "项目名称：智能推荐系统设计与实现"
+      },
+      {
+        "date": "2023-09",
+        "title": "优秀学生奖学金",
+        "issuer": "清华大学",
+        "description": "连续三年获得，表彰学业成绩优异和综合表现突出"
+      },
+      {
+        "date": "2022-05",
+        "title": "编程马拉松一等奖",
+        "issuer": "清华大学学生会",
+        "description": "在24小时内独立开发完成一款基于Web的团队协作工具"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "Beijing, China"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Matplotlib",
+          "Scikit-learn",
+          "SQL"
+        ],
+        "category": "数据分析与处理"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "CNN",
+          "RNN",
+          "推荐系统"
+        ],
+        "category": "机器学习与深度学习"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Spring Boot"
+        ],
+        "category": "Web开发"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Jupyter Notebook",
+          "VS Code",
+          "Linux"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "作为一名充满激情的应届毕业生，我具备扎实的学业基础和丰富的项目实践经验。精通数据分析与可视化，熟练掌握Python、SQL等工具，并在多个项目中展现出卓越的问题解决能力和团队协作精神。我渴望将所学知识应用于实际工作，为企业带来创新价值，并持续学习成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、数据库原理、人工智能、机器学习、软件工程等。</li><li>连续三年获得“<strong>优秀学生奖学金</strong>”，GPA排名前<strong>10%</strong>。</li><li>参与“<strong>国家级大学生创新创业训练计划</strong>”项目，荣获“<strong>优秀结题项目</strong>”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-12",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景与目标</strong>：针对现有电商平台推荐效率低下问题，主导设计并实现了一套基于协同过滤和深度学习的智能推荐系统，旨在提升用户点击率和转化率。</li><li><strong>技术栈与职责</strong>：负责系统<strong>架构设计</strong>、<strong>数据预处理</strong>（Python, Pandas）、<strong>模型选择与优化</strong>（TensorFlow, PyTorch），并参与前端UI集成。利用大数据技术处理超过<strong>10TB</strong>的用户行为数据。</li><li><strong>核心成果</strong>：通过A/B测试验证，新系统上线后，用户商品点击率提升<strong>18%</strong>，购买转化率提升<strong>12%</strong>，显著优化了用户体验和平台营收。</li><li><strong>个人贡献</strong>：独立完成了核心推荐算法模块的开发与调试，并提出了一种融合用户画像与物品特征的混合推荐策略，有效解决了“冷启动”问题，将新用户推荐准确率提升了<strong>25%</strong>。</li></ul>",
+        "organization": "清华大学（校级科研项目）"
+      },
+      {
+        "type": "project",
+        "title": "基于图像识别的垃圾分类智能辅助系统",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景与目标</strong>：响应环保号召，开发一款利用图像识别技术辅助居民进行垃圾分类的智能应用，提升分类准确率和效率。</li><li><strong>技术栈与职责</strong>：使用<strong>Python</strong>和<strong>OpenCV</strong>进行图像处理，采用<strong>CNN模型</strong>（如ResNet）进行垃圾图像识别。负责数据集构建、模型训练与评估，并设计了用户友好的交互界面。</li><li><strong>核心成果</strong>：系统对四大类垃圾的识别准确率达到<strong>95%</strong>以上，平均识别时间缩短至<strong>0.5秒</strong>，有效减轻了用户分类负担。</li><li><strong>个人贡献</strong>：独立完成了超过<strong>10000张</strong>图像的数据标注与增强工作，并优化了模型剪枝策略，使模型大小减少了<strong>30%</strong>，提升了部署效率。</li></ul>",
+        "organization": "清华大学（课程设计项目）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会科技部干事",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>活动策划与执行</strong>：协助策划并组织了<strong>3场</strong>大型校园科技活动，包括“创新科技周”和“编程马拉松”，吸引了超过<strong>500名</strong>学生参与。</li><li><strong>技术支持</strong>：负责学生会官方网站的日常维护和功能更新，确保平台稳定运行，用户访问量每月增长<strong>10%</strong>。</li><li><strong>团队协作</strong>：积极参与部门例会和任务分配，与团队成员高效协作，确保各项活动的顺利进行，获得“<strong>优秀部门贡献奖</strong>”。</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试三级（数据库技术）",
+        "issuer": "教育部考试中心",
+        "description": "证明掌握数据库系统基本概念、原理和应用开发能力"
+      },
+      {
+        "date": "2023-08",
+        "name": "数据分析师（初级）认证",
+        "issuer": "CDA数据分析师协会",
+        "description": "具备数据收集、清洗、分析及可视化基础能力"
+      }
+    ]
+  }
+}

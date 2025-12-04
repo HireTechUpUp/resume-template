@@ -1,0 +1,172 @@
+{
+  "id": "2382",
+  "title": "智能座舱软件工程师简历模板：打造未来驾驶体验的职业利器",
+  "description": "本模板专为智能座舱软件工程师量身定制，突出候选人在车载系统、嵌入式开发、人机交互以及多模态融合等方面的核心竞争力。设计简洁现代，信息结构清晰，能有效展示项目经验和技术栈，帮助求职者在汽车智能化浪潮中脱颖而出，获得心仪的智能座舱相关职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-26-showcase-zhineng-zuocang-ruanjian-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出车载系统与嵌入式开发经验",
+    "强化人机交互与多模态融合能力展示",
+    "优化项目经验与技术栈呈现",
+    "简洁现代设计，适配高科技企业招聘需求",
+    "强调解决复杂问题的能力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "智能座舱软件工程师",
+  "experience": "不限",
+  "industry": "汽车/科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2382.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "优秀研究生",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究和综合表现方面突出的研究生。"
+      },
+      {
+        "date": "2022-09",
+        "title": "学业奖学金",
+        "issuer": "清华大学",
+        "description": "连续两年获得，表彰学业成绩优异的学生。"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级三好学生",
+        "issuer": "北京航空航天大学",
+        "description": "连续三年获得，表彰德智体美劳全面发展的优秀学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++ (C++11/14/17)",
+          "Python",
+          "Java",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "车载HMI开发 (Qt/QML)",
+          "车载网络通信 (CAN/Ethernet/SOME/IP)",
+          "IVI系统",
+          "OTA",
+          "诊断"
+        ],
+        "category": "车载开发技术"
+      },
+      {
+        "items": [
+          "Linux",
+          "QNX",
+          "Git",
+          "Jira",
+          "Confluence",
+          "CMake"
+        ],
+        "category": "操作系统与工具"
+      },
+      {
+        "items": [
+          "面向对象设计 (OOD)",
+          "设计模式",
+          "数据结构与算法",
+          "单元测试",
+          "软件架构"
+        ],
+        "category": "软件工程"
+      },
+      {
+        "items": [
+          "ROS",
+          "Gazebo",
+          "传感器数据处理",
+          "路径规划"
+        ],
+        "category": "自动驾驶相关"
+      }
+    ],
+    "summary": "作为一名专注于智能座舱软件开发的工程师，我具备扎实的软件工程基础和嵌入式系统开发经验。我熟练掌握C++/Python等编程语言，熟悉车载HMI开发、车载网络通信（CAN/Ethernet）等核心技术。我致力于通过创新技术提升用户体验，曾参与多个智能座舱项目的核心功能开发与优化，在性能提升和系统稳定性方面取得显著成果。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>嵌入式系统设计</strong>、<strong>操作系统原理</strong>、<strong>数据结构与算法</strong>、<strong>计算机网络</strong>、<strong>人工智能</strong>、<strong>图像处理</strong>。</li><li>参与多个实验室科研项目，积累了丰富的软件开发与系统集成经验。</li><li>获得<strong>“优秀研究生”</strong>称号，并多次获得<strong>学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>GPA：<strong>3.8/4.0</strong>，连续三年获得<strong>“校级三好学生”</strong>荣誉。</li><li>参与<strong>“智能驾驶辅助系统”</strong>毕业设计项目，负责核心算法模块开发与验证。</li><li>积极参与各类编程竞赛和创新实践活动，培养了扎实的编程能力和解决问题的能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "智能座舱软件开发实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与新一代智能座舱域控制器软件开发，负责<strong>HMI</strong>（人机交互界面）模块的需求分析、设计与实现，确保用户体验流畅度提升<strong>15%</strong>。</li><li>使用<strong>C++11/14</strong>进行核心逻辑开发，并基于<strong>Qt/QML</strong>框架实现交互界面，优化渲染性能<strong>10%</strong>。</li><li>负责<strong>CAN/Ethernet</strong>车载网络通信协议的集成与调试，确保数据传输的稳定性和实时性，成功处理<strong>50+</strong>个通信异常问题。</li><li>协助团队进行<strong>系统集成测试</strong>和<strong>故障排查</strong>，提交高质量代码并参与<strong>代码审查</strong>，累计修复<strong>30+</strong>个潜在缺陷。</li><li>参与<strong>多媒体系统</strong>与<strong>导航系统</strong>的集成开发，提升系统兼容性与稳定性。</li></ul>",
+        "organization": "某知名汽车Tier 1供应商"
+      },
+      {
+        "type": "project",
+        "title": "车载信息娱乐系统（IVI）HMI开发",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并开发了一套模拟车载信息娱乐系统（IVI）的<strong>HMI原型</strong>，模拟了导航、音乐、蓝牙电话等核心功能。</li><li>采用<strong>C++</strong>和<strong>Qt/QML</strong>进行前端界面开发，后端通过模拟接口与虚拟车载系统通信。</li><li>实现了<strong>多点触控</strong>、<strong>手势识别</strong>等高级交互功能，提升用户操作的直观性和便捷性。</li><li>优化系统响应速度，界面切换平均耗时从<strong>200ms</strong>降低至<strong>80ms</strong>，响应效率提升<strong>60%</strong>。</li><li>项目代码结构清晰，模块化程度高，为后续实际车载项目开发积累了宝贵经验。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于ROS的自动泊车系统仿真",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心成员，参与基于<strong>ROS</strong>（机器人操作系统）的<strong>自动泊车系统仿真项目</strong>，负责环境感知与路径规划模块。</li><li>使用<strong>Python</strong>编写感知算法，处理模拟激光雷达数据，实现障碍物识别与定位，平均定位精度达到<strong>95%</strong>。</li><li>设计并实现了基于<strong>A*算法</strong>的路径规划模块，成功在复杂环境中规划出无碰撞泊车路径，路径规划成功率达<strong>98%</strong>。</li><li>通过<strong>Gazebo仿真平台</strong>进行系统验证与调试，有效复现并解决了<strong>10+</strong>个仿真环境中的系统稳定性问题。</li><li>项目成果在课程汇报中获得<strong>“优秀设计”</strong>评价，展示了在机器人操作系统和自动驾驶领域的潜力。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会科技创新部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责策划并组织<strong>“科技创新大赛”</strong>、<strong>“智能硬件设计工作坊”</strong>等活动，累计吸引<strong>500+</strong>名学生参与。</li><li>协调<strong>10+</strong>个社团和学院资源，成功举办<strong>8场</strong>科技讲座，提升了校园科技创新氛围。</li><li>管理部门日常运营和团队建设，带领<strong>15名</strong>部员高效完成各项任务，团队协作效率提升<strong>20%</strong>。</li><li>搭建科技项目孵化平台，协助<strong>3个</strong>学生项目成功对接校内外导师资源。</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计和开发能力。"
+      },
+      {
+        "date": "2019-12",
+        "name": "英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "总分580分，具备良好的英语沟通能力。"
+      }
+    ]
+  }
+}

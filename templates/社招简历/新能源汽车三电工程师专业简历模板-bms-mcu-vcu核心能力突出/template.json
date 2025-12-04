@@ -1,0 +1,128 @@
+{
+  "id": "2383",
+  "title": "新能源汽车三电工程师专业简历模板：BMS/MCU/VCU核心能力突出",
+  "description": "本模板专为新能源汽车三电工程师量身定制，重点突出BMS、MCU、VCU等核心技术能力与项目经验。结构清晰，内容专业，旨在帮助求职者高效展示其在电池管理、电机控制和整车控制系统方面的深厚背景与实战成果，助力快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-xinnengyuan-qiche-sandian-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出BMS/MCU/VCU核心技术关键词",
+    "项目经验模块化展示，强调成果与职责",
+    "技能树状图清晰罗列专业技能",
+    "教育背景与专业实践紧密结合",
+    "适配新能源汽车行业招聘标准"
+  ],
+  "tags": [
+    "电子信息类",
+    "机械类",
+    "制造业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "新能源汽车三电工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2383.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "SOC/SOH算法",
+          "均衡策略",
+          "高压安全",
+          "热管理",
+          "诊断与保护"
+        ],
+        "category": "电池管理系统（BMS）"
+      },
+      {
+        "items": [
+          "FOC控制",
+          "弱磁控制",
+          "效率优化",
+          "NVH抑制",
+          "故障诊断"
+        ],
+        "category": "电机控制器（MCU）"
+      },
+      {
+        "items": [
+          "能量管理",
+          "扭矩协调",
+          "故障诊断",
+          "通信协议（CAN/LIN/Ethernet）",
+          "OTA升级"
+        ],
+        "category": "整车控制器（VCU）"
+      },
+      {
+        "items": [
+          "MATLAB/Simulink",
+          "C/C++",
+          "Python",
+          "Vector CANoe/CANape",
+          "示波器/逻辑分析仪"
+        ],
+        "category": "编程与工具"
+      },
+      {
+        "items": [
+          "HIL/SIL测试",
+          "台架测试",
+          "整车路试",
+          "数据分析",
+          "问题排查"
+        ],
+        "category": "测试与验证"
+      }
+    ],
+    "summary": "资深新能源汽车三电工程师，在BMS、MCU、VCU系统开发与优化方面拥有<strong>5年</strong>以上经验。擅长动力电池管理系统设计、电机控制器及整车控制器集成。致力于通过技术创新提升电动汽车性能与安全性，在多个项目中实现<strong>显著性能提升和成本优化</strong>，具备卓越的问题解决能力和团队协作精神。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程包括<strong>电动汽车原理与设计</strong>、动力电池技术、电机驱动与控制、<strong>BMS</strong>系统设计等。</li><li>参与了多项校级科研项目，深入研究了<strong>动力电池热管理系统</strong>的优化策略。</li><li>获得了<strong>国家奖学金</strong>及<strong>优秀毕业生</strong>荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "三电系统工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>BMS（电池管理系统）</strong>的硬件选型、软件开发与测试，优化电池充放电策略，将电池使用寿命提升<strong>15%</strong>，并确保高压安全功能符合<strong>ASIL D</strong>等级要求。</li><li>主导<strong>MCU（电机控制器）</strong>的控制算法开发与标定，优化电机效率与NVH性能，使整车能耗降低<strong>8%</strong>，峰值扭矩响应时间缩短<strong>20ms</strong>。</li><li>参与<strong>VCU（整车控制器）</strong>的系统集成与功能开发，协同整车能量管理与故障诊断，成功将整车故障率降低<strong>10%</strong>，提升用户驾驶体验。</li><li>与供应商及跨部门团队紧密合作，推动三电系统新技术的应用与量产，成功导入<strong>2款</strong>新型电池包和<strong>1款</strong>高效电机，为多款量产车型提供技术支持。</li><li>通过数据分析和仿真验证，优化系统参数，累计解决<strong>50+</strong>项复杂技术难题，显著提升了产品稳定性与可靠性。</li></ul>",
+        "organization": "蔚来汽车"
+      },
+      {
+        "type": "work",
+        "title": "三电系统开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>BMS</strong>软件功能模块的开发与验证，包括荷电状态（SOC）和健康状态（SOH）估算算法优化，提升估算精度<strong>3%</strong>。</li><li>协助进行<strong>MCU</strong>的硬件设计评审与软件测试，确保电机控制策略满足性能要求，优化了<strong>3个</strong>关键控制参数。</li><li>负责<strong>VCU</strong>通信协议与诊断功能的开发与集成，成功实现与车身域控制器及其他子系统的无缝通信。</li><li>协助完成新能源汽车三电系统台架测试与整车路试，累计收集并分析<strong>1000+</strong>小时的测试数据，为系统迭代提供关键依据。</li><li>参与了<strong>1款</strong>全新纯电动平台车型的三电系统早期开发，完成了系统需求分析与初步架构设计。</li></ul>",
+        "organization": "比亚迪汽车"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "汽车功能安全工程师（ISO 26262）",
+        "issuer": "TÜV SÜD"
+      },
+      {
+        "date": "2021-08",
+        "name": "高级驾驶辅助系统（ADAS）开发工程师",
+        "issuer": "中国汽车工程学会"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "2934",
+  "title": "海尔集团2026校招GEDP-嵌入式硬件开发工程师专属简历模板：智家定制、应届生优选",
+  "description": "本模板专为海尔集团2026校园招聘GEDP-嵌入式硬件开发工程师职位量身定制。模板设计简洁专业，突出项目经验与技术能力，尤其适合计算机类、电子信息类专业的应届毕业生。融入'智家定制'特色，帮助求职者精准匹配海尔智能家居业务需求，助力应届生在激烈的校招中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-haier-gedp-qianrushi-yingjian-kaifa-yingjiesheng-zizhuan-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对海尔GEDP项目深度优化",
+    "突出嵌入式硬件开发核心技能与项目经验",
+    "强调应届生潜力与学习能力",
+    "融入“智家定制”理念，展现对海尔业务的理解",
+    "专业排版，提升简历阅读体验"
+  ],
+  "tags": [
+    "应届生简历",
+    "电子信息类",
+    "程序员简历",
+    "制造业",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "GEDP-嵌入式硬件开发工程师",
+  "experience": "应届生",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2934.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀毕业生",
+        "issuer": "山东大学",
+        "description": "表彰在学业成绩、科研创新和社会实践方面的突出表现。"
+      },
+      {
+        "date": "2022-08",
+        "title": "全国大学生电子设计竞赛省级二等奖",
+        "issuer": "山东省教育厅",
+        "description": "在“智能小车循迹与避障”项目中表现出色，获得省级荣誉。"
+      },
+      {
+        "date": "2020-09",
+        "title": "学业一等奖学金",
+        "issuer": "山东大学",
+        "description": "基于优异的学业成绩和综合表现获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "青岛"
+    },
+    "skills": [
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Verilog"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "STM32",
+          "FreeRTOS",
+          "RT-Thread",
+          "ARM Cortex-M"
+        ],
+        "category": "嵌入式开发"
+      },
+      {
+        "items": [
+          "Altium Designer",
+          "KiCad",
+          "示波器",
+          "逻辑分析仪"
+        ],
+        "category": "硬件设计"
+      },
+      {
+        "items": [
+          "UART",
+          "SPI",
+          "I2C",
+          "MQTT",
+          "WiFi"
+        ],
+        "category": "通信协议"
+      },
+      {
+        "items": [
+          "传感器数据采集",
+          "云平台对接",
+          "边缘计算"
+        ],
+        "category": "物联网技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Linux",
+          "问题解决",
+          "团队协作"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "作为一名应届毕业生，我专注于嵌入式硬件开发，对<strong>物联网</strong>和<strong>智能家居</strong>领域充满热情。精通C/C++编程，熟练掌握<strong>STM32</strong>、<strong>FreeRTOS</strong>等开发技术，具备扎实的电路设计与调试能力。在多个项目中展现出优秀的学习能力、问题解决能力和团队协作精神，渴望将所学知识应用于<strong>海尔智家</strong>的创新实践中，为未来智能生活贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "中国海洋大学",
+        "endDate": "2026-06",
+        "startDate": "2023-09",
+        "description": "主修课程包括<strong>嵌入式系统设计</strong>、<strong>数字信号处理</strong>、<strong>物联网技术</strong>、<strong>高级计算机体系结构</strong>、<strong>数据结构与算法</strong>。积极参与实验室科研项目，多次获得学业奖学金，GPA排名前<strong>10%</strong>。"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "本科",
+        "school": "山东大学",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "系统学习了<strong>电路原理</strong>、<strong>模拟电子技术</strong>、<strong>数字电子技术</strong>、<strong>微机原理与接口技术</strong>等核心课程。在校期间积极参与各类电子设计竞赛，提升了实践动手能力和团队协作能力。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能家居环境监测与控制系统",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li><strong>项目背景</strong>：针对传统家居环境监测系统功能单一、智能化程度低的痛点，设计并实现一套集成了温湿度、空气质量（PM2.5、CO2）监测与自动控制的智能家居系统。</li><li><strong>个人角色</strong>：项目负责人，负责系统整体架构设计、硬件选型、嵌入式软件开发以及传感器数据融合算法实现。</li><li><strong>项目执行</strong>：<ul><li>基于<strong>STM32F407</strong>微控制器，设计并制作了核心控制板，集成了WiFi模块（ESP8266）实现云端通信。</li><li>开发了<strong>FreeRTOS</strong>多任务操作系统，管理温湿度传感器（DHT11）、PM2.5传感器（PMS7003）、CO2传感器（MG811）的数据采集任务，实现了任务调度优化，系统响应时间缩短了<strong>20%</strong>。</li><li>设计并实现了基于传感器数据的智能联动策略，如PM2.5超标自动开启空气净化器，室温过高自动调节空调等，提升用户体验。</li><li>通过<strong>MQTT协议</strong>与阿里云物联网平台进行数据交互，实现了手机App远程实时监测与控制功能，系统稳定性达到<strong>99%</strong>以上。</li></ul></li><li><strong>项目成果</strong>：成功搭建了一套功能完善、运行稳定的智能家居环境监测与控制原型系统，实现了多参数实时监测与智能设备联动控制，为后续产品化奠定了基础。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于图像识别的智能垃圾分类机器人",
+        "endDate": "2023-05",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景</strong>：响应国家垃圾分类政策，旨在开发一款能够自动识别并分类垃圾的智能机器人，提升垃圾分类效率。</li><li><strong>个人角色</strong>：核心硬件工程师与嵌入式软件开发，负责机器人运动控制模块与图像处理模块的硬件接口设计及驱动开发。</li><li><strong>项目执行</strong>：<ul><li>选型并集成了<strong>树莓派4B</strong>作为主控单元，负责图像处理与决策；设计了基于<strong>STM32F103</strong>的从控板，用于电机驱动（舵机、步进电机）和传感器数据采集。</li><li>开发了<strong>UART通信协议</strong>，实现了树莓派与STM32之间的高效数据传输，确保图像识别结果能迅速转化为机械臂动作。</li><li>编写了电机控制算法，优化机械臂的抓取与投放精度，分类准确率提升至<strong>95%</strong>。</li><li>负责调试红外避障传感器、超声波测距传感器，确保机器人安全稳定运行，故障率降低了<strong>10%</strong>。</li></ul></li><li><strong>项目成果</strong>：成功研制出智能垃圾分类机器人原型，在校园展示中获得师生广泛好评，并荣获“山东大学大学生创新创业项目”二等奖。</li></ul>",
+        "organization": "大学生创新创业项目"
+      },
+      {
+        "type": "organization",
+        "title": "电子设计竞赛团队核心成员",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>积极参与各类电子设计竞赛，包括全国大学生电子设计竞赛（省赛）、“挑战杯”全国大学生课外学术科技作品竞赛等。</li><li>负责<strong>硬件电路设计</strong>、<strong>PCB绘制</strong>、<strong>嵌入式软件编程</strong>及系统调试工作。</li><li>在团队中负责<strong>电源管理模块</strong>和<strong>传感器接口电路</strong>的设计与优化，确保系统稳定性和低功耗。</li><li>通过竞赛实践，熟练掌握了<strong>Altium Designer</strong>等专业EDA工具，提升了快速学习和解决复杂问题的能力。</li></ul>",
+        "organization": "山东大学创新实验室"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握英语听、说、读、写能力，能够阅读英文技术文档。"
+      },
+      {
+        "date": "2021-03",
+        "name": "全国计算机等级考试二级C语言",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握C语言编程基础及应用。"
+      }
+    ]
+  }
+}

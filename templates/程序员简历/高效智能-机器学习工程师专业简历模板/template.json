@@ -1,0 +1,166 @@
+{
+  "id": "2521",
+  "title": "高效智能：机器学习工程师专业简历模板",
+  "description": "本模板专为机器学习工程师量身定制，突出AI/ML项目经验、算法能力和数据处理技能。设计简洁专业，重点突出技术亮点和项目成果，帮助求职者在众多简历中脱颖而出，快速获得面试机会。适用于希望展示其在人工智能、深度学习、数据科学领域专业能力的工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-gaoxiao-zhineng-jiqixuexi-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目经验和算法应用",
+    "强化数据处理与模型优化能力展示",
+    "预留技术栈与编程语言模块",
+    "简洁专业设计，易于HR快速筛选",
+    "支持个性化定制，适配不同经验级别"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "计算机类",
+    "程序员简历",
+    "数据分析师"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "机器学习工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2521.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动突出贡献奖",
+        "issuer": "字节跳动",
+        "description": "表彰在推荐系统优化项目中对业务增长的显著贡献"
+      },
+      {
+        "date": "2020-08",
+        "title": "百度技术创新奖",
+        "issuer": "百度",
+        "description": "奖励在智能问答系统意图识别模块的创新性工作"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "Keras"
+        ],
+        "category": "机器学习框架"
+      },
+      {
+        "items": [
+          "推荐系统",
+          "NLP",
+          "CV",
+          "Transformer",
+          "GAN"
+        ],
+        "category": "深度学习"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Spark",
+          "Hive",
+          "Kafka",
+          "Git"
+        ],
+        "category": "数据处理与工具"
+      },
+      {
+        "items": [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "GCP",
+          "MLOps"
+        ],
+        "category": "部署与云平台"
+      }
+    ],
+    "summary": "资深机器学习工程师，在机器学习模型开发、部署与优化方面拥有<strong>5年</strong>经验。精通Python、TensorFlow、PyTorch等主流技术栈，擅长通过数据驱动的方法解决复杂业务问题。在推荐系统、自然语言处理和计算机视觉领域积累了丰富实践经验，致力于将前沿AI技术转化为实际业务价值，实现<strong>数据驱动</strong>的决策优化与效率提升。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、深度学习、自然语言处理、计算机视觉、数据挖掘、强化学习</li><li>参与多项<strong>国家级科研项目</strong>，在国际会议及期刊发表论文<strong>2篇</strong></li><li>荣获“<strong>优秀毕业生</strong>”称号及<strong>一等奖学金</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、数据库原理、编译原理</li><li>获得“<strong>三好学生</strong>”称号，并连续<strong>三年</strong>获得校级奖学金</li><li>参与校级科研项目“<strong>智能家居系统设计</strong>”，负责数据采集与分析模块</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级机器学习工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>核心推荐系统</strong>的算法设计、开发与优化，引入深度学习模型（如<strong>Transformer</strong>），使点击率（CTR）提升<strong>15%</strong>，用户停留时长增加<strong>10%</strong></li><li>主导构建<strong>用户画像系统</strong>，整合多源数据，提供<strong>高精度标签</strong>，支持个性化内容推荐，提升广告投放<strong>ROI 20%</strong></li><li>研发并部署<strong>实时机器学习平台</strong>，支持模型快速迭代和A/B测试，将模型上线周期从<strong>天缩短至小时</strong></li><li>优化模型推理性能，通过模型量化与剪枝技术，将线上服务响应时间降低<strong>30%</strong>，同时降低计算资源消耗<strong>25%</strong></li><li>指导并培养<strong>3名</strong>初级工程师，推动团队技术能力提升</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "机器学习工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>智能问答系统</strong>的研发，负责意图识别与实体抽取模块，采用<strong>BERT</strong>等预训练模型，使识别准确率提升至<strong>92%</strong></li><li>开发<strong>图像识别模型</strong>，应用于内容审核场景，将违规图片识别效率提升<strong>40%</strong>，漏报率降低<strong>5%</strong></li><li>负责数据清洗、特征工程和模型训练，利用<strong>TensorFlow</strong>和<strong>Keras</strong>构建多种分类与回归模型</li><li>参与构建<strong>A/B测试平台</strong>，对新算法效果进行科学评估，支持产品迭代</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "基于多模态信息的智能推荐系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统推荐系统单一模态（如商品文本）信息利用不足的问题，探索结合图像、文本、用户行为的<strong>多模态推荐</strong></li><li><strong>个人角色：</strong>独立负责系统设计、模型开发与实验验证</li><li><strong>项目价值：</strong>设计并实现了基于<strong>注意力机制</strong>的多模态融合推荐模型，在公开数据集上相比单一模态模型，推荐准确率（Recall@K）提升<strong>18%</strong>，多样性（Coverage）提升<strong>10%</strong></li><li><strong>技术栈：</strong>Python, PyTorch, TensorFlow, Scikit-learn, Faiss</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "自动驾驶场景下的目标检测与跟踪",
+        "endDate": "2019-06",
+        "startDate": "2018-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对自动驾驶中复杂环境下的目标实时感知需求，研究高效准确的<strong>目标检测与跟踪算法</strong></li><li><strong>个人角色：</strong>独立完成模型设计、数据标注、训练与评估</li><li><strong>项目价值：</strong>基于<strong>YOLOv5</strong>和<strong>DeepSORT</strong>框架，优化了模型在低光照和遮挡条件下的性能，在KITTI数据集上，平均精度（mAP）达到<strong>88%</strong>，跟踪准确率（MOTA）达到<strong>75%</strong></li><li><strong>技术栈：</strong>Python, TensorFlow, OpenCV, CUDA, ROS</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "TensorFlow Developer Certificate",
+        "issuer": "Google",
+        "description": "验证在TensorFlow框架下构建和部署机器学习模型的能力"
+      },
+      {
+        "date": "2022-09",
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS平台上设计、实现和维护机器学习解决方案的专业技能"
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "1131",
+  "title": "硬核技术流：游戏渲染程序员专业简历模板，助你斩获高薪Offer！",
+  "description": "本模板专为游戏渲染程序员量身定制，突出图形学、引擎开发、性能优化等核心技术能力。设计简洁专业，内容结构清晰，旨在帮助求职者高效展示技术实力和项目经验，精准匹配游戏大厂及创新型游戏公司对渲染人才的需求。无论是资深专家还是有潜力的初中级人才，都能通过此模板脱颖而出，轻松获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-26-showcase-youxi-xuanran-chengxuyuan-zhuanye-jianli-muban-preview.jpg",
+  "category": "程序员简历",
+  "features": [
+    "突出图形学和渲染管线核心技能",
+    "优化项目经验展示，强调技术贡献与成果",
+    "专业排版布局，适配技术岗位招聘习惯",
+    "强化算法与数据结构描述，展现深厚理论基础",
+    "支持自定义模块，灵活适配不同经验层级"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏渲染程序员",
+  "experience": "未指定",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1131.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《某3A大作》渲染优化项目中做出的卓越贡献，显著提升了游戏视觉质量和性能。"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予在学业成绩和科研项目上表现突出的研究生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "HLSL",
+          "GLSL",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "DirectX 12",
+          "Vulkan",
+          "OpenGL",
+          "CUDA"
+        ],
+        "category": "图形API"
+      },
+      {
+        "items": [
+          "PBR",
+          "全局光照",
+          "阴影渲染",
+          "后处理",
+          "实时光线追踪"
+        ],
+        "category": "渲染技术"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity3D",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Visual Studio",
+          "RenderDoc",
+          "PIX",
+          "Git"
+        ],
+        "category": "工具与软件"
+      }
+    ],
+    "summary": "资深游戏渲染程序员，精通图形学原理和渲染管线优化，具备丰富的游戏引擎开发经验。擅长使用C++和HLSL/GLSL进行高性能渲染技术开发，专注于PBR、全局光照等前沿渲染技术落地。致力于通过技术创新提升游戏视觉表现和运行效率，为玩家带来极致沉浸体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>计算机图形学</strong>、<strong>实时渲染</strong>、<strong>并行计算</strong>、<strong>游戏引擎架构</strong>、<strong>数据结构与算法</strong>。</li><li>参与多个图形学相关科研项目，深入研究<strong>物理渲染(PBR)</strong>、<strong>全局光照(GI)</strong>等技术。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>离散数学</strong>。</li><li>积极参与ACM程序设计竞赛，培养了扎实的算法基础和问题解决能力。</li><li>担任班级学习委员，协助组织多场技术分享活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级渲染工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>3A级开放世界游戏项目</strong>核心渲染模块的开发与优化，主导<strong>PBR材质系统</strong>、<strong>高级光照模型</strong>及<strong>后处理特效</strong>的实现。</li><li>通过深度优化<strong>渲染管线</strong>和<strong>资源管理</strong>，将游戏帧率在复杂场景下提升了<strong>20%</strong>，同时降低内存占用<strong>15%</strong>。</li><li>独立设计并实现了基于<strong>Compute Shader</strong>的高效<strong>屏幕空间反射（SSR）</strong>和<strong>环境光遮蔽（SSAO）</strong>解决方案，显著提升画面真实感。</li><li>参与<strong>跨平台渲染适配</strong>，确保游戏在PC、主机等多个平台上均能达到卓越的视觉效果和性能表现。</li><li>指导并培训多名初级渲染工程师，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "实时光线追踪渲染器开发",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>自主设计并实现了一款基于<strong>DXR/Vulkan Ray Tracing</strong>的实时光线追踪渲染器，支持<strong>路径追踪</strong>、<strong>实时反射</strong>、<strong>软阴影</strong>等高级特性。</li><li>成功集成<strong>BVH加速结构</strong>和<strong>Importance Sampling</strong>，将复杂场景的渲染速度提升了<strong>30%</strong>。</li><li>深度优化<strong>Shader代码</strong>和<strong>GPU资源调度</strong>，在RTX 3080显卡上实现了<strong>1080P分辨率下60FPS</strong>的实时渲染。</li><li>项目代码已开源至GitHub，获得超过<strong>200个Star</strong>，展示了扎实的技术功底和前沿探索精神。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "次世代游戏引擎图形模块重构",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与公司自研引擎图形模块的重构工作，主要负责<strong>基于簇的延迟渲染（Clustered Deferred Shading）</strong>系统的设计与实现。</li><li>优化了<strong>场景剔除算法</strong>和<strong>渲染状态管理</strong>，使同屏光源数量提升了<strong>5倍</strong>，同时保持高性能。</li><li>协助团队开发了<strong>程序化天空盒</strong>和<strong>体积云渲染系统</strong>，提升了游戏世界的沉浸感和真实度。</li><li>通过此项目，深入了解了大型游戏引擎的开发流程和性能优化策略。</li></ul>",
+        "organization": "网易游戏 (实习项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "高级图形API开发认证 (DirectX 12)",
+        "issuer": "微软",
+        "description": "证明在DirectX 12图形编程方面具备高级技能，包括多线程渲染、GPU驱动优化等。"
+      },
+      {
+        "date": "2021-03",
+        "name": "C++高级编程认证",
+        "issuer": "中国软件评测中心",
+        "description": "证明在C++语言高级特性、模板元编程、并发编程等方面具备扎实能力。"
+      }
+    ]
+  }
+}

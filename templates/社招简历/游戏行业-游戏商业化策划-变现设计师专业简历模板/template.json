@@ -1,0 +1,160 @@
+{
+  "id": "1165",
+  "title": "【游戏行业】游戏商业化策划/变现设计师专业简历模板",
+  "description": "本简历模板专为游戏商业化策划和变现设计师打造，突出您在游戏产品盈利模式设计、数据分析、市场策略及用户变现方面的核心能力。版面设计简洁专业，强调项目经验和数据成果，助您在竞争激烈的游戏行业中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-youxi-shangyehua-cehua-bianxian-shejishi-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出游戏项目变现成果",
+    "强调数据分析与商业洞察力",
+    "优化展示商业化策略制定能力",
+    "专业排版，适配游戏行业审美",
+    "易于编辑，快速定制个人简历"
+  ],
+  "tags": [
+    "产品经理",
+    "产品经理简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏商业化策划/变现设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1165.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》商业化项目中的突出贡献，尤其在“荣耀战令”系统设计与营收增长方面的卓越表现。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学期间学业成绩优异、综合表现突出、社会实践积极的毕业生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "学业一等奖学金",
+        "issuer": "上海交通大学",
+        "description": "因硕士期间学业成绩排名专业前5%而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "付费系统设计",
+          "经济系统平衡",
+          "商业模型构建",
+          "定价策略"
+        ],
+        "category": "商业化设计"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "A/B测试",
+          "用户行为分析",
+          "营收预测"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品生命周期管理",
+          "原型设计"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "游戏运营",
+          "用户心理",
+          "市场趋势",
+          "游戏品类分析"
+        ],
+        "category": "游戏领域知识"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Figma",
+          "PPT"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深游戏商业化策划，对游戏变现设计与用户行为心理有深入理解。擅长数据驱动的商业分析、系统设计与优化，具备从0到1搭建商业化系统、制定精细化运营策略的能力。在多元化游戏产品中，通过创新性商业化方案，实现营收增长和用户付费意愿提升，致力于打造兼具玩家体验与商业价值的优秀产品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>人工智能</strong>、<strong>机器学习</strong>、<strong>游戏设计原理</strong>、<strong>经济学原理</strong></li><li>参与实验室<strong>游戏AI行为模式研究</strong>项目，运用<strong>强化学习</strong>优化NPC决策，提升游戏可玩性。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并多次获得<strong>学业一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>软件工程概论</strong>、<strong>数据库系统</strong>、<strong>面向对象编程</strong>、<strong>离散数学</strong>、<strong>概率论与数理统计</strong>。</li><li>参与<strong>ACM程序设计竞赛</strong>，获得<strong>省级一等奖</strong>。</li><li>担任班级学习委员，协助组织多场学术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏商业化策划",
+        "endDate": "2024-03",
+        "startDate": "2022-03",
+        "description": "<ul><li>深度参与<strong>《王者荣耀》</strong>商业化系统迭代与<strong>变现设计</strong>，负责<strong>道具商城</strong>、<strong>付费活动</strong>、<strong>订阅服务</strong>等核心模块的规划与优化。</li><li>主导设计并上线<strong>“荣耀战令”</strong>赛季通行证系统，通过精细化奖励路径和付费点设置，使系统上线首月付费用户渗透率提升<strong>15%</strong>，季度营收贡献超<strong>1亿元</strong>。</li><li>负责<strong>用户付费行为数据分析</strong>，利用<strong>A/B测试</strong>和<strong>漏斗分析</strong>，优化付费转化路径，使某核心礼包的购买转化率提升<strong>8%</strong>。</li><li>协同市场、运营团队制定<strong>商业化活动策略</strong>，成功策划并上线<strong>周年庆福利活动</strong>，活动期间DAU峰值增长<strong>10%</strong>，付费ARPU提升<strong>5%</strong>。</li><li>持续关注竞品商业化模式，分析市场趋势，提交<strong>商业化创新报告10余份</strong>，为产品后续迭代提供策略支持。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏商业化策划",
+        "endDate": "2022-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>商业化日常运营与活动设计，负责<strong>限时礼包</strong>、<strong>抽卡机制</strong>、<strong>用户分层运营</strong>等模块。</li><li>协助设计并上线<strong>春节限定皮肤抽奖活动</strong>，通过优化抽奖概率公示与保底机制，活动营收环比增长<strong>20%</strong>。</li><li>负责<strong>游戏内数据埋点需求梳理</strong>，与数据团队协作，构建<strong>商业化数据监控仪表盘</strong>，提升数据分析效率<strong>30%</strong>。</li><li>定期进行<strong>用户调研</strong>与<strong>竞品分析</strong>，提交<strong>商业化优化建议报告</strong>，为产品团队提供决策依据。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研休闲竞技手游《星际漂流者》商业化设计",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>独立开发一款基于物理引擎的休闲竞技手游，旨在探索轻度付费模式下的用户留存与变现潜力。</li><li><strong>个人角色：</strong>独立完成<strong>游戏核心玩法设计</strong>、<strong>商业化系统设计</strong>与<strong>数值平衡</strong>。</li><li><strong>项目执行：</strong><ul><li>设计<strong>多套内购礼包体系</strong>（新手礼包、周卡、月卡、成长基金），并基于<strong>付费分层</strong>策略进行定价。</li><li>设计<strong>赛季通行证系统</strong>，包含免费与付费两套奖励路径，并通过<strong>任务系统</strong>引导玩家活跃和付费。</li><li>设计<strong>广告变现策略</strong>，包括激励视频广告（观看获得道具/复活）、插屏广告（关卡失败后展示），优化广告展现频次与奖励。</li><li>进行<strong>付费数值模拟</strong>与<strong>经济系统平衡</strong>，确保游戏内虚拟货币的流通与消耗。</li></ul></li><li><strong>项目成果：</strong>完成商业化系统原型设计与文档输出，模拟数据显示，预期付费转化率可达<strong>3%</strong>，ARPU值预估为<strong><strong>5-8元</strong></strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "CFA一级证书",
+        "issuer": "CFA协会",
+        "description": "证明具备扎实的金融投资知识和分析能力。"
+      },
+      {
+        "date": "2021-12",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "证明具备新产品开发与管理领域的专业知识和实践能力。"
+      }
+    ]
+  }
+}

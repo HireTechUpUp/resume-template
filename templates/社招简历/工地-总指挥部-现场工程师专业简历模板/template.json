@@ -1,0 +1,138 @@
+{
+  "id": "1627",
+  "title": "工地“总指挥部”：现场工程师专业简历模板",
+  "description": "本模板专为现场工程师量身定制，突出其在工地管理、质量监督、进度控制、安全保障及成本优化方面的核心能力。设计简洁高效，强调项目经验和解决问题能力，助力您成为工地的“总指挥部”。适用于土木、建筑、施工等相关行业的各类现场工程师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-gongdi-zongzhihui-xianchang-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出项目管理与协调能力",
+    "强调质量、进度、安全、成本四大核心职责",
+    "优化排版，清晰展示技术专长与经验",
+    "预设解决现场问题案例模块",
+    "易于定制，快速匹配不同工地项目需求"
+  ],
+  "tags": [
+    "土木类",
+    "房地产",
+    "3-5年经验",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "现场工程师",
+  "experience": "不限",
+  "industry": "建筑/房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1627.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "优秀员工奖",
+        "issuer": "中建八局",
+        "description": "表彰在项目管理和技术创新方面的突出贡献"
+      },
+      {
+        "date": "2017-09",
+        "title": "校级奖学金",
+        "issuer": "同济大学",
+        "description": "在校期间学习成绩优异，综合表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "138-8888-8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "施工组织",
+          "进度控制",
+          "成本控制",
+          "质量管理",
+          "安全管理"
+        ],
+        "category": "工程管理"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "Revit (BIM)",
+          "Project",
+          "Office Suite"
+        ],
+        "category": "软件应用"
+      },
+      {
+        "items": [
+          "结构识图",
+          "工程测量",
+          "材料力学",
+          "施工技术"
+        ],
+        "category": "专业技能"
+      },
+      {
+        "items": [
+          "团队协作",
+          "沟通协调",
+          "问题解决",
+          "风险管理"
+        ],
+        "category": "软实力"
+      }
+    ],
+    "summary": "资深现场工程师，拥有<strong>5年</strong>以上建筑施工及项目管理经验，精通施工现场的<strong>质量、进度、安全与成本控制</strong>。擅长协调多方资源，解决复杂技术难题，确保工程项目高效、高质量完成。致力于将工程管理理论与实践相结合，推动项目顺利交付，实现卓越的工程效益。",
+    "education": [
+      {
+        "major": "土木工程",
+        "degree": "学士",
+        "school": "同济大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修结构力学、工程测量、建筑施工等核心课程，成绩优异。</li><li>参与校级科研项目“基于BIM技术的施工进度管理优化研究”，负责数据收集与模型构建。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次校级奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "现场工程师",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>作为核心成员，深度参与<strong>总建筑面积达20万平方米的超高层综合体项目</strong>，负责主体结构、幕墙及机电安装全过程管理，确保项目顺利推进。</li><li>严格执行并监督施工质量标准，成功将项目<strong>一次性验收合格率提升至98%</strong>，有效降低返工率<strong>10%</strong>。</li><li>精细化管理施工进度，通过优化施工方案和资源调配，使项目关键节点<strong>提前5天完成</strong>，整体进度<strong>提前7%</strong>。</li><li>全面负责现场安全管理，主导制定并实施多项安全生产规章制度，<strong>实现项目零重大安全事故</strong>，确保工人生命财产安全。</li><li>有效掌控项目成本，通过材料优化和供应商谈判，<strong>节约工程总成本约3%</strong>，为公司创造额外利润约<strong>XX万元</strong>。</li><li>作为工地“总指挥部”核心成员，高效协调建设单位、监理单位、施工单位及分包商，解决现场<strong>超过100项</strong>技术难题和交叉作业冲突，保障项目高效协同。</li><li>引入并推广<strong>BIM技术</strong>在现场施工中的应用，提升图纸会审效率<strong>15%</strong>，减少设计变更引发的工期延误<strong>20%</strong>。</li></ul>",
+        "organization": "中建八局"
+      },
+      {
+        "type": "project",
+        "title": "智慧工地管理系统应用项目",
+        "endDate": "2023-08",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为提升施工现场管理效率与数据透明度，公司决定引入智慧工地管理系统。</li><li><strong>个人角色：</strong> 核心实施工程师，负责系统在项目现场的落地、调试与推广。</li><li><strong>项目执行：</strong> <ul><li>负责现场传感器、摄像头的选型、安装与调试，确保数据采集的准确性与稳定性。</li><li>培训现场管理人员与工人使用系统，包括安全巡检、进度汇报、材料管理等模块，培训覆盖率达<strong>95%</strong>。</li><li>根据项目实际需求，提出系统优化建议<strong>10余条</strong>，并与开发团队协作实现定制化功能。</li></ul></li><li><strong>项目成果：</strong> <ul><li>系统上线后，施工进度汇报效率提升<strong>30%</strong>，材料出入库管理准确率提升至<strong>99%</strong>。</li><li>通过实时监控与数据分析，成功预警并规避潜在安全风险<strong>5次</strong>，有效提升了现场安全管理水平。</li><li>项目管理决策的科学性显著提升，为公司后续项目推广智慧工地模式提供了宝贵经验。</li></ul></li></ul>",
+        "organization": "中建八局"
+      },
+      {
+        "type": "internship",
+        "title": "施工助理",
+        "endDate": "2018-09",
+        "startDate": "2018-07",
+        "description": "<ul><li>协助现场工程师进行施工图纸审核与现场放线，确保施工精度符合设计要求。</li><li>参与日常施工日志的记录与整理，学习工程项目的基础管理流程。</li><li>协助进行材料进场验收与质量抽检，熟悉建筑材料的检验标准。</li><li>在工程师指导下，参与钢筋绑扎、混凝土浇筑等关键工序的质量检查，培养了严谨细致的工作态度。</li></ul>",
+        "organization": "上海建工集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "一级建造师 (建筑工程)",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": "具备国家认可的建筑工程项目管理资格"
+      },
+      {
+        "date": "2020-10",
+        "name": "PMP (项目管理专业人士)",
+        "issuer": "Project Management Institute (PMI)",
+        "description": "掌握国际认可的项目管理知识体系和实践方法"
+      }
+    ]
+  }
+}

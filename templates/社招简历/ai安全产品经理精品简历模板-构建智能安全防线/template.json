@@ -1,0 +1,162 @@
+{
+  "id": "1502",
+  "title": "AI安全产品经理精品简历模板：构建智能安全防线",
+  "description": "本AI安全产品经理简历模板专为有意在人工智能安全领域深耕的专业人士设计。模板布局清晰、重点突出，旨在有效展示您在AI产品规划、安全策略制定、风险评估与解决方案落地等方面的核心能力与项目经验。适用于追求创新与挑战的AI安全产品经理，助您在竞争激烈的市场中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-ai-anquan-chanpin-jingpin-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI安全专业技能模块：突出算法安全、数据隐私、攻防对抗经验",
+    "项目经验重点呈现：强调AI安全项目成果与商业价值",
+    "技术与管理双重能力展示：平衡产品、技术与团队协作能力",
+    "适配最新AI行业趋势：融入AIGC、大模型安全等前沿概念",
+    "专业设计与排版：确保简历视觉专业性与阅读流畅性"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AI安全产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1502.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间学业成绩优异、综合素质突出、社会实践贡献显著的毕业生。"
+      },
+      {
+        "date": "2020-09",
+        "title": "研究生一等奖学金",
+        "issuer": "清华大学",
+        "description": "基于学术成绩、科研表现及综合评价，连续两年获得此项荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+1 (555) 123-4567",
+      "location": "Beijing, China"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品路线图",
+          "PRD撰写",
+          "用户体验设计",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "模型鲁棒性",
+          "对抗性攻击",
+          "数据隐私保护",
+          "联邦学习",
+          "差分隐私",
+          "可解释AI"
+        ],
+        "category": "AI安全"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Git",
+          "Jira",
+          "Confluence",
+          "Figma"
+        ],
+        "category": "技术栈"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Kanban",
+          "跨团队协作",
+          "风险管理",
+          "Gantt图"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "网络安全",
+          "数据合规",
+          "信息安全标准",
+          "AI伦理",
+          "大数据安全"
+        ],
+        "category": "领域知识"
+      }
+    ],
+    "summary": "资深AI安全产品经理，拥有<strong>5年+</strong>在<strong>人工智能安全</strong>和<strong>数据隐私保护</strong>领域的深厚经验。擅长将复杂的安全技术转化为用户友好的产品功能，主导过多个<strong>AI模型安全</strong>、<strong>数据合规</strong>和<strong>隐私计算</strong>产品的设计与落地。精通需求分析、产品规划、跨团队协作及市场推广，致力于构建<strong>安全、可靠、负责任的AI产品生态</strong>，为企业创造卓越的<strong>安全价值</strong>与<strong>商业增长</strong>。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、网络安全等课程，深入研究<strong>AI算法安全</strong>与<strong>隐私保护技术</strong>。</li><li>参与多项国家级科研项目，在<strong>对抗性攻击防御</strong>和<strong>联邦学习安全</strong>领域发表学术论文<strong>2篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“研究生一等奖学金”</strong>，连续<strong>2年</strong>获得国家级奖学金。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件工程、数据结构、算法设计等基础课程，为后续AI安全产品工作奠定坚实基础。</li><li>参与<strong>“智能校园安防系统”</strong>项目开发，负责前端模块设计与实现，提升系统响应速度<strong>15%</strong>。</li><li>获得<strong>“校级优秀学生干部”</strong>称号，并连续<strong>3年</strong>获得校级奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI安全产品经理",
+        "endDate": "2024-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导设计并上线<strong>“AI模型安全评估平台”</strong>，集成了<strong>对抗样本检测</strong>、<strong>模型鲁棒性评估</strong>及<strong>可解释性分析</strong>功能，有效发现并修复<strong>30+</strong>高风险模型漏洞，提升模型安全水平<strong>25%</strong>。</li><li>负责<strong>“数据隐私计算产品”</strong>的迭代优化，引入<strong>联邦学习</strong>与<strong>差分隐私技术</strong>，支撑多业务线在保护用户隐私前提下的数据协作，项目上线后数据流通效率提升<strong>20%</strong>，同时确保<strong>数据合规性达到100%</strong>。</li><li>制定并推动<strong>AI产品安全开发生命周期（AI-SDLC）</strong>流程落地，将安全审计前置到模型设计阶段，使安全漏洞检出率提升<strong>40%</strong>，降低后期修复成本<strong>15%</strong>。</li><li>与工程、算法、法务团队紧密协作，完成了<strong>大模型安全风险评估体系</strong>的构建与实施，为公司核心AI产品提供了<strong>全面的安全保障</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI安全产品经理",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>“内容安全审核系统”</strong>的AI安全模块设计，引入<strong>图像识别</strong>和<strong>自然语言处理</strong>中的安全对抗技术，有效识别并拦截<strong>99%</strong>的违规内容，显著降低人工审核压力<strong>30%</strong>。</li><li>参与<strong>“用户数据脱敏与匿名化服务”</strong>产品的需求分析与原型设计，结合业务场景落地多种脱敏策略，保障了<strong>亿级用户数据</strong>的隐私安全，通过<strong>国家网络安全等级保护三级测评</strong>。</li><li>组织并实施<strong>内部AI安全培训</strong>，提升团队成员对<strong>AI伦理</strong>、<strong>数据偏见</strong>和<strong>模型公平性</strong>的认知水平，培训覆盖<strong>200+</strong>研发人员，有效降低<strong>10%</strong>的潜在合规风险。</li><li>通过市场调研与竞品分析，撰写<strong>“AI安全行业趋势报告”</strong>，为公司未来产品战略规划提供了重要参考，部分建议被采纳并纳入<strong>年度产品路线图</strong>。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "基于区块链的隐私保护AI训练平台",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统集中式AI训练中数据隐私泄露和模型安全问题，设计并开发一种结合区块链和联邦学习的隐私保护AI训练平台。</li><li><strong>个人角色：</strong>项目负责人，主导系统架构设计、核心算法选型与实现。</li><li><strong>项目成果：</strong><ul><li>设计并实现了基于<strong>联盟链</strong>的数据共享与模型更新机制，确保数据源的<strong>可追溯性与不可篡改性</strong>。</li><li>集成了<strong>联邦学习算法</strong>，在不暴露原始数据的前提下，实现多方协同训练AI模型，模型精度损失控制在<strong>1%以内</strong>。</li><li>通过实验验证，平台在保障数据隐私的同时，模型训练效率提升<strong>15%</strong>，安全性能通过<strong>多轮渗透测试</strong>。</li><li>该项目成果在<strong>CCF A类会议</strong>上发表论文，并获得<strong>“优秀毕业论文”</strong>荣誉。</li></ul></li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "CISP-PMP (注册信息安全专业人员-产品管理)",
+        "issuer": "中国信息安全测评中心",
+        "description": "证明在信息安全产品管理领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2019-08",
+        "name": "OCP (Oracle Certified Professional)",
+        "issuer": "Oracle",
+        "description": "证明在Oracle数据库管理方面的专业技能。"
+      }
+    ]
+  }
+}

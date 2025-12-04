@@ -1,0 +1,159 @@
+{
+  "id": "2323",
+  "title": "软件测试工程师简历模板：专业高效，助力你斩获Offer",
+  "description": "这份软件测试工程师简历模板专为求职者设计，版面简洁专业，重点突出测试技能、项目经验和质量保障能力。能有效帮助你在众多简历中脱颖而出，直观展现你的核心竞争力，适用于各类软件测试岗位的求职。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-ruanjian-ceshi-gongchengshi-jianli-muban-zhuanye-gaoxiao-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出测试技能与工具掌握",
+    "强化项目经验及成果量化",
+    "优化排版，清晰展现逻辑思维",
+    "适应不同经验水平测试岗位"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "软件测试工程师",
+  "experience": "不限",
+  "industry": "IT互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2323.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在软件测试领域的技术贡献和项目交付中的突出表现"
+      },
+      {
+        "date": "2022-06",
+        "title": "技术创新奖",
+        "issuer": "字节跳动",
+        "description": "因在自动化测试框架的搭建和推广应用中的创新性工作而获得此奖项"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "JMeter",
+          "Postman",
+          "Fiddler",
+          "Charles"
+        ],
+        "category": "测试工具与框架"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Shell",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "功能测试",
+          "性能测试",
+          "自动化测试",
+          "接口测试",
+          "安全测试",
+          "白盒测试",
+          "黑盒测试"
+        ],
+        "category": "测试方法与理论"
+      },
+      {
+        "items": [
+          "Jira",
+          "禅道",
+          "Git",
+          "Jenkins",
+          "Scrum",
+          "Agile"
+        ],
+        "category": "缺陷管理与项目管理"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "操作系统与数据库"
+      }
+    ],
+    "summary": "资深软件测试工程师，具备<strong>3年+</strong>的Web、App、API测试经验。精通测试流程、缺陷管理及自动化测试框架的搭建与维护。擅长通过<strong>性能测试</strong>、<strong>安全测试</strong>确保产品质量与用户体验。致力于运用技术提升测试效率，保障软件产品高质量交付。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大���",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>软件测试理论与实践</strong>、<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong></li><li>参与实验室科研项目，提升了<strong>问题解决</strong>和<strong>团队协作</strong>能力</li><li>获得<strong>优秀毕业生</strong>称号</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>专业排名<strong>前10%</strong>，连续三年获得<strong>校级奖学金</strong></li><li>积极参与各类编程竞赛，获得<strong>ACM程序设计大赛二等奖</strong></li><li>扎实的计算机科学基础知识，为后续深入研究奠定基础</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级软件测试工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导并优化了<strong>A/B测试</strong>流程，通过精准测试保障了<strong>10+</strong>个增长策略的稳定上线，有效提升了<strong>用户转化率3%</strong>。</li><li>负责Web端和App端的<strong>功能测试</strong>、<strong>兼容性测试</strong>、<strong>性能测试</strong>和<strong>安全测试</strong>，确保产品在多平台、高并发下的稳定运行，累计发现并推动修复<strong>500+</strong>高优先级缺陷，保障了系统<strong>99.9%</strong>的线上稳定性。</li><li>主导搭建并维护了基于<strong>Selenium</strong>和<strong>Appium</strong>的自动化测试框架，实现核心业务流程的自动化覆盖率达到<strong>80%</strong>，将回归测试周期从<strong>3天缩短至4小时</strong>，效率提升<strong>90%</strong>。</li><li>开发并实施了<strong>接口自动化测试平台</strong>，采用<strong>Python + Requests + pytest</strong>技术栈，覆盖<strong>200+</strong>核心API接口，接口缺陷发现率提升<strong>25%</strong>，显著降低了开发联调成本。</li><li>通过深度分析线上用户反馈和崩溃日志，识别潜在质量风险，并提出改进建议，协助产品团队优化用户体验，用户满意度提升<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统测试平台",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对智能推荐系统测试的复杂性与挑战，自主设计并开发了一套<strong>智能推荐系统测试平台</strong>。</li><li>通过模拟用户行为和数据流，实现了对推荐算法的<strong>准确性</strong>、<strong>多样性</strong>、<strong>实时性</strong>进行验证，并成功发现<strong>15+</strong>逻辑缺陷和数据偏差问题。</li><li>引入<strong>机器学习</strong>技术，对推荐结果进行<strong>自动化评估</strong>和<strong>异常检测</strong>，将测试效率提升<strong>40%</strong>，同时保证了测试结果的客观性。</li><li>平台支持<strong>可视化报告</strong>生成，详细展示测试过程和结果，为算法优化提供了<strong>强有力的数据支持</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "电商平台性能优化项目",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心测试人员，参与电商平台<strong>“双十一”大促</strong>的性能优化项目，负责<strong>高并发场景</strong>下的系统性能瓶颈分析与测试。</li><li>使用<strong>JMeter</strong>设计并执行了<strong>10万并发用户</strong>的压力测试，识别出数据库连接池、缓存机制和CDN配置等关键性能瓶颈。</li><li>提供详细的性能报告和优化建议，协助开发团队进行针对性优化，最终使核心交易链路的响应时间缩短<strong>30%</strong>，成功支撑了<strong>亿级交易量</strong>的峰值请求。</li><li>通过<strong>链路追踪</strong>和<strong>日志分析</strong>，精准定位并解决了<strong>5+</strong>个并发死锁问题，确保了交易系统的稳定性。</li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "软件测试工程师（高级）",
+        "issuer": "中国软件测试认证委员会"
+      },
+      {
+        "date": "2022-03",
+        "name": "ISTQB Certified Tester Advanced Level",
+        "issuer": "ISTQB"
+      }
+    ]
+  }
+}

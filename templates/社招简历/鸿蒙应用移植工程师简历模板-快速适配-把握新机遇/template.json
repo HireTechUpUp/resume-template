@@ -1,0 +1,156 @@
+{
+  "id": "1681",
+  "title": "鸿蒙应用移植工程师简历模板：快速适配，把握新机遇",
+  "description": "本模板专为鸿蒙应用移植工程师量身定制，突出展示您在跨平台应用开发、系统适配、性能优化等方面的核心能力。结构清晰，重点突出项目经验和技术栈，助您在鸿蒙生态崛起之际，快速获得心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-hongmeng-yingyong-yizhi-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出鸿蒙生态技能，快速吸引招聘方",
+    "强调跨平台移植经验，展现技术广度",
+    "优化项目描述，量化移植成果",
+    "适配最新鸿蒙OS技术栈，紧跟行业趋势",
+    "简洁专业设计，提升简历可读性"
+  ],
+  "tags": [
+    "鸿蒙开发工程师",
+    "程序员简历",
+    "跳槽简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "鸿蒙应用移植工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1681.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在产品开发和团队协作中的突出贡献。"
+      },
+      {
+        "date": "2017-11",
+        "title": "ACM国际大学生程序设计竞赛区域赛一等奖",
+        "issuer": "ACM ICPC组委会",
+        "description": "在团队协作和算法问题解决能力方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "深圳市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Kotlin",
+          "TypeScript",
+          "C/C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Android SDK",
+          "HarmonyOS SDK",
+          "Jetpack Compose",
+          "ArkUI",
+          "跨平台开发"
+        ],
+        "category": "移动开发"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Git",
+          "Gradle",
+          "DevEco Studio",
+          "Android Studio"
+        ],
+        "category": "框架与工具"
+      },
+      {
+        "items": [
+          "性能优化",
+          "UI/UX设计",
+          "并发编程",
+          "数据结构与算法"
+        ],
+        "category": "技术领域"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "团队协作",
+          "问题解决",
+          "需求分析"
+        ],
+        "category": "其他能力"
+      }
+    ],
+    "summary": "资深软件开发工程师，专注于移动应用开发领域，拥有扎实的Android/iOS开发基础及丰富的项目经验。熟练掌握HarmonyOS开发框架与生态，具备将现有应用高效移植至鸿蒙平台的实战能力，尤其��长性能优化与用户体验提升。具备优秀的学习能力和问题解决能力，致力于为鸿蒙生态的繁荣贡献力量。",
+    "education": [
+      {
+        "major": "软件工程",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修软件工程、移动应用开发、数据结构与算法、操作系统等核心课程。</li><li>参与多项校级科研项目，提升了软件架构设计与系统集成能力。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "武汉大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习了计算机科学基础理论，包括编程语言、数据库、计算机网络等。</li><li>积极参与ACM程序设计竞赛，培养了高效的问题解决能力与团队协作精神。</li><li>获得<strong>“国家励志奖学金”</strong>及<strong>“优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级Android开发工程师",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心产品的Android客户端开发与优化，该产品日活跃用户超过<strong>1亿</strong>，负责新功能开发、性能调优和架构升级。</li><li>主导用户增长模块的迭代，通过A/B测试和数据驱动优化，使次日留存率提升<strong>8%</strong>，用户转化率提高<strong>12%</strong>。</li><li>负责应用性能监控与优化，成功将启动时间缩短<strong>15%</strong>，内存占用降低<strong>10%</strong>，显著提升用户体验。</li><li>积极探索<strong>HarmonyOS生态</strong>，参与内部技术分享与预研项目，为未来应用移植积累经验。</li><li>指导初级工程师，提升团队整体开发效率和代码质量，团队人均代码提交量提升<strong>20%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "HarmonyOS应用移植与适配项目",
+        "endDate": "2024-02",
+        "startDate": "2023-11",
+        "description": "<ul><li>背景：为深入了解HarmonyOS开发与移植流程，选取一款现有Android应用（开源新闻阅读器）进行<strong>HarmonyOS原生化移植</strong>。</li><li>角色：独立开发者，负责从技术选型、架构设计到具体实现与测试的全流程。</li><li>过程：<ul><li>深入学习HarmonyOS开发文档和DevEco Studio工具链，理解其独特架构（Ability、UI Ability等）。</li><li>将Android应用的UI层和业务逻辑层逐步迁移至HarmonyOS，处理UI组件差异与生命周期管理。</li><li>对数据存储、网络请求等模块进行适配，确保功能一致性。</li><li>针对不同设备形态（手机、平板）进行UI适配与布局优化，实现<strong>多端协同</strong>。</li></ul></li><li>成果：成功将Android应用移植至HarmonyOS，实现了<strong>95%</strong>的功能还原，并针对鸿蒙特性进行了部分优化，如卡片服务集成，提升了用户便捷性。项目代码结构清晰，可维护性强，为后续商业应用移植提供了实践经验。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "开源项目贡献者",
+        "endDate": "2023-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>积极参与多个GitHub上的移动开发相关开源项目，贡献代码和提出改进建议。</li><li>主要参与了第三方库的Bug修复和功能增强，累计提交<strong>15+</strong>个Pull Request并被合并。</li><li>通过社区协作，提升了代码规范、版本控制（Git）和团队协作能力。</li></ul>",
+        "organization": "GitHub社区"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-10",
+        "name": "华为HarmonyOS应用开发高级工程师认证",
+        "issuer": "华为技术有限公司",
+        "description": "证明具备HarmonyOS应用架构设计、开发、调试和性能优化能力。"
+      },
+      {
+        "date": "2019-05",
+        "name": "Oracle认证Java程序员（OCPJP）",
+        "issuer": "Oracle",
+        "description": "证明扎实的Java编程语言基础和面向对象设计能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "2193",
+  "title": "985名校背景-数据仓库工程师求职优选简历模板",
+  "description": "本模板专为985高校背景的数据仓库工程师量身定制，突出名校教育背景和扎实技术能力。版面专业简洁，重点强调项目经验、数据建模能力和SQL优化技能，助力您在众多求职者中脱颖而出，获得心仪的数据仓库职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-985-shuju-cangku-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出985名校教育背景",
+    "强化数据仓库项目经验展示",
+    "优化数据建模与ETL流程描述",
+    "强调SQL优化与大数据技术栈",
+    "专业排版，易于HR快速筛选"
+  ],
+  "tags": [
+    "互联网",
+    "程序员简历",
+    "数据分析师"
+  ],
+  "primaryTag": "互联网",
+  "position": "数据仓库工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2193.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "一等学业奖学金",
+        "issuer": "华中科技大学",
+        "description": "表彰在校期间优秀的学习成绩和综合表现"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "授予在学业、科研和社会实践中表现突出的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Hadoop",
+          "Spark",
+          "Hive",
+          "Kafka",
+          "Doris",
+          "Flink"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "ClickHouse",
+          "SQL Server"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Scala",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "数据建模",
+          "ETL",
+          "数据治理",
+          "数据质量",
+          "OLAP"
+        ],
+        "category": "数据仓库"
+      },
+      {
+        "items": [
+          "AWS",
+          "阿里云",
+          "Hadoop生态云服务"
+        ],
+        "category": "云平台"
+      }
+    ],
+    "summary": "资深数据仓库工程师，专注于大数据平台架构设计、ETL流程优化与数据模型构建，具备深厚的数据治理与性能调优经验。精通Hadoop、Spark、Hive等主流大数据技术栈，擅长运用SQL、Python进行数据处理与分析，致力于通过数据驱动业务增长，实现数据资产的最大化价值。期望在创新型企业中持续深耕数据领域，迎接新的技术挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>数据库系统原理</strong>、<strong>大数据技术</strong>、<strong>分布式系统</strong>、<strong>机器学习</strong>等。</li><li>参与多项科研项目，深入研究<strong>数据挖掘</strong>与<strong>并行计算</strong>，打下坚实的理论基础。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>专业学习<strong>软件开发流程</strong>、<strong>面向对象设计</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>等核心课程。</li><li>在校期间积极参与各类编程竞赛与创新项目，培养了扎实的<strong>编程能力</strong>与<strong>解决问题能力</strong>。</li><li>荣获<strong>“校级优秀学生干部”</strong>，多次获得<strong>校级奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级数据仓库工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>负责核心业务<strong>数据仓库</strong>的整体架构设计、模型优化与迭代升级，支持日均<strong>10TB+</strong>增量数据处理，确保数据质量与时效性。</li><li>主导构建标签平台，通过标准化标签体系赋能业务，提升用户画像精准度<strong>20%</strong>，支持营销活动转化率提升<strong>15%</strong>。</li><li>优化<strong>ETL</strong>流程与调度系统，将数据延迟从<strong>30分钟</strong>缩短至<strong>5分钟</strong>以内，提升数据链路稳定性<strong>25%</strong>。</li><li>引入<strong>Doris OLAP</strong>引擎，重构核心报表查询链路，使复杂报表查询响应时间从<strong>数分钟</strong>降低到<strong>秒级</strong>，提升分析效率<strong>30%</strong>。</li><li>参与数据治理体系建设，推动数据标准落地，降低数据口径不一致问题<strong>40%</strong>，提升数据资产可用性。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "work",
+        "title": "数据仓库工程师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与搭建企业级<strong>数据中台</strong>，负责数据接入、清洗、转换与加载，累计处理数据量超过<strong>5PB</strong>。</li><li>设计并实现金融业务线数据模型（如交易、风控、客户），支持报表系统与数据分析需求，确保数据一致性与准确性。</li><li>使用<strong>Hive SQL</strong>、<strong>Spark SQL</strong>开发<strong>ETL</strong>任务，优化慢查询，将核心业务指标计算时间缩短<strong>15%</strong>。</li><li>负责数据质量监控与异常处理，通过自动化脚本及时发现并解决数据传输与存储问题，保障数据链路健康运行。</li><li>协助业务方进行数据需求分析，提供数据查询与报表支持，累计完成<strong>50+</strong>项数据需求。</li></ul>",
+        "organization": "某大型金融科技公司"
+      },
+      {
+        "type": "project",
+        "title": "基于大数据平台的实时推荐系统",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>项目背景：针对电商平台用户行为数据，构建一套能够实时响应用户偏好的商品推荐系统。</li><li>个人角色：核心开发人员，负责数据管道设计与推荐算法实现。</li><li>技术栈：<strong>Kafka</strong>（实时数据采集）、<strong>Spark Streaming</strong>（实时处理）、<strong>HDFS</strong>（数据存储）、<strong>Hive</strong>（离线分析）、<strong>ALS算法</strong>（推荐模型）。</li><li>项目价值：设计并实现了基于用户行为的实时特征工程，将推荐准确率提升<strong>10%</strong>。系统部署后，模拟环境下用户点击率提升<strong>8%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "企业级数据治理平台设计与实现",
+        "endDate": "2020-01",
+        "startDate": "2019-09",
+        "description": "<ul><li>项目背景：模拟企业数据治理需求，设计并实现一个涵盖元数据管理、数据质量、数据血缘追踪等功能的原型平台。</li><li>个人角色：项目负责人，负责整体架构设计与核心模块开发。</li><li>技术栈：<strong>Python</strong>、<strong>Django</strong>（后端）、<strong>Vue.js</strong>（前端）、<strong>MySQL</strong>（元数据存储）。</li><li>项目价值：构建了可扩展的元数据采集与管理模块，实现了数据血缘的可视化追踪，为未来企业级数据治理提供了理论与技术验证，原型系统功能覆盖率达<strong>80%</strong>。</li></ul>",
+        "organization": "课程设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大数据平台工程师认证",
+        "issuer": "华为云",
+        "description": "证明具备大数据平台规划、建设、运维和优化能力"
+      },
+      {
+        "date": "2021-01",
+        "name": "Python数据分析师认证",
+        "issuer": "国家人社部",
+        "description": "证明具备使用Python进行数据清洗、建模、可视化及分析的能力"
+      }
+    ]
+  }
+}

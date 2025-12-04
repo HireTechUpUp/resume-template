@@ -1,0 +1,144 @@
+{
+  "id": "654",
+  "title": "电商产品经理专属：打造高转化率的商城产品经理简历模板",
+  "description": "专为商城产品经理量身定制的简历模板，突出电商平台产品规划、运营、数据分析和用户增长能力。模板结构清晰，重点突出项目经验和成就，助力您在激烈的市场竞争中脱颖而出，获得心仪的电商产品经理职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-shangcheng-chanpin-jingli-zhuan%20Shu-jianli-muban-preview.jpg",
+  "category": "电商产品",
+  "features": [
+    "突出电商产品经理核心能力",
+    "强调数据驱动的决策能力",
+    "优化项目经验展示方式",
+    "简洁专业的设计风格",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "产品经理",
+    "产品经理简历",
+    "电商行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "商城产品经理",
+  "experience": "不限",
+  "industry": "电商行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/654.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "荣获校级优秀毕业生称号"
+      },
+      {
+        "date": "2019-09",
+        "title": "学业奖学金 一等",
+        "issuer": "上海交通大学",
+        "description": "在校期间多次获得学业奖学金"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "产品设计",
+          "PRD撰写",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "商城系统",
+          "用户增长",
+          "转化率优化",
+          "GMV提升",
+          "会员体系",
+          "营销策略"
+        ],
+        "category": "电商业务"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "GA",
+          "数据埋点",
+          "A/B测试",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "Jira",
+          "Confluence",
+          "Visio",
+          "XMind"
+        ],
+        "category": "工具使用"
+      }
+    ],
+    "summary": "资深商城产品经理，擅长电商平台产品规划、设计与优化，具备从0到1搭建和迭代商城系统的丰富经验。精通用户需求分析、竞品研究和数据驱动的产品决策，致力于通过精细化运营提升用户体验和商业价值。熟悉电商全链路业务，具备卓越的跨部门沟通协调能力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法设计与分析、数据库系统、操作系统、软件工程、人工智能</li><li>参与校级科研项目“基于深度学习的电商推荐系统研究”，负责数据预处理及模型评估部分，相关研究成果发表于核心期刊。</li><li>荣获“优秀毕业生”称号，并多次获得学业奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>负责公司核心<strong>电商平台</strong>的用户增长和转化率提升，主导<strong>商品详情页</strong>、<strong>购物车</strong>、<strong>订单结算</strong>等核心流程的迭代优化，使转化率提升<strong>12%</strong>，客单价提升<strong>8%</strong>。</li><li>主导设计并上线了<strong>个性化推荐系统</strong>，通过A/B测试验证，点击率提升<strong>15%</strong>，GMV增长<strong>5%</strong>。</li><li>负责<strong>商城后台管理系统</strong>的功能规划与优化，提升运营效率<strong>20%</strong>，降低人工操作失误率。</li><li>通过<strong>用户调研</strong>、<strong>数据分析</strong>、<strong>竞品分析</strong>，持续挖掘用户痛点和市场机会，撰写高质量产品需求文档（PRD）和原型图。</li><li>协调研发、设计、运营、测试等团队，确保项目高质量按时交付，管理项目超过<strong>10</strong>个。</li></ul>",
+        "organization": "某知名电商公司"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与公司<strong>新零售业务</strong>线的<strong>商城系统从0到1</strong>搭建，负责<strong>商品管理</strong>、<strong>营销活动</strong>、<strong>会员体系</strong>等模块的产品设计。</li><li>独立完成<strong>用户画像</strong>构建和<strong>用户行为路径分析</strong>，为产品迭代提供数据支持。</li><li>与技术团队紧密合作，确保产品功能的技术可行性和实现效率，推动<strong>首个版本</strong>成功上线，用户满意度达<strong>90%</strong>。</li><li>负责收集用户反馈并进行产品优化，迭代<strong>3</strong>个主要版本，用户留存率提升<strong>7%</strong>。</li></ul>",
+        "organization": "某互联网科技公司"
+      },
+      {
+        "type": "project",
+        "title": "智能导购小程序",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>独立设计并开发基于微信小程序的<strong>智能导购应用</strong>，通过问答形式为用户推荐商品。</li><li>负责产品原型、UI设计、前后端开发及部署，采用<strong>Python</strong>、<strong>Flask</strong>、<strong>MySQL</strong>技术栈。</li><li>实现商品分类、搜索和智能匹配功能，用户反馈良好，累计用户数超过<strong>1000</strong>人。</li><li>通过此项目，深化了对<strong>电商产品设计</strong>、<strong>用户体验</strong>及<strong>全栈开发</strong>的理解。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "通过全球产品开发与管理专业人士认证"
+      },
+      {
+        "date": "2023-08",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "美国项目管理协会（PMI）",
+        "description": "获得国际认可的项目管理专业资质"
+      }
+    ]
+  }
+}

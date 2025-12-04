@@ -1,0 +1,141 @@
+{
+  "id": "1184",
+  "title": "游戏编辑器设计师专业简历模板：打造你的游戏世界",
+  "description": "本专业简历模板专为游戏编辑器设计师量身定制，突出你在游戏设计、工具开发和用户体验方面的核心能力。模板结构清晰，强调项目经验、技术栈和对游戏生命周期的理解，助你精准匹配顶级游戏公司职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-youxi-bianjiqi-shejishi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出游戏项目和编辑器开发经验",
+    "强调设计工具和技术栈应用",
+    "优化作品集展示空间",
+    "适配游戏行业前沿趋势",
+    "易于定制，快速生成专业简历"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏编辑器设计师",
+  "experience": "未指定",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1184.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度技术创新奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在游戏编辑器自动化工具开发方面的突出贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学业表现、科研成果及社会实践方面均表现卓越的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 4/5",
+          "编辑器扩展",
+          "Shader Graph",
+          "C++",
+          "C#"
+        ],
+        "category": "游戏引擎与工具"
+      },
+      {
+        "items": [
+          "关卡设计",
+          "玩法设计",
+          "脚本编写",
+          "数据驱动",
+          "原型开发"
+        ],
+        "category": "游戏设计与制作"
+      },
+      {
+        "items": [
+          "Python",
+          "Git",
+          "SVN",
+          "敏捷开发",
+          "需求分析"
+        ],
+        "category": "软件工程与开发"
+      },
+      {
+        "items": [
+          "人机交互",
+          "用户体验设计",
+          "流程优化",
+          "团队协作",
+          "沟通协调"
+        ],
+        "category": "跨领域能力"
+      }
+    ],
+    "summary": "资深游戏编辑器设计师，精通多款主流游戏引擎与编辑器工具，具备扎实的关卡设计、玩法设计与脚本编写能力。擅长将复杂系统转化为高效易用的编辑器功能，通过创新的设计理念和严谨的执行力，驱动游戏开发效率提升与用户体验优化。致力于在游戏编辑器设计领域持续深耕，为团队带来卓越的生产力工具。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>游戏设计原理</strong>、<strong>图形学</strong>、<strong>人机交互</strong>、<strong>软件工程</strong>等</li><li>参与<strong>国家级科研项目</strong>“分布式游戏引擎架构研究”，负责<strong>编辑器模块</strong>设计与实现</li><li>获得“<strong>优秀毕业生</strong>”称号及<strong>一等学业奖学金</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏编辑器设计师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>《王者荣耀》</strong>编辑器工具链的迭代与优化，包括<strong>关卡编辑器</strong>、<strong>技能编辑器</strong>、<strong>剧情编辑器</strong>等核心模块的设计与功能实现</li><li>主导开发<strong>基于数据驱动的自动化关卡生成工具</strong>，将新地图创建周期缩短<strong>30%</strong>，提升<strong>关卡设计师</strong>工作效率<strong>25%</strong>以上</li><li>设计并实现了<strong>可视化脚本编程系统</strong>，使策划人员无需编写代码即可实现复杂游戏逻辑，减少程序开发依赖<strong>40%</strong></li><li>参与<strong>引擎底层工具接口</strong>定义与规范制定，确保编辑器与引擎核心模块的无缝集成，降低<strong>BUG率15%</strong></li><li>通过用户调研与反馈收集，持续优化编辑器易用性与稳定性，用户满意度提升<strong>20%</strong></li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "跨平台游戏编辑器原型开发",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>独立设计并实现了一款<strong>基于Unity和Unreal Engine的跨平台游戏编辑器原型</strong>，旨在简化多引擎项目管理与资源共享</li><li>开发了<strong>模块化组件系统</strong>，支持<strong>拖拽式界面构建</strong>与<strong>实时预览</strong>，提升原型开发效率<strong>50%</strong></li><li>集成了<strong>Git版本控制系统</strong>，实现团队协作下的资源同步与冲突解决，确保项目迭代的顺畅进行</li><li>该原型在行业技术交流会上获得高度评价，被认为具有<strong>前瞻性与实用性</strong></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "游戏编辑器设计实习生",
+        "endDate": "2020-12",
+        "startDate": "2020-07",
+        "description": "<ul><li>协助团队进行<strong>《阴阳师》</strong>编辑器工具的日常维护与功能测试，发现并提交<strong>20+</strong>个<strong>UI/UX缺陷</strong></li><li>参与<strong>新版资源管理系统</strong>的需求分析与原型设计，优化资源导入导出流程，提升效率<strong>10%</strong></li><li>负责编写<strong>编辑器使用文档</strong>与<strong>教程</strong>，帮助新入职的策划和美术快速上手，缩短学习周期<strong>1周</strong></li><li>学习并熟悉了<strong>Unity3D</strong>和<strong>Unreal Engine 4</strong>的基本操作及<strong>编辑器扩展开发</strong>流程</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Unity认证游戏开发者",
+        "issuer": "Unity Technologies",
+        "description": "证明具备使用Unity引擎进行游戏开发的能力"
+      },
+      {
+        "date": "2021-09",
+        "name": "Unreal Engine高级蓝图开发认证",
+        "issuer": "Epic Games",
+        "description": "证明具备使用Unreal Engine蓝图系统进行高级游戏逻辑开发的能力"
+      }
+    ]
+  }
+}

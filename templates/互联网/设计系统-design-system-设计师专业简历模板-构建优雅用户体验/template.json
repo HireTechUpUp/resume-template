@@ -1,0 +1,150 @@
+{
+  "id": "807",
+  "title": "设计系统（Design System）设计师专业简历模板：构建优雅用户体验",
+  "description": "此模板专为设计系统（Design System）设计师量身定制，突出您在组件库、设计规范、协作流程和用户体验方面的专业能力。结构清晰、重点突出，助您在众多求职者中脱颖而出，展现您构建可扩展、一致性设计系统的核心优势。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-sheji-xitong-shejishi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出设计系统构建与维护经验",
+    "强调跨职能团队协作能力",
+    "展示设计规范与组件库管理成果",
+    "优化可读性与视觉层次，提升专业度",
+    "适应不同经验水平的设计师使用"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "设计系统（Design System）设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/807.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动“卓越贡献奖”",
+        "issuer": "字节跳动",
+        "description": "表彰在设计系统建设中，显著提升了团队效率和产品一致性。"
+      },
+      {
+        "date": "2018-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "在清华大学就读期间，因学业成绩优异和综合表现突出获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.design@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "设计原则",
+          "组件库构建",
+          "原子设计",
+          "Tokens管理",
+          "设计规范"
+        ],
+        "category": "设计系统"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe XD",
+          "Zeplin",
+          "Principle"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "交互设计",
+          "视觉设计",
+          "原型设计",
+          "可用性测试"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "跨职能沟通",
+          "项目管理",
+          "敏捷开发",
+          "Git",
+          "Confluence"
+        ],
+        "category": "协作与管理"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React (基础)"
+        ],
+        "category": "前端基础"
+      }
+    ],
+    "summary": "资深设计系统设计师，拥有<strong>5年</strong>以上在大型互联网公司构建和维护设计系统的经验。精通设计原则、组件库开发、设计协作流程和跨职能团队沟通。擅长将复杂的设计挑战转化为可复用、高效的系统解决方案，有效提升设计和开发效率。致力于通过系统化思维，赋能产品创新并保障用户体验一致性。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修产品设计、交互设计、设计系统理论与实践。</li><li>参与多项跨学科设计项目，深入研究用户体验与界面设计前沿技术。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>核心课程包括人机工程学、设计心理学、视觉传达设计。</li><li>多次参与校级设计竞赛并获奖，培养了扎实的设计基础和创新思维。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级设计系统设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导构建和迭代公司级<strong>设计系统</strong>（Design System），覆盖<strong>10+</strong>核心产品线，服务<strong>500+</strong>设计师和开发者团队。通过标准化设计语言和组件库，将设计交付效率提升了<strong>30%</strong>，前端开发效率提升了<strong>25%</strong>。</li><li>负责设计系统组件库的设计、规范制定、版本管理和文档撰写，确保组件在设计和开发环节的<strong>一致性与可用性</strong>。组件复用率达到<strong>85%</strong>以上。</li><li>建立并优化设计协作与审查流程，与产品、开发、测试团队紧密合作，推动设计系统在实际项目中的落地应用，有效减少了<strong>40%</strong>的设计返工和沟通成本。</li><li>定期进行设计系统培训和推广，收集用户反馈，持续优化系统功能与体验，确保设计系统始终满足业务发展需求。</li><li>成功将设计系统与<strong>Figma</strong>、<strong>Zeplin</strong>等设计工具集成，实现设计资产的自动化管理和同步，错误率降低了<strong>15%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "设计系统设计师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与公司<strong>设计系统</strong>的初期规划与搭建，主要负责通用组件库的设计与实现，包括按钮、表单、导航等<strong>50+</strong>基础组件。</li><li>协同前端团队，将设计规范转化为可复用的代码组件，并维护组件库的更新迭代。确保设计稿与实际产品实现保持<strong>高度一致性</strong>。</li><li>撰写详细的设计规范文档和使用指南，帮助设计师和开发人员理解并应用设计系统，提升了团队协作效率。</li><li>参与设计系统的推广和内部培训，收集用户需求，协助解决使用过程中遇到的问题。</li><li>通过实施设计系统，项目上线周期平均缩短了<strong>10%</strong>，提升了产品发布的效率。</li></ul>",
+        "organization": "某知名互联网公司（电商领域）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Figma高级认证设计师",
+        "issuer": "Figma官方",
+        "description": "证明在Figma工具使用、组件库管理和团队协作方面的专业能力。"
+      },
+      {
+        "date": "2019-01",
+        "name": "用户体验设计（UXD）专业证书",
+        "issuer": "NN/g (Nielsen Norman Group)",
+        "description": "获得国际权威的用户体验设计认证，涵盖可用性、信息架构、交互设计等。"
+      }
+    ]
+  }
+}

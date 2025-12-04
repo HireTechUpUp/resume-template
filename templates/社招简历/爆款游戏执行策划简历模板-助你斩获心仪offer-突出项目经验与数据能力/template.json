@@ -1,0 +1,146 @@
+{
+  "id": "1161",
+  "title": "爆款游戏执行策划简历模板：助你斩获心仪Offer，突出项目经验与数据能力",
+  "description": "本游戏执行策划简历模板专为有志于进入游戏行业的专业人士设计。模板布局清晰，重点突出，能够有效展现候选人在游戏项目策划、系统设计、数据分析、团队协作等方面的核心能力。尤其适合具备1-5年游戏行业经验，希望通过强调项目成果和数据支撑来提升竞争力的求职者，助你轻松获得心仪的游戏公司面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-you-xi-zhi-xing-ce-hua-jian-li-mo-ban-preview.jpg",
+  "category": "游戏行业",
+  "features": [
+    "专业游戏行业词汇优化，精准匹配岗位需求",
+    "项目经验模块突出，支持量化成果展示",
+    "数据分析能力强调，凸显决策支持价值",
+    "个性化亮点定制，打造独特求职形象",
+    "兼容多种排版风格，适应不同审美偏好"
+  ],
+  "tags": [
+    "程序员简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏执行策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1161.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯互娱年度优秀员工",
+        "issuer": "腾讯互娱",
+        "description": "表彰在《王者荣耀》新英雄设计与数据提升方面的突出贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "网易游戏创新奖",
+        "issuer": "网易游戏",
+        "description": "表彰在《阴阳师》活动策划中引入创新玩法，显著提升玩家参与度。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "系统设计",
+          "数值平衡",
+          "关卡设计",
+          "用户心理"
+        ],
+        "category": "游戏策划"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "Excel",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "原型设计",
+          "需求管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "MindManager",
+          "Visio"
+        ],
+        "category": "工具技能"
+      },
+      {
+        "items": [
+          "创新思维",
+          "沟通协调",
+          "解决问题",
+          "抗压能力"
+        ],
+        "category": "核心能力"
+      }
+    ],
+    "summary": "深耕游戏行业<strong>3年</strong>，具备从概念设计到上线运营的全周期游戏策划经验。擅长系统设计、数值平衡与用户行为分析，主导或参与多款手游成功上线与迭代，累计提升核心用户留存率<strong>15%</strong>。对市场趋势和玩家需求有敏锐洞察力，致力于产出富有创新性与商业价值的游戏产品，追求卓越，期待在<strong>游戏执行策划</strong>领域持续创造价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2019-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修数据结构、算法分析、计算机网络、操作系统等核心课程，奠定坚实的技术基础。</li><li>参与“<strong>智能游戏AI设计</strong>”课程项目，负责AI路径规划与行为模式设计，提升游戏体验。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>两次国家奖学金</strong>，GPA排名前<strong>5%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏策划",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>《王者荣耀》</strong>新英雄及玩法系统设计与迭代，从概念到上线全程跟进，确保设计与团队目标一致，上线后新英雄首周活跃度提升<strong>12%</strong>。</li><li>主导PVE副本<strong>数值平衡与关卡设计</strong>，通过数据分析与玩家反馈，优化难度曲线，使得玩家通关率提升<strong>8%</strong>，副本活跃度增长<strong>10%</strong>。</li><li>参与<strong>跨部门协作</strong>，与程序、美术、QA团队紧密沟通，确保设计方案的有效落地，减少返工率<strong>15%</strong>。</li><li>进行<strong>用户行为数据分析</strong>，识别系统瓶颈与痛点，提出并实施优化方案，有效提升用户留存率<strong>5%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "游戏执行策划",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>新版本活动策划与执行，负责活动流程、奖励配置及文案撰写，活动期间玩家参与度提升<strong>20%</strong>。</li><li>负责<strong>系统模块设计与原型制作</strong>，包括但不限于任务系统、成就系统，并与开发团队紧密协作，确保设计方案的可行性。</li><li>进行<strong>竞品分析与市场调研</strong>，定期输出分析报告，为产品方向提供有力数据支持，发现并成功引入<strong>2个</strong>创新玩法。</li><li>协助制定<strong>游戏内经济系统</strong>，平衡产出与消耗，确保游戏生态的健康发展，有效抑制通货膨胀<strong>3%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研独立游戏《星际探险》",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立负责游戏<strong>核心玩法设计、系统架构与数值模型搭建</strong>，包含资源管理、科技树、战斗系统等。</li><li>使用<strong>Unity3D</strong>进行原型开发与功能验证，完成核心玩法DEMO，测试验证了<strong>70%</strong>的设计理念。</li><li>撰写<strong>详细设计文档</strong>，包括系统设计、关卡设计、美术需求等，文档覆盖率达<strong>95%</strong>，为后续开发奠定基础。</li><li>在<strong>TapTap</strong>社区发布测试版本，收集玩家反馈，并根据反馈迭代<strong>3个</strong>主要版本，获得<strong>4.5星</strong>好评。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "游戏项目管理专业证书",
+        "issuer": "中国游戏产业研究院",
+        "description": "系统学习游戏项目生命周期管理、风险控制与团队协作。"
+      },
+      {
+        "date": "2021-09",
+        "name": "高级数据分析师认证",
+        "issuer": "数据科学教育联盟",
+        "description": "掌握SQL、Python进行数据清洗、分析与可视化技能，为游戏决策提供数据支持。"
+      }
+    ]
+  }
+}

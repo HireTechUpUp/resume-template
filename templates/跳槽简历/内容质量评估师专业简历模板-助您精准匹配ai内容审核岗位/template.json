@@ -1,0 +1,134 @@
+{
+  "id": "737",
+  "title": "内容质量评估师专业简历模板：助您精准匹配AI内容审核岗位",
+  "description": "本模板专为内容质量评估师、AI内容审核员等岗位设计，突出候选人在内容审核、风险识别、质量评估方面的专业能力和经验。通过清晰的模块划分和重点突出，帮助您在众多简历中脱颖而出，精准匹配互联网、AIGC内容创作等行业对内容安全和质量的高标准要求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-neirong-zhiliang-pinggushi-jianli-muban-preview.jpg",
+  "category": "内容审核",
+  "features": [
+    "突出内容审核与风险识别能力",
+    "优化项目经验展示，强调评估成果",
+    "量化工作成就，体现对内容质量的贡献",
+    "适用于互联网、AIGC等新兴内容产业",
+    "简洁专业，易于HR快速识别核心优势"
+  ],
+  "tags": [
+    "AIGC创作者",
+    "互联网",
+    "新媒体",
+    "运营专员",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "内容质量评估师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/737.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "优秀毕业生",
+        "issuer": "复旦大学",
+        "description": "在校期间表现优异，综合成绩排名<strong>前5%</strong>，荣获“优秀毕业生”称号。"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级奖学金",
+        "issuer": "复旦大学",
+        "description": "因学业成绩突出，荣获校级一等奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "内容识别",
+          "风险评估",
+          "政策理解",
+          "审核规范"
+        ],
+        "category": "内容审核与管理"
+      },
+      {
+        "items": [
+          "Excel",
+          "数据统计",
+          "报告撰写",
+          "BI工具"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "沟通与协作"
+      },
+      {
+        "items": [
+          "网络安全法",
+          "内容监管政策",
+          "隐私保护"
+        ],
+        "category": "法律法规知识"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英文（熟练）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名细致严谨的内容质量评估师，我专注于内容审核与风险控制，具备出色的判断力和对政策规范的深刻理解。擅长利用数据分析提升审核效率与准确性，确保平台内容符合高标准。我致力于维护健康、积极的网络生态，期待在内容质量管理领域持续贡献价值。",
+    "education": [
+      {
+        "major": "新闻学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修新闻理论、传播学、新媒体运营等课程，奠定扎实的内容理解与分析基础。</li><li>深入研究网络内容传播规律与风险，撰写多篇关于内容审核与平台治理的学术论文。</li><li>积极参与学院组织的媒体实践活动，提升实际操作能力及团队协作效率。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "内容质量评估师",
+        "endDate": "2024-06",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>短视频平台内容</strong>的日常审核与质量评估，<strong>日均处理量超过1500条</strong>，确保内容符合国家法律法规及平台社区规范。</li><li>参与制定并优化审核标准，针对新出现的违规类型提出<strong>5项</strong>修订建议，被采纳后使审核团队的<strong>识别准确率提升了8%</strong>。</li><li>独立处理复杂敏感内容，对<strong>200余起</strong>用户举报进行核实与裁定，有效降低内容风险，<strong>用户投诉率下降5%</strong>。</li><li>定期进行内容数据分析，识别潜在风险点，向产品和运营团队提供<strong>30+份</strong>内容质量报告，为内容策略调整提供数据支持。</li><li>协同技术团队优化审核工具，参与新功能测试，使审核效率<strong>提高了10%</strong>。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "internship",
+        "title": "内容运营实习生",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>协助团队进行内容筛选与推荐，<strong>累计筛选优质内容超过5000篇</strong>，提升用户阅读体验。</li><li>参与用户评论及反馈管理，对<strong>1000+条</strong>用户留言进行回复与整理，维护社区氛围。</li><li>协助进行竞品内容分析，输出<strong>10份</strong>分析报告，为内容策略制定提供参考。</li><li>学习并熟悉内容审核流程与规范，为正式内容评估工作打下基础。</li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "国家计算机等级考试三级",
+        "issuer": "教育部考试中心",
+        "description": "具备计算机基础知识及应用能力。"
+      },
+      {
+        "date": "2019-06",
+        "name": "大学英语六级",
+        "issuer": "教育部考试中心",
+        "description": "具备熟练的英语阅读、写作及听力能力。"
+      }
+    ]
+  }
+}

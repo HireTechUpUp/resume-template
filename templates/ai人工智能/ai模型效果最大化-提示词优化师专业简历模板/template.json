@@ -1,0 +1,146 @@
+{
+  "id": "474",
+  "title": "AI模型效果最大化：提示词优化师专业简历模板",
+  "description": "本模板专为提示词优化师量身定制，旨在最大化展示您在AI模型交互、Prompt工程及内容生成方面的专业能力。通过结构化呈现关键技能、项目经验和成果，帮助您在求职过程中脱颖而出，获得理想的提示词优化师职位。模板强调AI模型效果提升、创新性Prompt设计和跨职能协作能力，是您进入或深耕AI领域的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-ai-moxing-xiaoguo-zuidahua-tishici-youhuashi-zhuanye-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI模型交互与优化能力",
+    "强化Prompt工程项目经验展示",
+    "强调数据分析与迭代优化成果",
+    "专为AI领域职位定制",
+    "助力求职者最大化AI模型效果"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "AIGC创作者",
+    "提示词工程师"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "提示词优化师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/474.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度最佳创新奖",
+        "issuer": "字节跳动",
+        "description": "表彰在多模态内容生成优化项目中，通过创新性提示词工程为公司带来的显著业务价值。"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合表现方面的卓越成就。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Prompt Design",
+          "Few-shot Learning",
+          "Chain-of-Thought",
+          "Role-playing Prompts"
+        ],
+        "category": "提示词工程"
+      },
+      {
+        "items": [
+          "LLMs (GPT, Llama, ERNIE)",
+          "NLP",
+          "Machine Learning",
+          "Deep Learning"
+        ],
+        "category": "AI模型与技术"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "Jupyter Notebook"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "A/B Testing",
+          "数据可视化",
+          "用户反馈分析",
+          "模型评估"
+        ],
+        "category": "数据分析与优化"
+      },
+      {
+        "items": [
+          "AI产品设计",
+          "API集成",
+          "MaaS",
+          "云计算平台 (Azure, AWS)"
+        ],
+        "category": "AI应用与部署"
+      }
+    ],
+    "summary": "资深提示词优化师，专注于AI模型效果最大化与创新应用。精通自然语言处理、机器学习和深度学习技术，擅长通过精准的提示词工程，显著提升AI模型的生成质量、逻辑一致性和用户体验。具备从需求分析到模型部署的全链路优化能力，致力于将前沿AI技术转化为实际业务价值，实现智能化解决方案的快速迭代与落地。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等核心课程。</li><li>参与多项国家级科研项目，在顶会发表论文<strong>2</strong>篇。</li><li>获得“优秀毕业生”荣誉称号，以及<strong>1</strong>项国家级奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级提示词优化师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与<strong>字节跳动</strong>核心AI产品（如智能写作助手、内容推荐系统）的<strong>提示词工程与优化</strong>，面向亿级用户流量，负责提升AI内容生成质量与用户互动体验。</li><li>通过精细化<strong>提示词设计与迭代</strong>，将智能写作助手的内容采纳率提升<strong>15%</strong>，显著降低用户编辑成本。</li><li>主导构建并维护<strong>提示词知识库与最佳实践指南</strong>，赋能跨部门团队，提升整体AI应用效率<strong>20%</strong>。</li><li>利用<strong>A/B测试</strong>和<strong>用户反馈</strong>机制，持续优化模型输出，将用户满意度提升<strong>10%</strong>，并减少了<strong>5%</strong>的负面反馈。</li><li>与研发团队紧密协作，将<strong>提示词优化策略</strong>融入模型训练与部署流程，有效提升了新模型上线后的性能表现。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "多模态内容生成优化项目",
+        "endDate": "2023-10",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责为<strong>多模态AI模型</strong>（图像生成、视频摘要）设计和优化<strong>复杂提示词</strong>，旨在提升生成内容的<strong>语义准确性与视觉吸引力</strong>。</li><li>通过引入<strong>结构化提示词模板</strong>和<strong>负面提示词策略</strong>，成功将图像生成质量的主观评分提升了<strong>20%</strong>，并减少了<strong>15%</strong>的生成偏差。</li><li>开发了一套<strong>自动化提示词评估工具</strong>，将评估效率提升<strong>30%</strong>，确保优化效果的可衡量性。</li><li>项目成果成功应用于公司内部的创意内容生产工具，有效缩短了内容创作周期<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动（内部项目）"
+      },
+      {
+        "type": "project",
+        "title": "AI客服机器人对话逻辑优化",
+        "endDate": "2021-06",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与研究并实践<strong>自然语言理解（NLU）</strong>和<strong>自然语言生成（NLG）</strong>技术在AI客服领域的应用，旨在提升对话系统的<strong>智能化水平与用户体验</strong>。</li><li>设计并实施了基于<strong>提示词的对话策略</strong>，通过引入<strong>情境感知提示</strong>，将机器人问题解决率提升了<strong>18%</strong>。</li><li>利用<strong>强化学习</strong>方法优化对话流程，使机器人在多轮对话中的<strong>用户满意度提高了12%</strong>。</li><li>开发了<strong>模拟用户对话平台</strong>，收集并分析了<strong>5000+</strong>条对话数据，为提示词优化提供数据支撑。</li></ul>",
+        "organization": "清华大学（科研项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "Google AI Prompt Engineering",
+        "issuer": "Coursera",
+        "description": "完成Google AI提示词工程高级课程，掌握前沿的AI模型交互与优化技巧。"
+      },
+      {
+        "date": "2021-03",
+        "name": "Microsoft Certified: Azure AI Engineer Associate",
+        "issuer": "Microsoft",
+        "description": "证明在Azure平台设计和实现AI解决方案的能力，包括自然语言处理和机器学习。"
+      }
+    ]
+  }
+}

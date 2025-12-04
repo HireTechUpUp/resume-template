@@ -1,0 +1,156 @@
+{
+  "id": "883",
+  "title": "AIGC内容创作者专属简历模板：AI时代创作力展示",
+  "description": "专为AIGC内容创作者量身定制的简历模板，突出您在AI辅助内容生成、创意文案、多媒体创作等方面的专业技能与项目经验。该模板设计简洁现代，重点强调AIGC工具应用能力和作品集展示，助您在AI内容创作领域脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-aigc-neirong-chuangzuozhe-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC工具应用能力",
+    "强调项目经验与作品集",
+    "适应多媒体内容展示",
+    "现代简约设计风格",
+    "易于个性化定制"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "运营专员",
+    "广告传媒"
+  ],
+  "primaryTag": "运营专员",
+  "position": "AIGC内容创作者",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/883.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合素质方面的卓越表现"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间学习成绩优异，综合表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "ChatGPT",
+          "DALL-E",
+          "RunwayML"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "Prompt工程",
+          "创意文案",
+          "视觉设计",
+          "视频脚本",
+          "内容策略"
+        ],
+        "category": "内容创作"
+      },
+      {
+        "items": [
+          "Python",
+          "机器学习",
+          "自然语言处理",
+          "计算机视觉",
+          "数据分析"
+        ],
+        "category": "技术能力"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "团队协作",
+          "效果评估"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深AIGC内容创作者，在人工智能内容生成领域拥有丰富的实践经验。精通多模态AI工具的应用与Prompt工程，擅长利用Stable Diffusion、Midjourney、ChatGPT等技术进行创意文案、图像、视频内容的批量化生产与优化。具备卓越的创意构思能力和市场洞察力，致力于通过AI技术赋能内容营销与品牌传播，实现高效、高质量的内容输出，助力业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理、计算机视觉等核心课程</li><li>参与多项科研项目，重点研究<strong>AIGC</strong>在内容生成与优化中的应用</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习软件开发、数据结构、算法设计等基础知识</li><li>积极参与各类编程竞赛，获得<strong>“ACM程序设计竞赛一等奖”</strong></li><li>担任学生会技术部部长，负责校园IT系统维护与开发</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容专家",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责公司核心产品线的<strong>AIGC内容策略制定与落地</strong>，通过引入<strong>Prompt工程优化</strong>，将内容生产效率提升了<strong>40%</strong>，同时保持内容质量稳定</li><li>主导开发并优化内部<strong>AIGC内容生成平台</strong>，整合<strong>GPT-4</strong>、<strong>Stable Diffusion</strong>等模型，实现多模态内容的自动化生成，每月生成内容量超过<strong>5000篇/张</strong></li><li>深入研究<strong>AIGC</strong>前沿技术及市场趋势，为产品团队提供创新内容解决方案，成功孵化<strong>2个</strong>千万级流量的内容专题</li><li>协同市场、运营团队，利用<strong>AIGC</strong>技术赋能营销活动，通过个性化内容推荐，用户点击率平均提升<strong>15%</strong>，转化率提升<strong>8%</strong></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "AI内容运营实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>协助团队进行<strong>AI内容工具</strong>的测试与反馈，参与<strong>Prompt词库</strong>的构建与优化，有效提升AI生成内容的准确性和可读性<strong>20%</strong></li><li>利用<strong>Midjourney</strong>、<strong>ChatGPT</strong>等工具，批量生成营销文案和创意图片，支持<strong>3个</strong>大型线上活动的宣发，累计触达用户<strong>500万+</strong></li><li>分析<strong>AIGC内容数据</strong>，定期产出效果报告，为内容迭代提供数据支持，促使内容生产流程效率提升<strong>10%</strong></li><li>参与用户调研与竞品分析，识别<strong>AIGC内容</strong>的市场潜力与用户需求，撰写<strong>2份</strong>深度分析报告，为产品方向提供参考</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "多模态AIGC营销内容生成系统",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>独立设计并开发了一套基于<strong>GPT-3.5</strong>和<strong>Stable Diffusion</strong>的多模态AIGC营销内容生成系统，实现文案、图片、短视频脚本的一键生成</li><li>系统集成了<strong>Prompt工程优化模块</strong>，允许用户自定义风格、情感和关键词，生成内容质量相比通用模型提升<strong>25%</strong></li><li>通过该系统，个人成功为<strong>3家</strong>中小型企业提供了定制化的营销内容服务，平均内容制作周期缩短<strong>60%</strong>，客户满意度达到<strong>95%</strong></li><li>项目代码已开源至GitHub，获得<strong>500+</strong>星标，并吸引<strong>10+</strong>开发者参与贡献</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "AIGC技术交流社社长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>创建并运营校内<strong>AIGC技术交流社</strong>，组织<strong>20余场</strong>技术分享会和研讨会，普及<strong>AI内容生成</strong>前沿知识，吸引社员超过<strong>300人</strong></li><li>策划并指导社团成员完成<strong>5个</strong>小型<strong>AIGC项目</strong>，涵盖AI写作、AI绘画、AI音乐等领域，提升社员实践能力</li><li>搭建社团在线学习平台，精选并分享<strong>AIGC</strong>学习资源，帮助社员快速掌握相关工具与技术，获得校级<strong>“优秀社团”</strong>荣誉</li></ul>",
+        "organization": "清华大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "Prompt Engineering for ChatGPT",
+        "issuer": "DeepLearning.AI",
+        "description": "掌握高级Prompt工程技巧，提升AI模型输出质量"
+      },
+      {
+        "date": "2022-11",
+        "name": "Google AI Content Creator Certification",
+        "issuer": "Google",
+        "description": "认证具备使用AI工具进行高质量内容创作的能力"
+      }
+    ]
+  }
+}

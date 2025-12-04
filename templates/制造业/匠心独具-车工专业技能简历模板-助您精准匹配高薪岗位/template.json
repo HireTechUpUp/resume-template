@@ -1,0 +1,113 @@
+{
+  "id": "3266",
+  "title": "匠心独具：车工专业技能简历模板，助您精准匹配高薪岗位",
+  "description": "本简历模板专为资深车工及机械制造领域人才精心设计，突出展现车工的精湛操作技能、严谨工作态度和卓越生产效率。模板结构清晰，重点突出项目经验、设备操作能力和质量控制意识，助您在众多求职者中脱颖而出，快速获得心仪的机械制造行业高薪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-chegong-zhuanye-jineng-jianli-muban-preview.jpg",
+  "category": "职业通用",
+  "features": [
+    "专业技能模块，突出车床操作、工艺理解能力",
+    "项目经验详细展示，量化生产成果与效率提升",
+    "突出安全生产与质量控制意识",
+    "简洁明了的排版，适合传统行业招聘者阅读",
+    "可定制化内容，灵活适应不同企业需求"
+  ],
+  "tags": [
+    "传统手艺类",
+    "机械类",
+    "制造业",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "制造业",
+  "position": "车工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3266.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "数控车削",
+          "普通车削",
+          "精密加工",
+          "金属切削"
+        ],
+        "category": "机械加工"
+      },
+      {
+        "items": [
+          "FANUC",
+          "Siemens",
+          "Mitsubishi",
+          "G/M代码编程"
+        ],
+        "category": "数控系统"
+      },
+      {
+        "items": [
+          "机械制图",
+          "GD&T",
+          "工艺规程"
+        ],
+        "category": "图纸解读"
+      },
+      {
+        "items": [
+          "游标卡尺",
+          "千分尺",
+          "内径量表",
+          "三坐标测量仪"
+        ],
+        "category": "测量工具"
+      },
+      {
+        "items": [
+          "日常点检",
+          "故障排除",
+          "润滑保养"
+        ],
+        "category": "设备维护"
+      }
+    ],
+    "summary": "资深车工，精通各类金属材料的机械加工和精密部件制造。具备扎实的机械图纸解读能力和丰富的数控机床操作经验。注重细节，追求卓越，致力于通过高效、精准的加工技艺，确保产品质量和生产效率，为企业创造价值。",
+    "education": [
+      {
+        "major": "机械加工",
+        "degree": "中级技工",
+        "school": "上海市高级技工学校",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习了机械制图、金属切削原理、车床操作与维护等核心课程。</li><li>熟练掌握了普通车床和数控车床的基本操作技能，并在实习中独立完成多种典型零件的加工。</li><li>荣获“优秀实习生”称号，毕业设计作品获得“优秀毕业设计”奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "车工技师",
+        "endDate": "2024-05",
+        "startDate": "2018-08",
+        "description": "<ul><li>负责各类精密零部件的数控车削加工，包括轴类、套类、盘类等复杂零件，确保产品尺寸精度和表面粗糙度满足设计要求。</li><li>严格按照机械图纸和工艺要求进行操作，日均完成<strong>50-70</strong>个零件的加工任务，废品率控制在<strong>0.5%</strong>以下。</li><li>熟练操作<strong>FANUC、Siemens、Mitsubishi</strong>等主流数控系统，能够独立进行程序调试和优化，将加工效率提升<strong>10%</strong>。</li><li>参与新产品试制和工艺改进，提出多项合理化建议，有效降低材料损耗<strong>8%</strong>，提高了生产效率。</li><li>负责设备的日常点检、维护和保养，保障机床设备的正常运行，减少停机时间<strong>15%</strong>。</li><li>定期进行安全生产培训和技能提升学习，确保操作规范，近<strong>6</strong>年无安全事故发生。</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-06",
+        "name": "数控车工中级职业资格证书",
+        "issuer": "人力资源和社会保障部"
+      },
+      {
+        "date": "2020-03",
+        "name": "特种作业操作证（起重机械指挥）",
+        "issuer": "国家安全生产监督管理总局"
+      }
+    ]
+  }
+}

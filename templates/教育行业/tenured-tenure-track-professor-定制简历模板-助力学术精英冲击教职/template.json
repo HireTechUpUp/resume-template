@@ -1,0 +1,180 @@
+{
+  "id": "2800",
+  "title": "Tenured/Tenure-Track Professor 定制简历模板：助力学术精英冲击教职",
+  "description": "本模板专为申请长聘教授（Tenured Professor）或准聘副教授（Tenure-Track Associate Professor）职位的学术精英精心打造。模板结构严谨，突出科研成果、教学经验、学术服务及同行评审等关键信息，旨在帮助候选人全面展示其在学术领域的深厚积累和卓越贡献，有效提升在竞争激烈的高校教职市场中的竞争力。无论是冲击顶尖研究型大学还是寻求稳定教职，此模板都是您成功的关键。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-chang-pin-jiao-shou-zhun-pin-fu-jiao-shou-jian-li-mo-ban-preview.jpg",
+  "category": "学术类",
+  "features": [
+    "突出科研成果与影响力：专设版块展示论文发表、项目资助和专利等",
+    "强调教学经验与贡献：详细列举课程开发、学生指导和教学评估",
+    "优化学术服务与领导力：展现委员会任职、期刊评审和学术会议参与",
+    "国际化设计：符合欧美高校招聘标准，支持中英文双语呈现",
+    "简洁专业布局：确保信息清晰，易于招聘委员会快速审阅"
+  ],
+  "tags": [
+    "教育行业",
+    "3-5年经验",
+    "教育学类"
+  ],
+  "primaryTag": "教育行业",
+  "position": "长聘教授/准聘副教授",
+  "experience": "5年以上",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2800.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2016-08",
+        "title": "国家青年科学基金获得者",
+        "issuer": "国家自然科学基金委员会",
+        "description": "独立申请并获得国家级科研项目资助，资助金额达50万元。"
+      },
+      {
+        "date": "2022-09",
+        "title": "中国科学院大学优秀教师",
+        "issuer": "中国科学院大学",
+        "description": "表彰在教学工作中的突出贡献，学生评教成绩优异，教学方法创新。"
+      },
+      {
+        "date": "2019-11",
+        "title": "上海交通大学优秀科研成果奖",
+        "issuer": "上海交通大学",
+        "description": "表彰在智能推荐算法优化项目中的卓越研究成果，获得了显著的经济效益和社会效益。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "Beijing, China"
+    },
+    "skills": [
+      {
+        "items": [
+          "独立科研",
+          "课题申请",
+          "学术论文撰写",
+          "研究生指导",
+          "课程开发与讲授",
+          "学术评审"
+        ],
+        "category": "研究与教学"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "Matlab"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "Hadoop",
+          "Spark"
+        ],
+        "category": "技术栈"
+      },
+      {
+        "items": [
+          "SQL",
+          "Pandas",
+          "NumPy",
+          "数据可视化",
+          "统计建模"
+        ],
+        "category": "数据分析与处理"
+      },
+      {
+        "items": [
+          "人工智能",
+          "机器学习",
+          "深度学习",
+          "计算机视觉",
+          "自然语言处理",
+          "智能推荐"
+        ],
+        "category": "专业领域"
+      }
+    ],
+    "summary": "资深学术研究者与教育工作者，在[特定研究领域]拥有超过10年的教学与科研经验。擅长[核心研究方法/技术]，主导并完成了多项国家级和国际合作项目，取得了[量化成果，如发表高水平论文XX篇，引用XX次]的突出成就。致力于推动学科前沿发展，培养创新型人才，并积极寻求将研究成果应用于实际问题的解决方案，具备卓越的跨学科协作和团队领导能力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "博士",
+        "school": "清华大学",
+        "endDate": "2015-07",
+        "startDate": "2010-09",
+        "description": "<ul><li>在计算机科学领域深入研究，专注于<strong>人工智能</strong>与<strong>机器学习</strong>方向，导师为<strong>王教授</strong>。</li><li>期间发表<strong>SCI论文5篇</strong>，其中<strong>顶会论文2篇</strong>，并获得<strong>国家奖学金</strong>。</li><li>参与多项国家级科研项目，负责<strong>算法设计与实现</strong>，有效提升了项目研究效率达<strong>20%</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2010-07",
+        "startDate": "2007-09",
+        "description": "<ul><li>主修<strong>软件架构设计</strong>、<strong>数据结构与算法</strong>等核心课程，平均绩点<strong>3.8/4.0</strong>。</li><li>参与开发<strong>智能推荐系统</strong>，负责<strong>后端逻辑</strong>及<strong>数据库优化</strong>，系统响应速度提升<strong>15%</strong>。</li><li>获得“<strong>优秀硕士毕业生</strong>”荣誉称号。</li></ul>"
+      },
+      {
+        "major": "信息工程",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2007-07",
+        "startDate": "2003-09",
+        "description": "<ul><li>系统学习了<strong>通信原理</strong>、<strong>数字信号处理</strong>等信息工程核心知识，奠定了扎实的理论基础。</li><li>参与<strong>智能家居控制系统</strong>的设计与实现，负责<strong>嵌入式系统编程</strong>，项目获得校级“<strong>创新创业大赛二等奖</strong>”。</li><li>连续三年获得“<strong>学业优秀奖学金</strong>”。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "副教授",
+        "endDate": "2024-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>主导并参与<strong>3项国家自然科学基金项目</strong>，其中<strong>1项</strong>为重点项目，成功申请研究经费累计超过<strong>500万元</strong>。</li><li>在<strong>人工智能</strong>、<strong>机器学习</strong>及<strong>数据分析</strong>领域发表<strong>SCI/EI收录论文15篇</strong>，其中<strong>ESI高被引论文2篇</strong>，累计引用次数超过<strong>300次</strong>。</li><li>指导<strong>5名博士生</strong>和<strong>10名硕士生</strong>，其中<strong>3名博士生</strong>获得国家奖学金，所指导学生毕业后就业去向均为主流科研机构或知名企业。</li><li>负责<strong>《深度学习》</strong>和<strong>《高级算法设计》</strong>等核心课程教学，累计授课学生超过<strong>500人</strong>，学生评教平均分达<strong>9.5/10</strong>。</li><li>积极参与学术交流，担任<strong>多个国际顶级期刊和会议的审稿人</strong>，并多次在国际会议上做主题报告。</li></ul>",
+        "organization": "中国科学院大学"
+      },
+      {
+        "type": "work",
+        "title": "助理教授",
+        "endDate": "2020-08",
+        "startDate": "2015-09",
+        "description": "<ul><li>独立承担<strong>1项国家青年科学基金项目</strong>，成功获取<strong>50万元</strong>研究经费，并按期高质量完成结题。</li><li>在<strong>计算机视觉</strong>和<strong>模式识别</strong>方向取得突破，发表<strong>国际顶级会议论文3篇</strong>，其中<strong>1篇</strong>获得“<strong>最佳论文提名奖</strong>”。</li><li>协助指导<strong>3名硕士生</strong>完成毕业论文，其中<strong>1名</strong>获得“<strong>校级优秀硕士论文</strong>”称号。</li><li>参与<strong>《人工智能导论》</strong>和<strong>《概率论与数理统计》</strong>课程的教学辅助工作，负责实验指导和习题课讲解，有效提升学生课程理解度<strong>25%</strong>。</li><li>积极组建和参与学术研讨小组，定期分享最新研究进展，促进团队合作与知识共享。</li></ul>",
+        "organization": "上海交通大学"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的医疗影像辅助诊断系统",
+        "endDate": "2023-06",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对医疗影像诊断效率低、误诊率高的问题，研发基于深度学习的智能辅助诊断系统。</li><li><strong>个人角色：</strong>项目负责人，全面负责项目规划、技术路线设计、算法开发及团队管理。</li><li><strong>项目成果：</strong>成功开发出针对<strong>肺结节和视网膜病变</strong>的辅助诊断系统，在特定数据集上，诊断准确率达到<strong>98.5%</strong>，相较于传统方法提升了<strong>15%</strong>。</li><li><strong>核心贡献：</strong>设计并实现了<strong>多尺度特征融合的卷积神经网络模型</strong>，有效提升了病灶识别的精度和鲁棒性；优化了模型训练流程，将训练时间缩短了<strong>30%</strong>；推动该系统在<strong>3家三甲医院</strong>进行试点应用，获得了积极反馈，并正在申请相关专利。</li><li><strong>项目价值：</strong>显著提高了医疗影像诊断的效率和准确性，为临床医生提供了强有力的智能辅助工具，具备广阔的市场应用前景。</li></ul>",
+        "organization": "中国科学院大学"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐算法优化与应用",
+        "endDate": "2019-12",
+        "startDate": "2017-01",
+        "description": "<ul><li><strong>项目背景：</strong>优化现有电商平台的推荐算法，提升用户点击率和转化率。</li><li><strong>个人角色：</strong>核心算法工程师，负责推荐系统的模型设计与实验验证。</li><li><strong>项目成果：</strong>通过引入<strong>会话感知型的循环神经网络（RNN）</strong>模型，将用户点击率提升了<strong>8%</strong>，商品转化率提升了<strong>5%</strong>。</li><li><strong>核心贡献：</strong>独立完成了<strong>用户行为序列建模</strong>和<strong>冷启动问题</strong>的解决方案，有效提升了推荐系统的个性化和实时性；设计并实施了<strong>A/B测试</strong>，验证了算法的有效性，并撰写了相关技术报告，为团队后续优化提供了数据支持。</li><li><strong>项目价值：</strong>直接提升了平台的用户体验和商业收益，为公司带来了可观的经济效益。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-06",
+        "name": "高级数据分析师认证",
+        "issuer": "中国统计学会",
+        "description": "掌握高级数据分析工具与方法，具备复杂数据建模与解释能力。"
+      },
+      {
+        "date": "2020-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "项目管理协会 (PMI)",
+        "description": "掌握国际认可的项目管理知识体系与实践，提升项目领导与执行能力。"
+      }
+    ]
+  }
+}

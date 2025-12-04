@@ -1,0 +1,163 @@
+{
+  "id": "2938",
+  "title": "OPPO系统工程师（应届生）定制简历模板 - 突出技术与项目经验",
+  "description": "本模板专为OPPO系统工程师应届生职位量身定制，侧重突出应届生在校期间的扎实技术基础、项目实践经验和解决问题能力。版面简洁，重点突出，帮助您在众多求职者中脱颖而出，获得OPPO的青睐。内容结构清晰，涵盖教育背景、专业技能、项目经验、实习经历等核心模块，助您高效展示个人亮点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-oppo-xitong-gongchengshi-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对OPPO招聘需求优化排版",
+    "突出项目经验和技术栈展示",
+    "简洁专业，符合大厂审美",
+    "引导式内容填写，快速完成简历",
+    "强调应届生潜力与学习能力"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "程序员简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "系统工程师",
+  "experience": "应届生",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2938.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学业成绩、科研成果及综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "上海交通大学校级二等奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰学业成绩优异，综合表现突出的学生。"
+      },
+      {
+        "date": "2021-09",
+        "title": "华中科技大学校级三等奖学金",
+        "issuer": "华中科技大学",
+        "description": "表彰学业成绩良好，积极参与各项活动的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Go"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Linux Kernel",
+          "eBPF",
+          "多线程/并发编程"
+        ],
+        "category": "操作系统与内核"
+      },
+      {
+        "items": [
+          "RPC",
+          "一致性协议 (Raft)",
+          "消息队列"
+        ],
+        "category": "分布式系统"
+      },
+      {
+        "items": [
+          "TCP/IP",
+          "HTTP",
+          "Socket编程"
+        ],
+        "category": "网络通信"
+      },
+      {
+        "items": [
+          "Git",
+          "GDB",
+          "CMake",
+          "Docker"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "算法设计",
+          "性能优化"
+        ],
+        "category": "数据结构与算法"
+      }
+    ],
+    "summary": "作���一名充满激情的应届系统工程师，我专注于操作系统内核、分布式系统与高性能计算领域。拥有扎实的C/C++编程基础和丰富的Linux环境开发经验，熟悉多线程、并发编程与网络通信。在校期间积极参与多个科研项目，锻炼了系统分析、问题解决和团队协作能力。渴望加入OPPO，为构建和优化高性能、高可靠的系统贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：操作系统原理、分布式系统、计算机网络、编译原理、数据结构与算法、高性能计算等。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“校级二等奖学金”</strong>。</li><li>积极参与科研项目，在操作系统内核、并发编程方面积累了扎实理论与实践经验。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：C++程序设计、Java程序设计、离散数学、数据库原理、软件工程导论等。</li><li>获得<strong>“校级三等奖学金”</strong>，并积极参与学科竞赛，培养了扎实的专业基础。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于eBPF的Linux内核网络流量监控与分析系统",
+        "endDate": "2023-12",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统网络监控工具性能开销大、实时性差的问题，探索利用eBPF技术实现高性能、低开销的内核级网络流量监控。</li><li><strong>个人角色：</strong>核心开发者，负责系统架构设计、eBPF程序开发与内核探针部署。</li><li><strong>核心贡献：</strong><ul><li>设计并实现了基于eBPF的<strong>网络包捕获</strong>和<strong>协议解析模块</strong>，利用eBPF Map高效存储和传递数据，实现零拷贝数据传输。</li><li>开发了用户态应用，通过Netlink接口与内核eBPF程序通信，实时展示网络流量数据，并支持自定义过滤规则。</li><li>优化了数据聚合和统计逻辑，将网络包处理速度提升了<strong>30%</strong>，同时系统CPU占用率降低了<strong>15%</strong>。</li><li>完成了系统性能测试和稳定性验证，确保在<strong>高并发网络环境下</strong>的可靠运行。</li></ul></li><li><strong>技术栈：</strong>C/C++、eBPF、Linux Kernel、Netlink、Grafana。</li></ul>",
+        "organization": "上海交通大学（科研项目）"
+      },
+      {
+        "type": "project",
+        "title": "分布式文件系统元数据管理模块优化",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有分布式文件系统元数据服务单点瓶颈和并发性能问题，进行模块级别的优化。</li><li><strong>个人角色：</strong>主要设计者与实现者，负责元数据存储结构、并发控制和一致性协议的改进。</li><li><strong>核心贡献：</strong><ul><li>设计并实现<strong>基于Raft协议的分布式元数据管理服务</strong>，确保元数据的高可用性和强一致性。</li><li>引入<strong>多级缓存机制</strong>（内存缓存、SSD缓存），使元数据查询响应时间平均缩短了<strong>25%</strong>。</li><li>优化了并发访问控制，采用读写锁和CAS操作，将元数据服务的并发吞吐量提升了<strong>20%</strong>。</li><li>完成了模块的单元测试和集成测试，确保在多节点故障和网络分区情况下的数据完整性。</li></ul></li><li><strong>技术栈：</strong>C++17、gRPC、Raft协议、LevelDB。</li></ul>",
+        "organization": "上海交通大学（课程设计）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责学生会各类活动的<strong>技术支持与系统维护</strong>，包括官网更新、报名系统搭建等。</li><li>主导开发了<strong>学生会活动管理平台</strong>，优化活动发布和报名流程，提升了<strong>30%</strong>的效率。</li><li>组织并指导部门成员进行技术培训，提升团队整体技术水平。</li></ul>",
+        "organization": "华中科技大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-11",
+        "name": "国家计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发和项目管理能力。"
+      },
+      {
+        "date": "2020-12",
+        "name": "大学英语六级 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握英语听、说、读、写能力。"
+      }
+    ]
+  }
+}

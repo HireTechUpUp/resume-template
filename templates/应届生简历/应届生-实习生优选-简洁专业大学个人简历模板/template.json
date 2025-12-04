@@ -1,0 +1,143 @@
+{
+  "id": "280",
+  "title": "应届生/实习生优选：简洁专业大学个人简历模板",
+  "description": "本模板专为在校大学生、应届毕业生及寻求实习机会的同学量身定制。设计风格简洁大方，突出个人亮点与学术成就。模块划分清晰，方便快速填写教育背景、项目经验、实习经历及校园活动，助力您在众多求职者中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-yingjiesheng-shixisheng-daxue-geren-jianli-muban-preview.jpg",
+  "category": "通用模板",
+  "features": [
+    "专为大学在校生优化排版",
+    "突出教育背景与实践能力",
+    "简洁专业，易于HR快速阅读",
+    "兼容多种求职场景",
+    "可快速编辑，节省制作时间"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "在校大学生",
+  "experience": "应届生/实习生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/280.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级“优秀学生”奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩和综合表现，连续三年获得此荣誉"
+      },
+      {
+        "date": "2022-05",
+        "title": "ACM国际大学生程序设计竞赛校内选拔赛二等奖",
+        "issuer": "上海交通大学",
+        "description": "在算法设计和编程能力方面表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Pandas",
+          "Numpy",
+          "Matplotlib",
+          "PowerBI",
+          "Excel"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Vue.js"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Git"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名积极进取、全面发展的大学毕业生，我致力于将所学理论知识与实践经验相结合，在团队合作中发挥创新精神和解决问题的能力。我擅长数据分析和项目管理，在校园活动和实习中展现出卓越的组织协调和沟通能力，期待在未来的职业生涯中持续学习和成长，为组织贡献价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括：数据结构、算法分析、操作系统、计算机网络、数据库原理、软件工程、人工智能</li><li>连续<strong>三年</strong>获得校级<strong>“优秀学生”</strong>奖学金，绩点（GPA）<strong>3.8/4.0</strong>，专业排名前<strong>5%</strong></li><li>积极参与学术研究和各类科技竞赛，培养了扎实的理论基础和实践能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "数据分析实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助团队进行用户行为数据分析，利用SQL和Python处理<strong>TB级</strong>数据，并进行可视化呈现</li><li>参与用户画像构建和A/B测试效果评估，为产品迭代提供数据支持，促使某功能的用户留存率提升了<strong>7%</strong></li><li>撰写数据分析报告，定期向产品经理和运营团队汇报，优化了<strong>3个</strong>关键业务流程</li><li>熟练运用Excel、PowerBI等工具进行数据清洗、建模和报表制作，提升了数据处理效率<strong>15%</strong></li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，负责基于用户行为和物品特征的智能推荐算法（协同过滤、矩阵分解）设计与实现</li><li>运用Python、Pandas、Numpy等工具进行数据预处理和模型训练，数据集规模达到<strong>50000+</strong>条</li><li>通过A/B测试验证模型效果，推荐准确率较基线模型提升了<strong>12%</strong>，用户点击率提升<strong>5%</strong></li><li>撰写项目报告和技术文档，并通过答辩获得课程<strong>“优秀项目”</strong>评级</li></ul>",
+        "organization": "课程项目"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会外联部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会对外合作与资源拓展，成功引入<strong>5家</strong>企业赞助，累计获得赞助金额超过<strong>10万元</strong></li><li>组织策划并执行<strong>10余场</strong>大型校园活动，包括校园招聘会、文化节等，参与人数累计超过<strong>5000人次</strong></li><li>建立了稳定的校企合作关系网络，提升了学生会的社会影响力与品牌知名度<strong>20%</strong></li><li>培养了卓越的沟通谈判、团队协作和危机处理能力</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩<strong>580分</strong>，具备良好的英语读写能力"
+      },
+      {
+        "date": "2023-05",
+        "name": "计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "通过国家级专业技术资格认证"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "1073",
+  "title": "游戏3D设计师专属简历模板：打造沉浸式作品集，助力梦想职位",
+  "description": "本模板专为游戏3D设计师量身定制，突出视觉化作品展示，强调项目经验和技术能力，帮助求职者快速吸引游戏公司招聘官的目光。版面设计专业，结构清晰，旨在全面展现设计师的创意与技术实力，助力求职者在竞争激烈的游戏行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-youxi-3d-shejishi-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "作品集模块优化：支持大图展示和项目链接，直观呈现3D作品",
+    "技能树可视化：清晰罗列3D软件、引擎及相关技术掌握程度",
+    "项目经验突出：详细描述参与项目职责、贡献及成果",
+    "专业色彩搭配：符合游戏行业审美，彰显个性与专业度",
+    "适应多平台展示：PC、移动端均有良好视觉体验"
+  ],
+  "tags": [
+    "设计师简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏3D设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1073.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业生",
+        "issuer": "中国美术学院",
+        "description": "表彰在学业成绩、专业实践和综合素质方面的突出表现"
+      },
+      {
+        "date": "2017-09",
+        "title": "校级一等奖学金",
+        "issuer": "中国美术学院",
+        "description": "因专业成绩名列前茅而获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "ZBrush",
+          "3ds Max",
+          "拓扑与UV"
+        ],
+        "category": "3D建模与雕刻"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "PBR流程",
+          "Marmoset Toolbag",
+          "V-Ray"
+        ],
+        "category": "材质与渲染"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "资源导入与优化"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Marvelous Designer",
+          "动画基础",
+          "审美与创意"
+        ],
+        "category": "设计与工具"
+      }
+    ],
+    "summary": "资深游戏3D设计师，拥有多年的行业经验，精通三维建模、材质绘制、渲染以及动画制作。熟练运用Maya、ZBrush、Substance Painter等主流设计软件。擅长根据项目需求，将概念设计转化为高质量的3D资产，具备优秀的审美能力和团队协作精神。致力于通过创新设计，为游戏产品带来卓越的视觉体验和商业价值。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程包括游戏设计概论、三维动画、数字雕塑、高级渲染技术等。</li><li>在校期间积极参与各类创意项目，多次获得专业奖学金，培养了扎实的美术基础和创新思维。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级3D设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多款S级手游<strong>核心角色、场景、道具</strong>的<strong>高精度建模、材质绘制与PBR渲染</strong>，确保游戏美术风格统一性和视觉质量。</li><li>主导开发并优化了<strong>3套</strong>次世代PBR材质库，显著提升了美术资产的复用效率，使项目<strong>迭代周期缩短15%</strong>。</li><li>与研发团队紧密协作，参与<strong>引擎内美术资源优化</strong>，通过LOD、合批等技术，使游戏在移动端帧率提升<strong>20%</strong>，同时保持视觉效果。</li><li>成功交付<strong>50+</strong>角色模型和<strong>100+</strong>道具模型，其中核心英雄模型在上线后获得玩家高度评价，角色皮肤销售额贡献了<strong>1.2亿+</strong>人民币。</li><li>指导并培训初级设计师，提升团队整体设计水平，有效管理美术资产，确保资源规范化。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "3D设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与MMORPG项目《XXXX》的<strong>场景、道具3D建模与贴图绘制</strong>，负责<strong>20+</strong>核心场景区域和<strong>80+</strong>道具的设计与制作。</li><li>严格遵循项目美术规范，高效完成美术资产制作，确保在<strong>规定时间内交付所有资源</strong>。</li><li>积极探索<strong>程序化建模与贴图技术</strong>，将部分重复性工作效率<strong>提升30%</strong>，减少了人工错误。</li><li>协助主美进行美术风格的统一性维护，确保游戏整体视觉效果的协调与美观。</li><li>通过持续学习与实践，熟练掌握了<strong>ZBrush高模雕刻</strong>和<strong>Substance Painter材质绘制</strong>技能，大幅提升个人产出质量。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "次世代角色模型《赛博朋克战士》",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>独立完成一个<strong>次世代风格</strong>的原创角色模型，涵盖<strong>高模雕刻、拓扑、UV、PBR材质绘制、骨骼绑定及基础动画</strong>。</li><li>使用<strong>ZBrush</strong>进行高精度雕刻，面数达到<strong>200万+</strong>，展现细节表现力。</li><li>在<strong>Substance Painter</strong>中完成复杂材质绘制，包括金属、皮革、发光材质等，真实还原赛博朋克风格。</li><li>最终模型<strong>面数优化至6万</strong>，贴图尺寸<strong>4K</strong>，在<strong>Marmoset Toolbag</strong>中进行实时渲染，效果达到商业级别。</li><li>成果展示在个人ArtStation主页，获得<strong>1000+</strong>赞和多位行业资深人士的积极评价。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "国风场景《仙境阁楼》",
+        "endDate": "2022-11",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并制作一个<strong>东方幻想风格</strong>的场景模型，包含建筑、植被、水体等元素。</li><li>运用<strong>Maya</strong>进行场景搭建和模型制作，通过<strong>SpeedTree</strong>生成自然植被。</li><li>在<strong>Substance Designer</strong>中制作了<strong>5套</strong>国风纹理材质，提升场景的艺术感和真实度。</li><li>对场景进行了<strong>灯光烘焙和渲染优化</strong>，最终导出高质量渲染图，展示了优秀的场景氛围营造能力。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-12",
+        "name": "Autodesk Maya认证专家",
+        "issuer": "Autodesk",
+        "description": "证明在Maya软件操作和应用方面的专业能力"
+      },
+      {
+        "date": "2020-08",
+        "name": "ZBrush数字雕刻大师班",
+        "issuer": "CGTop",
+        "description": "深入学习高精度数字雕刻技术与流程"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "898",
+  "title": "AIGC广告创意师专属简历：创新力与执行力兼备的求职利器",
+  "description": "本模板专为AIGC广告创意师精心设计，突出展示您在人工智能辅助下的广告创意、内容生成及营销策略制定能力。版面简洁大气，重点突出项目经验与AIGC工具应用成果，助您在竞争激烈的广告行业中脱颖而出。适用于有志于利用AI技术革新广告创意领域的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-aigc-guanggao-chuangyishi-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "AIGC",
+  "features": [
+    "AI项目经验突出展示模块",
+    "创意作品集链接集成",
+    "数据驱动型成果呈现",
+    "AIGC工具熟练度强调",
+    "营销策略与执行力并重"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "市场营销",
+    "广告传媒"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC广告创意师",
+  "experience": "不限",
+  "industry": "广告传媒",
+  "sourceUrl": "https://upcv.tech/jianlimoban/898.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工",
+        "issuer": "某头部数字营销公司",
+        "description": "表彰在AIGC创意应用及团队贡献方面的突出表现"
+      },
+      {
+        "date": "2021-05",
+        "title": "营销创新奖",
+        "issuer": "中国广告协会",
+        "description": "参与策划的某品牌营销案例荣获该奖项"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "ChatGPT",
+          "Sora",
+          "RunwayML"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "创意策略",
+          "文案撰写",
+          "视觉指导",
+          "品牌策划",
+          "数字营销"
+        ],
+        "category": "广告创意"
+      },
+      {
+        "items": [
+          "市场调研",
+          "效果评估",
+          "ROI分析",
+          "Google Analytics",
+          "数据报告"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨团队协作",
+          "资源整合",
+          "时间管理",
+          "敏捷开发"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Figma",
+          "Clip Studio Paint"
+        ],
+        "category": "设计软件"
+      }
+    ],
+    "summary": "资深广告创意专家，在数字营销领域拥有<strong>5年</strong>以上丰富经验，专注于利用AIGC技术赋能广告创意与内容生产。精通从市场洞察、策略制定到创意执行及效果评估的全链路工作，擅长通过数据驱动和创新思维，为品牌打造<strong>高转化率</strong>、<strong>高传播性</strong>的广告内容。过往项目成功帮助客户实现<strong>ROI平均提升20%</strong>，并有效提升品牌知名度和用户参与度。致力于探索AIGC在广告领域的<strong>前沿应用</strong>，驱动营销效率与创意边界的不断突破。",
+    "education": [
+      {
+        "major": "传播学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修传播理论、广告学、数字媒体与创意等课程，以<strong>优异成绩</strong>毕业。</li><li>参与多项科研项目，深入研究<strong>人工智能在媒体传播中的应用</strong>，发表相关论文<strong>1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "广告学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习广告策划、创意表现、市场营销、消费者行为等专业知识。</li><li>担任学生会宣传部部长，成功策划并执行<strong>50+场</strong>校园活动宣传，提升活动参与度<strong>30%</strong>。</li><li>获得<strong>“校级优秀学生干部”</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AIGC创意专家",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>深度参与公司<strong>AIGC创意实验室</strong>的建设，负责探索并落地<strong>AI生成式内容</strong>在广告创意中的应用。</li><li>主导开发并优化<strong>AIGC内容生成流程与策略</strong>，成功将创意产出效率提升<strong>40%</strong>，同时降低内容制作成本<strong>25%</strong>。</li><li>负责基于AI工具（如Midjourney, Stable Diffusion, ChatGPT, Sora等）为<strong>30+个品牌客户</strong>（涵盖快消、科技、金融等行业）提供<strong>定制化广告创意解决方案</strong>，包括文案、图片、视频脚本等。</li><li>通过AIGC技术，为某知名饮品品牌生成系列短视频广告，助力其新品上市，上线后<strong>销售额环比增长18%</strong>，社交媒体互动量提升<strong>35%</strong>。</li><li>定期进行<strong>AIGC创意效果评估与迭代</strong>，利用数据分析优化模型输出，确保创意内容与市场趋势高度契合。</li></ul>",
+        "organization": "某头部数字营销公司"
+      },
+      {
+        "type": "work",
+        "title": "广告创意策划",
+        "endDate": "2022-02",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>全案广告创意策划</strong>与执行，包括市场分析、消费者洞察、创意概念提出、文案撰写、视觉指导等。</li><li>成功策划并执行<strong>15+个大型品牌推广项目</strong>，其中<strong>5个项目</strong>获得行业奖项提名。</li><li>与客户、媒体、制作团队紧密协作，确保创意理念的<strong>高效转化与落地</strong>。</li><li>为某电商平台策划“双11”营销战役，通过<strong>创新互动广告形式</strong>，实现活动期间平台GMV增长<strong>20%</strong>，新用户获取成本降低<strong>10%</strong>。</li><li>持续关注行业前沿动态，积极引入<strong>新技术与新理念</strong>，提升团队创意水平。</li></ul>",
+        "organization": "知名4A广告公司"
+      },
+      {
+        "type": "project",
+        "title": "AIGC短视频广告生成平台",
+        "endDate": "2024-01",
+        "startDate": "2023-08",
+        "description": "<ul><li>独立设计并开发一款基于<strong>AI大模型</strong>的短视频广告内容快速生成工具原型。</li><li>集成<strong>文本到图像（Text-to-Image）</strong>、<strong>文本到视频（Text-to-Video）</strong>以及<strong>智能文案生成</strong>功能。</li><li>通过用户测试，该平台能够将短视频广告的<strong>创意周期缩短70%</strong>，并提供多样化的创意风格选项。</li><li>项目成果在行业技术沙龙上进行分享，获得业界<strong>积极反馈</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-09",
+        "name": "Google Ads认证专家",
+        "issuer": "Google",
+        "description": "证明在Google广告平台上的专业技能"
+      },
+      {
+        "date": "2021-03",
+        "name": "Meta Blueprint认证",
+        "issuer": "Meta",
+        "description": "证明在Facebook和Instagram广告投放方面的专业能力"
+      }
+    ]
+  }
+}

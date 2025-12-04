@@ -1,0 +1,152 @@
+{
+  "id": "308",
+  "title": "应届毕业生求职简历模板免费下载 - 快速斩获Offer",
+  "description": "本模板专为2025届应届毕业生设计，提供简洁、专业的简历排版，帮助毕业生突出实习经历、项目经验和校园活动，展现个人能力和潜力。模板免费提供，易于编辑，助你轻松制作出高分简历，在校招中脱颖而出，快速斩获心仪Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-ying-jie-bi-ye-sheng-qiu-zhi-jian-li-mian-fei-xia-zai-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "专为应届生优化，突出学历与实践经验",
+    "简洁专业排版，HR一眼锁定核心信息",
+    "免费下载使用，无任何隐藏费用",
+    "支持个性化内容编辑，快速适配不同职位"
+  ],
+  "tags": [
+    "应届生简历",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "毕业生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/308.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀学生干部",
+        "issuer": "清华大学",
+        "description": "表彰在学生组织工作中的突出贡献和领导能力。"
+      },
+      {
+        "date": "2022-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰学业优秀且积极向上、综合素质突出的学生。"
+      },
+      {
+        "date": "2022-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛三等奖",
+        "issuer": "共青团中央、中国科协等",
+        "description": "基于“智能招聘系统”项目获得奖项，肯定了项目的创新性和实用性。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "MyBatis",
+          "RESTful API"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Maven",
+          "Docker"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "Agile",
+          "Scrum",
+          "需求分析"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名充满激情和潜力的应届毕业生，我具备扎实的计算机科学基础和出色的学习能力。在校期间积极参与多个项目和社团活动，积累了丰富的团队协作和问题解决经验。我渴望将所学知识应用于实践，并在充满挑战和机遇的职业生涯中不断成长，为公司创造价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>、<strong>软件工程</strong>等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与<strong>校级创新项目</strong>，提升系统设计与开发能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能招聘系统开发",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景与个人角色：</strong>独立负责基于<strong>Spring Boot</strong>和<strong>Vue.js</strong>的智能招聘系统后端与前端开发，旨在提升招聘效率与匹配度。</li><li><strong>技术实现与挑战：</strong>设计并实现了<strong>用户管理</strong>、<strong>职位发布</strong>、<strong>简历解析</strong>、<strong>智能推荐</strong>等核心模块，引入<strong>TF-IDF算法</strong>优化职位与简历匹配度，处理百万级数据量，确保系统响应速度提升<strong>30%</strong>。</li><li><strong>成果与影响：</strong>系统上线后，成功支撑<strong>1000+</strong>用户同时在线，简历筛选效率提升<strong>25%</strong>，为学校就业指导中心提供了高效的招聘解决方案。</li></ul>",
+        "organization": "清华大学（毕业设计项目）"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>职责与贡献：</strong>负责科协内部技术团队的建设与管理，组织并指导成员进行技术学习与项目实践。</li><li><strong>活动策划与执行：</strong>成功策划并组织了<strong>10+</strong>场技术沙龙和编程竞赛，吸引了<strong>500+</strong>名学生参与，显著提升了社团影响力。</li><li><strong>团队协作与领导：</strong>带领团队完成了科协官网的迭代开发，将网站访问量提升了<strong>15%</strong>，并确保了活动报名系统的稳定运行。</li></ul>",
+        "organization": "清华大学学生科协"
+      },
+      {
+        "type": "project",
+        "title": "基于Python的图像识别应用",
+        "endDate": "2022-08",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>独立开发一款基于<strong>Python</strong>和<strong>OpenCV</strong>的图像识别应用，旨在实现特定物体识别与计数功能。</li><li><strong>技术应用：</strong>利用<strong>CNN</strong>（卷积神经网络）模型进行图像训练与识别，通过<strong>数据增强</strong>技术扩充训练集，提升模型准确率。</li><li><strong>成果与优化：</strong>最终模型在测试集上的识别准确率达到<strong>92%</strong>，识别速度优化了<strong>20%</strong>，验证了深度学习在图像处理领域的应用潜力。</li></ul>",
+        "organization": "个人研究项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩：<strong>580分</strong>"
+      },
+      {
+        "date": "2023-11",
+        "name": "软件设计师（中级）",
+        "issuer": "工业和信息化部",
+        "description": "国家计算机技术与软件专业技术资格（水平）考试"
+      }
+    ]
+  }
+}

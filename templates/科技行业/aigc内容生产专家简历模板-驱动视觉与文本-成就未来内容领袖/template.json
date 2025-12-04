@@ -1,0 +1,147 @@
+{
+  "id": "465",
+  "title": "AIGC内容生产专家简历模板：驱动视觉与文本，成就未来内容领袖",
+  "description": "本模板专为AIGC内容生产专家量身定制，突出您在利用人工智能技术进行视觉及文本内容创作方面的核心能力。设计简洁大气，内容结构清晰，强调作品集和项目经验，助力您在AI时代脱颖而出，成为内容领域的未来领袖。适用于对AIGC技术有深入理解，并能实际应用于内容创作的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-aigc-neirong-shengchan-zhuanjia-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI技术应用突出：重点展示AIGC相关技能与项目经验",
+    "作品集模块优化：方便展示视觉与文本创作成果",
+    "专业排版设计：简洁高效，符合AI/科技行业审美",
+    "核心竞争力聚焦：强调数据驱动与创新思维",
+    "适应未来趋势：专为AIGC领域量身打造"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "AIGC创作者",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AIGC内容生产专家",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/465.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研能力和综合素质方面的突出表现"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰学业成绩和综合表现优异的学生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13888888888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "ChatGPT",
+          "文心一言",
+          "Sora",
+          "RunwayML"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Photoshop",
+          "Illustrator",
+          "Premiere Pro"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "用户洞察",
+          "竞品分析",
+          "内容策划",
+          "数据分析"
+        ],
+        "category": "内容策略"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求管理",
+          "跨部门协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python (基础)",
+          "Prompt Engineering",
+          "Shell Scripting"
+        ],
+        "category": "编程与脚本"
+      }
+    ],
+    "summary": "资深AIGC内容生产专家，具备扎实的文案创意、视觉设计和多媒体内容制作能力。熟练运用各类AI工具，从概念到落地，实现高效、高质量的内容输出。擅长结合市场趋势和用户洞察，驱动视觉与文本的创新融合，助力品牌提升传播效果和用户参与度，实现业务增长。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修<Strong>视觉传达设计</Strong>、<Strong>交互设计</Strong>、<Strong>数字媒体艺术</Strong>等课程，理论与实践相结合</li><li>深入研究AI在艺术与设计领域的应用，完成毕业设计《基于生成对抗网络（GAN）的风格迁移研究》，获得<Strong>优秀毕业论文</Strong></li><li>积极参与校级科研项目，提升跨学科研究能力和创新思维</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容生产专家",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导<Strong>AIGC内容生产</Strong>流程的设计与优化，从需求分析到内容交付，将生产效率提升<Strong>30%</Strong>，内容上线周期缩短<Strong>20%</Strong></li><li>负责利用<Strong>Diffusion模型</Strong>、<Strong>大语言模型（LLM）</Strong>等AI技术，生成高质量的视觉（图片、视频）和文本（文案、脚本）内容，应用于短视频、社交媒体和广告创意，成功打造<Strong>5个爆款营销案例</Strong>，总曝光量超过<Strong>1亿</Strong></li><li>与产品、研发团队紧密协作，迭代AIGC工具平台功能，使其更符合内容生产需求，推动平台功能上线<Strong>10余项</Strong>，用户满意度提升<Strong>15%</Strong></li><li>建立并完善AIGC内容质量评估体系，确保输出内容符合品牌调性与市场规范，内容审核通过率稳定在<Strong>98%</Strong>以上</li><li>定期进行市场竞品分析与用户行为洞察，为AIGC内容策略提供数据支持，通过精准内容投放，使关键营销活动的<Strong>用户转化率提升8%</Strong></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能广告创意生成系统",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>项目背景：为解决广告创意生产周期长、成本高的问题，旨在开发一套<Strong>智能广告创意生成系统</Strong></li><li>个人角色：<Strong>核心内容专家</Strong>，负责系统创意生成模块的设计与优化</li><li>项目执行：<Strong>主导</Strong>了广告文案、图片、短视频脚本的<Strong>AIGC生成逻辑</Strong>与<Strong>规则制定</Strong>，通过结合用户画像和历史数据，实现了创意元素的<Strong>智能组合</Strong>与<Strong>个性化推荐</Strong></li><li>项目成果：系统上线后，<Strong>广告创意生产效率提升了50%</Strong>，<Strong>广告素材迭代速度加快了2倍</Strong>，且生成的广告点击率（CTR）比传统方式<Strong>平均提升了12%</Strong>，为公司<Strong>节省了约200万元</Strong>的创意制作成本</li></ul>",
+        "organization": "字节跳动（内部项目）"
+      },
+      {
+        "type": "internship",
+        "title": "交互设计师实习生",
+        "endDate": "2020-12",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与微信小程序<Strong>用户体验优化项目</Strong>，进行用户访谈和可用性测试，收集并分析用户反馈数据<Strong>100余条</Strong></li><li>协助设计师完成产品原型设计和交互流程图绘制，提升个人在<Strong>UI/UX设计</Strong>工具（如Sketch、Figma）的应用能力</li><li>撰写设计规范文档，确保设计方案的<Strong>标准化</Strong>与<Strong>易用性</Strong></li><li>参与<Strong>2个</Strong>新功能模块的上线，用户满意度反馈提升<Strong>5%</Strong></li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Adobe Certified Expert (ACE)",
+        "issuer": "Adobe",
+        "description": "证明在Adobe Creative Cloud系列软件（Photoshop, Illustrator, Premiere）方面的专业技能"
+      },
+      {
+        "date": "2023-05",
+        "name": "AIGC内容创作高级认证",
+        "issuer": "中国人工智能学会",
+        "description": "证明在AIGC内容生产理论与实践方面的专业能力"
+      }
+    ]
+  }
+}

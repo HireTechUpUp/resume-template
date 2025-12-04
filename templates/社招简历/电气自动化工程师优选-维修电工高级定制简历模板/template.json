@@ -1,0 +1,129 @@
+{
+  "id": "2673",
+  "title": "电气自动化工程师优选：维修电工高级定制简历模板",
+  "description": "本维修电工简历模板专为机械制造、自动化等相关行业求职者设计。模板排版专业，突出电工技能、设备维护经验和故障排除能力，助您在众多求职者中脱颖而出。适用于有一定工作经验的维修电工、电气工程师及相关机械类岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-weixiu-diangong-gaoji-dingzhi-jianli-muban-preview.jpg",
+  "category": "机械类",
+  "features": [
+    "突出核心技能：清晰展示电气维修、自动化控制等核心技能",
+    "项目经验优化：引导您详细描述关键维修项目和成果",
+    "故障排除亮点：强调分析和解决复杂电气故障的能力",
+    "专业排版设计：简洁明了，符合工业/技术岗位审美",
+    "适配多级经验：无论是初级还是资深电工均可适用"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "维修电工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2673.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "电路分析",
+          "电气线路安装",
+          "故障排除",
+          "预防性维护",
+          "电气图纸识读"
+        ],
+        "category": "电气维修与故障诊断"
+      },
+      {
+        "items": [
+          "PLC编程",
+          "变频器调试",
+          "伺服系统",
+          "传感器应用",
+          "HMI"
+        ],
+        "category": "自动化控制"
+      },
+      {
+        "items": [
+          "数控机床",
+          "工业机器人",
+          "传动系统",
+          "液压气动",
+          "设备保养"
+        ],
+        "category": "机械设备维护"
+      },
+      {
+        "items": [
+          "安全生产规范",
+          "SOP制定",
+          "电气安全",
+          "应急处理",
+          "质量管理"
+        ],
+        "category": "安全与规范"
+      },
+      {
+        "items": [
+          "万用表",
+          "示波器",
+          "PLC编程软件",
+          "CAD",
+          "Office Suite"
+        ],
+        "category": "工具与软件"
+      }
+    ],
+    "summary": "资深维修电工，拥有在大型制造企业超过5年的设备维护与故障诊断经验。精通各类机械设备、电气系统及自动化生产线的安装、调试、维修与保养工作。熟练运用PLC编程、变频器调试等技术，致力于通过专业技能保障设备高效稳定运行，有效降低故障率和维修成本。寻求在机械制造领域发挥专业特长，持续提升生产效率。",
+    "education": [
+      {
+        "major": "电气自动化技术",
+        "degree": "专科",
+        "school": "上海电力大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>电路分析</strong>、<strong>模拟电子技术</strong>、<strong>数字电子技术</strong>、<strong>电机与拖动</strong>、<strong>自动控制原理</strong>、<strong>可编程控制器（PLC）技术</strong>、<strong>变频器应用技术</strong>、<strong>工厂供电</strong>、<strong>电力电子技术</strong>。</li><li>在校期间积极参与<strong>电气实验</strong>和<strong>实训项目</strong>，熟练掌握电气图纸绘制与识读，具备扎实的理论基础和实践操作能力。</li><li>参与“智能家居控制系统”课程设计，负责<strong>电路设计</strong>与<strong>PLC编程</strong>，实现灯光、窗帘的自动化控制功能。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "维修电工主管",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>生产线机械设备</strong>及<strong>电气系统</strong>的日常巡检、故障诊断与排除，确保设备高效稳定运行，期间将产线停机时间降低<strong>15%</strong>。</li><li>主导实施<strong>预防性维护计划</strong>，定期对高风险设备进行检修和部件更换，将设备故障率控制在<strong>2%</strong>以下，有效延长设备使用寿命。</li><li>组织并指导维修团队进行<strong>PLC程序优化</strong>、<strong>变频器参数调整</strong>及<strong>伺服系统调试</strong>，提升设备运行精度与效率，完成<strong>3条</strong>生产线的自动化升级改造。</li><li>负责新设备的安装、调试与验收，确保设备符合生产标准，并对操作人员进行<strong>技术培训</strong>，提升团队整体技能水平。</li><li>管理备品备件库存，优化采购流程，通过精细化管理使备件成本降低<strong>10%</strong>。</li><li>编制并完善设备维修SOP（标准操作规程），强化安全生产意识，近<strong>3年</strong>内未发生重大安全事故。</li></ul>",
+        "organization": "上海重工机械有限公司"
+      },
+      {
+        "type": "work",
+        "title": "维修电工",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>生产车间自动化设备</strong>的电气维护与故障排除，包括<strong>数控机床</strong>、<strong>工业机器人</strong>、<strong>装配线</strong>等，平均每周处理<strong>10-15起</strong>设备故障。</li><li>熟练进行电气线路的安装、改造与调试，确保符合电气安全规范，并对<strong>30余台</strong>老旧设备进行了电气系统升级。</li><li>参与设备年度大修与保养工作，对<strong>电机</strong>、<strong>传感器</strong>、<strong>执行器</strong>等关键部件进行检测与更换，确保设备性能恢复至最佳状态。</li><li>协助工程师进行<strong>PLC程序修改</strong>和<strong>HMI界面优化</strong>，提升设备操作便捷性与智能化水平。</li><li>记录设备故障信息与维修方案，建立详细的设备档案，为故障分析提供数据支持，累计记录超过<strong>500条</strong>故障案例。</li><li>积极学习新技术，掌握了<strong>西门子</strong>、<strong>三菱</strong>等主流PLC的故障诊断方法。</li></ul>",
+        "organization": "广东美的集团股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "高级维修电工证",
+        "issuer": "国家职业资格认证中心",
+        "description": "国家职业资格二级，证明具备独立解决复杂电气故障的能力。"
+      },
+      {
+        "date": "2018-09",
+        "name": "低压电工操作证",
+        "issuer": "国家安全生产监督管理总局",
+        "description": "证明具备低压电气设备安装、维修、操作的专业技能与安全知识。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "972",
+  "title": "B端产品经理专业简历模板：赋能企业数字化转型",
+  "description": "本B端产品经理简历模板专为具备行业经验、致力于企业级产品设计的专业人士打造。模板结构清晰，突出项目经验、数据分析能力和解决方案输出能力，助您在激烈的市场竞争中脱颖而出，成功获得B端产品经理职位。特别强调对行业需求的深刻理解和将业务需求转化为产品功能的能力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-b-duan-chanpin-jingli-zhuanye-jianli-muban-preview.jpg",
+  "category": "产品经理",
+  "features": [
+    "突出B端产品设计与管理经验",
+    "强化数据驱动决策能力展示",
+    "专业项目案例呈现模块",
+    "强调跨部门协作与沟通能力",
+    "适配企业级Saas、PaaS产品岗位"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "产品经理",
+  "experience": "3-5年经验",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/972.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "某头部SaaS公司",
+        "description": "因在智能供应链管理模块的突出贡献，被评为年度优秀员工"
+      },
+      {
+        "date": "2018-06",
+        "title": "产品创新奖",
+        "issuer": "某知名互联网公司",
+        "description": "因在移动审批功能模块的创新设计与优化，获得公司产品创新奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "产品规划",
+          "原型设计",
+          "PRD撰写",
+          "产品路线图"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SaaS",
+          "ERP",
+          "CRM",
+          "供应链管理",
+          "企业服务"
+        ],
+        "category": "B端领域知识"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨部门协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Tableau",
+          "GA/Mixpanel",
+          "A/B测试",
+          "数据驱动决策"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "Visio"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "API",
+          "微服务",
+          "数据库",
+          "云计算"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深B端产品经理，具备8年深厚的行业经验，专注于企业级SaaS产品从0到1及持续迭代。擅长市场分析、用户需求挖掘、产品规划与设计、项目管理及跨部门协作。主导多个复杂B端系统成功上线，有效提升客户满意度和业务效率，致力于通过创新产品驱动企业数字化转型与业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修软件工程、数据结构、算法分析、数据库系统等核心课程</li><li>参与多项科研项目，包括<strong>智能推荐系统</strong>的算法优化与实现</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级B端产品经理",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责公司核心<strong>企业资源规划（ERP）SaaS产品线</strong>的整体规划与迭代，覆盖采购、销售、库存、财务等核心模块，支撑<strong>超过500家</strong>中大型企业客户</li><li>主导并完成了<strong>“智能供应链管理模块”</strong>的从0到1建设，通过引入AI预测算法优化库存管理，帮助客户平均降低库存成本<strong>18%</strong>，提升供应链响应速度<strong>15%</strong></li><li>深入调研<strong>20+</strong>典型客户，收集并分析市场需求，输出<strong>30+</strong>份详细需求文档（PRD），确保产品方向与市场高度契合，用户满意度提升<strong>10%</strong></li><li>协调研发、测试、运营、销售等团队，管理产品生命周期，确保项目按时高质量交付，成功上线<strong>5个</strong>大型迭代版本，平均交付周期缩短<strong>20%</strong></li><li>设计并优化产品数据分析体系，通过埋点、数据可视化等手段，监控核心业务指标，指导产品优化方向，使关键业务流程效率提升<strong>25%</strong></li></ul>",
+        "organization": "某头部SaaS公司"
+      },
+      {
+        "type": "work",
+        "title": "B端产品经理",
+        "endDate": "2019-06",
+        "startDate": "2016-07",
+        "description": "<ul><li>参与公司<strong>企业级协同办公平台</strong>的设计与开发，主要负责审批流、项目管理、文档协作等核心模块</li><li>独立负责<strong>“移动审批”</strong>功能模块的迭代，通过优化用户体验和流程，使移动端审批效率提升<strong>30%</strong>，月活跃用户增长<strong>15%</strong></li><li>撰写详细的产品需求文档、原型设计，并与UI/UE团队紧密合作，确保设计稿符合产品目标和用户体验</li><li>协助完成用户培训和产品推广，收集用户反馈并持续优化产品功能，累计处理用户反馈<strong>500+</strong>条，迭代优化<strong>20+</strong>项功能</li><li>进行竞品分析和市场调研，为产品决策提供数据支持和趋势洞察，输出<strong>10+</strong>份竞品分析报告</li></ul>",
+        "organization": "某知名互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-10",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "国际认可的产品管理专业资格认证"
+      },
+      {
+        "date": "2017-08",
+        "name": "Scrum Master认证（CSM）",
+        "issuer": "Scrum Alliance",
+        "description": "掌握Scrum框架，能够有效管理敏捷团队"
+      }
+    ]
+  }
+}

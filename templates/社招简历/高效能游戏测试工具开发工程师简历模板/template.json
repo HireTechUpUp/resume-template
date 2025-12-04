@@ -1,0 +1,166 @@
+{
+  "id": "1218",
+  "title": "高效能游戏测试工具开发工程师简历模板",
+  "description": "本模板专为游戏测试工具开发工程师量身定制，突出展示您在自动化测试、工具链开发、性能优化和缺陷管理方面的专业能力。结构清晰，重点突出，助您在竞争激烈的游戏行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-youxi-ceshi-gongju-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出自动化测试与工具开发经验",
+    "强调游戏行业项目实践与成果",
+    "优化技能栈展示，匹配岗位需求",
+    "提供专业排版与内容引导"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "1-3年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏测试工具开发工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1218.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯互娱年度优秀员工",
+        "issuer": "腾讯互娱",
+        "description": "表彰在自动化测试工具开发与团队协作中的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术研究和综合素质方面的优异表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java",
+          "C#"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "Pytest",
+          "TestNG",
+          "Robot Framework"
+        ],
+        "category": "自动化测试"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 4",
+          "Perforce",
+          "Git",
+          "Jira"
+        ],
+        "category": "游戏引擎与工具"
+      },
+      {
+        "items": [
+          "PerfDog",
+          "UWA",
+          "Visual Studio Profiler",
+          "Grafana",
+          "Prometheus"
+        ],
+        "category": "性能与监控"
+      },
+      {
+        "items": [
+          "Jenkins",
+          "GitLab CI",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "CI/CD与容器"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "操作系统与数据库"
+      }
+    ],
+    "summary": "资深游戏测试工具开发工程师，具备<strong>XX年</strong>游戏行业经验，精通自动化测试框架设计与开发，擅长利用<strong>Python</strong>、<strong>C++</strong>等语言构建高效测试工具，有效提升测试效率和产品质量。对游戏引擎（<strong>Unity/UE4</strong>）、性能优化和持续集成有深入理解，致力于通过技术创新驱动游戏测试流程的智能化与自动化。",
+    "education": [
+      {
+        "major": "软件工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：高级软件工程、数据结构与算法、计算机网络、操作系统、<strong>游戏编程原理</strong>、<strong>人工智能</strong>。</li><li>参与导师的<strong>分布式系统优化</strong>科研项目，负责模块设计与测试，提升系统稳定性<strong>15%</strong>。</li><li>荣获<strong>优秀毕业生</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：C/C++程序设计、Java程序设计、离散数学、数据库原理、编译原理。</li><li>参与<strong>ACM程序设计竞赛</strong>，获得省级二等奖。</li><li>担任班级学习委员，协助组织多场技术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏测试工具开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责设计与开发<strong>大型MMORPG</strong>自动化测试框架，支持UI、功能、性能等多个维度测试，覆盖率提升<strong>30%</strong>，发现<strong>200+</strong>高优先级缺陷。</li><li>主导开发基于<strong>Unity/UE4</strong>引擎的运行时测试工具，实现游戏内热更新测试与场景自动化巡检，将QA工作量减少<strong>15%</strong>。</li><li>构建<strong>CI/CD</strong>自动化测试流水线，集成<strong>Jenkins</strong>与<strong>GitLab CI</strong>，每日自动化回归测试次数提升<strong>200%</strong>，缺陷发现周期缩短<strong>50%</strong>。</li><li>研发性能监控与分析工具，实时采集游戏客户端和服务器数据，辅助定位并解决<strong>30+</strong>性能瓶颈问题，游戏帧率稳定性提高<strong>10%</strong>。</li><li>参与团队技术分享与知识沉淀，编写工具使用文档<strong>10+</strong>份，培训新成员<strong>5+</strong>人。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "游戏AI行为测试平台",
+        "endDate": "2023-11",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：针对复杂AI行为难以人工穷举测试的问题，需建立自动化测试平台。</li><li>个人角色：核心开发人员，负责平台架构设计、AI行为模拟模块开发及数据分析可视化。</li><li>项目价值：设计并实现基于行为树（Behavior Tree）的AI行为模拟器，通过<strong>Python</strong>脚本控制虚拟玩家执行特定行为序列，模拟真实玩家交互。</li><li>开发数据采集与分析模块，利用<strong>Elasticsearch</strong>和<strong>Kibana</strong>对AI行为日志进行实时分析与可视化，发现并定位<strong>50+</strong>潜在AI逻辑错误。</li><li>平台上线后，AI测试覆盖率提升<strong>40%</strong>，平均每轮AI测试周期缩短<strong>70%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "跨平台自动化测试框架构建",
+        "endDate": "2022-08",
+        "startDate": "2022-01",
+        "description": "<ul><li>项目背景：公司多款游戏产品需支持PC、移动端、主机等多个平台，测试成本高。</li><li>个人角色：主要贡献者，负责框架核心模块开发与跨平台兼容性适配。</li><li>项目价值：基于<strong>Selenium</strong>和<strong>Appium</strong>二次开发，构建统一的跨平台自动化测试框架，支持<strong>Windows</strong>、<strong>Android</strong>、<strong>iOS</strong>平台。</li><li>设计并实现统一的API接口和测试用例管理系统，使测试用例复用率达到<strong>85%</strong>。</li><li>框架投入使用后，跨平台测试效率提升<strong>25%</strong>，测试资源成本降低<strong>10%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "软件测试工程师（高级）认证",
+        "issuer": "中国软件评测中心",
+        "description": "掌握软件测试理论、方法和工具的高级应用。"
+      },
+      {
+        "date": "2020-09",
+        "name": "Python数据分析师认证",
+        "issuer": "中国科学院大学",
+        "description": "熟练运用Python进行数据清洗、分析与可视化。"
+      }
+    ]
+  }
+}

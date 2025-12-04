@@ -1,0 +1,137 @@
+{
+  "id": "1266",
+  "title": "制胜赛场：游戏电竞教练专业简历模板",
+  "description": "本模板专为游戏电竞教练量身定制，突出教练的核心能力、团队管理经验和战术分析能力。结构清晰，重点强调过往执教成绩、团队荣誉以及对电竞行业的热情与理解。助您在激烈的电竞人才市场中脱颖而出，赢得理想战队或机构的青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-youxi-dianjing-jiaolian-zhuanye-jianli-muban-preview.jpg",
+  "category": "职业通用",
+  "features": [
+    "专业电竞行业术语优化，贴合行业招聘需求",
+    "突出团队管理与沟通能力，展现领导力",
+    "强调战术分析与数据解读能力，彰显专业度",
+    "成就导向型模块设计，直观展示执教成果",
+    "简洁大气设计，符合电竞行业现代感"
+  ],
+  "tags": [
+    "技术开发",
+    "游戏行业",
+    "转行简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏电竞教练",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1266.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-08",
+        "title": "LPL夏季赛殿军教练",
+        "issuer": "腾竞体育",
+        "description": "带领幻影电竞俱乐部英雄联盟分部获得LPL夏季赛第四名。"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀毕业生",
+        "issuer": "上海体育学院",
+        "description": "在校期间综合表现优异，被评为“优秀毕业生”。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "战术制定",
+          "BP策略",
+          "数据分析",
+          "复盘优化"
+        ],
+        "category": "电竞执教"
+      },
+      {
+        "items": [
+          "心理辅导",
+          "沟通激励",
+          "抗压训练",
+          "潜能激发"
+        ],
+        "category": "选手培养"
+      },
+      {
+        "items": [
+          "Python",
+          "Tableau",
+          "Excel",
+          "赛事分析软件"
+        ],
+        "category": "数据与工具"
+      },
+      {
+        "items": [
+          "英雄联盟",
+          "版本理解",
+          "英雄机制",
+          "职业赛理解"
+        ],
+        "category": "游戏知识"
+      }
+    ],
+    "summary": "资深游戏电竞教练，具备深厚的游戏理论知识和实战经验，专注于团队战术分析、选手心理辅导及竞技状态提升。擅长制定个性化训练计划，通过数据分析优化表现，帮助团队和个人实现突破。在策略制定、沟通协调和压力管理方面表现卓越，致力于培养顶尖电竞选手，带领团队取得优异成绩。",
+    "education": [
+      {
+        "major": "体育教育（电竞方向）",
+        "degree": "本科",
+        "school": "上海体育学院",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>竞技心理学</strong>、<strong>运动训练学</strong>、<strong>电竞产业概论</strong>、<strong>数据分析与战术应用</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并连续三年获得<strong>“学业优秀奖学金”</strong>。</li><li>参与<strong>“电竞选手心理抗压能力训练”</strong>科研项目，发表相关学术论文一篇。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "主教练",
+        "endDate": "2024-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>全面负责<strong>英雄联盟分部</strong>的战术制定、日常训练及比赛BP（禁用/选择）策略，带领团队在<strong>LPL夏季赛</strong>中从常规赛<strong>第八名</strong>提升至季后赛<strong>第四名</strong>。</li><li>通过引入<strong>数据驱动的训练体系</strong>，针对性分析对手战术和队员表现，使团队胜率提升了<strong>15%</strong>。</li><li>主导开发并实施<strong>个性化选手成长计划</strong>，辅导队员进行心理建设和抗压训练，帮助核心C位选手KDA（击杀/死亡/助攻）平均提升<strong>0.8</strong>。</li><li>组织并执行<strong>高强度模拟训练赛</strong>，复盘效率提升<strong>20%</strong>，有效提升团队决策速度和执行力。</li><li>与管理层及运营团队紧密协作，确保训练计划与俱乐部发展目标保持一致。</li></ul>",
+        "organization": "幻影电竞俱乐部"
+      },
+      {
+        "type": "work",
+        "title": "助理教练",
+        "endDate": "2023-02",
+        "startDate": "2022-07",
+        "description": "<ul><li>协助主教练进行<strong>日常训练计划的制定与执行</strong>，主要负责<strong>中单和打野位置</strong>的个人能力提升指导。</li><li>负责收集、整理并分析比赛录像和训练数据，为战术复盘提供<strong>关键数据支持</strong>，提升分析效率<strong>25%</strong>。</li><li>参与制定并优化青训梯队选拔标准，协助筛选出<strong>5名</strong>极具潜力的新秀选手。</li><li>定期与选手进行沟通，了解其训练状态和心理波动，提供及时反馈与支持，帮助选手进步。</li><li>研究主流版本更新与英雄改动，及时调整训练内容和战术体系，确保团队适应版本变化。</li></ul>",
+        "organization": "星辰电竞学院"
+      },
+      {
+        "type": "project",
+        "title": "《电竞战术分析与数据可视化平台》开发项目",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>主导开发并完成一个基于<strong>Python</strong>和<strong>Tableau</strong>的<strong>电竞战术分析与数据可视化平台</strong>，旨在自动化比赛数据收集、处理和展示。</li><li>该平台能够实时抓取游戏API数据，生成<strong>选手表现报告</strong>、<strong>团队经济曲线</strong>、<strong>英雄池分析</strong>等关键指标，提供决策依据。</li><li>通过该平台，将赛后数据分析时间缩短了<strong>30%</strong>，使教练团队能更快速地进行战术调整。</li><li>实现了<strong>自定义数据维度分析</strong>功能，支持不同战队和游戏版本的个性化需求，提升了数据利用率。</li><li>项目成果在学院<strong>创新创业大赛</strong>中获得<strong>二等奖</strong>，并被多位教练员用于日常训练辅助。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "国家二级心理咨询师",
+        "issuer": "国家人社部",
+        "description": "掌握专业心理辅导技能，应用于队员心理建设和压力管理。"
+      },
+      {
+        "date": "2022-10",
+        "name": "电竞教练职业技能认证（高级）",
+        "issuer": "中国文化娱乐行业协会",
+        "description": "通过国家级电竞教练专业技能认证，具备高级教练资质。"
+      }
+    ]
+  }
+}

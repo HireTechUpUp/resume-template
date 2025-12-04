@@ -1,0 +1,141 @@
+{
+  "id": "1118",
+  "title": "专业游戏玩法程序员简历模板：助你斩获心仪Offer",
+  "description": "此模板专为游戏玩法程序员量身定制，突出展示核心编程技能、游戏开发经验和项目成果。简洁专业的布局，确保你的技术实力和创造力一目了然，帮助你在竞争激烈的游戏行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-youxi-wanfa-chengxuyuan-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出游戏开发项目经验",
+    "强调核心编程语言与引擎技能",
+    "优化游戏行业关键词匹配度",
+    "简洁专业布局，易于阅读",
+    "适配各类游戏公司招聘需求"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏玩法程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1118.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，表彰学业优秀"
+      },
+      {
+        "date": "2022-09",
+        "title": "优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "因在社团和班级工作中表现突出而获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "C#"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unreal Engine 5 (UE5)",
+          "Unity3D",
+          "Blueprint"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "面向对象编程 (OOP)",
+          "设计模式",
+          "算法优化"
+        ],
+        "category": "数据结构与算法"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce",
+          "Jira"
+        ],
+        "category": "版本控制与工具"
+      },
+      {
+        "items": [
+          "战斗系统",
+          "角色控制器",
+          "AI行为树",
+          "Gameplay Ability System (GAS)"
+        ],
+        "category": "游戏系统开发"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏玩法程序员，我专注于利用C++和虚幻引擎5（UE5）开发创新的游戏机制和交互体验。我具备扎实的算法基础和面向对象编程（OOP）能力，善于解决复杂问题，并致力于通过高效的代码实现，为玩家带来沉浸式的游戏乐趣。我期待将我的技术专长和对游戏的热爱融入到一个充满活力的开发团队中。",
+    "education": [
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构与算法、面向对象程序设计、计算机图形学、游戏设计与开发、操作系统、计算机网络。</li><li>连续三年获得<strong>校级奖学金</strong>，并荣获“<strong>优秀学生干部</strong>”称号。</li><li>参与“<strong>智能游戏AI设计与实现</strong>”项目，负责AI行为树和寻路算法的优化，使AI决策响应速度提升<strong>20%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "UE5开放世界MMORPG玩法原型开发",
+        "endDate": "2024-03",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立设计并实现了基于<strong>虚幻引擎5</strong>（UE5）的开放世界MMORPG核心玩法原型，包括角色控制器、战斗系统（平砍、技能）、背包系统及简单的任务系统。</li><li>采用<strong>C++</strong>和<strong>蓝图</strong>混合编程，优化了碰撞检测和物理反馈，确保战斗流畅度达到<strong>60FPS</strong>以上，即使在复杂场景下也能保持高性能。</li><li>实现了<strong>PVE</strong>（玩家对环境）和<strong>PVP</strong>（玩家对玩家）的基础逻辑，通过<strong>Gameplay Ability System (GAS)</strong>管理角色技能，显著提升系统扩展性和技能配置效率。</li><li>集成第三方插件如<strong>GAS Companion</strong>，加速开发进程，并将核心系统模块化，为后续拓展打下坚实基础。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "C++ Roguelike地下城探险游戏",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心开发者，使用<strong>C++</strong>和<strong>SDL2</strong>库从零开始构建了一款2D Roguelike地下城探险游戏。</li><li>负责生成<strong>随机地牢算法</strong>的实现，确保每次游戏体验的独特性，并设计了敌人AI巡逻和追击逻辑。</li><li>开发了角色状态管理系统（生命值、魔法值、经验值）和物品拾取与使用机制，提升玩家交互体验。</li><li>通过<strong>内存优化</strong>和<strong>算法改进</strong>，将游戏启动时间缩短了<strong>15%</strong>，并在低端配置上也能流畅运行。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "游戏开发社团技术组核心成员",
+        "endDate": "2023-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>参与组织并指导<strong>3场</strong>面向新成员的游戏开发入门工作坊，普及<strong>C++</strong>、<strong>UE4/UE5</strong>基础知识，帮助<strong>50余名</strong>同学掌握游戏开发基本技能。</li><li>协助社团内部项目技术栈选型与架构设计，为多个小型游戏原型提供技术支持和代码审查。</li><li>积极参与社团内部技术交流活动，分享游戏玩法编程经验，提升团队整体技术水平。</li></ul>",
+        "organization": "上海交通大学游戏开发社团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-06",
+        "name": "C++高级程序员认证",
+        "issuer": "中国软件专业技术人员资格认证中心",
+        "description": "证明在C++编程语言方面的扎实功底与高级应用能力"
+      },
+      {
+        "date": "2022-12",
+        "name": "游戏开发基础与实践",
+        "issuer": "网易游戏学院",
+        "description": "系统学习游戏开发管线、引擎基础、玩法设计等"
+      }
+    ]
+  }
+}

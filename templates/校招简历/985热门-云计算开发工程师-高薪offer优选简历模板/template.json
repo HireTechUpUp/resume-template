@@ -1,0 +1,173 @@
+{
+  "id": "2201",
+  "title": "985热门-云计算开发工程师：高薪Offer优选简历模板",
+  "description": "本模板专为985高校毕业生及有志于云计算开发领域的工程师量身定制。模板设计简洁专业，突出技术实力和项目经验，尤其适合应届生或1-3年经验的求职者。通过优化排版和内容结构，帮助您在众多简历中脱颖而出，直击大厂HR视线，提升斩获高薪Offer的成功率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-985-remeng-yunjisuan-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出项目经验与技术栈",
+    "针对985院校背景优化",
+    "简洁专业，易于HR快速筛选",
+    "强调学习能力与发展潜力",
+    "高薪职位投递成功率高"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "云计算开发工程师",
+  "experience": "校招",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2201.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业、科研和社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "授予学业成绩优异、综合表现突出的学生。"
+      },
+      {
+        "date": "2016-11",
+        "title": "ACM程序设计竞赛省级一等奖",
+        "issuer": "XX省计算机学会",
+        "description": "在ACM国际大学生程序设计竞赛省级选拔赛中取得优异成绩。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Go",
+          "Python",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Kubernetes",
+          "Docker",
+          "Istio",
+          "Knative",
+          "Helm",
+          "Prometheus"
+        ],
+        "category": "云原生技术"
+      },
+      {
+        "items": [
+          "AWS",
+          "Tencent Cloud",
+          "Azure",
+          "OpenStack"
+        ],
+        "category": "云计算平台"
+      },
+      {
+        "items": [
+          "微服务架构",
+          "RPC",
+          "消息队列 (Kafka)",
+          "分布式存储",
+          "分布式事务"
+        ],
+        "category": "分布式系统"
+      },
+      {
+        "items": [
+          "Linux",
+          "MySQL",
+          "Redis",
+          "MongoDB",
+          "ETCD"
+        ],
+        "category": "操作系统/数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Jenkins",
+          "CI/CD",
+          "Agile",
+          "RESTful API"
+        ],
+        "category": "开发工具/方法"
+      }
+    ],
+    "summary": "资深云计算开发工程师，专注于分布式系统、云原生技术及高性能计算领域。精通Java、Python等多语言开发，熟练运用Kubernetes、Docker等云原生工具链，具备从零到一构建高��发、高可用云平台服务的丰富经验。致力于通过技术创新解决复杂业务挑战，推动产品性能和稳定性持续提升，以卓越的工程实践赋能业务发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>分布式系统</strong>、<strong>云计算原理与实践</strong>、<strong>高级算法设计</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>。</li><li>参与多项国家级科研项目，在<strong>核心期刊</strong>及<strong>国际会议</strong>发表论文<strong>2篇</strong>。</li><li>荣获<strong>“校级优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li><li>毕业设计：基于<strong>容器化技术</strong>的<strong>弹性云计算平台</strong>研究与实现，实现了资源动态调度与负载均衡。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法分析</strong>、<strong>数据库系统</strong>、<strong>软件工程导论</strong>、<strong>面向对象程序设计</strong>。</li><li>连续<strong>三年</strong>获得<strong>“校级优秀学生”</strong>称号。</li><li>积极参与<strong>ACM程序设计竞赛</strong>，获得<strong>省级一等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级云计算开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>腾讯云容器服务（TKE）</strong>核心组件的研发与优化，包括调度器、网络插件及存储卷管理，支持了<strong>数万集群</strong>、<strong>数十万节点</strong>的稳定运行。</li><li>主导开发了基于<strong>eBPF</strong>的<strong>高性能网络追踪与诊断工具</strong>，将故障排查时间缩短<strong>30%</strong>，提升了网络运维效率。</li><li>参与设计并实现了<strong>云原生CI/CD流水线</strong>，集成了<strong>GitOps</strong>工作流，使得服务部署效率提升<strong>40%</strong>，降低了<strong>25%</strong>的人工操作失误率。</li><li>优化了大规模分布式存储系统的<strong>元数据管理模块</strong>，通过引入<strong>一致性哈希</strong>和<strong>多级缓存机制</strong>，将读写性能提升<strong>15%</strong>，同时降低了<strong>10%</strong>的存储成本。</li><li>深度参与<strong>Kubernetes</strong>社区贡献，提交并合入了<strong>3个</strong>核心功能改进提案，提升了平台兼容性和可扩展性。</li><li>负责团队内部<strong>技术分享与培训</strong>，指导<strong>3名</strong>初级工程师快速成长，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯云"
+      },
+      {
+        "type": "project",
+        "title": "Serverless函数计算平台研发",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为满足业务对弹性伸缩和成本效益的极致需求，设计并实现一套高性能、低延迟的Serverless函数计算平台。</li><li><strong>个人角色：</strong> 核心开发工程师，负责<strong>函数调度器</strong>和<strong>资源隔离模块</strong>的设计与实现。</li><li><strong>技术栈：</strong> <strong>Go</strong>、<strong>Kubernetes</strong>、<strong>Containerd</strong>、<strong>gRPC</strong>、<strong>Prometheus</strong>。</li><li><strong>项目贡献：</strong> <ul><li>设计并实现了基于<strong>Knative</strong>的<strong>冷启动优化机制</strong>，将函数首次调用延迟从秒级降低至<strong>毫秒级（平均150ms）</strong>，提升了用户体验。</li><li>开发了<strong>多租户资源隔离</strong>和<strong>安全沙箱技术</strong>，确保不同用户函数之间的高效隔离和安全运行，通过压力测试验证隔离效果达到<strong>99.9%</strong>。</li><li>构建了<strong>细粒度资源调度器</strong>，根据函数负载动态分配CPU、内存资源，使得资源利用率提升<strong>20%</strong>，运营成本降低<strong>10%</strong>。</li><li>参与了平台<strong>API接口设计</strong>和<strong>SDK开发</strong>，支持多种编程语言的函数上传与管理。</li></ul></li></ul>",
+        "organization": "腾讯云 (内部项目)"
+      },
+      {
+        "type": "project",
+        "title": "基于Kubernetes的微服务治理平台",
+        "endDate": "2021-06",
+        "startDate": "2020-05",
+        "description": "<ul><li><strong>项目背景：</strong> 针对传统微服务架构中服务发现、负载均衡、熔断降级等治理能力的痛点，设计并实现一个基于云原生技术的统一治理平台。</li><li><strong>个人角色：</strong> 独立完成，负责整体架构设计、核心模块开发与性能优化。</li><li><strong>技术栈：</strong> <strong>Java Spring Cloud</strong>、<strong>Kubernetes</strong>、<strong>Istio</strong>、<strong>Envoy</strong>、<strong>Prometheus</strong>、<strong>Grafana</strong>。</li><li><strong>项目贡献：</strong> <ul><li>设计并实现了基于<strong>Istio Service Mesh</strong>的服务治理体系，包括<strong>流量管理</strong>、<strong>故障注入</strong>、<strong>可观测性</strong>等功能，有效降低了微服务治理的复杂度。</li><li>开发了自定义的<strong>CRD（Custom Resource Definition）</strong>和<strong>Operator</strong>，实现了对微服务实例的自动化部署、扩缩容和生命周期管理。</li><li>通过集成<strong>Prometheus</strong>和<strong>Grafana</strong>，构建了完善的<strong>监控与告警系统</strong>，实现了服务健康状态的实时可视化，平均故障发现时间缩短<strong>50%</strong>。</li><li>进行了<strong>性能基准测试</strong>，平台处理请求吞吐量达到<strong>5000 QPS</strong>，端到端延迟控制在<strong>20ms以内</strong>，满足高并发场景需求。</li></ul></li></ul>",
+        "organization": "清华大学 (硕士毕业设计)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "CKA (Certified Kubernetes Administrator)",
+        "issuer": "Linux Foundation",
+        "description": "证明具备在Kubernetes环境中执行基本安装、配置和管理的能力。"
+      },
+      {
+        "date": "2023-03",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "验证设计和部署AWS上可扩展、高可用、容错、经济高效的分布式系统的能力。"
+      }
+    ]
+  }
+}

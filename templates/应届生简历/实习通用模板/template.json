@@ -1,0 +1,132 @@
+{
+  "id": "3481",
+  "title": "实习通用模板",
+  "description": "此模板专为27届毕业生及产品实习生设计，采用时尚的“霓虹胶囊”风格，版式新颖、重点突出。特别适合希望在众多简历中脱颖而出，展现个人活力与创新思维的实习求职者。清晰的模块划分和现代感的设计，能有效吸引招聘官的目光，助力你斩获心仪的实习机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-70-showcase-%E5%AE%9E%E4%B9%A0%E9%80%9A%E7%94%A8%E6%A8%A1%E6%9D%BF-preview.jpg",
+  "category": "实习生模板",
+  "features": [
+    "霓虹风格设计，视觉冲击力强",
+    "胶囊式模块布局，信息清晰明了",
+    "专为实习生优化，突出项目经验与学习能力",
+    "支持个性化配色，彰显年轻活力",
+    "快速生成，适配多种求职场景"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "产品经理",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "产品实习生",
+  "experience": "应届生",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3481.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰学业成绩优异和综合表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "原型设计(Axure RP)",
+          "产品规划",
+          "数据分析"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "用户行为分析",
+          "市场调研"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Photoshop"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Microsoft Office Suite",
+          "Confluence",
+          "Jira"
+        ],
+        "category": "办公软件"
+      }
+    ],
+    "summary": "作为一名充满激情与创新思维的产品实习生，我致力于通过深入的用户研究和数据分析驱动产品迭代。我具备出色的沟通协调能力和快速学习能力，渴望在充满挑战的环境中将理论知识应用于实践，为用户带来卓越的产品体验，并持续提升自身在产品规划、需求管理和项目落地方面的专业技能。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2027-06",
+        "startDate": "2023-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>、<strong>数据库系统</strong>等，奠定了扎实的计算机专业基础。</li><li>积极参与学院组织的各项学术竞赛与项目实践，曾获<strong>校级优秀学生奖学金</strong>。</li><li>在校期间，主动学习<strong>产品管理</strong>、<strong>用户体验设计</strong>等相关知识，为未来职业发展做好准备。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品实习生",
+        "endDate": "2026-09",
+        "startDate": "2026-03",
+        "description": "<ul><li>协助产品经理完成<strong>市场调研</strong>和<strong>竞品分析</strong>，整理行业报告，为新功能的需求挖掘提供数据支持，累计完成<strong>3份</strong>详细竞品分析报告。</li><li>参与用户访谈和问卷设计，收集用户反馈，协助迭代产品功能，有效提升用户满意度<strong>[XX]%</strong>。</li><li>协助撰写<strong>产品需求文档（PRD）</strong>和<strong>用户故事</strong>，参与原型设计与交互评审，确保产品功能符合用户需求和业务目标。</li><li>跟踪产品开发进度，与研发、测试团队紧密协作，确保产品按时高质量上线，协助完成<strong>2个</strong>核心功能模块的上线。</li><li>对上线产品进行数据监测与效果评估，运用<strong>SQL</strong>和<strong>Excel</strong>等工具进行基础数据分析，输出<strong>周报</strong>和<strong>月报</strong>，为产品优化提供数据支撑。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "校园二手交易平台",
+        "endDate": "2025-10",
+        "startDate": "2025-05",
+        "description": "<ul><li>独立负责产品规划与设计，通过问卷调研<strong>100+</strong>名学生，明确用户痛点与需求，设计核心功能模块（商品发布、搜索、交易、即时通讯）。</li><li>使用<strong>Axure RP</strong>完成产品原型设计，并通过用户测试迭代<strong>3个版本</strong>，优化用户交互路径，提升用户体验。</li><li>撰写详细的<strong>产品需求文档（PRD）</strong>，明确功能逻辑与技术实现要求。</li><li>协调<strong>2名</strong>前端和<strong>1名</strong>后端开发同学，通过<strong>Git</strong>进行版本管理，确保项目按计划推进。</li><li>项目上线后，吸引<strong>500+</strong>名校内用户注册使用，累计完成<strong>100+</strong>笔交易，用户活跃度达到<strong>[XX]%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部干事",
+        "endDate": "2024-09",
+        "startDate": "2023-09",
+        "description": "<ul><li>负责学生会各项活动的宣传文案撰写与海报设计，累计完成<strong>20+</strong>场活动的宣传工作。</li><li>运营学生会官方微信公众号，策划并发布<strong>30+</strong>篇推文，平均阅读量提升<strong>15%</strong>。</li><li>协助组织校内大型活动，如迎新晚会、文化艺术节等，负责现场物料准备与宣传执行，确保活动顺利进行。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2026-01",
+        "name": "产品经理认证（PMP）",
+        "issuer": "某产品管理协会",
+        "description": "掌握产品生命周期管理、需求分析、市场营销等核心知识"
+      }
+    ]
+  }
+}

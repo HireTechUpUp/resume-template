@@ -1,0 +1,144 @@
+{
+  "id": "765",
+  "title": "高效转化：营销自动化工程师专业简历模板",
+  "description": "此模板专为营销自动化工程师量身定制，突出你在自动化平台、数据分析、客户旅程设计和跨部门协作方面的核心竞争力。清晰的结构和专业的排版，帮助你精准展示项目经验和技术能力，提升简历H R筛选通过率，助你快速获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-yingxiao-zidonghua-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "营销类",
+  "features": [
+    "突出自动化平台操作经验：Salesforce Marketing Cloud, HubSpot, Marketo等",
+    "强调数据驱动的营销策略能力",
+    "展示客户旅程设计与优化案例",
+    "优化项目成果量化表达",
+    "简洁专业排版，提升阅读体验"
+  ],
+  "tags": [
+    "互联网",
+    "市场营销",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "营销自动化工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/765.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "某知名互联网公司",
+        "description": "表彰在营销自动化平台优化及用户增长项目中的突出贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "创新项目奖",
+        "issuer": "某大数据服务公司",
+        "description": "表彰在数据驱动营销归因模型设计与实施中的创新性贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Salesforce Marketing Cloud",
+          "HubSpot",
+          "Marketo"
+        ],
+        "category": "营销自动化平台"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "Tableau",
+          "Power BI"
+        ],
+        "category": "数据分析与建模"
+      },
+      {
+        "items": [
+          "Salesforce Sales Cloud",
+          "API集成",
+          "数据同步"
+        ],
+        "category": "CRM与集成"
+      },
+      {
+        "items": [
+          "Python",
+          "AMPScript",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "用户生命周期管理",
+          "A/B测试",
+          "个性化营销",
+          "用户画像"
+        ],
+        "category": "营销策略与优化"
+      }
+    ],
+    "summary": "资深营销自动化工程师，专注于利用技术驱动营销增长和效率提升。精通营销自动化平台（如Salesforce Marketing Cloud、HubSpot），具备数据分析、CRM集成、多渠道营销策略制定与执行能力。擅长通过A/B测试、用户行为分析优化营销流程，实现用户生命周期价值最大化。致力于将创新技术应用于营销实践，赋能业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2020-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：数据结构、算法设计与分析、数据库系统、机器学习、人工智能</li><li>参与实验室项目：基于机器学习的用户行为预测模型研究，提升预测精度达<strong>12%</strong></li><li>荣获<strong>两次</strong>学业奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "营销自动化高级工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责公司核心产品<strong>营销自动化平台</strong>（Salesforce Marketing Cloud）的架构设计、功能开发与维护，支撑日均<strong>500万+</strong>营销邮件和短信的发送。</li><li>主导用户生命周期管理项目，通过搭建自动化旅程（Journey Builder）和个性化内容推荐，将用户激活率提升了<strong>18%</strong>，复购率提升了<strong>15%</strong>。</li><li>深度参与<strong>CRM系统</strong>（Salesforce Sales Cloud）与营销自动化平台的集成，实现了销售与营销数据的无缝流转，提升了销售线索转化效率<strong>20%</strong>。</li><li>设计并实施A/B测试和多变量测试，优化邮件主题、文案和CTAs，使邮件打开率平均提升<strong>3%</strong>，点击率提升<strong>5%</strong>。</li><li>利用SQL、Python进行营销数据分析和用户画像构建，为市场团队提供数据驱动的决策支持，识别出<strong>2个</strong>高价值用户群，并针对性地制定营销策略。</li><li>负责营销自动化团队的技术培训和知识分享，建立标准化操作流程，提升团队整体效率<strong>10%</strong>。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "work",
+        "title": "数据分析师",
+        "endDate": "2022-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责客户数据平台（CDP）的数据清洗、整合与建模，处理<strong>TB级</strong>用户行为数据，确保数据质量和可用性。</li><li>构建用户标签体系和RFM模型，为营销部门提供精准的用户分群依据，助力实现<strong>个性化营销</strong>。</li><li>开发并维护数据报表和仪表盘（使用Tableau），实时监控营销活动效果，为业务团队提供直观的数据洞察。</li><li>参与设计并实施了<strong>数据驱动的营销归因模型</strong>，优化了广告投放策略，有效降低了获客成本<strong>8%</strong>。</li><li>与产品团队协作，通过数据分析发现产品痛点，提出优化建议，间接促成了<strong>3项</strong>产品功能改进。</li></ul>",
+        "organization": "某大数据服务公司"
+      },
+      {
+        "type": "project",
+        "title": "智能营销推荐系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>背景：针对电商平台用户行为复杂性，设计一套能够进行个性化商品推荐和营销内容推送的智能系统。</li><li>角色：独立开发者，负责系统架构设计、算法选型与实现。</li><li>技术：使用Python、Flask构建后端API，利用协同过滤和基于内容的推荐算法，结合用户实时行为数据进行推荐。</li><li>成果：系统在模拟数据集上实现了<strong>75%</strong>的推荐准确率，并能根据用户行为实时调整推荐策略，为<strong>营销自动化</strong>场景提供了可行性验证。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "Salesforce Marketing Cloud Administrator Certification",
+        "issuer": "Salesforce",
+        "description": "证明在Salesforce Marketing Cloud平台管理和配置方面的专业能力"
+      },
+      {
+        "date": "2021-03",
+        "name": "Google Analytics Individual Qualification",
+        "issuer": "Google",
+        "description": "证明在Google Analytics数据分析和报告方面的专业能力"
+      }
+    ]
+  }
+}

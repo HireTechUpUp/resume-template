@@ -1,0 +1,154 @@
+{
+  "id": "479",
+  "title": "AI助手Agent工程师求职模板：创新AI应用架构，助您斩获Offer！",
+  "description": "本模板专为AI助手Agent工程师量身定制，突出您在创新AI应用架构、Agent系统设计与开发方面的核心竞争力。模板排版简洁专业，内容结构清晰，旨在帮助您全面展示技术实力、项目经验和解决复杂问题的能力，助您在激烈的AI领域竞争中脱颖而出，成功获得理想Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-ai-zhushou-agent-gongchengshi-qiuzhi-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出AI Agent架构设计与实现能力",
+    "强化AI应用创新和落地经验",
+    "优化项目经验展示，体现技术深度与广度",
+    "强调解决复杂AI问题的思维与实践",
+    "专业排版，适配AI/科技公司招聘偏好"
+  ],
+  "tags": [
+    "AI人工智能",
+    "提示词工程师",
+    "AI助手开发",
+    "程序员简历"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "AI助手Agent工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/479.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合表现方面取得的突出成就。"
+      },
+      {
+        "date": "2023-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间学习成绩优异、综合素质突出、社会实践积极的毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Hugging Face",
+          "LangChain"
+        ],
+        "category": "AI框架与库"
+      },
+      {
+        "items": [
+          "AI Agent",
+          "LLM",
+          "RAG",
+          "Prompt Engineering",
+          "Tool Calling"
+        ],
+        "category": "核心AI技术"
+      },
+      {
+        "items": [
+          "SQL",
+          "NoSQL",
+          "AWS",
+          "Docker",
+          "Git"
+        ],
+        "category": "数据与云平台"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "自然语言处理",
+          "推荐系统"
+        ],
+        "category": "算法与模型"
+      }
+    ],
+    "summary": "资深AI工程师，专注于AI Agent、大语言模型（LLM）应用开发与优化，具备深厚的AI应用架构设计与实现能力。精通Python、TensorFlow、PyTorch等技术栈，在创新AI应用和解决方案落地方面拥有丰富经验。致力于通过前沿AI技术驱动产品创新，提升业务效率与用户体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等核心课程。</li><li>参与多项国家级科研项目，在<strong>AI Agent</strong>、大模型推理优化等领域取得突破。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>核心课程包括数据结构、算法、操作系统、数据库等。</li><li>积极参与校内科创竞赛，多次获得<strong>“创新实践奖”</strong>。</li><li>担任学生会科技部部长，组织多场技术分享活动，覆盖<strong>300+</strong>学生。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>主导<strong>AI Agent平台</strong>的架构设计与核心模块开发，支持多模态数据处理和复杂任务链编排，将Agent响应速度提升<strong>25%</strong>。</li><li>负责基于<strong>大语言模型（LLM）</strong>的智能问答系统优化，通过引入RAG（检索增强生成）机制，显著提升问答准确率<strong>18%</strong>，并降低误报率<strong>10%</strong>。</li><li>设计并实现Agent的<strong>工具调用（Tool Calling）</strong>框架，成功集成<strong>10+</strong>内部API和外部服务，扩展Agent能力边界。</li><li>参与构建<strong>Agent行为评估体系</strong>，利用仿真环境对Agent进行压力测试和鲁棒性验证，发现并修复<strong>15+</strong>潜在缺陷。</li><li>指导并协助团队成员进行技术攻关，推动项目按期交付，累计为公司节省研发成本约<strong>50万元</strong>。</li></ul>",
+        "organization": "百度（Baidu）"
+      },
+      {
+        "type": "project",
+        "title": "智能客服Agent系统",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统客服效率低下、用户等待时间长的问题，旨在开发一个基于LLM的智能客服Agent，能够自主理解用户意图并调用外部工具解决问题。</li><li><strong>个人角色：</strong>核心开发者，负责系统总体架构设计与关键模块实现。</li><li><strong>技术栈：</strong>Python, LangChain, OpenAI API, Flask, Faiss (向量数据库)。</li><li><strong>项目执行：</strong><ul><li>设计并实现了<strong>Agent的意图识别模块</strong>，结合Few-shot Learning和微调技术，意图识别准确率达到<strong>92%</strong>。</li><li>构建了<strong>Tool Calling机制</strong>，允许Agent根据用户需求动态调用知识库查询、订单查询等API，有效处理<strong>80%</strong>的常见客服问题。</li><li>集成了<strong>RAG机制</strong>，将企业知识文档转化为向量，显著提升了Agent处理复杂查询的问答质量，降低了<strong>重复提问率15%</strong>。</li><li>开发了基于Flask的Web界面，实现用户与Agent的实时交互，系统并发支持<strong>100+</strong>用户同时在线。</li></ul></li><li><strong>项目成果：</strong>该系统有效提升了客服效率，用户满意度提升<strong>20%</strong>，并为后续商业化落地提供了技术验证。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "AI算法实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>参与<strong>推荐系统</strong>算法优化，通过A/B测试验证新模型效果，使点击率（CTR）提升<strong>8%</strong>。</li><li>负责数据预处理和特征工程，处理<strong>百万级</strong>用户行为数据，提升模型训练效率<strong>15%</strong>。</li><li>协助开发部署深度学习模型，使用TensorFlow和PyTorch框架，优化模型推理速度。</li><li>撰写技术文档和实验报告，总结模型性能和优化方案，获得导师高度认可。</li></ul>",
+        "organization": "腾讯（Tencent）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "高级人工智能工程师认证",
+        "issuer": "中国人工智能学会",
+        "description": "证明在人工智能领域具备高级专业知识和实践技能。"
+      },
+      {
+        "date": "2022-07",
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS平台上设计、实现和部署机器学习解决方案的能力。"
+      }
+    ]
+  }
+}

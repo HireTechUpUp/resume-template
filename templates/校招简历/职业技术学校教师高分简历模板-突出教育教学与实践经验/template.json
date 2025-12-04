@@ -1,0 +1,160 @@
+{
+  "id": "1392",
+  "title": "职业技术学校教师高分简历模板：突出教育教学与实践经验",
+  "description": "本模板专为求职职业技术学校教师的教育专业人士设计。模板突出教学能力、实践经验、专业技能以及对学生职业发展的引导能力。结构清晰，重点突出，帮助您在众多求职者中脱颖而出，获得心仪的教职岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-zhiye-jishu-xuexiao-jiaoshi-jianli-muban-preview.jpg",
+  "category": "教育类",
+  "features": [
+    "针对性突出教学与实践能力",
+    "强调职业教育特色和成果",
+    "优化技能与证书展示模块",
+    "提供教学案例与项目经验展示区",
+    "适配职业技术学校招聘要求"
+  ],
+  "tags": [
+    "教育行业",
+    "校招简历",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "职业技术学校教师",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1392.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀教学管理奖",
+        "issuer": "上海某职业技术学院",
+        "description": "表彰在教学管理创新和学生培养方面的突出贡献。"
+      },
+      {
+        "date": "2023-08",
+        "title": "市级职业技能竞赛优秀指导教师",
+        "issuer": "上海市教育局",
+        "description": "因指导学生团队在市级技能竞赛中获得优异成绩而授予。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华东师范大学",
+        "description": "表彰在学业成绩、科研能力和社会实践等方面的全面发展。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "课程设计",
+          "教学评估",
+          "产教融合",
+          "学生管理"
+        ],
+        "category": "教学管理与课程开发"
+      },
+      {
+        "items": [
+          "教育心理学",
+          "现代教学方法",
+          "课堂管理",
+          "职业生涯规划"
+        ],
+        "category": "教育理论与实践"
+      },
+      {
+        "items": [
+          "C语言",
+          "Python",
+          "单片机",
+          "物联网",
+          "电路设计"
+        ],
+        "category": "编程与硬件技术"
+      },
+      {
+        "items": [
+          "Excel",
+          "SPSS",
+          "数据可视化",
+          "问卷调研"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "团队领导",
+          "跨部门协作",
+          "公共演讲",
+          "师生沟通"
+        ],
+        "category": "沟通与协作"
+      }
+    ],
+    "summary": "资深教育工作者，拥有丰富的职业教育和教学管理经验，精通教育心理学和现代教学方法。擅长课程开发与实践指导，致力于培养学生职业技能和综合素质，助力提升就业竞争力。具备优秀的沟通协调能力和团队协作精神，期待在职业技术学校贡献教育热情。",
+    "education": [
+      {
+        "major": "教育学",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修教育心理学、课程与教学论、教育管理等核心课程，成绩优异，多次获得<strong>校级奖学金</strong>。</li><li>参与<strong>国家级教育课题</strong>“职业教育产教融合模式创新研究”，负责数据收集与分析部分，发表核心期刊论文<strong>1篇</strong>。</li><li>在校期间积极参与各类教学实践活动，累计课堂教学时长超过<strong>100小时</strong>，获得导师高度评价。</li></ul>"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "本科",
+        "school": "上海师范大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习电路原理、数字信号处理、通信原理等专业知识，掌握扎实的电子技术基础。</li><li>参与<strong>“智能家居系统设计”</strong>毕业设计项目，负责硬件电路设计与调试，项目获得<strong>学院优秀毕业设计</strong>。</li><li>积极参与各类科技创新竞赛，获得<strong>省级电子设计大赛二等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "教学主管",
+        "endDate": "2024-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>全面负责<strong>电子信息工程专业</strong>的教学管理与课程建设工作，指导并监督<strong>5名</strong>专职教师的日常教学活动。</li><li>主导开发<strong>2门</strong>专业核心课程的教学大纲与教材，并引入<strong>产教融合项目</strong>，使学生实践能力提升<strong>20%</strong>。</li><li>组织并实施学生职业技能竞赛，辅导学生团队获得<strong>市级竞赛一等奖1项</strong>、<strong>二等奖2项</strong>。</li><li>优化教学评估体系，通过师生反馈和数据分析，将学生满意度提升<strong>15%</strong>。</li><li>负责与<strong>3家</strong>企业建立校企合作关系，为学生提供实习和就业机会，就业率提升<strong>10%</strong>。</li></ul>",
+        "organization": "上海某职业技术学院"
+      },
+      {
+        "type": "work",
+        "title": "专业课教师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>承担<strong>《C语言程序设计》</strong>、<strong>《单片机原理与应用》</strong>等核心专业课程的教学任务，平均每学期授课<strong>200学时</strong>。</li><li>创新教学方法，引入项目式学习和案例教学，学生期末平均成绩提升<strong>8%</strong>。</li><li>指导学生完成<strong>10余项</strong>电子制作与编程实践项目，其中<strong>3个项目</strong>在校内评选中获得优秀奖。</li><li>积极参与教研活动，撰写教学论文<strong>1篇</strong>，并在校级教学比赛中荣获<strong>二等奖</strong>。</li><li>担任班主任，负责学生思想教育和日常管理，所带班级获得<strong>“优秀班集体”</strong>称号。</li></ul>",
+        "organization": "上海某中等职业学校"
+      },
+      {
+        "type": "project",
+        "title": "智能农业物联网系统开发",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>独立设计并开发基于<strong>ESP32芯片</strong>的智能农业物联网系统，实现对土壤湿度、温度、光照强度的实时监测。</li><li>利用<strong>MQTT协议</strong>进行数据传输，将传感器数据上传至云平台，并通过<strong>Web界面</strong>进行可视化展示。</li><li>集成自动灌溉模块，根据预设参数实现<strong>智能水肥管理</strong>，节约水资源<strong>15%</strong>。</li><li>熟练运用<strong>Python</strong>进行数据处理和分析，提升系统响应速度<strong>20%</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-09",
+        "name": "高等学校教师资格证",
+        "issuer": "教育部",
+        "description": ""
+      },
+      {
+        "date": "2018-03",
+        "name": "全国计算机等级考试三级（网络技术）",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

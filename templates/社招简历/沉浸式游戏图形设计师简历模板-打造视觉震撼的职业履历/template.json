@@ -1,0 +1,156 @@
+{
+  "id": "1085",
+  "title": "沉浸式游戏图形设计师简历模板：打造视觉震撼的职业履历",
+  "description": "此简历模板专为游戏图形设计师量身定制，强调视觉表现力和项目成果。模板设计简洁而不失专业，突出作品集链接和关键技能，助您在竞争激烈的游戏行业中脱颖而出。它适用于希望展示三维建模、纹理绘制、场景设计等核心能力的图形设计师，无论是寻求新机会的资深专家还是初入行业的新秀，都能通过此模板有效呈现其创意与技术实力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-youxi-tuxing-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师",
+  "features": [
+    "突出作品集展示区域，强化视觉冲击力",
+    "技能模块细分，精准匹配游戏行业需求",
+    "简洁专业的设计风格，易于阅读和筛选",
+    "强调项目成果与贡献，而非简单罗列职责",
+    "提供作品集链接强调，方便HR快速查看"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏图形设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1085.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-11",
+        "title": "全国大学生游戏设计大赛 一等奖",
+        "issuer": "中国游戏行业协会",
+        "description": "凭借独立游戏项目《遗落之地》在美术设计与创新性方面表现突出。"
+      },
+      {
+        "date": "2022-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学业成绩、社会实践及综合素质方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Maya",
+          "ZBrush",
+          "Blender",
+          "3ds Max",
+          "Substance 3D Modeler"
+        ],
+        "category": "3D建模与雕刻"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "Photoshop",
+          "PBR流程"
+        ],
+        "category": "纹理与材质"
+      },
+      {
+        "items": [
+          "Unreal Engine (UE4/UE5)",
+          "Unity3D",
+          "LOD优化",
+          "光照烘焙"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Shader开发",
+          "性能优化",
+          "电影级渲染",
+          "美术管线"
+        ],
+        "category": "图形渲染与优化"
+      },
+      {
+        "items": [
+          "概念设计",
+          "色彩理论",
+          "构图",
+          "用户体验(UX)"
+        ],
+        "category": "视觉设计"
+      },
+      {
+        "items": [
+          "Jira",
+          "Perforce",
+          "Git",
+          "项目管理"
+        ],
+        "category": "团队协作与管理"
+      }
+    ],
+    "summary": "资深游戏图形设计师，专注于创新视觉叙事和高效图形解决方案。精通3D建模、纹理绘制、场景搭建及优化，熟练运用主流图形设计软件。具备从概念到落地的全流程项目经验，擅长与跨职能团队协作，通过艺术与技术的融合提升游戏视觉品质和用户体验。致力于创造引人入胜的沉浸式游戏世界。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修数字绘画、三维动画、游戏设计原理、交互设计等课程，打下坚实美术与技术基础。</li><li>参与多个校级游戏项目，负责场景搭建、角色建模及材质绘制，获得<strong>优秀毕业设计</strong>。</li><li>荣获<strong>校级一等奖学金</strong>两次，并在专业课程中保持<strong>前5%</strong>的成绩。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏图形设计师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>主导《幻境之刃》手游核心场景与角色模型设计，负责从概念草图到最终游戏资产的全流程制作，将场景面数优化<strong>20%</strong>，同时保持视觉效果无损。</li><li>负责PBR材质库的搭建与优化，通过精细化纹理绘制和Shader调优，使游戏画面表现力提升<strong>15%</strong>，并获得玩家广泛好评。</li><li>参与《星辰远征》次世代主机项目，负责环境美术与光影氛围营造，运用<strong>UE5</strong>引擎实现电影级渲染效果，提升游戏沉浸感。</li><li>与技术美术团队紧密协作，开发定制化美术工具和流程，提升团队工作效率<strong>25%</strong>。</li><li>指导初级设计师，提供技术支持和创意指导，帮助团队成员快速成长。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏项目《遗落之地》",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>独立负责游戏《遗落之地》的整体美术风格设定与所有游戏资产的制作，包括角色、场景、道具建模、纹理绘制及动画绑定。</li><li>采用<strong>PBR</strong>流程，利用<strong>Substance Painter</strong>制作高质量材质，确保视觉一致性和表现力。</li><li>在<strong>Unity3D</strong>引擎中进行场景搭建、灯光烘焙和后期效果调优，实现独特的赛博朋克废土风格。</li><li>项目Demo在B站发布后获得超过<strong>10万</strong>次播放，并被多个游戏媒体报道。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "图形设计实习生",
+        "endDate": "2021-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与《永劫无间》角色皮肤与武器模型的制作，辅助高级设计师完成高模雕刻、拓扑、UV展开及烘焙等工作。</li><li>学习并实践PBR材质制作流程，独立完成多个道具的纹理绘制，使其符合游戏整体美术风格。</li><li>协助团队进行游戏场景的LOD（Level of Detail）优化，将特定场景的渲染性能提升<strong>10%</strong>。</li><li>熟悉游戏开发管线和团队协作流程，提升了在实际项目中的适应能力和效率。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "Adobe Certified Expert (ACE) - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明在图像处理和设计软件Photoshop上的专业技能。"
+      },
+      {
+        "date": "2021-06",
+        "name": "Autodesk Certified Professional (ACP) - Maya",
+        "issuer": "Autodesk",
+        "description": "证明在三维动画、建模、渲染软件Maya上的高级技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "1188",
+  "title": "游戏音频总监求职：沉浸式音效体验缔造者专属简历模板",
+  "description": "本简历模板专为资深游戏音频总监量身打造，突出您在游戏音效设计、音频技术管理、团队领导及跨部门协作方面的卓越能力。模板设计简洁专业，强调项目成果和行业影响力，助您在竞争激烈的游戏行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-youxi-yinpin-zongjian-qiu-zhi-chenjinshi-yinxiao-tiyan-dizaozhe-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "职位",
+  "features": [
+    "突出项目成果和游戏音效案例",
+    "强调音频技术栈与管理经验",
+    "专业排版，适配高管职位需求",
+    "易于展示团队领导和跨职能协作能力",
+    "支持多媒体作品链接嵌入"
+  ],
+  "tags": [
+    "技术开发",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏音频总监",
+  "experience": "5年以上",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1188.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@up.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Wwise",
+          "FMOD Studio",
+          "Unity Audio",
+          "Unreal Engine Audio"
+        ],
+        "category": "音频引擎"
+      },
+      {
+        "items": [
+          "Pro Tools",
+          "Reaper",
+          "Cubase",
+          "Logic Pro"
+        ],
+        "category": "音频制作软件"
+      },
+      {
+        "items": [
+          "音效设计",
+          "音乐制作",
+          "语音处理",
+          "混音与母带"
+        ],
+        "category": "声音设计"
+      },
+      {
+        "items": [
+          "团队领导",
+          "跨部门协作",
+          "项目管理",
+          "预算控制"
+        ],
+        "category": "团队管理与项目"
+      },
+      {
+        "items": [
+          "游戏流程理解",
+          "音频集成",
+          "优化",
+          "Bug调试"
+        ],
+        "category": "游戏开发"
+      },
+      {
+        "items": [
+          "C++基础",
+          "Lua",
+          "Python脚本",
+          "音频自动化"
+        ],
+        "category": "编程与脚本"
+      }
+    ],
+    "summary": "资深游戏音频总监，拥有超过10年游戏音频设计与管理经验，精通从概念到落地的全流程音频制作。擅长团队领导、项目统筹以及跨部门协作，成功打造多款千万级DAU游戏的沉浸式听觉体验，有效提升用户留存率和满意度。致力于运用创新音频技术赋能游戏产品，为玩家带来卓越听觉享受。",
+    "education": [
+      {
+        "major": "录音艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2013-06",
+        "startDate": "2010-09",
+        "description": "<ul><li>主修录音理论、数字音频技术、声学原理及音乐制作</li><li>深入研究游戏音频引擎集成与互动音频设计</li><li>毕业论文：《沉浸式游戏音频设计在MMORPG中的应用研究》</li></ul>"
+      },
+      {
+        "major": "录音艺术",
+        "degree": "本科",
+        "school": "北京电影学院",
+        "endDate": "2010-06",
+        "startDate": "2006-09",
+        "description": "<ul><li>系统学习电影、电视及游戏音频制作基础知识</li><li>参与多个学生短片及动画的音效设计与混音工作</li><li>获得<strong>“优秀毕业生”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "音频总监",
+        "endDate": "2024-05",
+        "startDate": "2018-03",
+        "description": "<ul><li>全面负责<strong>多款头部游戏产品</strong>（包括一款日活跃用户超<strong>5000万</strong>的MOBA手游）的音频战略规划与执行，确保音频质量达到业界顶尖水平</li><li>组建并领导<strong>15人</strong>的跨职能音频团队，优化工作流程，提升团队效能<strong>30%</strong>，成功交付<strong>5个大型项目</strong>的音频内容</li><li>主导引进并落地<strong>Wwise</strong>和<strong>FMOD</strong>音频引擎，显著提升了音频制作效率和游戏内实时音频表现力</li><li>成功推动音频在游戏开发早期介入，通过创新性音频设计，使某款开放世界RPG游戏的用户沉浸感提升<strong>25%</strong>，玩家好评率提高<strong>18%</strong></li><li>负责预算管理与资源分配，有效控制音频制作成本，累计节省开支约<strong>15%</strong>，同时保障高品质输出</li><li>与外部顶级音频工作室和作曲家建立长期合作关系，确保音效和音乐的多元化与高水准</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "高级音频设计师",
+        "endDate": "2018-02",
+        "startDate": "2014-07",
+        "description": "<ul><li>负责<strong>MMORPG</strong>和<strong>卡牌游戏</strong>项目的音效设计、音乐编排与音频集成工作</li><li>独立完成某款<strong>千万级流水手游</strong>的核心战斗音效设计与优化，玩家反馈中音效满意度提升<strong>20%</strong></li><li>参与音频引擎的二次开发与工具链优化，提升音频资源管理效率<strong>15%</strong></li><li>与策划、美术、程序团队紧密协作，确保音频与游戏玩法、视觉风格高度统一</li><li>指导初级音频设计师，帮助其快速成长，并对团队内部知识共享做出重要贡献</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "work",
+        "title": "音频设计师",
+        "endDate": "2014-06",
+        "startDate": "2013-07",
+        "description": "<ul><li>负责仙侠类RPG游戏的音效素材制作、编辑与整合，包括环境音、UI音、技能音等</li><li>协助高级设计师完成游戏内音乐的剪辑与循环处理</li><li>参与游戏音频Bug的定位与修复，确保音频系统稳定运行</li><li>熟悉游戏开发流程，积极学习音频技术与行业新技术</li></ul>",
+        "organization": "完美世界"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-08",
+        "name": "Wwise专业认证",
+        "issuer": "Audiokinetic"
+      },
+      {
+        "date": "2016-05",
+        "name": "FMOD Studio认证",
+        "issuer": "Firelight Technologies"
+      }
+    ]
+  }
+}

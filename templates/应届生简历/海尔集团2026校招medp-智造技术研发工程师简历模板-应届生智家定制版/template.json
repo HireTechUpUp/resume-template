@@ -1,0 +1,163 @@
+{
+  "id": "2935",
+  "title": "海尔集团2026校招MEDP-智造技术研发工程师简历模板：应届生智家定制版",
+  "description": "本模板专为2026年海尔集团校园招聘MEDP-智造技术研发工程师职位设计，尤其适合应届毕业生。模板深度结合海尔“智家定制”理念，突出候选人在智能制造、技术研发方面的潜力与专业背景。结构清晰，内容聚焦，旨在帮助应届生有效展示项目经验、科研成果和个人特质，精准匹配海尔对MEDP人才的要求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-haier-medp-zhizao-jishu-yanfa-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "校招",
+  "features": [
+    "高度匹配海尔MEDP项目要求",
+    "突出智造技术研发核心能力",
+    "优化应届生项目与实践经验展示",
+    "简历内容与“智家定制”理念结合",
+    "简洁专业，易于HR快速筛选"
+  ],
+  "tags": [
+    "应届生简历",
+    "技术开发",
+    "机械类",
+    "制造业",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "MEDP-智造技术研发工程师",
+  "experience": "应届生",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2935.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2025-09",
+        "title": "校级二等奖学金",
+        "issuer": "青岛大学",
+        "description": "基于学业成绩和综合表现"
+      },
+      {
+        "date": "2025-06",
+        "title": "优秀研究生",
+        "issuer": "青岛大学",
+        "description": "基于科研表现和学术贡献"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级一等奖学金",
+        "issuer": "青岛大学",
+        "description": "本科期间连续三年获得"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀学生干部",
+        "issuer": "青岛大学",
+        "description": "在学生会任职期间表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "青岛, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "ANSYS",
+          "Arena"
+        ],
+        "category": "设计与仿真软件"
+      },
+      {
+        "items": [
+          "PLC编程",
+          "工业机器人",
+          "机器视觉",
+          "运动控制"
+        ],
+        "category": "自动化与机器人"
+      },
+      {
+        "items": [
+          "数据可视化",
+          "统计分析",
+          "OpenCV"
+        ],
+        "category": "数据分析与处理"
+      },
+      {
+        "items": [
+          "需求分析",
+          "团队协作",
+          "解决方案设计"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "应届毕业生，拥有扎实的机械设计、自动化控制及智能制造理论基础与实践经验。熟悉C++、Python编程，掌握SolidWorks、AutoCAD等设计软件。在工业机器人、智能产线优化、设备故障诊断等领域具备项目经验，致力于将创新技术应用于智能制造，以提升生产效率和产品质量。期待在海尔集团MEDP项目深耕智造技术研发，为构建智慧家庭美好生活贡献力量。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "青岛大学",
+        "endDate": "2026-06",
+        "startDate": "2023-09",
+        "description": "<ul><li>核心课程：<strong>机器人技术及应用</strong>、<strong>智能制造系统</strong>、<strong>先进制造工艺</strong>、<strong>控制工程基础</strong>、<strong>有限元分析</strong>。</li><li>参与导师多项科研项目，重点攻关<strong>工业机器人路径优化</strong>与<strong>视觉识别系统</strong>。</li><li>获得<strong>“优秀研究生”</strong>称号（2024-2025学年），荣获<strong>“校级二等奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "青岛大学",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>专业排名<strong>前10%</strong>，连续三年获得<strong>“校级一等奖学金”</strong>。</li><li>主修课程：<strong>机械原理</strong>、<strong>机械设计</strong>、<strong>自动化控制原理</strong>、<strong>数控技术</strong>、<strong>电工电子技术</strong>。</li><li>毕业设计项目：<strong>基于机器视觉的智能分拣系统设计</strong>，实现分拣效率提升<strong>20%</strong>。</li><li>积极参与各类科技创新竞赛，培养了扎实的工程实践能力和创新思维。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于机器视觉的工业机器人智能抓取系统研发",
+        "endDate": "2025-01",
+        "startDate": "2024-03",
+        "description": "<ul><li>主导设计并开发<strong>基于Python和OpenCV的机器视觉识别模块</strong>，实现了对多种复杂工件的精准识别与定位，识别准确率达到<strong>98%</strong>。</li><li>集成<strong>ABB工业机器人</strong>，优化其运动轨迹规划算法，通过RRT*算法将抓取效率提升了<strong>15%</strong>，减少了碰撞风险。</li><li>负责系统软硬件联调与测试，确保视觉系统与机器人控制系统间的通信稳定，完成<strong>1000次</strong>以上抓取测试，系统平均单次抓取时间缩短<strong>1.2秒</strong>。</li><li>项目成果成功应用于实验室智能产线原型，为未来智能工厂的柔性制造提供了技术储备。</li></ul>",
+        "organization": "青岛大学（校级科研项目）"
+      },
+      {
+        "type": "project",
+        "title": "智能家居产品定制化生产线优化设计",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>深入分析<strong>海尔智家定制化生产</strong>需求，结合离散事件仿真理论，利用<strong>Arena仿真软件</strong>构建智能家居产品装配线模型。</li><li>通过调整工位布局、设备配置和物流路径，对生产线进行多方案仿真与优化，<strong>识别并消除3个主要瓶颈工序</strong>。</li><li>优化后生产线整体效率提升<strong>10%</strong>，柔性化生产能力增强，适应多SKU小批量定制需求。</li><li>撰写详细设计报告，提出可行的改进方案，为未来实际生产线的改造提供数据支持和理论依据。</li></ul>",
+        "organization": "青岛大学（课程设计项目）"
+      },
+      {
+        "type": "organization",
+        "title": "机械工程学院学生会 科研实践部部长",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>策划并组织<strong>10余场</strong>科研讲座和技术沙龙，邀请知名专家学者分享前沿科技，累计吸引<strong>500余名</strong>学生参与。</li><li>负责协调学院创新实验室资源，帮助<strong>20余个</strong>学生项目团队对接导师和设备，提升项目孵化成功率。</li><li>组织<strong>“智能制造创新大赛”</strong>，吸引<strong>30余支</strong>队伍参赛，提升学生工程实践能力与团队协作精神。</li><li>荣获<strong>“优秀学生干部”</strong>称号，有效提升了学院的科研氛围和学生创新能力。</li></ul>",
+        "organization": "青岛大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-12",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "总分550+"
+      },
+      {
+        "date": "2022-08",
+        "name": "SolidWorks高级认证工程师",
+        "issuer": "Dassault Systèmes",
+        "description": "熟练掌握三维建模与仿真分析"
+      }
+    ]
+  }
+}

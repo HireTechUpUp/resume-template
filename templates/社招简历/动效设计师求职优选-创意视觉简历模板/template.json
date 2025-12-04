@@ -1,0 +1,164 @@
+{
+  "id": "818",
+  "title": "动效设计师求职优选：创意视觉简历模板",
+  "description": "本模板专为动效设计师量身打造，突出视觉表现力和项目成果。简洁而富有创意的版式，强调作品集链接和动效技能，助您在众多求职者中脱颖而出。适用于有一定经验或追求视觉冲击力的动效设计师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-dongxiao-shejishi-chuangyi-shijue-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "视觉导向型设计，突出作品集",
+    "动效技能专区，清晰展示专业能力",
+    "项目经验模块，强调成果与影响力",
+    "简历排版简洁大气，提升阅读体验",
+    "色彩搭配专业，展现设计美感"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "动效设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/818.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动年度优秀设计师",
+        "issuer": "字节跳动",
+        "description": "表彰在产品动效设计领域做出的突出贡献，特别是在用户体验提升和业务增长方面的显著成果。"
+      },
+      {
+        "date": "2020-11",
+        "title": "腾讯TGDC（腾讯游戏开发者大会）优秀作品奖",
+        "issuer": "腾讯科技（深圳）有限公司",
+        "description": "表彰在游戏中创新动效设计和对用户沉浸感营造的贡献。"
+      },
+      {
+        "date": "2019-06",
+        "title": "中国传媒大学优秀毕业生",
+        "issuer": "中国传媒大学",
+        "description": "在校期间学习成绩优异，综合表现突出，荣获此称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.design@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "After Effects",
+          "Cinema 4D",
+          "Blender",
+          "Principle",
+          "Figma",
+          "Sketch"
+        ],
+        "category": "动效设计软件"
+      },
+      {
+        "items": [
+          "运动设计原理",
+          "交互设计",
+          "用户体验设计",
+          "设计系统",
+          "情绪化设计"
+        ],
+        "category": "设计理论与方法"
+      },
+      {
+        "items": [
+          "Lottie动画",
+          "SVG动画",
+          "AE脚本",
+          "Web动画",
+          "跨平台动效适配"
+        ],
+        "category": "技术实现与交付"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Figma",
+          "Sketch",
+          "Procreate"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨部门沟通",
+          "设计评审",
+          "需求分析"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深动效设计师，拥有<strong>5年</strong>以上设计经验，精通<strong>AE</strong>、<strong>C4D</strong>、<strong>Blender</strong>等主流动效软件。擅长将复杂产品功能视觉化，通过创新动效提升用户体验和产品价值。主导<strong>多个千万级用户产品</strong>的动效设计，实现用户留存率提升<strong>15%</strong>、点击转化率提升<strong>10%</strong>。具备优秀的跨部门沟通协作能力，致力于用动效连接用户与产品，创造引人入胜的视觉叙事。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修数字媒体艺术、动画原理、交互设计、视听语言等课程，为动效设计打下坚实理论基础。</li><li>参与<strong>多项校级科研项目</strong>，深入研究<strong>用户体验</strong>与<strong>沉浸式媒体</strong>的结合，发表相关论文<strong>1篇</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>两次</strong>国家奖学金。</li></ul>"
+      },
+      {
+        "major": "动画",
+        "degree": "本科",
+        "school": "中央美术学院",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习动画制作全流程，包括原画、分镜、后期合成等，培养了扎实的艺术功底和创意能力。</li><li>毕业设计作品《光影之舞》荣获<strong>学院优秀毕业设计奖</strong>，并在全国大学生动画作品展中展出。</li><li>积极参与学院各类设计竞赛，多次获得<strong>优秀奖项</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级动效设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心产品（日活用户<strong>超2亿</strong>）的动效设计与优化，负责从概念到落地的全链路动效解决方案。</li><li>主导设计并落地<strong>3个</strong>关键用户路径的动效迭代，通过情感化动效引导，有效提升用户转化率<strong>12%</strong>，用户停留时长增加<strong>8%</strong>。</li><li>独立负责<strong>直播电商</strong>场景下的动效创意与制作，结合产品特点打造了<strong>50+</strong>套营销动效，助力GMV提升<strong>超过15%</strong>。</li><li>与产品、UI、开发团队紧密协作，建立了<strong>动效设计规范与组件库</strong>，将动效复用率提升<strong>30%</strong>，缩短开发周期<strong>20%</strong>。</li><li>引入<strong>Lottie</strong>及<strong>SVG动画</strong>技术，优化动效性能，使动画加载速度提升<strong>25%</strong>，减少CPU占用<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "动效设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>微信支付</strong>、<strong>QQ音乐</strong>等国民级应用的动效设计，将抽象的功能操作转化为直观且富有表现力的视觉反馈。</li><li>参与<strong>新版本UI改版</strong>中的动效风格定义和关键动效制作，确保品牌调性与动效语言的统一性。</li><li>独立完成<strong>20+</strong>核心功能模块的动效设计，包括加载动画、按钮反馈、页面切换等，有效提升用户操作愉悦度。</li><li>与FE工程师密切配合，进行动效交付与还原，解决技术实现难题，保证设计效果的<strong>95%</strong>以上还原度。</li><li>积极参与用户研究，通过用户反馈和数据分析，不断优化动效细节，提升用户满意度<strong>10%</strong>。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能穿戴设备交互动效设计",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>针对一款概念型智能手表，独立完成了从UI到动效的<strong>全套交互设计</strong>。</li><li>设计了<strong>20+</strong>种微交互动效，包括信息通知、心率监测、运动数据展示等，旨在提升用户佩戴体验和信息获取效率。</li><li>运用<strong>C4D</strong>和<strong>AE</strong>完成高保真动效原型，模拟真实设备操作反馈，展示了动效在小屏幕设备上的应用潜力与挑战。</li><li>通过此项目，深入研究了<strong>低功耗动效设计</strong>和<strong>触觉反馈</strong>的结合，探索了动效在物联网设备中的新可能性。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Adobe Certified Expert (ACE) - After Effects",
+        "issuer": "Adobe",
+        "description": "证明在Adobe After Effects软件操作和动效制作方面的专业能力。"
+      },
+      {
+        "date": "2020-09",
+        "name": "C4D高级建模与渲染认证",
+        "issuer": "Maxon",
+        "description": "证明在Cinema 4D三维建模、动画和渲染方面的深入技能。"
+      }
+    ]
+  }
+}

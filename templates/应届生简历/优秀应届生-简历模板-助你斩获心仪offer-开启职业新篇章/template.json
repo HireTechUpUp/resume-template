@@ -1,0 +1,143 @@
+{
+  "id": "335",
+  "title": "【优秀应届生】简历模板：助你斩获心仪Offer，开启职业新篇章",
+  "description": "本模板专为优秀应届生量身定制，旨在突出学术成就、实践经验和个人潜力。简洁专业的版面设计，能够帮助你在众多简历中脱颖而出，清晰展现你的核心竞争力。适用于校招、实习以及各类初级职位申请，助你顺利迈入理想职业生涯。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-21-showcase-youxiu-yingjiesheng-jianli-muban-zhanhuo-offer-preview.jpg",
+  "category": "通用模板",
+  "features": [
+    "突出项目经验与实习经历",
+    "强化个人亮点与软实力展示",
+    "简洁专业的设计风格",
+    "可编辑性强，适应多种行业需求",
+    "优化关键词，提升简历被检索概率"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "产品经理",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/335.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生工作中的突出贡献和领导能力。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，表彰学业成绩优异，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Tableau",
+          "Python (Pandas, NumPy)"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "用户调研",
+          "竞品分析",
+          "活动策划",
+          "A/B测试"
+        ],
+        "category": "产品设计与运营"
+      },
+      {
+        "items": [
+          "Microsoft Office Suite",
+          "Figma",
+          "Git",
+          "Jira"
+        ],
+        "category": "软件与工具"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (熟练)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名充满激情和创造力的应届毕业生，UP简历 小U在校期间积极参与各类项目与活动，具备扎实的理论基础和实践能力。尤其在数据分析、用户体验设计和项目管理方面展现出卓越的潜质。渴望将所学知识应用于实际工作，在快速变化的环境中不断学习和成长，为团队带来创新思维和实际价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与<strong>校内科研项目</strong>，具备扎实的理论基础和实践能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品运营实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与字节跳动旗下某日活过亿产品的用户增长活动策划与执行，负责撰写活动文案、协调设计资源，确保活动顺利上线。</li><li>通过<strong>A/B测试</strong>优化活动页面，使活动转化率提升<strong>8%</strong>，新用户注册量增长<strong>15%</strong>。</li><li>负责社群运营与用户反馈收集，整理并分析用户需求，为产品迭代提供<strong>20+</strong>条有效建议。</li><li>协助完成竞品分析报告，汇总行业动态与市场趋势，为团队战略决策提供数据支持。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能客服问答系统开发",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：针对校园常见问题，提升信息获取效率，减少人工服务压力。</li><li>个人角色：核心开发成员，负责<strong>自然语言处理（NLP）模块</strong>的设计与实现。</li><li>技术栈：Python、TensorFlow、Seq2Seq模型、Flask。</li><li>成果：系统识别准确率达到<strong>90%</strong>以上，响应时间平均缩短<strong>60%</strong>，有效减轻了<strong>30%</strong>的客服咨询压力。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "宣传部部长",
+        "endDate": "2023-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各类活动的宣传策划与执行，包括海报设计、文案撰写、新媒体平台内容发布。</li><li>成功策划并组织<strong>10+</strong>场大型校园活动宣传，累计覆盖学生<strong>2万+</strong>人次。</li><li>管理并培训<strong>5名</strong>部门成员，提升团队协作效率和宣传物料产出质量。</li><li>创新引入<strong>短视频宣传模式</strong>，使活动推广效果提升了<strong>25%</strong>。</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      },
+      {
+        "date": "2021-03",
+        "name": "全国计算机等级考试二级C语言",
+        "issuer": "教育部考试中心",
+        "description": null
+      }
+    ]
+  }
+}

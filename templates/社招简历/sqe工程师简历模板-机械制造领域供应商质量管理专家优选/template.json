@@ -1,0 +1,154 @@
+{
+  "id": "2680",
+  "title": "SQE工程师简历模板：机械制造领域供应商质量管理专家优选",
+  "description": "这份专业的SQE（供应商质量工程师）简历模板专为机械制造及相关行业的质量管理专业人士设计。模板布局清晰，突出项目经验、质量体系管理能力和供应商审核能力，帮助您快速展示在APQP、PPAP、SPC、MSA等工具的应用经验，以及解决供应商质量问题的实战能力。适用于有1-5年SQE工作经验的求职者，助您在竞争激烈的机械类岗位中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-gongyingshang-zhiliang-gongchengshi-sqe-jianli-muban-jixie-zhizao-preview.jpg",
+  "category": "质量管理类",
+  "features": [
+    "突出SQE核心职责和技能，如供应商审核、质量体系管理",
+    "优化项目经验展示，强调质量改进和问题解决成果",
+    "预留关键质量工具（APQP, PPAP, SPC, MSA等）展示区",
+    "结构化设计，方便快速定制和填写"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "供应商质量工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2680.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研能力及社会实践方面的突出表现。"
+      },
+      {
+        "date": "2022-09",
+        "title": "上海交通大学一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "奖励学业成绩位列专业前<strong>5%</strong>的优秀学生。"
+      },
+      {
+        "date": "2019-06",
+        "title": "华中科技大学优秀学生干部",
+        "issuer": "华中科技大学",
+        "description": "表彰在学生社团和班级管理中的领导力和组织能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ISO 9001",
+          "IATF 16949",
+          "VDA 6.3",
+          "APQP",
+          "PPAP",
+          "FMEA",
+          "SPC",
+          "MSA",
+          "8D报告"
+        ],
+        "category": "质量管理体系"
+      },
+      {
+        "items": [
+          "机械设计",
+          "材料科学",
+          "公差配合",
+          "工程图纸解读",
+          "测量技术",
+          "DFM"
+        ],
+        "category": "工程技能"
+      },
+      {
+        "items": [
+          "Minitab",
+          "AutoCAD",
+          "SolidWorks",
+          "Office Suite"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英文（CET-6）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名机械工程背景的供应商质量工程师（SQE），我具备扎实的机械产品知识和质量管理体系（如ISO 9001, IATF 16949）实践经验。擅长供应商开发、审核、绩效管理及异常处理，通过数据分析与过程改进，有效提升供应链整体质量水平。致力于在高度协作的环境中，确保产品质量、降低成本并优化生产效率，为企业创造卓越价值。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：机械设计、材料力学、工程热力学、控制工程、质量管理与可靠性工程、供应链管理。</li><li>参与“智能制造背景下的机械臂精度优化”科研项目，负责数据采集与分析，提升<strong>15%</strong>的重复定位精度。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>核心课程：机械原理、机械设计、工程材料与成形技术、互换性与测量技术、数控技术。</li><li>校级<strong>“优秀学生干部”</strong>，组织并参与多项社团活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "供应商质量工程师（SQE）",
+        "endDate": "至今",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责<strong>15+</strong>核心零部件供应商的质量管理与绩效评估，确保其产品符合公司及行业标准，如<strong>IATF 16949</strong>。</li><li>主导对供应商的<strong>PPAP（生产件批准程序）</strong>文件审核与现场验证，确保新产品导入的质量风险可控，成功推进<strong>10余项</strong>新材料或新工艺的供应商资质认证。</li><li>针对供应商来料异常，运用<strong>8D报告</strong>、<strong>5 Why分析</strong>等工具进行根本原因分析及纠正预防措施验证，将关键供应商的<strong>DPPM（百万分之不良率）</strong>平均降低了<strong>20%</strong>。</li><li>定期进行供应商<strong>过程审核（VDA 6.3）</strong>及体系审核，识别潜在质量风险并推动改进，成功避免<strong>3起</strong>重大质量事故。</li><li>参与供应链成本优化项目，通过与供应商的技术交流和工艺改进建议，协助采购部门实现年度<strong>5%</strong>的采购成本节约。</li></ul>",
+        "organization": "某知名汽车零部件制造企业"
+      },
+      {
+        "type": "internship",
+        "title": "质量工程师实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助SQE工程师进行供应商送样检验、首件检验及生产过程中的<strong>IPQC（过程质量控制）</strong>巡检。</li><li>参与<strong>FMEA（失效模式与影响分析）</strong>、<strong>CP（控制计划）</strong>等质量工具的编制与修订，提升了对潜在风险的识别和规避能力。</li><li>协助收集并整理供应商质量数据，参与月度质量报告的编制，为质量分析提供数据支持。</li><li>学习并实践了<strong>SPC（统计过程控制）</strong>，对关键生产参数进行监控，发现并纠正了<strong>2处</strong>生产偏差，减少了<strong>2%</strong>的废品率。</li></ul>",
+        "organization": "某大型精密机械制造公司"
+      },
+      {
+        "type": "project",
+        "title": "智能制造背景下的机械臂精度优化",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责基于机器视觉的机械臂定位精度提升研究，通过<strong>图像处理算法</strong>优化，将重复定位精度提升了<strong>15%</strong>。</li><li>参与设计并搭建了实验平台，进行大量数据采集与分析，验证了优化算法的有效性。</li><li>撰写项目报告及学术论文，并在<strong>核心期刊</strong>上发表。</li></ul>",
+        "organization": "上海交通大学（科研项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "IATF 16949 内审员证书",
+        "issuer": "某权威认证机构",
+        "description": "掌握汽车行业质量管理体系标准及审核技巧。"
+      },
+      {
+        "date": "2022-11",
+        "name": "六西格玛绿带认证",
+        "issuer": "某国际认证机构",
+        "description": "掌握DMAIC方法论及统计分析工具，用于过程改进。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "1150",
+  "title": "游戏系统策划求职优选：打造高通过率专业简历模板",
+  "description": "本模板专为游戏系统策划职位设计，深度契合游戏行业招聘需求。结构清晰，内容专业，突出系统设计能力、数值平衡经验和项目管理成果。帮助求职者快速展现核心竞争力，提升简历筛选通过率，助您斩获心仪Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-youxi-xitong-cehua-jianli-muban-preview.jpg",
+  "category": "游戏行业",
+  "features": [
+    "针对游戏系统策划核心技能点优化排版",
+    "突出项目经验与成果展示模块",
+    "预设常用游戏系统设计术语与关键词",
+    "强调数据分析与数值平衡能力",
+    "简洁专业，易于HR快速抓取重点"
+  ],
+  "tags": [
+    "产品经理",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏系统策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1150.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《Project Galaxy》项目中的突出贡献及卓越表现"
+      },
+      {
+        "date": "2020-12",
+        "title": "网易游戏卓越贡献奖",
+        "issuer": "网易游戏",
+        "description": "表彰在《幻境之诗》运营活动中对营收增长的显著贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "核心玩法设计",
+          "数值系统",
+          "经济系统",
+          "社交系统",
+          "关卡设计"
+        ],
+        "category": "游戏设计"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Excel",
+          "XMind",
+          "Visio"
+        ],
+        "category": "工具与软件"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python(基础)",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "逻辑思维",
+          "问题解决",
+          "文档撰写"
+        ],
+        "category": "通用技能"
+      }
+    ],
+    "summary": "资深游戏系统策划，具备<strong>5年+</strong>游戏行业经验，主导并参与多款S级游戏的设计与上线。精通MMORPG、SLG、卡牌等多种游戏类型，擅长核心玩法、数值、经济系统及社交系统的规划与实现。逻辑思维严谨，数据分析能力突出，致力于通过创新设计提升用户体验和产品商业价值。熟悉游戏全生命周期管理，具备优秀的跨部门沟通协作能力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修游戏设计原理、人工智能、数据结构与算法等课程。</li><li>参与多项游戏开发实践项目，积累了扎实的理论基础和项目经验。</li><li>荣获<strong>优秀毕业生</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级系统策划",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导大型MMORPG《Project Galaxy》的核心战斗系统、养成系统及经济系统设计，从概念到上线全流程跟进，确保系统深度与可玩性。</li><li>负责PVE/PVP玩法数值平衡性调优，通过<strong>A/B测试</strong>和数据分析，将用户留存率提升<strong>12%</strong>，付费转化率提高<strong>8%</strong>。</li><li>设计并优化游戏内<strong>社交系统</strong>及<strong>公会系统</strong>，促进玩家互动，活跃度提升<strong>15%</strong>。</li><li>与程序、美术、运营团队紧密协作，确保设计方案的有效落地，并迭代优化，有效减少迭代周期<strong>20%</strong>。</li><li>撰写详细设计文档、原型制作，并进行内部宣讲与培训，确保团队对设计理念的理解一致。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "系统策划",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与卡牌RPG游戏《幻境之诗》的数值框架搭建与卡牌技能系统设计，负责<strong>300+</strong>张卡牌的数值平衡和技能效果配置。</li><li>负责游戏内活动系统的策划与执行，包括节日活动、运营活动等，有效提升活动参与度<strong>25%</strong>，月流水增长<strong>10%</strong>。</li><li>进行玩家行为数据分析，识别系统瓶颈和优化点，提出改进方案并推动实施，优化后玩家流失率降低<strong>5%</strong>。</li><li>熟悉游戏引擎（如<strong>Unity3D</strong>、<strong>Unreal Engine</strong>）和版本管理工具（如<strong>Perforce</strong>、<strong>SVN</strong>）。</li><li>积极参与用户反馈收集与分析，快速响应并迭代优化游戏系统，提升用户满意度。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "《星际远征》—— SLG手游核心玩法设计",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现了SLG手游《星际远征》的核心玩法原型，包括资源收集、基地建造、科技研发及<strong>即时战略战斗系统</strong>。</li><li>构建了完整的经济循环和数值模型，确保游戏平衡性和长线可玩性。</li><li>制作了详细的设计文档和流程图，并使用<strong>Excel</strong>进行数值模拟和平衡性测试。</li><li>通过此项目，深入理解了SLG游戏的核心设计理念和挑战，提升了独立设计与实现能力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "《古墓探险》—— MMORPG副本系统设计",
+        "endDate": "2019-01",
+        "startDate": "2018-09",
+        "description": "<ul><li>作为核心成员，负责MMORPG项目《古墓探险》的副本系统设计，包括关卡结构、怪物AI、掉落机制及难度曲线。</li><li>设计了<strong>3种</strong>不同类型的副本模式（单人、组队、挑战），增加了游戏的可玩性和挑战性。</li><li>利用<strong>UML</strong>图表和流程图清晰表达设计思路，并与团队成员高效协作，最终项目获得课程<strong>A+</strong>评价。</li><li>积累了丰富的团队协作和系统迭代经验。</li></ul>",
+        "organization": "课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升项目规划与执行能力"
+      },
+      {
+        "date": "2021-08",
+        "name": "游戏数值策划高级研修班",
+        "issuer": "中国游戏开发者大会",
+        "description": "深入学习游戏数值设计的高级理论与实践"
+      }
+    ]
+  }
+}

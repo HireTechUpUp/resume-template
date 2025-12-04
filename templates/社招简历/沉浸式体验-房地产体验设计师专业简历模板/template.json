@@ -1,0 +1,167 @@
+{
+  "id": "1957",
+  "title": "沉浸式体验：房地产体验设计师专业简历模板",
+  "description": "本模板专为房地产体验设计师量身定制，强调用户体验设计在房地产领域的应用和成果。设计风格现代、专业，突出项目案例和设计方法论，帮助求职者清晰展示其在房地产项目中的用户研究、流程优化、空间体验设计等核心能力。适用于希望在房地产行业深耕的用户体验设计师、UI/UX设计师以及产品设计师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-fangdichan-tiyan-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出项目成果和设计方法",
+    "用户体验设计模块化展示",
+    "作品集链接便捷集成",
+    "适配多种房地产细分领域",
+    "专业视觉设计，提升简历质感"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "房地产",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "房地产体验设计师",
+  "experience": "不限",
+  "industry": "房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1957.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "万科集团“卓越设计奖”",
+        "issuer": "万科集团",
+        "description": "表彰在“智慧社区服务平台”项目中，通过创新设计显著提升用户活跃度和满意度的贡献。"
+      },
+      {
+        "date": "2018-06",
+        "title": "上海市优秀毕业生",
+        "issuer": "上海市教育委员会",
+        "description": "在学业、科研和社会实践中表现突出，获得上海市优秀毕业生荣誉称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户研究",
+          "服务设计",
+          "交互设计",
+          "信息架构",
+          "可用性测试"
+        ],
+        "category": "用户体验设计"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Adobe XD",
+          "Miro"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "数据可视化",
+          "A/B测试",
+          "NPS",
+          "用户画像"
+        ],
+        "category": "数据分析与洞察"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "设计系统",
+          "跨部门协作",
+          "需求管理"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "智慧社区",
+          "地产数字化",
+          "户型设计",
+          "居住体验",
+          "商业地产"
+        ],
+        "category": "房地产行业知识"
+      },
+      {
+        "items": [
+          "设计思维",
+          "人机工程学",
+          "认知心理学",
+          "美学原理"
+        ],
+        "category": "设计理论"
+      }
+    ],
+    "summary": "资深房地产体验设计师，拥有<strong>5年+</strong>行业经验，精通用户研究、体验设计、全链路服务设计及数据驱动的优化策略。擅长将复杂业务需求转化为用户友好的解决方案，通过创新设计有效提升用户满意度与业务转化率。寻求挑战性职位，致力于在房地产领域持续打造卓越的用户体验。",
+    "education": [
+      {
+        "major": "建筑学/城市规划",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修建筑设计、城市规划原理、人居环境科学等核心课程，奠定扎实的专业基础。</li><li>参与多项城市更新与社区规划项目，深入理解空间与人的互动关系。</li><li>荣获<strong>“优秀毕业设计”</strong>奖项。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习用户体验设计、产品设计、人机工程学等知识，培养设计思维。</li><li>参与<strong>“智能家居设计”</strong>创新项目，负责用户界面与交互流程设计。</li><li>获得<strong>“校级优秀学生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级房地产体验设计师",
+        "endDate": "2024-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>主导<strong>“智慧社区服务平台”</strong>的用户体验设计，从用户调研、需求分析到原型设计、可用性测试，全链路把控设计质量，产品上线后用户活跃度提升<strong>25%</strong>，服务满意度提高<strong>18%</strong>。</li><li>负责<strong>“线上看房与购房流程优化”</strong>项目，通过A/B测试和数据分析，优化关键转化路径，使线上转化率提升<strong>15%</strong>，平均看房时长增加<strong>10%</strong>。</li><li>协同产品、技术、运营团队，构建标准化设计规范和组件库，提升团队设计效率<strong>30%</strong>，确保跨平台体验一致性。</li><li>引入用户画像与旅程地图工具，深入洞察用户需求与痛点，为新产品线拓展提供设计支持，成功孵化<strong>2个</strong>创新服务模块。</li><li>定期开展用户访谈与NPS调研，收集用户反馈并驱动设计迭代，连续<strong>2个季度</strong>NPS评分保持在<strong>40+</strong>。</li></ul>",
+        "organization": "万科集团"
+      },
+      {
+        "type": "work",
+        "title": "房地产体验设计师",
+        "endDate": "2020-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>“商业地产数字化营销平台”</strong>设计，负责用户界面与交互流程设计，平台上线后，营销活动参与度提升<strong>20%</strong>，线上咨询量增长<strong>12%</strong>。</li><li>协助进行用户调研与竞品分析，撰写用户体验报告，为产品优化提供数据支持。</li><li>负责原型设计与视觉规范制定，确保设计稿高质量交付，并与开发团队紧密协作，保障设计还原度。</li><li>参与<strong>“社区O2O服务应用”</strong>的设计迭代，优化了物业报修、访客通行等核心功能流程，用户满意度提升<strong>10%</strong>。</li></ul>",
+        "organization": "绿地控股集团"
+      },
+      {
+        "type": "project",
+        "title": "“未来人居”智能家居体验设计",
+        "endDate": "2017-12",
+        "startDate": "2017-03",
+        "description": "<ul><li>作为核心设计成员，负责智能家居系统中用户交互场景与界面设计，聚焦<strong>房地产体验设计师</strong>的未来方向。</li><li>通过用户访谈、问卷调查等方式，收集目标用户对智能家居的期望与痛点，形成详细用户需求报告。</li><li>设计并制作了高保真原型，模拟智能照明、环境控制、安防系统等核心功能的用户交互流程，并在小范围用户中进行可用性测试。</li><li>项目成果获得企业高度认可，部分设计概念被采纳并应用于其后续产品研发，提升了用户体验的<strong>便捷性与舒适度</strong>。</li></ul>",
+        "organization": "校企合作项目 (同济大学 & 某知名地产科技公司)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "用户体验设计师 (UXD) 高级认证",
+        "issuer": "UXPA中国",
+        "description": "获得国际认可的用户体验设计师高级认证，掌握前沿设计方法论。"
+      },
+      {
+        "date": "2021-08",
+        "name": "服务设计思维认证",
+        "issuer": "IDEO U",
+        "description": "完成服务设计思维课程，提升全链路服务设计能力。"
+      }
+    ]
+  }
+}

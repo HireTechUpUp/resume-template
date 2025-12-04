@@ -1,0 +1,170 @@
+{
+  "id": "2976",
+  "title": "京东测试开发工程师应届生校招简历模板",
+  "description": "本模板专为志向京东的应届测试开发工程师量身定制。设计简洁专业，突出项目经验、技术栈和实习经历，助力应届生在激烈的校招竞争中脱颖而出，直击京东等一线互联网公司测试开发职位。模板结构清晰，强调数据和成果，让你的技术能力和学习潜力一目了然。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-jingdong-ceshikaifa-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对京东测试开发岗位优化内容结构",
+    "突出项目经验与技术栈",
+    "强调实习经历和学习能力",
+    "简洁专业，符合互联网大厂审美",
+    "引导应届生展现潜力与热情"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "技术开发",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2976.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京邮电大学",
+        "description": "表彰在学业、科研和社会实践等方面的突出表现。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "北京邮电大学",
+        "description": "连续三年获得，表彰学习成绩优异，综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "JUnit",
+          "TestNG",
+          "Selenium",
+          "Appium",
+          "JMeter",
+          "Postman",
+          "Pytest"
+        ],
+        "category": "测试框架与工具"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Linux",
+          "Git",
+          "SVN"
+        ],
+        "category": "操作系统与版本控制"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "CI/CD",
+          "缺陷管理",
+          "测试用例设计"
+        ],
+        "category": "软件工程"
+      },
+      {
+        "items": [
+          "数据结构与算法",
+          "计算机网络",
+          "性能优化"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "作为一名充满激情的应届毕业生，我专注于软件测试与开发领域，具备扎实的计算机科学基础与丰富的项目实践经验。精通Java、Python编程，熟悉主流测试框架与工具，在多个大型项目中展现出卓越的问题解决能力和团队协作精神。我渴望将所学知识与技能应用于京东测试开发岗位，为产品质量贡献力量，并实现个人职业发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京邮电大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>软件测试与质量保证</strong>、数据结构与算法、操作系统、计算机网络、数据库原理、面向对象程序设计。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li><li>参与多项科研项目，发表<strong>EI会议论文1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京邮电大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：软件工程导论、Java程序设计、C++程序设计、Web开发技术、软件项目管理。</li><li>连续<strong>三年获得校级一等奖学金</strong>。</li><li>担任班级学习委员，协助组织多场学术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "测试开发工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与核心产品线后台服务的<strong>自动化测试框架</strong>搭建与维护，提升测试效率<strong>20%</strong>。</li><li>负责新功能模块的<strong>接口测试</strong>与<strong>性能测试</strong>，发现并提交<strong>50+</strong>个高优先级缺陷，确保版本高质量上线。</li><li>使用 <strong>Python</strong> 编写<strong>测试脚本</strong>及<strong>工具</strong>，实现测试用例的自动化执行与结果分析，减少<strong>人工测试时间15%</strong>。</li><li>与开发团队紧密协作，参与需求评审、设计评审，并提供可测试性建议，有效降低缺陷引入率。</li><li>深入学习并实践 <strong>CI/CD 流程</strong>中的测试环节，优化测试集成与部署效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的智能缺陷分析系统",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：针对软件开发过程中缺陷报告复现难、分析效率低的问题，设计并实现一套智能缺陷分析系统。</li><li>个人职责：主导系统需求分析、架构设计与核心模块开发。</li><li>技术栈：<strong>Python</strong>、<strong>TensorFlow</strong>、<strong>Jira API</strong>、<strong>Flask</strong>。</li><li>核心贡献：<ul><li>开发缺陷文本分类模块，利用<strong>自然语言处理（NLP）技术</strong>对缺陷报告进行<strong>自动化分类</strong>，准确率达<strong>90%</strong>。</li><li>实现缺陷相似度匹配功能，通过<strong>机器学习算法</strong>识别重复或相似缺陷，减少<strong>重复缺陷提交25%</strong>。</li><li>集成Jira平台，实现缺陷数据的自动抓取与分析报告生成，提高缺陷管理效率<strong>30%</strong>。</li></ul></li><li>项目价值：为软件测试团队提供智能化辅助工具，显著提升缺陷分析与处理效率。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "电商平台性能测试与优化",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>项目背景：模拟电商平台高并发场景，进行性能测试并提出优化方案。</li><li>个人职责：负责性能测试方案设计、测试脚本编写与结果分析。</li><li>技术栈：<strong>JMeter</strong>、<strong>MySQL</strong>、<strong>Linux</strong>。</li><li>核心贡献：<ul><li>使用<strong>JMeter</strong>设计并执行<strong>负载测试</strong>和<strong>压力测试</strong>，模拟<strong>10000并发用户</strong>访问，发现系统瓶颈。</li><li>分析数据库查询性能问题，通过<strong>索引优化</strong>和<strong>SQL语句调优</strong>，使核心接口响应时间降低<strong>40%</strong>。</li><li>撰写详细的性能测试报告及优化建议，获得课程<strong>A+评价</strong>。</li></ul></li><li>项目价值：通过实际操作掌握性能测试方法论和优化策略，提升系统稳定性与用户体验。</li></ul>",
+        "organization": "课程项目"
+      },
+      {
+        "type": "organization",
+        "title": "项目部部长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责策划并组织<strong>10余场</strong>校级大型活动，包括迎新晚会、科技文化节等，累计参与人数超过<strong>10000人次</strong>。</li><li>协调<strong>50+</strong>名骨干成员，负责项目进度管理、资源分配与风险控制，确保活动顺利进行。</li><li>锻炼了卓越的组织协调能力、沟通能力和团队领导力。</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "软件评测师（中级）",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "通过国家级软件评测师职业资格认证，具备扎实的软件测试理论知识与实践能力。"
+      },
+      {
+        "date": "2019-03",
+        "name": "全国计算机等级考试三级（网络技术）",
+        "issuer": "教育部考试中心",
+        "description": "熟悉计算机网络基本原理与常用网络技术。"
+      }
+    ]
+  }
+}

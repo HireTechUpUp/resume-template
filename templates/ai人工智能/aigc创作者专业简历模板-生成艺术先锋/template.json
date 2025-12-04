@@ -1,0 +1,157 @@
+{
+  "id": "461",
+  "title": "AIGC创作者专业简历模板：生成艺术先锋",
+  "description": "本模板专为AIGC创作者量身定制，融合现代设计与艺术美学，突出您的创新能力和项目成果。简洁的布局和视觉化的展示，能够有效吸引招聘者目光，彰显您在AIGC领域的专业实力和前瞻视野，助您成为生成艺术的真正先锋。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-aigc-chuangzuozhe-zhuanye-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC项目与作品集",
+    "艺术感与科技感并存的设计风格",
+    "强调创新能力和前瞻性思维",
+    "适配多平台展示的响应式布局",
+    "AI技能与工具熟练度展示模块"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "提示词工程师",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC创作者",
+  "experience": "不限",
+  "industry": "AIGC内容创作",
+  "sourceUrl": "https://upcv.tech/jianlimoban/461.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业设计奖",
+        "issuer": "中央美术学院",
+        "description": "凭借毕业设计作品《数字回响》荣获学院最高荣誉，作品被永久收藏。"
+      },
+      {
+        "date": "2020-10",
+        "title": "全国大学生艺术设计大赛二等奖",
+        "issuer": "教育部",
+        "description": "参赛作品《城市脉络》融合数据可视化与互动艺术，展现城市发展动态。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "138-0013-8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "DALL-E 2",
+          "RunwayML",
+          "ChatGPT"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "Python",
+          "JavaScript",
+          "Prompt Engineering",
+          "模型微调"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "After Effects",
+          "Blender",
+          "Unity"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "概念艺术",
+          "数字绘画",
+          "三维建模",
+          "动画制作",
+          "交互设计"
+        ],
+        "category": "艺术与设计"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "数据可视化",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "作为一名富有创造力的AIGC创作者，我专注于利用前沿AI技术和工具，将艺术与科技深度融合。我擅长从概念构思到内容生成全流程的把控，尤其在视觉艺术和叙事性内容创作方面，能够产出高质量、富有感染力的作品。我渴望在AIGC领域不断探索与创新，与团队共同推动艺术表达的边界。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>人工智能艺术</strong>、<strong>计算美学</strong>、<strong>交互媒体设计</strong>、<strong>虚拟现实内容创作</strong></li><li>深入研究AIGC在视觉艺术、叙事生成、音乐创作等领域的应用，完成多项创新性项目</li><li>参与国家级科研项目“基于深度学习的艺术风格迁移研究”，发表EI会议论文<strong>1篇</strong></li></ul>"
+      },
+      {
+        "major": "实验艺术",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>观念艺术</strong>、<strong>新媒体艺术</strong>、<strong>影像艺术</strong>、<strong>装置艺术</strong></li><li>夯实艺术理论基础，培养跨学科思维和创新实践能力</li><li>毕业设计作品《数字回响》荣获<strong>优秀毕业设计奖</strong>，并被学院收藏</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容设计师",
+        "endDate": "2024-12",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责公司AIGC平台的内容创作与迭代，利用<strong>Stable Diffusion</strong>、<strong>Midjourney</strong>等工具生成高质量视觉内容，支持市场营销和产品功能开发。</li><li>参与构建AIGC内容生产流程，通过优化Prompt工程和模型参数，将内容生成效率提升<strong>30%</strong>，同时保持艺术质量。</li><li>协同产品和研发团队，将用户反馈转化为可执行的AIGC优化方案，成功上线<strong>2个</strong>新功能模块，用户满意度提升<strong>15%</strong>。</li><li>负责AIGC内容库的维护与管理，确保内容的原创性和合规性，累计产出<strong>500+</strong>高质量创意素材。</li></ul>",
+        "organization": "字节跳动（虚拟）"
+      },
+      {
+        "type": "project",
+        "title": "AIGC艺术项目：'数字生命体'",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>探索人工智能在艺术创作中的“生命力”与“情感表达”，旨在通过AIGC技术生成一系列具有动态演化特性的视觉艺术作品。</li><li><strong>个人角色：</strong>项目负责人、主创艺术家。负责概念设计、技术选型、模型训练与内容生成。</li><li><strong>项目执行：</strong><ul><li>利用<strong>GAN（生成对抗网络）</strong>和<strong>VAE（变分自编码器）</strong>模型，结合自创数据集训练，实现图像的风格迁移与内容生成。</li><li>设计并实现交互式界面，允许观众通过简单操作影响生成内容的演化过程，提升作品的沉浸感。</li><li>优化算法效率，将单幅作品生成时间从<strong>5分钟</strong>缩短至<strong>1分钟</strong>，提高创作迭代速度。</li></ul></li><li><strong>项目成果：</strong><ul><li>作品在“数字未来艺术展”展出，吸引超过<strong>10,000名</strong>观众参观，获得广泛关注和积极评价。</li><li>成功将AIGC技术与艺术表达深度融合，验证了AI在生成复杂、富有情感的艺术作品方面的潜力。</li><li>相关创作经验被收录于《AIGC艺术创作实践》一书，作为<strong>典型案例</strong>进行分享。</li></ul></li></ul>",
+        "organization": "个人艺术创作"
+      },
+      {
+        "type": "organization",
+        "title": "新媒体艺术社团",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>担任社团核心成员，组织和策划<strong>5场</strong>线上线下艺术分享会，邀请行业专家分享AIGC前沿技术。</li><li>负责社团AIGC主题工作坊的课程设计与指导，培训超过<strong>100名</strong>学生掌握基础的AIGC创作工具和方法。</li><li>成功组织<strong>2次</strong>跨校联展，促进了校际间的AIGC艺术交流与合作。</li></ul>",
+        "organization": "中国传媒大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-05",
+        "name": "Adobe Certified Professional (ACP)",
+        "issuer": "Adobe",
+        "description": "掌握Photoshop、Illustrator、After Effects等专业设计软件。"
+      },
+      {
+        "date": "2022-03",
+        "name": "Python数据分析师认证",
+        "issuer": "数据科学教育联盟",
+        "description": "熟练运用Python进行数据清洗、分析与可视化，为AIGC模型训练提供数据支持。"
+      }
+    ]
+  }
+}

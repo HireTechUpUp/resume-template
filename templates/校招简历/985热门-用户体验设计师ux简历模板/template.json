@@ -1,0 +1,160 @@
+{
+  "id": "2217",
+  "title": "985热门-用户体验设计师UX简历模板",
+  "description": "专为985高校背景的用户体验设计师（UX）量身定制的简历模板。此模板设计简洁专业，突出用户体验设计核心能力与项目经验，强调设计思维和跨职能协作能力。完美适配互联网、科技等行业的用户体验岗位，助力你从众多求职者中脱颖而出，直击名企HR的目光。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-985-remen-yonghu-tiyan-shejishi-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对UX岗位突出设计思维和项目成果",
+    "优化排版，清晰展示设计作品链接与协作能力",
+    "适配985高校背景，强化教育优势",
+    "简洁专业，易于HR快速抓取关键信息",
+    "可自定义模块，灵活适应不同经验水平"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "用户体验设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2217.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学业成绩和综合素质方面表现突出的优秀学生。"
+      },
+      {
+        "date": "2024-07",
+        "title": "清华大学“优秀毕业生”",
+        "issuer": "清华大学",
+        "description": "授予在校期间学习优秀、综合素质突出、对学校有贡献的毕业生。"
+      },
+      {
+        "date": "2019-10",
+        "title": "校级三好学生",
+        "issuer": "北京航空航天大学",
+        "description": "表彰在思想品德、学习成绩、身体素质等方面全面发展的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe XD",
+          "Axure RP",
+          "Principle"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "可用性测试",
+          "问卷调研",
+          "竞品分析",
+          "数据分析"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "设计思维",
+          "服务设计",
+          "设计系统",
+          "A/B测试",
+          "敏捷开发流程"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (流利)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名用户体验设计师，我专注于通过深入的用户研究和数据分析，将复杂的业务需求转化为直观、高效、愉悦的用户体验。我精通用户研究、原型设计、可用性测试及设计系统维护，具备从0到1独立负责产品设计全流程的能力。过往经历中，我成功提升了多款产品的用户满意度和核心业务指标，期待能将我的专业技能和创新思维应用于更具挑战性的产品设计中。",
+    "education": [
+      {
+        "major": "人机交互",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-07",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>交互设计理论与实践</strong>、<strong>用户体验研究方法</strong>、<strong>信息架构</strong>、<strong>服务设计</strong>、<strong>数据可视化</strong>、<strong>认知心理学</strong>。</li><li>参与多项校级科研项目，深入研究<strong>智能硬件交互</strong>和<strong>沉浸式体验设计</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2021-07",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能基础</strong>。</li><li>积极参与<strong>校级创新创业项目</strong>，培养了扎实的计算机理论基础和问题解决能力。</li><li>曾获<strong>“校级三好学生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "用户体验设计师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与字节跳动某<strong>亿级日活核心产品</strong>的用户增长优化项目，负责<strong>用户行为路径分析</strong>和<strong>转化漏斗优化</strong>。</li><li>主导进行<strong>竞品分析</strong>和<strong>用户访谈</strong>（累计访谈<strong>50+</strong>用户），识别核心痛点和用户需求，形成<strong>5份</strong>用户研究报告。</li><li>基于研究结果，设计并迭代<strong>3个</strong>关键功能模块的用户界面和交互流程，通过<strong>A/B测试</strong>验证，其中一个模块的<strong>用户转化率提升了7%</strong>，<strong>留存率提升了3%</strong>。</li><li>与产品经理、开发工程师紧密协作，确保设计方案的高效落地和技术可行性。</li><li>参与构建和维护部门设计系统，提升设计效率<strong>15%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统UX设计",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为项目负责人，主导<strong>智能家居控制APP</strong>的<strong>用户体验设计</strong>，旨在提升用户对多设备操控的便捷性和舒适度。</li><li>通过<strong>问卷调研</strong>和<strong>场景分析</strong>，梳理用户需求和使用情境，绘制<strong>用户画像</strong>和<strong>用户旅程图</strong>。</li><li>完成<strong>信息架构设计</strong>、<strong>低保真线框图</strong>及<strong>高保真原型</strong>的制作，并进行<strong>可用性测试</strong>（邀请<strong>20名</strong>用户参与），根据反馈迭代设计方案<strong>3轮</strong>。</li><li>最终设计方案在课程评审中获得<strong>“优秀设计奖”</strong>，用户测试平均任务完成时间缩短<strong>20%</strong>。</li></ul>",
+        "organization": "清华大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>所有大型活动的视觉设计和宣传推广</strong>工作，包括海报、宣传册、线上推广图等。</li><li>带领<strong>5人</strong>团队，策划并执行了<strong>10余场</strong>校园活动的宣传方案，其中<strong>“校园文化节”</strong>活动线上曝光量超过<strong>50万</strong>。</li><li>通过创新宣传形式和优化内容呈现，有效提升了学生会活动的参与度和影响力，实现了<strong>活动参与人数平均增长15%</strong>。</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "用户体验设计师认证（CUXD）",
+        "issuer": "UXPA中国",
+        "description": "证明具备专业的用户体验设计知识和实践能力。"
+      },
+      {
+        "date": "2022-06",
+        "name": "产品经理（PMP）认证",
+        "issuer": "PMI",
+        "description": "证明具备项目管理领域的专业知识和实践技能。"
+      }
+    ]
+  }
+}

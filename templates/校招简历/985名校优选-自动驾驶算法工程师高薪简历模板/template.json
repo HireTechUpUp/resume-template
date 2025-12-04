@@ -1,0 +1,144 @@
+{
+  "id": "2268",
+  "title": "985名校优选：自动驾驶算法工程师高薪简历模板",
+  "description": "本模板专为985高校背景的自动驾驶算法工程师量身定制。版面简洁大气，突出技术实力与项目经验，精准匹配行业前沿需求。旨在帮助求职者清晰展现算法设计、模型优化、系统集成等核心能力，助力快速斩获顶级自动驾驶企业Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-985-zidongjiashi-suanfa-gongchengshi-jianli-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性算法项目经验模块",
+    "突出985名校教育背景",
+    "强化技术栈与工具掌握展示",
+    "简洁专业的设计风格",
+    "适应校招及社招场景"
+  ],
+  "tags": [
+    "AI人工智能",
+    "计算机类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "自动驾驶算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2268.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业、科研和社会实践中的全面优秀表现。"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在校期间学业成绩优异、综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "感知 (Lidar/Camera/Radar)",
+          "定位 (GNSS/IMU/HD Map)",
+          "预测",
+          "规划控制"
+        ],
+        "category": "自动驾驶核心算法"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "OpenCV"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "ROS",
+          "Apollo",
+          "Git",
+          "Linux"
+        ],
+        "category": "开发工具与平台"
+      },
+      {
+        "items": [
+          "点云处理",
+          "传感器融合",
+          "数据可视化"
+        ],
+        "category": "数据处理与分析"
+      }
+    ],
+    "summary": "深耕自动驾驶领域，具备扎实的算法理论基础与丰富的工程实践经验。熟练掌握感知、预测、规划控制等核心算法，精通C++/Python编程，熟悉ROS、Apollo等开发平台。在复杂场景下感知精度提升和规划决策优化方面取得显著成果，致力于通过创新技术推动自动驾驶解决方案的落地与商业化进程。期望在自动驾驶算法工程师岗位上，持续贡献自身价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>自动驾驶系统原理</strong>、<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>计算机视觉</strong>、<strong>机器人学</strong>、<strong>强化学习</strong></li><li>研究方向：多传感器融合感知与决策规划</li><li>荣获<strong>校级优秀毕业生</strong>称号</li><li>参与<strong>国家自然科学基金</strong>重点项目一项</li></ul>"
+      },
+      {
+        "major": "自动化",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>控制理论</strong>、<strong>信号处理</strong>、<strong>人工智能导论</strong>、<strong>数据结构与算法</strong></li><li>荣获<strong>国家奖学金</strong>一次、<strong>校级一等奖学金</strong>两次</li><li>担任<strong>学生会科技部部长</strong>，组织多场技术交流活动</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "自动驾驶算法工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>Apollo自动驾驶平台</strong>的感知模块优化，负责基于<strong>激光雷达点云</strong>的<strong>障碍物检测与跟踪算法</strong>的开发与调试。</li><li>优化<strong>多目标跟踪算法</strong>（Multi-Object Tracking），通过引入<strong>卡尔曼滤波</strong>与<strong>匈牙利算法</strong>进行数据关联，使跟踪稳定性提升<strong>12%</strong>，漏检率降低<strong>8%</strong>。</li><li>协助团队完成<strong>高精度地图</strong>与<strong>实时定位模块</strong>的数据融合测试，确保系统在复杂城市道路环境下的<strong>定位精度达到厘米级</strong>。</li><li>撰写并维护相关算法文档，进行<strong>Code Review</strong>，确保代码质量和可维护性。</li></ul>",
+        "organization": "百度Apollo"
+      },
+      {
+        "type": "project",
+        "title": "多传感器融合感知系统",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对自动驾驶中单传感器局限性，设计并实现一套融合<strong>激光雷达、毫米波雷达和视觉传感器</strong>的多传感器感知系统。</li><li><strong>个人职责：</strong>作为核心算法负责人，主导<strong>数据预处理</strong>、<strong>特征提取</strong>和<strong>传感器数据融合</strong>算法的设计与实现。</li><li><strong>关键技术：</strong>采用<strong>Unscented Kalman Filter (UKF)</strong>进行多源数据融合，实现对动态障碍物的精确状态估计，并在<strong>ROS</strong>环境下进行系统集成与测试。</li><li><strong>项目成果：</strong>在真实交通场景下，系统对车辆和行人<strong>检测精度提升了15%</strong>，虚警率降低<strong>10%</strong>，显著增强了环境感知的鲁棒性。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的交通标志识别系统",
+        "endDate": "2022-01",
+        "startDate": "2021-11",
+        "description": "<ul><li><strong>项目背景：</strong>开发一套高效率、高精度的交通标志识别系统，为自动驾驶决策提供关键信息。</li><li><strong>个人职责：</strong>独立完成数据集构建、模型选择、训练与优化。</li><li><strong>关键技术：</strong>使用<strong>YOLOv5</strong>模型进行目标检测，并结合<strong>迁移学习</strong>策略进行模型训练，通过数据增强和超参数调优提升模型性能。</li><li><strong>项目成果：</strong>在公开数据集上实现了<strong>97.5%</strong>的识别准确率，平均每帧处理时间小于<strong>20ms</strong>，满足实时识别要求。</li></ul>",
+        "organization": "课程设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-07",
+        "name": "自动驾驶工程师认证",
+        "issuer": "CSDN",
+        "description": "涵盖自动驾驶核心算法、系统架构与开发实践。"
+      }
+    ]
+  }
+}

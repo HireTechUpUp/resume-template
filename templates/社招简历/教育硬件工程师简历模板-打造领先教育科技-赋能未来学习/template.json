@@ -1,0 +1,146 @@
+{
+  "id": "1424",
+  "title": "教育硬件工程师简历模板：打造领先教育科技，赋能未来学习",
+  "description": "本教育硬件工程师简历模板专为在教育科技领域深耕或有意转型的硬件工程师设计。模板突出项目经验和技术能力，强调在智能教育设备、实验室仪器、可穿戴教育产品等方面的研发与创新成果。帮助候选人清晰展示其在电路设计、嵌入式系统、传感器应用、产品测试与优化等方面的专业技能，以及对教育行业需求的深刻理解和对教育硬件未来发展的洞察力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-jiaoyu-yingjian-gongchengshi-jianli-muban-preview.jpg",
+  "category": "教育科技",
+  "features": [
+    "突出项目成果：专设项目经验模块，强调教育硬件研发成果与影响力。",
+    "聚焦技术栈：清晰展示电路设计、嵌入式、传感器等核心硬件技术。",
+    "行业契合度高：语言和内容侧重教育行业，提升匹配度。",
+    "可定制化设计：模块化布局，方便根据个人经验灵活调整。",
+    "专业视觉呈现：简洁明了的排版，确保信息传达高效。"
+  ],
+  "tags": [
+    "电子信息类",
+    "教育行业",
+    "机械类",
+    "程序员简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "教育硬件工程师",
+  "experience": "未指定",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1424.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "学而思网校年度优秀员工",
+        "issuer": "学而思网校",
+        "description": "表彰在智能学习平板项目中的卓越贡献和团队协作精神。"
+      },
+      {
+        "date": "2019-06",
+        "title": "科大讯飞技术创新奖",
+        "issuer": "科大讯飞股份有限公司",
+        "description": "因在智能语音翻译笔功耗优化项目中表现突出而获奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "原理图设计 (Altium Designer)",
+          "PCB布线 (Allegro)",
+          "DDR/高速信号完整性",
+          "电源管理"
+        ],
+        "category": "硬件设计"
+      },
+      {
+        "items": [
+          "C/C++",
+          "STM32/ARM Cortex-M",
+          "RTOS (FreeRTOS)",
+          "驱动开发"
+        ],
+        "category": "嵌入式开发"
+      },
+      {
+        "items": [
+          "Wi-Fi",
+          "Bluetooth",
+          "Zigbee",
+          "UART/SPI/I2C"
+        ],
+        "category": "通信协议"
+      },
+      {
+        "items": [
+          "EMC/EMI",
+          "可靠性测试",
+          "安规认证",
+          "生产测试治具"
+        ],
+        "category": "测试与认证"
+      },
+      {
+        "items": [
+          "产品生命周期管理",
+          "供应商管理",
+          "风险评估",
+          "跨部门协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深教育硬件工程师，在智能教育产品研发与创新领域拥有8年丰富经验。精通嵌入式系统设计、传感器应用、无线通信技术，以及教育产品用户体验优化。擅长从需求分析到量产的全链路管理，致力于将前沿技术与教育场景深度融合，打造高品质、高用户满意度的智能教育硬件产品。",
+    "education": [
+      {
+        "major": "电子信息工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修课程：<strong>嵌入式系统设计</strong>、<strong>数字信号处理</strong>、<strong>模拟电路设计</strong>、<strong>无线通信原理</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“学业优秀奖学金”</strong>。</li><li>参与<strong>“基于多传感器融合的智能穿戴设备”</strong>科研项目，负责数据采集模块的设计与实现，项目成果发表于<strong>核心期刊</strong>。</li></ul>"
+      },
+      {
+        "major": "电子科学与技术",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2013-06",
+        "startDate": "2009-09",
+        "description": "<ul><li>主修课程：<strong>电路原理</strong>、<strong>电子技术基础</strong>、<strong>微机原理与接口技术</strong>、<strong>通信原理</strong>。</li><li>担任学院<strong>学生会科技部部长</strong>，组织多场科技创新竞赛和讲座活动。</li><li>毕业设计项目：<strong>“基于STM32的智能家居控制系统”</strong>，实现远程控制与环境监测功能。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级教育硬件工程师",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>主导<strong>智能学习平板</strong>系列产品的硬件架构设计与选型，负责核心芯片（如<strong>高通骁龙</strong>、<strong>联发科</strong>）的集成与性能优化，成功发布<strong>3款</strong>新品，市场占有率提升<strong>15%</strong>。</li><li>负责<strong>语音识别</strong>与<strong>手写识别</strong>模块的硬件集成与调试，与算法团队紧密协作，将识别准确率提升了<strong>10%</strong>，显著提升用户体验。</li><li>推动<strong>低功耗设计</strong>与<strong>电源管理</strong>方案优化，将主力产品待机时长延长<strong>20%</strong>，降低用户充电频率，获用户好评。</li><li>负责新材料、新技术的预研与引入，如<strong>柔性屏</strong>、<strong>AR/VR</strong>技术在教育硬件中的应用探索，为未来产品线储备技术。</li><li>管理供应商和生产流程，确保硬件产品从打样到量产的质量与进度，累计交付<strong>超50万台</strong>智能教育设备。</li></ul>",
+        "organization": "学而思网校"
+      },
+      {
+        "type": "work",
+        "title": "硬件研发工程师",
+        "endDate": "2020-02",
+        "startDate": "2016-07",
+        "description": "<ul><li>参与<strong>智能语音翻译笔</strong>、<strong>AI学习机</strong>等教育硬件产品的开发，负责<strong>电路原理图设计</strong>、<strong>PCB布局布线</strong>及样机调试。</li><li>负责<strong>传感器（陀螺仪、加速度计、光线传感器）</strong>的选型与驱动开发，确保数据采集的准确性和稳定性，支持产品核心功能。</li><li>解决产品量产过程中的硬件问题，通过<strong>电路优化</strong>和<strong>EMC/EMI整改</strong>，将产品返修率降低<strong>25%</strong>。</li><li>与软件团队紧密配合，进行硬件驱动开发和固件烧录，确保软硬件协同工作的稳定性。</li><li>撰写详细的硬件设计文档、测试报告和生产指导文件，为产品顺利量产提供技术支持。</li></ul>",
+        "organization": "科大讯飞股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-10",
+        "name": "高级嵌入式系统工程师认证",
+        "issuer": "工业和信息化部",
+        "description": "证明在嵌入式系统设计、开发和调试方面的专业能力。"
+      },
+      {
+        "date": "2021-03",
+        "name": "PMP (项目管理专业人士) 认证",
+        "issuer": "PMI (项目管理协会)",
+        "description": "掌握项目启动、规划、执行、监控和收尾的专业知识与技能。"
+      }
+    ]
+  }
+}

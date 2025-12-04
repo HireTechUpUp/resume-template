@@ -1,0 +1,165 @@
+{
+  "id": "468",
+  "title": "AIGC创作者实践简历：AI内容策略与执行能力突出",
+  "description": "本简历模板专为AIGC创作者设计，突出展示AI内容策略与执行能力。模板结构清晰，强调项目经验和实际AIGC工具运用，适合在人工智能、新媒体、广告传媒等行业寻求AIGC相关职位的专业人士。通过此模板，能有效展现您在AI内容生成、优化及管理方面的核心竞争力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-aigc-chuangzuozhe-shijian-jianli-neirong-celue-preview.jpg",
+  "category": "AIGC",
+  "features": [
+    "突出AI内容策略与执行能力",
+    "优化项目经验展示，强调AIGC工具应用",
+    "清晰的技能列表，涵盖多种AI生成技术",
+    "适用于人工智能、新媒体、广告传媒等行业",
+    "简洁专业的设计，易于HR快速识别核心优势"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "新媒体",
+    "广告传媒"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC创作者",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/468.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学术研究和综合素质方面的杰出表现"
+      },
+      {
+        "date": "2024-06",
+        "title": "北京大学优秀毕业生",
+        "issuer": "北京大学",
+        "description": "授予在校期间学习成绩优异、综合表现突出的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "ChatGPT",
+          "Midjourney",
+          "Stable Diffusion",
+          "Sora",
+          "RunwayML"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "内容策划",
+          "数据分析",
+          "SEO优化",
+          "社群运营",
+          "用户增长"
+        ],
+        "category": "内容策略与运营"
+      },
+      {
+        "items": [
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "自然语言处理",
+          "计算机视觉"
+        ],
+        "category": "编程与AI技术"
+      },
+      {
+        "items": [
+          "视频剪辑",
+          "图像处理",
+          "音频编辑",
+          "文案创作"
+        ],
+        "category": "多媒体制作"
+      },
+      {
+        "items": [
+          "需求分析",
+          "项目规划",
+          "团队协作",
+          "效果评估"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深AIGC内容策略专家与创作者，精通多模态AI工具应用，擅长将前沿AI技术融入内容创作全流程。具备从市场洞察到内容策划、执行及优化全链路经验，成功打造多项百万级传播量的AI原生内容产品。致力于通过AI赋能，提升内容生产效率与创新性，驱动业务增长，并对SEO关键词优化有深入理解。",
+    "education": [
+      {
+        "major": "新闻与传播",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修计算传播学、数字媒体艺术、AIGC内容生产与伦理</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong></li><li>参与多项<strong>AIGC</strong>与新媒体传播前沿课题研究，发表<strong>SCI论文1篇</strong></li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理、数据结构与算法</li><li>连续四年获得<strong>“学业优秀奖”</strong>，并参与<strong>“教育部产学研协同育人项目”</strong></li><li>毕业设计项目<strong>“基于深度学习的文本生成系统”</strong>获得<strong>“优秀毕业设计”</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容策略师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责公司核心产品线的<strong>AIGC内容策略规划与实施</strong>，结合市场趋势和用户数据，制定创新的内容生产方案，实现内容生产效率提升<strong>30%</strong>。</li><li>主导搭建<strong>AIGC内容创作工作流</strong>，引入并优化Midjourney、Stable Diffusion、ChatGPT、Sora等<strong>多模态AI工具</strong>，赋能内容团队产出高质量图文、视频内容，月均产出内容量提升<strong>50%</strong>。</li><li>负责<strong>AIGC内容效果评估与优化</strong>，通过A/B测试和数据分析，持续迭代内容策略，成功将用户互动率提升<strong>15%</strong>，内容分享率提升<strong>10%</strong>。</li><li>深度参与<strong>新媒体内容营销策略</strong>制定，结合<strong>SEO关键词</strong>优化，推广AI原生内容，使相关话题曝光量增长<strong>200%</strong>，新用户引流成本降低<strong>25%</strong>。</li><li>组织并开展内部<strong>AIGC工具培训</strong>，提升团队成员AI应用能力，赋能<strong>100+</strong>内容创作者掌握前沿AI技术。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "AI内容运营实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>协助团队进行<strong>AIGC内容</strong>的选题策划、生成与编辑，利用AI工具辅助完成<strong>100+</strong>篇原创文章和<strong>50+</strong>条短视频脚本。</li><li>参与<strong>AI内容审核与优化</strong>，确保生成内容的质量和合规性，提升内容通过率<strong>20%</strong>。</li><li>负责社群运营，通过发布<strong>AI话题互动</strong>，提升用户活跃度<strong>15%</strong>，累计增长社群用户<strong>1000+</strong>。</li><li>收集并分析用户反馈，为<strong>AI内容生成模型优化</strong>提供数据支持，协助提升模型生成内容的用户满意度<strong>10%</strong>。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "AIGC短视频生成与营销平台",
+        "endDate": "2024-03",
+        "startDate": "2023-10",
+        "description": "<ul><li><strong>项目背景：</strong>针对短视频内容生产效率低、成本高的问题，自主开发基于<strong>AIGC技术</strong>的短视频生成与营销平台。</li><li><strong>个人角色：</strong>项目负责人，负责需求分析、架构设计、技术选型、核心功能开发及市场推广。</li><li><strong>技术栈：</strong>Python, PyTorch, TensorFlow, Stable Diffusion, Whisper, ChatGPT API, Vue.js, Node.js。</li><li><strong>核心功能：</strong>实现了文本到视频、图片到视频、语音到视频的自动化生成，并集成<strong>AI配音</strong>、<strong>AI剪辑</strong>、<strong>AI字幕</strong>等功能。</li><li><strong>项目成果：</strong>平台上线后，成功为<strong>5+</strong>中小企业提供服务，帮助其短视频内容生产效率提升<strong>80%</strong>，内容制作成本降低<strong>60%</strong>。部分营销视频在抖音平台获得<strong>百万级播放量</strong>，有效验证了AIGC在短视频营销领域的巨大潜力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "AI科普内容创作者",
+        "endDate": "至今",
+        "startDate": "2022-01",
+        "description": "<ul><li>独立策划并撰写<strong>AI科普文章和视频脚本</strong>，内容涵盖AIGC、机器学习、深度学习等前沿技术。</li><li>利用<strong>AI绘画、AI视频生成工具</strong>制作高质量科普内容，提升内容趣味性与传播力。</li><li>在知乎平台累计发布<strong>50+</strong>篇文章，获得<strong>10万+</strong>阅读量和<strong>5000+</strong>点赞；在B站发布<strong>20+</strong>期视频，累计获得<strong>30万+</strong>播放量。</li><li>积极参与线上社区互动，解答用户疑问，构建<strong>AI知识分享社群</strong>，提升个人在AI科普领域的影响力。</li></ul>",
+        "organization": "知乎/B站"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "百度飞桨深度学习工程师认证",
+        "issuer": "百度AI",
+        "description": "掌握深度学习核心理论与实践技能"
+      },
+      {
+        "date": "2022-08",
+        "name": "Google AI for Everyone",
+        "issuer": "Coursera",
+        "description": "了解人工智能基础概念及其应用"
+      }
+    ]
+  }
+}

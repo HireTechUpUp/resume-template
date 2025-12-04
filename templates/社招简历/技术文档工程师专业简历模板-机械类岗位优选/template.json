@@ -1,0 +1,147 @@
+{
+  "id": "2714",
+  "title": "技术文档工程师专业简历模板：机械类岗位优选",
+  "description": "本模板专为技术文档工程师设计，尤其适用于机械类相关岗位。模板结构清晰，重点突出技术文档编写能力、项目经验与跨部门协作能力。排版简洁专业，帮助求职者快速吸引招聘官注意，精准展现核心竞争力，是机械行业技术文档岗位求职者的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-jishu-wendang-gongchengshi-jixie-gangwei-youxuan-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "专业版式，突出技术文档编写经验",
+    "针对机械类岗位优化内容结构",
+    "强调项目经验与技术理解能力",
+    "简历排版简洁，信息一目了然",
+    "适合有一定经验的技术文档工程师"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "技术文档工程师",
+  "experience": "未指定",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2714.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "ABB中国区优秀员工",
+        "issuer": "ABB（中国）有限公司",
+        "description": "表彰在技术文档标准化和创新实践方面做出的突出贡献。"
+      },
+      {
+        "date": "2020-08",
+        "title": "西门子技术支持之星",
+        "issuer": "西门子（中国）有限公司",
+        "description": "因卓越的客户服务和高效的问题解决能力获得此荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "技术写作",
+          "DITA",
+          "XML",
+          "S1000D",
+          "内容管理系统(CMS)"
+        ],
+        "category": "技术文档与标准"
+      },
+      {
+        "items": [
+          "工业机器人",
+          "PLC",
+          "HMI",
+          "CAD/CAM",
+          "机械设计"
+        ],
+        "category": "机械工程与自动化"
+      },
+      {
+        "items": [
+          "MadCap Flare",
+          "Arbortext Editor",
+          "SolidWorks",
+          "AutoCAD",
+          "Microsoft Office Suite"
+        ],
+        "category": "软件与工具"
+      },
+      {
+        "items": [
+          "中英文技术沟通",
+          "跨部门协作",
+          "需求访谈",
+          "用户培训"
+        ],
+        "category": "语言与沟通"
+      }
+    ],
+    "summary": "资深技术文档工程师，在机械工程领域拥有<strong>5年+</strong>专业经验，精通技术文档的撰写、审查与管理。熟练掌握各类文档标准和工具，能够将复杂技术信息转化为清晰、准确、易懂的内容。具备出色的跨部门沟通协调能力，致力于通过高质量文档提升产品用户体验和团队协作效率。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修机械设计、机械制造、流体力学、工程材料等核心课程。</li><li>参与多项机器人自动化项目，负责<strong>机械结构设计</strong>与<strong>仿真分析</strong>。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "机械工程及其自动化",
+        "degree": "本科",
+        "school": "浙江大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习机械工程基础理论，掌握<strong>CAD/CAM</strong>等设计软件。</li><li>完成毕业设计“<strong>智能分拣机器人系统设计</strong>”，获得<strong>优秀论文奖</strong>。</li><li>积极参与学生社团活动，担任<strong>科技协会会长</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级技术文档工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责机器人产品线（包括<strong>工业机器人、协作机器人</strong>）的技术文档全生命周期管理，包括用户手册、安装指南、维护手册、API文档等，确保文档内容与产品功能高度一致性。</li><li>主导开发并优化内部文档撰写规范与模板，将文档编写效率提升<strong>20%</strong>，同时降低了文档返工率<strong>15%</strong>。</li><li>与研发、产品、测试团队紧密协作，收集和验证技术信息，确保文档的准确性、完整性和易读性，有效减少用户误操作<strong>10%</strong>。</li><li>引入并推广<strong>DITA标准</strong>和<strong>内容管理系统（CMS）</strong>，实现文档的模块化管理和多版本发布，提升文档复用率达<strong>30%</strong>。</li><li>为全球客户提供技术文档支持，处理反馈并及时更新，用户满意度持续保持在<strong>90%以上</strong>。</li><li>参与产品发布流程，在产品上市前完成所有相关技术文档的准备和审核，确保产品顺利上线。</li></ul>",
+        "organization": "ABB（中国）有限公司"
+      },
+      {
+        "type": "work",
+        "title": "技术支持工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>作为技术支持团队核心成员，负责西门子<strong>工业自动化产品（PLC、HMI、变频器）</strong>的售前售后技术支持。</li><li>分析并解决客户遇到的复杂技术问题，通过线上、线下多种渠道提供解决方案，客户问题解决率达<strong>95%</strong>。</li><li>撰写并维护技术FAQ、故障排除指南和最佳实践文档，为客户及内部团队提供参考，减少重复性咨询<strong>25%</strong>。</li><li>定期对客户和内部销售团队进行产品技术培训，平均每月培训<strong>20+人次</strong>，提升团队整体技术水平。</li><li>收集客户反馈，将其转化为产品改进建议，协助研发团队优化产品功能和用户体验。</li></ul>",
+        "organization": "西门子（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能工厂自动化生产线文档体系搭建项目",
+        "endDate": "2023-10",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为ABB新投产的智能工厂自动化生产线建立一套完整的技术文档体系，覆盖从设备安装、调试到日常操作、维护的全流程。</li><li><strong>个人职责：</strong> 作为项目核心成员，主导文档体系的规划与设计，负责关键设备的<strong>操作手册</strong>、<strong>维护规程</strong>、<strong>故障诊断指南</strong>的撰写与审核。</li><li><strong>关键行动：</strong><ul><li>深入生产一线，与工程师、操作员进行访谈，收集第一手资料，确保内容准确性。</li><li>采用结构化创作方法，将文档分为模块，方便后期更新和复用。</li><li>引入<strong>图文并茂</strong>的表达方式，使用<strong>流程图、爆炸图</strong>等可视化元素，提升文档易读性。</li><li>组织内部评审会议，收集各部门反馈，迭代优化文档内容<strong>3次</strong>，确保符合实际操作需求。</li></ul></li><li><strong>项目成果：</strong> 成功交付了<strong>50余份</strong>高质量技术文档，助力生产线顺利投产并高效运行。通过清晰的文档指导，新员工培训时间缩短<strong>15%</strong>，设备故障排除效率提升<strong>10%</strong>。</li></ul>",
+        "organization": "ABB（中国）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级技术写作专业认证（CSTP）",
+        "issuer": "中国技术写作协会",
+        "description": "证明在技术文档撰写、编辑和出版领域的专业能力。"
+      },
+      {
+        "date": "2020-11",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升项目规划与执行能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "887",
+  "title": "AIGC时代新宠：AI动画师高薪简历模板，助你斩获理想Offer！",
+  "description": "本AI动画师简历模板专为渴望在AIGC（人工智能生成内容）领域发展、尤其专注于动画创作的专业人士设计。模板风格现代、科技感十足，突出AI动画师所需的创新思维、技术能力和项目经验。它强调作品集的重要性，并预留了展示AI工具应用成果的空间，帮助求职者在众多竞争者中脱颖而出，快速获得心仪的AI动画师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-ai-donghuashi-gaoxin-jianli-muban-preview.jpg",
+  "category": "AIGC行业",
+  "features": [
+    "突出AIGC项目经验与成果",
+    "强化AI工具掌握与应用能力展示",
+    "预留作品集链接与效果图展示空间",
+    "适配AI动画行业前沿趋势",
+    "简历内容结构清晰，快速抓住HR眼球"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AI动画师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/887.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业作品奖",
+        "issuer": "北京电影学院",
+        "description": "表彰本科毕业设计作品《光影边缘》在AI辅助动画创新方面的突出表现。"
+      },
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "中国传媒大学",
+        "description": "因硕士期间学习成绩优异（专业排名前<strong>5%</strong>）及科研创新成果突出而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "RunwayML",
+          "DeepMotion",
+          "Cascadeur"
+        ],
+        "category": "AI动画工具"
+      },
+      {
+        "items": [
+          "Maya",
+          "Blender",
+          "After Effects",
+          "Substance Painter"
+        ],
+        "category": "动画软件"
+      },
+      {
+        "items": [
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "OpenCV"
+        ],
+        "category": "编程语言与框架"
+      },
+      {
+        "items": [
+          "AI角色动画",
+          "动作捕捉数据处理",
+          "表情生成",
+          "智能骨骼绑定",
+          "视觉叙事"
+        ],
+        "category": "核心技能"
+      }
+    ],
+    "summary": "作为一名充满激情的AI动画师，我致力于将前沿人工智能技术与动画艺术深度融合。我精通AI动画工具与流程，擅长使用深度学习模型提升动画制作效率和表现力。具备扎实的动画理论基础和创新思维，渴望在AI动画领域持续探索，为视觉叙事带来革新体验，并为团队贡献独特的创意与技术支持。",
+    "education": [
+      {
+        "major": "动画与数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>计算机动画原理</strong>、<strong>人工智能在艺术中的应用</strong>、<strong>三维建模与渲染</strong>、<strong>数字图像处理</strong>、<strong>互动媒体设计</strong>、<strong>影视后期合成</strong>。</li><li>深入研究AI在角色动画、表情生成、动作捕捉数据处理等方面的应用。</li><li>参与多个校级数字媒体艺术项目，负责<strong>AI辅助内容生成</strong>与<strong>视觉效果优化</strong>。</li></ul>"
+      },
+      {
+        "major": "动画",
+        "degree": "本科",
+        "school": "北京电影学院",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习动画基础理论、手绘动画、二维/三维动画制作流程。</li><li>毕业设计作品《光影边缘》荣获<strong>校级优秀毕业作品奖</strong>，探索AI辅助角色动作生成。</li><li>积极参与学院动画工作室项目，积累了丰富的团队协作经验。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "AI驱动的虚拟角色表情生成系统",
+        "endDate": "2023-12",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景</strong>：针对传统动画表情制作耗时耗力的问题，旨在开发一个AI系统，通过文本或音频输入自动生成逼真的虚拟角色表情。</li><li><strong>个人角色</strong>：项目负责人与核心算法开发者。</li><li><strong>项目执行</strong>：<ul><li>收集并标注了超过<strong>10000</strong>组面部表情数据，用于模型训练。</li><li>设计并实现了基于<strong>GAN（生成对抗网络）</strong>的表情生成模型，优化了网络结构以提高生成质量。</li><li>开发了用户界面，实现了文本到表情、音频到表情的实时转换功能，平均生成时间缩短了<strong>80%</strong>。</li></ul></li><li><strong>项目成果</strong>：系统成功应用于<strong>2</strong>部短片动画制作中，显著提升了制作效率和表情丰富度，降低了<strong>25%</strong>的制作成本。</li></ul>",
+        "organization": "个人研究项目"
+      },
+      {
+        "type": "project",
+        "title": "智能骨骼绑定与动作迁移工具开发",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景</strong>：与游戏公司合作，旨在解决游戏角色骨骼绑定复杂和动作复用性差的问题。</li><li><strong>个人角色</strong>：AI动画技术核心成员，负责算法设计与原型实现。</li><li><strong>项目执行</strong>：<ul><li>调研并评估了多种<strong>深度学习框架</strong>在骨骼绑定上的应用潜力。</li><li>开发了基于<strong>姿态估计（Pose Estimation）</strong>的智能骨骼绑定算法，自动化绑定流程，将绑定时间从数小时缩短至<strong>数分钟</strong>。</li><li>实现了<strong>动作风格迁移</strong>功能，能够将一套动作适配到不同体型的角色上，提升了动作资产的复用率达<strong>50%</strong>。</li></ul></li><li><strong>项目成果</strong>：该工具原型在游戏公司的内部测试中表现优异，被采纳为后续开发的关键技术，预计可为公司节省<strong>每年约50万元</strong>的动画制作成本。</li></ul>",
+        "organization": "校企合作项目 (与某游戏公司)"
+      },
+      {
+        "type": "extracurricular",
+        "title": "AI绘画与动画社团创始人",
+        "endDate": "2024-06",
+        "startDate": "2021-10",
+        "description": "<ul><li>发起并创立了中国传媒大学首个<strong>AI绘画与动画社团</strong>，吸引了超过<strong>150名</strong>成员参与。</li><li>定期组织<strong>AI动画技术分享会</strong>、<strong>Stable Diffusion工作坊</strong>等活动，普及AI在艺术创作中的应用。</li><li>策划并指导社团成员完成了<strong>3部</strong>AI辅助生成短片，其中一部作品入围<strong>全国大学生数字媒体艺术大赛</strong>。</li></ul>",
+        "organization": "中国传媒大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "Adobe Certified Professional (ACP) - After Effects",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握After Effects软件，具备高级影视后期制作能力。"
+      },
+      {
+        "date": "2022-05",
+        "name": "Python数据分析与机器学习工程师认证",
+        "issuer": "中国人工智能学会",
+        "description": "证明在Python编程、数据分析及机器学习领域具备专业技能。"
+      }
+    ]
+  }
+}

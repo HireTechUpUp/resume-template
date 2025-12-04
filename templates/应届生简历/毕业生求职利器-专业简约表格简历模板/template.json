@@ -1,0 +1,152 @@
+{
+  "id": "306",
+  "title": "毕业生求职利器：专业简约表格简历模板",
+  "description": "本模板专为大学生及应届毕业生设计，采用清晰的表格布局，结构简洁明了，突出教育背景、实习实践和项目经验，帮助毕业生快速展示核心优势。极简风格，排版规范，确保简历内容一目了然，是毕业生求职的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-biyesheng-qiuzhi-liqi-zhuanye-jianyi-biaoge-jianli-muban-preview.jpg",
+  "category": "通用型",
+  "features": [
+    "标准表格布局，信息清晰",
+    "突出教育与实践，适应毕业生特点",
+    "简洁设计，易于HR快速浏览",
+    "可快速填写，高效制作"
+  ],
+  "tags": [
+    "应届生简历",
+    "经济学类",
+    "管理学类",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "毕业生",
+  "experience": "应届生",
+  "industry": "不限行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/306.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得，GPA排名专业前5%"
+      },
+      {
+        "date": "2022-11",
+        "title": "ACM-ICPC亚洲区域赛铜奖",
+        "issuer": "ACM国际大学生程序设计竞赛组委会",
+        "description": "团队协作，解决复杂算法问题"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "Vue.js",
+          "Git",
+          "Docker"
+        ],
+        "category": "开发框架与工具"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows"
+        ],
+        "category": "操作系统"
+      }
+    ],
+    "summary": "作为一名充满激情和求知欲的应届毕业生，我具备扎实的专业基础和快速学习能力。在校期间，积极参与多项实践项目和社团活动，锻炼了出色的团队协作、问题解决和沟通能力。渴望加入充满活力的团队，将所学知识付诸实践，为公司贡献价值，并实现个人职业成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名位于专业前<strong>5%</strong>。</li><li>积极参与<strong>创新创业项目</strong>，提升实践能力和团队协作精神。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>**项目背景与个人角色**：作为核心开发成员，参与设计并实现了一个基于协同过滤算法的智能推荐系统，旨在提升用户体验和内容消费效率。</li><li>**项目执行过程**：负责数据预处理、特征工程以及推荐算法的选型与优化。利用<strong>Python</strong>、<strong>Pandas</strong>处理大规模数据集，并采用<strong>Surprise库</strong>实现多种推荐算法。</li><li>**项目成果与业务影响**：系统在小规模测试中，用户点击率提升了<strong>15%</strong>，推荐准确率达到了<strong>80%</strong>，验证了算法的有效性，并为后续研究奠定了基础。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "project",
+        "title": "基于图像识别的垃圾分类APP开发",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>**项目背景与个人角色**：作为小组组长，主导开发一款基于<strong>TensorFlow Lite</strong>和<strong>Android</strong>平台的智能垃圾分类APP。</li><li>**项目执行过程**：负责需求分析、UI/UX设计、模型训练与部署。收集并标注了超过<strong>1000张</strong>垃圾图片，训练了一个<strong>MobileNetV2</strong>模型，准确率达到<strong>92%</strong>。</li><li>**项目成果与业务影响**：成功将模型集成到Android应用中，用户可以通过拍照识别垃圾类型并获得分类建议。该项目在课程展示中获得<strong>“优秀设计”</strong>评价，并被选为学院创新项目示范。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>**职责定位**：负责学生会官方网站及各类线上活动平台的维护与开发，管理技术部团队。</li><li>**主要工作内容**：组织并完成了学生会官网的<strong>全新改版</strong>，提升用户体验，网站访问量提升了<strong>30%</strong>。</li><li>**突出成就**：成功策划并执行了<strong>3场</strong>大型线上活动的技术支持，保障了活动的顺利进行，累计服务师生超过<strong>5000人次</strong>。</li></ul>",
+        "organization": "北京大学学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "ACM程序设计竞赛队员",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>**职责定位**：作为团队核心成员，参与日常训练和竞赛，提升算法设计与编程能力。</li><li>**主要工作内容**：每周进行<strong>20小时</strong>以上的算法训练，独立解决复杂算法问题，并进行团队协作模拟竞赛。</li><li>**突出成就**：在<strong>ACM-ICPC亚洲区域赛</strong>中获得<strong>铜奖</strong>，在<strong>校内程序设计竞赛</strong>中获得<strong>一等奖</strong>，显著提升了算法思维和快速编码能力。</li></ul>",
+        "organization": "北京大学ACM集训队"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "国家计算机等级考试二级（Python）",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握Python编程语言"
+      },
+      {
+        "date": "2021-06",
+        "name": "大学英语四级",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语阅读和理解能力"
+      }
+    ]
+  }
+}

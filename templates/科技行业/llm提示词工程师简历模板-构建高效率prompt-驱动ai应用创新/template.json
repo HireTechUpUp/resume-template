@@ -1,0 +1,146 @@
+{
+  "id": "473",
+  "title": "LLM提示词工程师简历模板：构建高效率Prompt，驱动AI应用创新",
+  "description": "这份LLM提示词工程师简历模板专为AI领域专业人士设计，突出Prompt工程和AI应用经验。模板结构清晰，强调了高效率Prompt构建能力、LLM模型理解以及跨团队协作经验。适用于希望在AI、大模型、AIGC等前沿领域发展的工程师，助力您在激烈的AI人才市场中脱颖而出，快速获得心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-llm-tishici-gongchengshi-jianli-gaoxiaolv-prompt-preview.jpg",
+  "category": "AI/大模型",
+  "features": [
+    "突出Prompt工程核心技能",
+    "强调LLM模型理解与优化经验",
+    "展示跨职能团队协作能力",
+    "优化项目成果量化表达",
+    "适配AI、AIGC等新兴行业"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "提示词工程师",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "LLM提示词工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/473.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在LLM提示词工程领域对公司业务的突出贡献"
+      },
+      {
+        "date": "2022-08",
+        "title": "百度之星大赛一等奖",
+        "issuer": "百度",
+        "description": "凭借在自然语言处理算法创新方面的杰出表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Shell Scripting"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Prompt Engineering",
+          "大语言模型（LLMs）",
+          "自然语言处理（NLP）",
+          "文本生成",
+          "语义理解",
+          "RAG"
+        ],
+        "category": "LLM与NLP"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Hugging Face Transformers"
+        ],
+        "category": "机器学习框架"
+      },
+      {
+        "items": [
+          "SQL",
+          "Pandas",
+          "NumPy",
+          "Jupyter",
+          "Git"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "云平台与部署"
+      }
+    ],
+    "summary": "资深LLM提示词工程师，在自然语言处理和AI模型优化方面拥有丰富的经验。擅长通过高效的Prompt工程，最大化大型语言模型的性能和准确性，尤其在提升模型响应质量、降低幻觉以及优化特定任务输出方面成果显著。致力于将前沿AI技术应用于实际业务场景，驱动创新与效率提升。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、机器学习等核心课程。</li><li>参与多项国家级科研项目，深入研究深度学习模型在文本生成与理解方面的应用。</li><li>毕业论文聚焦于“基于Transformer架构的语义理解优化”，获得<strong>优秀论文</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级LLM提示词工程师",
+        "endDate": "2024-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>字节跳动亿级日活核心产品</strong>的用户增长优化项目，面对用户增长瓶颈挑战，主导设计并实施<strong>Prompt工程策略</strong>，通过优化用户交互流程和内容推荐，使核心产品用户留存率提升<strong>8%</strong>。</li><li>负责构建和维护复杂的<strong>Prompt模板库</strong>，通过精细化管理和A/B测试，将模型在特定任务（如内容创作、问答系统）上的准确率提升<strong>15%</strong>，同时将模型幻觉率降低<strong>20%</strong>。</li><li>与产品、研发团队紧密协作，将LLM能力集成到多个业务线，包括智能客服、内容审核等，成功上线<strong>3个</strong>大型AI应用，有效支撑了业务增长。</li><li>开发并部署<strong>自动化Prompt评估系统</strong>，实现对Prompt效果的实时监控与迭代优化，将Prompt迭代周期缩短<strong>30%</strong>，显著提升了开发效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI算法工程师",
+        "endDate": "2023-02",
+        "startDate": "2021-08",
+        "description": "<ul><li>参与核心搜索算法团队，负责自然语言理解（NLU）模块的优化与迭代，通过引入<strong>Prompt Learning</strong>思想，提升了搜索结果的相关性和用户满意度，点击率提升<strong>5%</strong>。</li><li>负责基于Transformer模型的文本分类、序列标注等任务的开发与部署，优化模型推理效率，使单次请求响应时间缩短<strong>10%</strong>。</li><li>独立负责<strong>知识图谱问答系统</strong>的构建，设计并实现了多轮对话管理与Prompt生成机制，系统问答准确率达到<strong>90%</strong>。</li><li>撰写并发表<strong>1篇</strong>国际会议论文，分享了在Prompt Engineering方面的研究成果，提升了团队在业界的学术影响力。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统Prompt优化",
+        "endDate": "2024-05",
+        "startDate": "2024-03",
+        "description": "<ul><li>针对某电商平台智能客服系统，设计并实施了一套<strong>多模态Prompt优化方案</strong>，结合用户查询意图和历史对话上下文，动态生成高质量的Prompt。</li><li>利用<strong>Few-shot Learning</strong>和<strong>Chain-of-Thought Prompting</strong>技术，使客服系统在复杂问题处理上的准确率提升了<strong>18%</strong>，用户满意度提升<strong>12%</strong>。</li><li>开发了一套<strong>Prompt效果评估工具</strong>，能够自动分析模型回复质量，识别并标记低质量回复，为持续优化提供了数据支持。</li><li>项目成果成功应用于模拟场景，有效验证了Prompt工程在提升AI客服效率和用户体验方面的巨大潜力。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-07",
+        "name": "高级Prompt工程认证",
+        "issuer": "AI Alliance",
+        "description": "专注于大型语言模型的高级Prompt设计与优化"
+      },
+      {
+        "date": "2021-03",
+        "name": "TensorFlow开发者认证",
+        "issuer": "Google",
+        "description": "证明具备使用TensorFlow进行机器学习模型开发的能力"
+      }
+    ]
+  }
+}

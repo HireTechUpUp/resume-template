@@ -1,0 +1,154 @@
+{
+  "id": "2699",
+  "title": "技术经理/总监：机械制造领域专业简历模板",
+  "description": "本模板专为机械制造领域的技术经理和总监量身定制，突出管理能力、技术深度和项目领导经验。结构清晰，内容专业，旨在帮助您在竞争激烈的市场中脱颖而出，展示您在机械工程、产品研发、团队管理和战略规划方面的卓越成就。适用于寻求晋升或跳槽的资深技术管理人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-jishu-jingli-zongjian-jixie-zhizao-jianli-preview.jpg",
+  "category": "总监/经理",
+  "features": [
+    "突出项目管理与领导力",
+    "强调技术创新和研发成果",
+    "量化工作成就与贡献",
+    "专业排版，符合行业审美",
+    "易于定制，快速更新"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "3-5年经验",
+    "跳槽简历",
+    "项目经理"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "技术经理/总监",
+  "experience": "5年以上",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2699.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀技术创新奖",
+        "issuer": "XX智能制造有限公司",
+        "description": "表彰在工业机器人项目中的技术突破与创新贡献"
+      },
+      {
+        "date": "2019-06",
+        "title": "杰出项目经理",
+        "issuer": "YY自动化设备有限公司",
+        "description": "表彰在自动化生产线项目中的卓越领导和项目交付能力"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "三维建模 (SolidWorks, Creo)",
+          "有限元分析 (ANSYS, ABAQUS)",
+          "运动仿真 (ADAMS)",
+          "GD&T"
+        ],
+        "category": "机械设计与分析"
+      },
+      {
+        "items": [
+          "研发项目管理",
+          "团队建设与管理",
+          "跨部门协作",
+          "敏捷开发"
+        ],
+        "category": "项目管理与团队领导"
+      },
+      {
+        "items": [
+          "工业机器人设计",
+          "自动化生产线",
+          "PLC控制",
+          "机器视觉"
+        ],
+        "category": "自动化与机器人"
+      },
+      {
+        "items": [
+          "PLM系统",
+          "DFMEA",
+          "六西格玛",
+          "ISO9001"
+        ],
+        "category": "质量管理与流程优化"
+      },
+      {
+        "items": [
+          "Python",
+          "LabVIEW",
+          "Matlab",
+          "数据可视化"
+        ],
+        "category": "编程与数据分析"
+      }
+    ],
+    "summary": "资深机械工程师/技术经理，拥有超过10年机械设计、研发及团队管理经验。精通复杂机械系统的全生命周期管理，擅长将创新技术应用于实际产��开发，实现性能提升与成本优化。主导多个大型项目成功交付，具备卓越的领导力、跨部门协作能力及解决复杂技术难题的能力，致力于推动团队技术创新与业务增长。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2013-06",
+        "startDate": "2010-09",
+        "description": "<ul><li>主修机械设计、机械制造、流体力学、工程热力学等核心课程</li><li>参与国家级科研项目“高性能机械臂的优化设计与控制”，负责<strong>结构仿真与应力分析</strong>，优化设计方案，提高机械臂<strong>精度15%</strong></li><li>荣获<strong>“优秀毕业生”</strong>称号</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2010-06",
+        "startDate": "2006-09",
+        "description": "<ul><li>系统学习机械原理、机械设计、材料力学、控制工程等专业知识</li><li>毕业设计项目“<strong>工业机器人末端执行器自适应夹持系统</strong>”，独立完成方案设计、样机制作与测试，实现<strong>自适应夹持功能</strong></li><li>获得<strong>“校级优秀学生”</strong>奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "技术总监",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>全面负责公司机械研发部门的<strong>战略规划、团队管理与技术方向把控</strong>，领导<strong>30人</strong>的研发团队，推动产品创新与技术升级。</li><li>主导开发新一代<strong>高精度工业机器人项目</strong>，从概念设计到批量生产，历时<strong>2年</strong>成功上市，使产品市场占有率提升<strong>20%</strong>，年销售额增长<strong>35%</strong>。</li><li>建立并优化<strong>产品研发流程和质量管理体系</strong>，引入<strong>PLM系统</strong>，将研发周期缩短<strong>15%</strong>，设计缺陷率降低<strong>10%</strong>。</li><li>推动<strong>跨部门协作</strong>，与市场、生产部门紧密配合，实现产品快速迭代与市场响应，成功推出<strong>3款</strong>核心产品，为公司带来<strong>数千万元</strong>新增营收。</li><li>培养和指导<strong>多名技术骨干</strong>，建立完善的人才梯队，提升团队整体技术能力与创新活力。</li></ul>",
+        "organization": "XX智能制造有限公司"
+      },
+      {
+        "type": "work",
+        "title": "高级机械研发经理",
+        "endDate": "2020-02",
+        "startDate": "2016-07",
+        "description": "<ul><li>负责<strong>自动化生产线</strong>的机械结构设计与优化，带领<strong>15人</strong>团队，成功交付<strong>5条</strong>大型自动化生产线。</li><li>针对现有设备进行<strong>性能优化与成本控制</strong>，通过模块化设计和材料替代，将单台设备制造成本降低<strong>8%</strong>，生产效率提升<strong>12%</strong>。</li><li>引入<strong>有限元分析（FEA）</strong>和<strong>多体动力学仿真</strong>技术，优化机械结构，减少产品故障率<strong>15%</strong>，提升设备稳定性。</li><li>参与重大项目投标与技术方案评审，为公司赢得<strong>2个</strong>千万级项目合同，展现卓越的技术方案设计能力。</li></ul>",
+        "organization": "YY自动化设备有限公司"
+      },
+      {
+        "type": "work",
+        "title": "机械工程师",
+        "endDate": "2016-06",
+        "startDate": "2013-07",
+        "description": "<ul><li>负责<strong>精密测量仪器</strong>的零部件设计与装配指导，确保产品精度和可靠性。</li><li>参与新产品开发，完成<strong>3款</strong>核心仪器的结构设计与图纸绘制，并协助完成样机测试。</li><li>解决生产过程中出现的<strong>机械结构问题</strong>，提出改进方案，将产品不良率降低<strong>5%</strong>。</li><li>熟练运用<strong>SolidWorks、AutoCAD</strong>进行三维建模和工程制图。</li></ul>",
+        "organization": "ZZ精密仪器制造厂"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-10",
+        "name": "高级机械工程师",
+        "issuer": "中国机械工程学会",
+        "description": "国家级专业技术资格认证"
+      },
+      {
+        "date": "2021-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI (Project Management Institute)",
+        "description": "国际认可的项目管理专业认证"
+      }
+    ]
+  }
+}

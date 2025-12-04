@@ -1,0 +1,156 @@
+{
+  "id": "1298",
+  "title": "游戏本地化工程师专业简历模板：助您畅游全球游戏市场",
+  "description": "本模板专为游戏本地化工程师量身打造，突出多语言能力、文化理解和项目管理经验。采用清晰的模块化设计，强调作品集链接和技术栈，帮助您在激烈的游戏行业竞争中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-8-showcase-youxi-bendihua-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "行业类",
+  "features": [
+    "多语言能力突出展示区",
+    "文化敏感度与跨文化沟通能力强调",
+    "项目经验与成果量化呈现",
+    "技能树与工具掌握清晰罗列",
+    "作品集链接与游戏参与经历重点突出"
+  ],
+  "tags": [
+    "技术开发",
+    "游戏行业",
+    "运营专员",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏本地化工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1298.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业生",
+        "issuer": "上海外国语大学",
+        "description": "荣获学校授予的“优秀毕业生”称号，表彰在学业和综合表现上的突出成就。"
+      },
+      {
+        "date": "2017-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "连续两年获得国家奖学金，以表彰在学业成绩和综合素质方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "LQA测试",
+          "术语管理",
+          "风格指南制定",
+          "翻译质量评估",
+          "跨文化适应"
+        ],
+        "category": "游戏本地化"
+      },
+      {
+        "items": [
+          "Trados Studio",
+          "MemoQ",
+          "Xbench",
+          "SDL Passolo",
+          "Smartcat"
+        ],
+        "category": "翻译工具"
+      },
+      {
+        "items": [
+          "敏捷开发流程",
+          "Jira",
+          "Confluence",
+          "版本控制（Git）"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python（自动化脚本）",
+          "XML",
+          "JSON",
+          "正则表达式"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英语（流利）",
+          "日语（商务）",
+          "韩语（基础）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "资深游戏本地化工程师，具备深厚的语言功底和跨文化理解能力，精通多语言游戏文本的翻译、校对与LQA测试。在游戏行业拥有丰富的项目经验，熟练运��Trados、MemoQ等翻译工具，致力于提供高质量、符合目标市场文化习惯的本地化解决方案，助力游戏产品在全球市场取得成功。",
+    "education": [
+      {
+        "major": "翻译学（MTI）",
+        "degree": "硕士",
+        "school": "北京外国语大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修翻译理论与实践、本地化工程、跨文化交际等课程，奠定扎实的语言和翻译基础。</li><li>深入研究游戏本地化项目管理与质量控制，参与多项模拟游戏本地化项目，熟练掌握Trados、MemoQ等CAT工具应用。</li><li>毕业论文：《中国仙侠游戏在欧美市场的本地化策略研究》，获得优秀论文奖。</li></ul>"
+      },
+      {
+        "major": "英语（翻译方向）",
+        "degree": "学士",
+        "school": "上海外国语大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习英语语言文学、翻译理论与实践，打下坚实的双语基础。</li><li>荣获“优秀毕业生”称号，并获得两次“国家奖学金”。</li><li>积极参与校级翻译竞赛，多次获得一等奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏本地化工程师",
+        "endDate": "2024-06",
+        "startDate": "2022-07",
+        "description": "<ul><li>主导多款<strong>MMORPG</strong>和<strong>SLG</strong>手游的<strong>多语言本地化项目</strong>（包括英、日、韩、德、法、俄、西等<strong>7+</strong>语种），确保文本质量与文化适应性。</li><li>负责<strong>游戏文案翻译、术语管理、风格指南制定</strong>，并对外部翻译供应商进行质量审核，将翻译错误率降低了<strong>10%</strong>，提升了整体本地化效率。</li><li>与研发、运营团队紧密协作，参与<strong>游戏内文本LQA测试</strong>，发现并修复了<strong>超过200处</strong>语言及文化相关Bug，确保游戏内容在目标市场无障碍呈现。</li><li>优化本地化工作流程，引入自动化脚本提升重复性任务效率达<strong>15%</strong>，有效缩短了本地化周期。</li><li>成功支持某大型SLG游戏全球上线，该游戏上线首月在海外市场营收突破<strong>1.5亿美元</strong>，本地化质量获得用户高度认可。</li></ul>",
+        "organization": "某知名游戏公司（上海）"
+      },
+      {
+        "type": "project",
+        "title": "自研独立游戏本地化项目",
+        "endDate": "2023-12",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立负责一款<strong>独立冒险游戏</strong>（PC平台）的<strong>中英日三语本地化</strong>，涵盖剧情对话、UI、物品描述等<strong>约5万字</strong>文本。</li><li>从零开始建立<strong>术语库和翻译记忆库</strong>，确保文本一致性和翻译效率，最终将翻译成本降低了<strong>20%</strong>。</li><li>使用<strong>Unity引擎</strong>进行文本嵌入和测试，确保本地化文本在游戏内正确显示，并对UI布局进行调整以适应不同语言长度。</li><li>通过社区反馈和测试，对翻译文本进行迭代优化，提升了目标语言玩家的沉浸感。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "本地化实习生",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>协助项目经理进行<strong>翻译项目管理</strong>，包括文件准备、供应商协调和交付物检查。</li><li>参与多个科技和游戏类项目的<strong>翻译、校对和LQA工作</strong>，熟悉行业规范和质量标准。</li><li>熟练运用<strong>Trados Studio 2021</strong>和<strong>MemoQ 9.0</strong>进行翻译和项目管理，对CAT工具的使用效率提升了<strong>25%</strong>。</li><li>积累了丰富的<strong>术语管理和翻译记忆库维护</strong>经验。</li></ul>",
+        "organization": "某国际翻译公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-11",
+        "name": "全国翻译专业资格（水平）考试二级笔译证书",
+        "issuer": "中国外文局",
+        "description": "获得国家权威认证的翻译专业资格证书。"
+      },
+      {
+        "date": "2022-03",
+        "name": "Trados Studio 2021认证用户",
+        "issuer": "RWS Group",
+        "description": "通过官方认证的Trados Studio高级用户，熟练掌握CAT工具的使用。"
+      }
+    ]
+  }
+}

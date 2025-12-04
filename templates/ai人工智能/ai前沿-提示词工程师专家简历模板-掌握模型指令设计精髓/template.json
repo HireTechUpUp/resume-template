@@ -1,0 +1,156 @@
+{
+  "id": "472",
+  "title": "AI前沿：提示词工程师专家简历模板 - 掌握模型指令设计精髓",
+  "description": "此简历模板专为资深提示词工程师设计，突出您在大型语言模型理解、指令设计、Prompt工程优化及AI应用开发方面的核心竞争力。模板结构清晰，强调量化成果，助您在激烈的AI人才市场中脱颖而出，获得顶尖科技公司面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-27-showcase-ai-qianyan-tishici-gongchengshi-zhuanjia-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI模型理解与指令设计能力",
+    "强调Prompt工程与优化经验",
+    "量化项目成果与影响力",
+    "适应AI、AIGC等前沿科技行业",
+    "专业排版，彰显技术深度与创新力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "提示词工程师"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "提示词工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/472.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "因在提示词工程及模型优化方面的突出贡献而获得。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "在校期间学术成绩优异，综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Shell Scripting"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "大语言模型(LLM)",
+          "自然语言处理(NLP)",
+          "机器学习",
+          "深度学习",
+          "模型对齐"
+        ],
+        "category": "AI模型与技术"
+      },
+      {
+        "items": [
+          "指令设计",
+          "Prompt Engineering",
+          "In-Context Learning",
+          "Chain-of-Thought",
+          "RAG"
+        ],
+        "category": "提示词工程"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Hugging Face",
+          "Jupyter Notebook",
+          "Git"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "数据清洗",
+          "数据可视化",
+          "A/B测试",
+          "SQL"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "问题解决",
+          "创新思维",
+          "团队协作",
+          "技术沟通"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "资深提示词工程师，在自然语言处理和AI模型交互领域拥有深厚背景。精通各类大语言模型的原理与应用，擅长通过高效的提示词工程优化模型性能，提升生成质量。具备卓越的问题解决能力和创新思维，致力于探索AI与人类交互的无限可能，为业务增长和效率提升贡献核心价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、机器学习等核心课程。</li><li>参与多项国家级科研项目，在<strong>核心期刊</strong>发表<strong>2篇论文</strong>。</li><li>获得<strong>国家奖学金</strong>及<strong>优秀毕业生</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级提示词工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心AI产品的<strong>提示词工程</strong>优化，通过迭代式提示词设计，提升模型在内容生成、代码辅助、智能客服等场景的响应准确率<strong>25%</strong>，用户满意度提升<strong>15%</strong>。</li><li>负责<strong>大语言模型（LLM）</strong>的<strong>指令设计</strong>与<strong>模型对齐</strong>工作，成功将模型幻觉率降低<strong>10%</strong>，确保输出内容的事实准确性与安全性。</li><li>主导开发内部<strong>提示词管理平台</strong>，实现提示词版本控制、A/B测试及效果评估自动化，缩短迭代周期<strong>30%</strong>。</li><li>与产品、研发团队紧密协作，将<strong>提示词工程</strong>方法论融入产品开发全生命周期，赋能多个业务线，累计为公司节省<strong>数百万研发成本</strong>。</li><li>积极跟踪<strong>AI领域前沿技术</strong>，引入并验证<strong>In-Context Learning</strong>、<strong>Chain-of-Thought</strong>等高级提示词技巧，显著提升复杂任务处理能力，并在内部培训中分享经验，提升团队整体技术水平。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于多模态大模型的智能内容生成项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现基于<strong>多模态大模型</strong>的智能内容生成系统，融合文本、图像、音频信息，实现<strong>跨模态内容生成</strong>。</li><li>通过精心设计的<strong>提示词序列</strong>和<strong>多阶段生成策略</strong>，克服了传统模型在生成复杂、长篇内容时的连贯性与逻辑性问题。</li><li>项目成果在特定场景下，内容生成效率提升<strong>40%</strong>，内容质量评估得分高于基线模型<strong>18%</strong>。</li><li>探索了<strong>Zero-shot</strong>和<strong>Few-shot Learning</strong>在多模态内容生成中的应用，有效减少了对大量标注数据的依赖。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "LLM指令调优与性能评估",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责针对不同业务场景的<strong>大语言模型</strong>进行<strong>指令调优</strong>，通过优化提示词结构、引入约束条件和输出格式化，提升模型在特定任务上的表现。</li><li>设计并实施了全面的<strong>模型性能评估体系</strong>，包括准确率、召回率、流畅性、安全性等多维度指标，确保模型输出符合业务要求。</li><li>通过<strong>A/B测试</strong>验证不同指令策略的效果，最终将模型在核心任务上的准确率提升了<strong>12%</strong>，用户反馈积极度提升<strong>8%</strong>。</li><li>撰写详细的<strong>性能分析报告</strong>，为模型迭代和产品决策提供了关键数据支持。</li></ul>",
+        "organization": "字节跳动（内部项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "高级AI工程师认证",
+        "issuer": "Google AI",
+        "description": "涵盖机器学习、深度学习、自然语言处理等前沿AI技术。"
+      },
+      {
+        "date": "2021-03",
+        "name": "Python编程高级认证",
+        "issuer": "Python Software Foundation",
+        "description": "证明在Python编程语言方面的专业技能。"
+      }
+    ]
+  }
+}

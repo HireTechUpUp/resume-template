@@ -1,0 +1,144 @@
+{
+  "id": "1214",
+  "title": "游戏平衡性测试员专业简历模板：助你精通游戏世界，实现职业飞跃",
+  "description": "本模板专为游戏平衡性测试员量身定制，突出你在游戏机制、数值分析和用户体验方面的专业能力。结构清晰，重点突出，帮助你有效展示测试成果和对游戏平衡的独到见解，助力你在竞争激烈的游戏行业中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-you-xi-ping-heng-xing-ce-shi-yuan-zhuan-ye-jian-li-mo-ban-preview.jpg",
+  "category": "职业发展",
+  "features": [
+    "突出游戏测试经验与成果",
+    "强调数据分析和问题解决能力",
+    "优化项目经验展示，体现团队协作",
+    "专业排版，符合游戏行业招聘偏好",
+    "可定制化模块，灵活适应不同求职需求"
+  ],
+  "tags": [
+    "技术开发",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏平衡性测试员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1214.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、社会实践和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2022-05",
+        "title": "“挑战杯”大学生课外学术科技作品竞赛校级二等奖",
+        "issuer": "上海交通大学",
+        "description": "凭借“基于大数据分析的游戏平衡性预测模型”项目获得此奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "游戏机制分析",
+          "数值平衡性",
+          "用户体验",
+          "竞技公平性"
+        ],
+        "category": "游戏理解与分析"
+      },
+      {
+        "items": [
+          "测试用例设计",
+          "Bug管理",
+          "回归测试",
+          "性能测试"
+        ],
+        "category": "测试技能"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "Python (Pandas, Matplotlib)",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "Git",
+          "Unity (基础)"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "逻辑思维",
+          "问题解决",
+          "团队协作",
+          "沟通表达"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名资深游戏爱好者，对多种游戏类型及机制有深入理解，具备出色的逻辑分析能力和对游戏平衡性的敏锐洞察。熟练运用测试工具与方法，曾成功识别并协助修复多项关键游戏平衡性问题，有效提升用户体验。渴望将对游戏的热情与专业测试技能相结合，为打造公平、有趣的游戏世界贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构</strong>、<strong>算法分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>等，为游戏逻辑与系统理解奠定坚实基础。</li><li>积极参与<strong>游戏设计与开发</strong>相关选修课程，深入了解游戏开发流程与核心原理。</li><li>在校期间，多次参与小组项目，培养了良好的<strong>团队协作</strong>和<strong>问题解决</strong>能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏测试实习生",
+        "endDate": "2022-12",
+        "startDate": "2022-07",
+        "description": "<ul><li>参与<strong>《王者荣耀》</strong>新英雄及新模式的平衡性测试，累计提交<strong>150+</strong>条有效Bug和平衡性反馈，其中<strong>20%</strong>被采纳并修复。</li><li>根据游戏设计文档和玩家反馈，设计并执行了<strong>30+</strong>套平衡性测试用例，覆盖数值、技能、装备等多维度。</li><li>通过数据分析工具（如<strong>Excel</strong>、<strong>SQL</strong>）对测试数据进行统计分析，识别出<strong>5</strong>个潜在的数值异常，协助团队优化了<strong>3</strong>个英雄的技能参数，提升了游戏竞技公平性。</li><li>协助团队进行用户体验测试，收集并整理<strong>500+</strong>条玩家反馈，为产品迭代提供了重要参考。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研策略游戏平衡性设计与测试",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li>独立设计并开发了一款回合制策略游戏Demo，重点关注单位属性、技能搭配和经济系统的平衡性。</li><li>通过<strong>A/B测试</strong>和内部循环迭代，调整了<strong>10+</strong>个核心数值参数，将游戏的核心玩法平衡性提升了<strong>25%</strong>。</li><li>利用<strong>Python</strong>编写脚本模拟对战过程，快速验证不同数值配置下的胜率分布，累计运行模拟<strong>10000+</strong>次。</li><li>最终实现了<strong>90%</strong>以上的玩家对战胜率分布在<strong>45%-55%</strong>之间，验证了平衡性设计的有效性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "电竞社团核心成员",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>组织并参与<strong>20+</strong>场校内电竞赛事，担任裁判和数据分析员，对多种游戏（如<strong>《英雄联盟》</strong>、<strong>《CS:GO》</strong>）的竞技规则和平衡性有深刻理解。</li><li>撰写<strong>10+</strong>篇游戏战术分析和版本平衡性评估文章，累计阅读量超过<strong>10万</strong>，培养了敏锐的分析和表达能力。</li><li>负责社团内部训练赛的复盘与数据统计，为队员提供个性化提升建议，有效提升团队整体竞技水平<strong>15%</strong>。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-01",
+        "name": "软件测试工程师（中级）证书",
+        "issuer": "中国软件评测中心",
+        "description": "掌握软件测试基本理论、方法及常用工具。"
+      },
+      {
+        "date": "2021-08",
+        "name": "Python数据分析与可视化",
+        "issuer": "Coursera",
+        "description": "完成Python数据分析与可视化课程，熟练使用Pandas、Matplotlib等库。"
+      }
+    ]
+  }
+}

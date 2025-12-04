@@ -1,0 +1,153 @@
+{
+  "id": "969",
+  "title": "【转型优选】产品经理高分简历模板：助你从技术/设计/运营岗华丽转身",
+  "description": "本产品经理简历模板专为有技术、设计或运营背景，希望成功转型产品岗位的求职者设计。模板聚焦于突出跨领域能力、项目经验迁移以及对产品思维的理解，强调过往工作经验与产品经理岗位的契合点。结构清晰，内容重点突出，帮助求职者有效展示核心竞争力，获得面试机会。适用于1-5年工作经验的转型人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-chanpin-jingli-zhuanxing-gaofen-jianli-muban-preview.jpg",
+  "category": "转型类",
+  "features": [
+    "针对转型痛点优化，突出产品思维和跨领域能力",
+    "项目经验模块强化，引导将原有经验与产品工作关联",
+    "简洁专业设计，符合互联网行业审美",
+    "引导式内容填写，助力快速搭建高分简历",
+    "提供产品经理必备技能和关键词建议"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "3-5年经验",
+    "转行简历"
+  ],
+  "primaryTag": "转行简历",
+  "position": "产品经理",
+  "experience": "1-5年",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/969.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在产品创新和用户增长方面的卓越贡献。"
+      },
+      {
+        "date": "2018-07",
+        "title": "腾讯科技优秀毕业生",
+        "issuer": "腾讯科技",
+        "description": "在实习期间表现突出，获得转正机会并被评为优秀毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 188-8888-8888",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "原型设计",
+          "PRD撰写",
+          "数据驱动"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "项目协调",
+          "里程碑管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Google Analytics",
+          "Amplitude",
+          "A/B测试",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "问卷调研",
+          "可用性测试",
+          "用户画像",
+          "UCD"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "前端/后端基础",
+          "API设计",
+          "系统架构理解",
+          "AI/ML应用"
+        ],
+        "category": "技术理解"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure",
+          "墨刀",
+          "Photoshop"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "资深产品经理，具备<strong>5年+</strong>互联网产品全生命周期管理经验，擅长从技术、设计、运营视角进行产品规划与迭代。精通用户需求分析、竞品研究、数据驱动决策，成功主导多款<strong>亿级用户</strong>产品的创新与增长。致力于通过技术和商业洞察力，打造卓越用户体验和商业价值，驱动业务快速发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "主要课程：数据结构与算法、操作系统、计算机网络、软件工程、人工智能、人机交互等。曾参与国家级科研项目，在核心期刊发表论文<strong>1篇</strong>。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导负责<strong>抖音短视频</strong>核心内容创作工具的产品规划与迭代，深入分析用户行为数据和竞品动态，通过<strong>A/B测试</strong>优化功能，使核心功能使用率提升<strong>15%</strong>，用户留存率提高<strong>8%</strong>。</li><li>从技术视角出发，推动AI算法在内容推荐和视频剪辑上的应用，与算法团队紧密协作，成功上线<strong>3项</strong>创新功能，提升用户创作效率<strong>20%</strong>。</li><li>负责跨部门协作，协调设计、研发、运营、测试团队，确保产品高质量交付。成功上线<strong>5个</strong>大型版本迭代，均按时上线，<strong>准时率100%</strong>。</li><li>构建并维护产品需求池，撰写高质量产品需求文档（PRD）、原型设计及用户故事，确保产品方向与业务目标高度一致。</li><li>通过用户访谈、问卷调研及数据分析，识别用户痛点，提出解决方案，将用户满意度提升了<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>微信支付</strong>to B商户服务平台的产品设计与优化，参与从0到1搭建商户管理后台，支持<strong>百万级商户</strong>接入。</li><li>结合运营需求，设计并上线多种营销工具和数据报表功能，帮助商户<strong>提升交易额12%</strong>，降低运营成本<strong>5%</strong>。</li><li>从设计视角出发，优化产品交互流程和界面，提升用户体验，使得商户后台操作效率提升<strong>15%</strong>。</li><li>定期进行市场调研和竞品分析，撰写分析报告，为产品战略提供数据支持。</li><li>与技术团队紧密沟通，确保产品方案的可行性和落地性，解决上线过程中遇到的技术挑战。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-05",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "掌握产品管理全流程知识体系。"
+      },
+      {
+        "date": "2019-11",
+        "name": "Scrum Master认证（CSM）",
+        "issuer": "Scrum Alliance",
+        "description": "掌握敏捷开发方法论及团队管理技巧。"
+      }
+    ]
+  }
+}

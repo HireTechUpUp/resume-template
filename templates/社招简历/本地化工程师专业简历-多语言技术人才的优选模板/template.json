@@ -1,0 +1,153 @@
+{
+  "id": "854",
+  "title": "本地化工程师专业简历：多语言技术人才的优选模板",
+  "description": "本本地化工程师简历模板专为具备多语言能力、熟悉本地化工具和流程的专业人士设计。模板突出您的语言优势、技术背景和项目经验，助您在本地化行业中脱颖而出，获得理想职位。适用于希望展示其在软件、游戏、网站或内容本地化领域专业技能的候选人。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-bendihua-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "突出多语言和跨文化沟通能力",
+    "强化本地化工具和技术栈展示",
+    "优化项目经验和成果呈现",
+    "简洁专业的设计风格",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "技术开发",
+    "文学类",
+    "跳槽简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "本地化工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/854.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰学业成绩优异和综合表现突出"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京语言大学",
+        "description": "表彰在校期间全面发展，表现突出的应届毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Trados Studio",
+          "MemoQ",
+          "XTM Cloud",
+          "Smartcat"
+        ],
+        "category": "本地化工具"
+      },
+      {
+        "items": [
+          "Jira",
+          "Trello",
+          "Scrum",
+          "敏捷开发"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python (数据处理)",
+          "XML",
+          "HTML",
+          "CSS"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (专业八级)",
+          "日语 (N2)"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "术语管理",
+          "翻译记忆库",
+          "QA测试",
+          "机器翻译译后编辑"
+        ],
+        "category": "专业技能"
+      }
+    ],
+    "summary": "作为一名经验丰富的本地化工程师，我精通多语言内容管理、CAT工具应用及本地化项目管理，致力于通过技术解决方案提升翻译效率和质量。在跨文化沟通和技术文档处理方面拥有深厚背景，曾成功交付多个大规模本地化项目，为企业拓展全球市场提供有力支持。期待将我的专业技能和对本地化行业的深刻理解应用于贵公司，驱动业务增长并优化全球用户体验。",
+    "education": [
+      {
+        "major": "翻译（本地化方向）",
+        "degree": "硕士",
+        "school": "北京外国语大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>本地化项目管理</strong>、<strong>翻译技术</strong>、<strong>跨文化交际</strong>、<strong>术语管理</strong>、<strong>机器翻译与译后编辑</strong>。</li><li>参与多项本地化实践项目，熟悉<strong>Trados Studio</strong>、<strong>MemoQ</strong>等主流CAT工具及<strong>TMS系统</strong>操作。</li><li>硕士论文聚焦<strong>AI在本地化流程中的应用与挑战</strong>，深入研究了语言模型在翻译质量控制和效率提升方面的潜力。</li></ul>"
+      },
+      {
+        "major": "英语",
+        "degree": "学士",
+        "school": "北京语言大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>获得<strong>国家奖学金</strong>，连续<strong>3年</strong>获得校级优秀学生称号。</li><li>通过<strong>TEM-8</strong>（英语专业八级）考试，成绩优秀。</li><li>积极参与英语角、辩论赛等活动，提升了<strong>跨文化沟通</strong>和<strong>公众演讲能力</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "本地化实习工程师",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>Oracle Cloud</strong>产品文档的中文本地化项目，负责<strong>术语一致性检查</strong>、<strong>翻译记忆库维护</strong>及<strong>QA测试</strong>。</li><li>使用<strong>Trados Studio</strong>、<strong>Acrobat</strong>等工具处理源文件，协助翻译团队解决技术难题，确保译文符合品牌指南和本地文化规范。</li><li>优化本地化QA流程，发现并修复了超过<strong>120</strong>处语言和格式问题，将平均错误率降低了<strong>15%</strong>。</li><li>协助进行本地化测试，确保产品界面和功能在不同语言环境下正常显示和运行。</li></ul>",
+        "organization": "甲骨文（中国）软件系统有限公司"
+      },
+      {
+        "type": "project",
+        "title": "多语言网站本地化项目（课程设计）",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为项目组核心成员，负责某电商平台网站的<strong>中英日三语本地化</strong>，涉及<strong>产品描述</strong>、<strong>UI界面</strong>和<strong>营销文案</strong>。</li><li>运用<strong>MemoQ</strong>进行翻译和项目管理，建立了项目<strong>专属术语库</strong>和<strong>翻译记忆库</strong>，提升了<strong>25%</strong>的翻译效率。</li><li>实施<strong>本地化测试</strong>，识别并修正了<strong>50+</strong>个布局、编码和语言错误，确保了用户体验的无缝衔接。</li><li>最终项目获得了课程<strong>A+</strong>评价，并被选为优秀案例展示。</li></ul>",
+        "organization": "北京外国语大学"
+      },
+      {
+        "type": "organization",
+        "title": "国际交流部干事",
+        "endDate": "2020-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>策划并组织了<strong>5场</strong>大型国际文化交流活动，包括“国际文化节”和“多语言沙龙”，吸引了超过<strong>1000名</strong>中外学生参与。</li><li>负责与海外院校学生组织沟通协调，提升了活动的国际影响力。</li><li>锻炼了<strong>组织协调能力</strong>、<strong>跨文化沟通能力</strong>和<strong>团队协作能力</strong>。</li></ul>",
+        "organization": "北京语言大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "CAT工具高级操作证书",
+        "issuer": "中国翻译协会",
+        "description": "熟练掌握Trados Studio、MemoQ等主流CAT工具的高级应用"
+      },
+      {
+        "date": "2021-03",
+        "name": "大学英语专业八级（TEM-8）",
+        "issuer": "全国高校外语专业教学指导委员会",
+        "description": "通过英语专业最高水平测试，成绩优秀"
+      }
+    ]
+  }
+}

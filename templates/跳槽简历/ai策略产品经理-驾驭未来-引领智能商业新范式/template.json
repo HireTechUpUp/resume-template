@@ -1,0 +1,153 @@
+{
+  "id": "1487",
+  "title": "AI策略产品经理：驾驭未来，引领智能商业新范式",
+  "description": "本简历模板专为AI策略产品经理量身定制，突出您在AI产品规划、策略制定、跨职能协作及市场洞察方面的核心能力。模板设计现代、专业，聚焦AI项目经验、数据驱动决策和商业价值实现，助您在竞争激烈的AI领域脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-ai-celue-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI项目经验突出展示模块",
+    "数据驱动决策能力强调",
+    "跨职能协作与领导力体现",
+    "商业价值实现案例聚焦",
+    "未来趋势洞察与策略规划能力凸显"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "AI策略产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1487.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "产品路线图",
+          "数据驱动"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "推荐系统",
+          "NLP",
+          "计算机视觉",
+          "深度学习",
+          "模型评估"
+        ],
+        "category": "AI/机器学习"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨团队协作",
+          "项目规划",
+          "风险管理",
+          "沟通协调"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "数据埋点",
+          "A/B测试",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Jira",
+          "Confluence",
+          "Office Suite"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深AI策略产品经理，拥有5年互联网大厂产品经验，专注于AI产品规划、策略制定与落地。擅长将复杂业务问题转化为可执行的AI解决方案，通过数据驱动优化产品体验和商业价值。熟悉机器学习、深度学习等AI技术原理，具备跨职能团队协作和项目管理能力。致力于通过创新AI技术赋能业务，实现用户增长与效率提升。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：机器学习、深度学习、自然语言处理、数据挖掘、人工智能、分布式系统等</li><li>硕士论文：基于深度学习的推荐系统算法优化研究</li><li>获得<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“学业优秀奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程导论等</li><li>积极参与校级科研项目，发表一篇核心期刊论文</li><li>获得<strong>“校级三好学生”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI策略产品经理",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>核心推荐系统</strong>的AI策略规划与迭代，主导个性化推荐算法优化，使用户点击率提升<strong>15%</strong>，日均使用时长增加<strong>8%</strong></li><li>牵头<strong>内容审核AI</strong>产品线，通过引入多模态识别与对抗样本检测，将违规内容识别准确率提高至<strong>98%</strong>，人工审核成本降低<strong>20%</strong></li><li>深入用户行为和数据分析，发现潜在增长点，制定并推动<strong>A/B测试</strong>，成功上线<strong>30+</strong>项AI策略，累计为产品带来<strong>千万级</strong>用户增长</li><li>构建并维护AI产品<strong>效果评估体系</strong>，定期进行数据监控与分析，输出产品策略报告，为业务决策提供数据支持</li><li>与算法、工程、运营团队紧密协作，协调资源，确保AI产品从需求到上线全流程高效推进</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI产品经理",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>智能语音助手</strong>核心功能的产品设计与优化，负责意图识别和对话管理模块，提升用户交互体验<strong>10%</strong></li><li>负责<strong>图像识别</strong>相关AI产品的需求分析、原型设计及PRD撰写，协助团队完成<strong>20+</strong>个新功能模块的开发与上线</li><li>协同算法团队，将<strong>OCR识别准确率</strong>从<strong>90%</strong>提升至<strong>95%</strong>，有效降低人工校对成本</li><li>跟踪行业AI技术发展趋势，进行竞品分析，为产品创新提供输入</li><li>参与用户调研与反馈收集，将用户需求转化为产品功能，提升用户满意度<strong>15%</strong></li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统AI优化项目",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：为提升客服效率与用户满意度，优化现有智能客服系统的AI能力</li><li>个人角色：<strong>项目负责人</strong>，负责AI策略制定、需求落地与效果评估</li><li>项目执行：<br/>&bull; 引入<strong>情感识别模型</strong>，使系统能根据用户情绪调整回复策略，提升用户体验<br/>&bull; 优化<strong>多轮对话管理</strong>，提高问题解决率，将首次问题解决率提升<strong>18%</strong><br/>&bull; 基于历史对话数据，训练<strong>FAQ推荐模型</strong>，使自动回复覆盖率提升<strong>25%</strong><br/>&bull; 推动与算法、工程团队的紧密协作，确保模型训练与系统集成顺利进行</li><li>项目成果：<br/>&bull; 智能客服系统<strong>用户满意度</strong>提升<strong>12%</strong><br/>&bull; 客服人工介入率降低<strong>15%</strong>，有效节省运营成本</li></ul>",
+        "organization": "字节跳动（内部项目）"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的个性化推荐系统",
+        "endDate": "2019-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>项目背景：针对传统推荐系统冷启动和稀疏性问题，探索深度学习解决方案</li><li>个人角色：<strong>核心算法设计与实现者</strong></li><li>项目执行：<br/>&bull; 调研并比较多种深度学习模型（如：Wide&Deep, DeepFM等），选择并改进适用模型<br/>&bull; 使用<strong>Python</strong>和<strong>TensorFlow</strong>搭建模型，并在公开数据集（MovieLens）上进行训练与验证<br/>&bull; 优化模型参数和网络结构，提升推荐效果</li><li>项目成果：<br/>&bull; 在MovieLens数据集上，推荐准确率（RMSE）相对传统协同过滤算法提升<strong>20%</strong><br/>&bull; 论文被<strong>CCF B类会议</strong>接收，展现了在AI算法研究与应用方面的扎实基础</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-10",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "项目管理协会 (PMI)",
+        "description": "掌握项目管理核心知识体系与实践方法"
+      },
+      {
+        "date": "2021-05",
+        "name": "腾讯云人工智能工程师认证",
+        "issuer": "腾讯云",
+        "description": "熟悉云端AI服务及解决方案设计"
+      }
+    ]
+  }
+}

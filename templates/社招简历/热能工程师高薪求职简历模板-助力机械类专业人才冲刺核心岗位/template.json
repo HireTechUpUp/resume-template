@@ -1,0 +1,159 @@
+{
+  "id": "2637",
+  "title": "热能工程师高薪求职简历模板：助力机械类专业人才冲刺核心岗位",
+  "description": "本热能工程师简历模板专为机械类专业背景的求职者设计，特别适用于寻求热能工程师、暖通工程师等核心技术岗位的专业人士。模板采用清晰的结构和专业的排版，强调项目经验、技术专长和解决问题的能力，帮助您在众多简历中脱颖而出，直击高薪职位。适用于制造业、能源行业等。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-rene-gongchengshi-gaoxin-qiuzhi-jianli-muban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "专业机械类排版：突出工程项目和技术细节",
+    "核心技能聚焦：强调热能、暖通、流体、传热等关键技能",
+    "量化成果展示：引导用户量化项目成就，提升竞争力",
+    "证书与资质专区：方便展示相关专业证书",
+    "适用多级经验：灵活布局，适应不同经验水平求职者"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "热能工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2637.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-02",
+        "title": "年度节能创新奖",
+        "issuer": "中国能源建设集团有限公司",
+        "description": "因在“工业炉余热回收再利用项目”中的卓越贡献而获得此奖项。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "在硕士期间学习成绩优异，综合表现突出，获得此荣誉。"
+      },
+      {
+        "date": "2020-09",
+        "title": "学业优秀奖学金",
+        "issuer": "上海交通大学",
+        "description": "因硕士课程成绩名列前茅而获得此奖学金。"
+      },
+      {
+        "date": "2017-05",
+        "title": "校级科技创新二等奖",
+        "issuer": "华中科技大学",
+        "description": "参与“节能型中央空调系统优化设计”项目，获得此奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "燃烧理论",
+          "传热学",
+          "流体力学",
+          "热力学",
+          "锅炉原理",
+          "换热器设计"
+        ],
+        "category": "热能工程专业知识"
+      },
+      {
+        "items": [
+          "ANSYS Fluent",
+          "CFD",
+          "Matlab/Simulink",
+          "Aspen Plus",
+          "COMOS"
+        ],
+        "category": "仿真与建模"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "数据可视化",
+          "机器学习基础"
+        ],
+        "category": "数据分析与编程"
+      },
+      {
+        "items": [
+          "项目规划",
+          "成本控制",
+          "团队协作",
+          "跨部门���通"
+        ],
+        "category": "项目管理与沟通"
+      }
+    ],
+    "summary": "资深热能工程师，在热力系统设计、优化及能源效率提升方面拥有<strong>5年</strong>以上丰富经验。精通各种传热与流体仿真软件，擅长锅炉、换热器及工业炉等热工设备的性能分析与故障诊断。致力于通过技术创新和精细化管理，为企业实现<strong>节能降耗15%</strong>以上，并确保系统稳定高效运行。具备卓越的问题解决能力和团队协作精神，寻求在新能源、环保领域持续贡献价值。",
+    "education": [
+      {
+        "major": "动力工程及工程热物理",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>在校期间深入研究<strong>燃烧理论</strong>、<strong>传热学</strong>、<strong>流体力学</strong>及<strong>热力学</strong>，为热能工程领域打下坚实理论基础。</li><li>参与多项国家级科研项目，包括<strong>“超临界水煤气化制氢技术研究”</strong>，负责反应器内部流场与传热仿真，优化设计参数，项目成果发表于<strong>核心期刊2篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "热能与动力工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习热能工程基础知识，包括<strong>锅炉原理</strong>、<strong>汽轮机原理</strong>、<strong>制冷与低温技术</strong>等。</li><li>完成毕业设计<strong>“基于CFD的板式换热器性能优化研究”</strong>，成功将换热效率提升<strong>7%</strong>。</li><li>积极参与校级科技创新项目，担任<strong>“节能型中央空调系统优化设计”</strong>项目核心成员，获得<strong>“校级科技创新二等奖”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "热能工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责大型火力发电厂<strong>锅炉系统</strong>的运行维护与优化，确保设备高效安全运行。</li><li>主导实施<strong>锅炉燃烧优化项目</strong>，通过调整燃烧参数和燃料配比，使锅炉热效率平均提升<strong>1.2%</strong>，每年节省燃料成本约<strong>200万元</strong>。</li><li>参与<strong>热力系统节能改造工程</strong>，对蒸汽管网、凝结水回收系统进行优化设计，成功降低蒸汽耗量<strong>8%</strong>，每年减少碳排放约<strong>5000吨</strong>。</li><li>运用<strong>FLUENT</strong>进行锅炉炉膛内部流场及温度分布仿真分析，识别并解决局部过热问题，延长设备使用寿命<strong>15%</strong>。</li><li>定期进行设备故障诊断和分析，制定并监督执行检修计划，将设备非计划停机时间降低<strong>20%</strong>。</li></ul>",
+        "organization": "中国能源建设集团有限公司"
+      },
+      {
+        "type": "project",
+        "title": "工业炉余热回收再利用项目",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对铸造车间工业炉高温烟气余热大量浪费问题，旨在设计并实施一套高效余热回收系统。</li><li><strong>个人角色：</strong>项目核心负责人，负责前期调研、方案设计、仿真模拟及后期效果评估。</li><li><strong>项目执行：</strong><ul><li>主导设计<strong>烟气-空气换热器</strong>，采用特殊翅片结构以提高换热效率。</li><li>利用<strong>ANSYS Fluent</strong>对换热器内部传热与流阻进行详细仿真，优化结构尺寸，确保性能最佳。</li><li>协调采购、施工团队，监督项目进度和质量，确保按期交付。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功回收工业炉烟气余热，将回收热量用于车间供暖和预热燃烧空气，每年节约天然气消耗<strong>150万立方米</strong>。</li><li>实现能源综合利用率提升<strong>18%</strong>，为公司创造经济效益<strong>300万元/年</strong>，并显著降低了运行成本。</li><li>该项目获得公司<strong>“年度节能创新奖”</strong>。</li></ul></li></ul>",
+        "organization": "（公司内部项目）"
+      },
+      {
+        "type": "project",
+        "title": "分布式供热系统智能控制算法开发",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>传统集中供热系统存在热源浪费和用户体验不佳问题，旨在开发一套基于AI的分布式供热智能控制系统。</li><li><strong>个人角色：</strong>主要研究员与算法开发者。</li><li><strong>项目执行：</strong><ul><li>收集并分析区域供热负荷数据，建立<strong>基于机器学习的负荷预测模型</strong>，预测精度达到<strong>92%</strong>。</li><li>设计并实现<strong>多智能体强化学习算法</strong>，优化各分布式热源的启停策略和供热量，以最小化总能耗。</li><li>搭建<strong>Matlab/Simulink仿真平台</strong>，对算法进行验证和性能评估。</li></ul></li><li><strong>项目成果：</strong><ul><li>开发的智能控制算法相较于传统控制策略，能够将系统综合能耗降低<strong>10-15%</strong>。</li><li>有效提升用户舒适度，供热温度波动范围缩小<strong>50%</strong>。</li><li>研究成果发表于<strong>EI检索会议论文1篇</strong>，并获得<strong>“校级优秀硕士论文”</strong>。</li></ul></li></ul>",
+        "organization": "上海交通大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "注册热能工程师",
+        "issuer": "中国工程学会",
+        "description": "通过国家注册热能工程师执业资格考试。"
+      },
+      {
+        "date": "2020-06",
+        "name": "CDA数据分析师",
+        "issuer": "CDA数据分析师认证委员会",
+        "description": "掌握数据分析基础理论与实践技能，能够运用数据工具进行分析与建模。"
+      }
+    ]
+  }
+}

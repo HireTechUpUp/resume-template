@@ -1,0 +1,169 @@
+{
+  "id": "2719",
+  "title": "211高校专属：前端开发工程师校招求职简历模板（高效斩获Offer）",
+  "description": "本模板专为211高校前端开发工程师应届生及校招求职者量身定制。设计简洁专业，突出技术实力与项目经验，旨在帮助您在激烈的校招竞争中脱颖而出，高效斩获心仪Offer。模板内容结构清晰，强调重点，方便HR快速捕捉核心信息，助力您成功敲开名企大门。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-211-gaoxiao-qianduan-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "高校分类",
+  "features": [
+    "针对211高校校招招聘需求优化排版",
+    "突出项目经验与技术栈，强化专业能力",
+    "简洁专业设计，提升简历阅读效率",
+    "预置常见前端技能描述，方便快速填写",
+    "提供STAR法则项目描述范例"
+  ],
+  "tags": [
+    "互联网",
+    "程序员简历",
+    "校招简历",
+    "前端工程师"
+  ],
+  "primaryTag": "校招简历",
+  "position": "前端开发工程师",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2719.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩优异、综合素质突出的研究生"
+      },
+      {
+        "date": "2019-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "授予在校期间表现优异、对学校有突出贡献的应届毕业生"
+      },
+      {
+        "date": "2017-09",
+        "title": "学业一等奖学金",
+        "issuer": "华中科技大学",
+        "description": "授予学年学业成绩排名专业前5%的学生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.ai.user@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "Next.js",
+          "Redux",
+          "Vuex"
+        ],
+        "category": "前端框架与库"
+      },
+      {
+        "items": [
+          "JavaScript (ES6+)",
+          "TypeScript",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Webpack",
+          "Vite",
+          "Babel",
+          "Npm/Yarn",
+          "Git"
+        ],
+        "category": "前端工具与构建"
+      },
+      {
+        "items": [
+          "Ant Design",
+          "Element UI",
+          "Tailwind CSS",
+          "Sass/Less"
+        ],
+        "category": "UI组件库与样式"
+      },
+      {
+        "items": [
+          "Lighthouse",
+          "Web Vitals",
+          "Jest",
+          "React Testing Library"
+        ],
+        "category": "性能优化与测试"
+      },
+      {
+        "items": [
+          "微信小程序",
+          "React Native",
+          "Electron"
+        ],
+        "category": "跨端开发"
+      }
+    ],
+    "summary": "资深前端开发工程师，具备<strong>5年</strong>以上Web前端开发经验，精通<strong>React</strong>、<strong>Vue</strong>等主流框架，熟练运用<strong>JavaScript</strong>、<strong>TypeScript</strong>、<strong>HTML5</strong>、<strong>CSS3</strong>构建高性能、用户友好的交互界面。在复杂业务系统和大规模应用开发中积累了丰富的实践经验，擅长前端架构设计、性能优化及跨端开发。致力于通过技术创新提升产品用户体验和开发效率，期待在前端领域持续深耕，迎接更大的挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>Web前端开发</strong>、<strong>软件工程</strong>等</li><li>校级优秀毕业生，荣获<strong>国家奖学金</strong>、<strong>学业一等奖学金</strong>等荣誉</li><li>参与导师的<strong>国家自然科学基金项目</strong>，负责前端数据可视化模块的开发，提升系统交互性与数据展现效率</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "武汉大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>高级语言程序设计</strong>、<strong>面向对象程序设计</strong>、<strong>数据库系统原理</strong>、<strong>软件测试</strong>、<strong>人机交互</strong></li><li>连续四年获得<strong>校级优秀学生奖学金</strong>，积极参与学科竞赛，培养扎实的专业基础与团队协作能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>抖音电商</strong>核心业务线，主导用户增长与转化相关前端项目的开发与优化，涉及商品详情、订单结算、营销活动等多个关键链路。</li><li>牵头设计并实现<strong>多端融合组件库</strong>，提升开发效率<strong>30%</strong>，确保跨平台视觉与交互一致性，服务于数亿用户。</li><li>通过<strong>Webpack</strong>、<strong>Vite</strong>等构建工具优化，结合<strong>CDN</strong>部署、<strong>图片懒加载</strong>等技术，将页面首屏加载时间缩短<strong>25%</strong>，显著提升用户体验。</li><li>深入参与<strong>A/B测试</strong>方案设计与实施，根据数据反馈快速迭代产品功能，促使某核心活动页转化率提升<strong>8%</strong>。</li><li>指导并培养初级前端工程师，分享前沿技术与最佳实践，提升团队整体技术水平。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "前端开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>微信小程序</strong>生态建设，负责核心小程序前端功能的开发与维护，包括用户管理、支付流程、内容展示等模块。</li><li>独立完成<strong>H5营销活动页</strong>开发，使用<strong>Vue.js</strong>和<strong>Webpack</strong>进行快速迭代，支持日均千万级PV的流量高峰，确保系统稳定运行。</li><li>优化前端渲染性能，通过<strong>骨架屏</strong>、<strong>虚拟列表</strong>等技术，将复杂列表页渲染时间缩短<strong>40%</strong>，提升用户感知流畅度。</li><li>积极参与<strong>前端技术分享</strong>，推动团队内部技术交流与知识沉淀，提升团队协作效率。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能学习平台前端重构",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>基于现有学习平台用户反馈，其界面陈旧、交互体验不佳，性能瓶颈明显，急需进行现代化重构以适应新的学习模式。</li><li><strong>个人角色：</strong>项目负责人及核心前端开发者，负责技术选型、架构设计与核心模块开发。</li><li><strong>项目执行：</strong><ul><li>采用<strong>React 18</strong> + <strong>TypeScript</strong> + <strong>Next.js</strong>构建，实现<strong>SSR</strong>优化首屏加载，提升用户访问速度<strong>35%</strong>。</li><li>引入<strong>Ant Design</strong>组件库，并进行二次封装，构建统一的UI风格，加速开发流程<strong>20%</strong>。</li><li>设计并实现<strong>响应式布局</strong>，确保平台在不同设备上的良好显示，获得用户一致好评。</li><li>集成<strong>WebSocket</strong>实现实时互动功能，如在线答疑、即时反馈，提升学习体验。</li></ul></li><li><strong>项目成果：</strong>重构后的平台用户满意度提升<strong>15%</strong>，用户留存率提高<strong>10%</strong>，为后续功能扩展奠定坚实基础。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-11",
+        "name": "软件设计师证书",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "国家级计算机技术与软件专业技术资格（水平）考试中级"
+      },
+      {
+        "date": "2015-12",
+        "name": "英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "大学英语六级考试，成绩优秀"
+      }
+    ]
+  }
+}

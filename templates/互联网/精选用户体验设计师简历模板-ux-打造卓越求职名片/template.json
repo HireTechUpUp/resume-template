@@ -1,0 +1,155 @@
+{
+  "id": "2089",
+  "title": "精选用户体验设计师简历模板 (UX)：打造卓越求职名片",
+  "description": "本模板专为用户体验设计师（UX Designer）量身定制，突出UX专业技能和项目经验。简洁现代的设计风格，强调作品集链接和用户研究、交互设计、原型制作等核心能力，助您在众多求职者中脱颖而出，成功获得心仪的UX职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-yonghu-tiyan-shejishi-jianli-muban-ux-preview.jpg",
+  "category": "设计师",
+  "features": [
+    "突出UX核心技能与项目经验",
+    "预留作品集展示模块",
+    "简洁现代设计风格，易于阅读",
+    "强调用户研究与设计思维",
+    "适配多种经验水平"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "用户体验设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2089.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在抖音电商用户体验优化项目中做出的突出贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "公司年度创新奖",
+        "issuer": "腾讯科技",
+        "description": "奖励在微信支付新功能设计中展现的卓越创新能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Adobe XD"
+        ],
+        "category": "UX设计工具"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "可用性测试",
+          "问卷调研",
+          "A/B测试",
+          "数据分析"
+        ],
+        "category": "用户研究与测试"
+      },
+      {
+        "items": [
+          "设计思维",
+          "人机交互",
+          "服务设计",
+          "敏捷开发",
+          "设计系统"
+        ],
+        "category": "设计方法论"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Scrum",
+          "跨团队协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深用户体验设计师，拥有5年行业经验，专注于以用户为中心的设计理念，精通用户研究、交互设计、原型制作和可用性测试。擅长通过数据驱动和创新思维解决复杂的用户体验问题，提升产品满意度和业务指标。致力于将用户需求转化为直观、高效且富有吸引力的产品体验，在跨职能团队中具备卓越的沟通与协作能力。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修人机交互、服务设计、设计心理学等课程，深入理解设计理论与实践。</li><li>参与多项跨学科设计项目，培养了系统性思维和解决复杂问题的能力。</li><li>荣获<strong>“优秀毕业论文”</strong>奖项，研究方向为“移动应用的用户体验评估模型”。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习产品设计、平面设计、设计史等基础理论，奠定扎实设计功底。</li><li>积极参与各类设计竞赛，曾获<strong>“全国大学生工业设计大赛”三等奖</strong>。</li><li>担任班级学习委员，组织多次学术交流活动，提升团队协作与领导力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级用户体验设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>抖音电商</strong>核心交易链路的用户体验设计与优化，主导用户研究、需求分析、原型设计、可用性测试及产品迭代。</li><li>通过A/B测试和数据分析，将购物转化率提升<strong>8.5%</strong>，日均订单量增长<strong>12%</strong>。</li><li>建立了标准化设计规范和组件库，提升设计效率<strong>20%</strong>，确保跨平台体验一致性。</li><li>与产品经理、研发团队紧密协作，成功上线<strong>3个</strong>大型功能模块，用户满意度平均提升<strong>10%</strong>。</li><li>主导用户访谈和问卷调研，收集并分析用户反馈，为产品决策提供<strong>100+</strong>条可执行性建议。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "用户体验设计师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>微信支付</strong>的用户体验设计工作，包括新功能设计、现有流程优化及界面改版。</li><li>负责支付流程的可用性测试，发现并解决了<strong>15+</strong>个关键痛点，提升用户操作流畅度。</li><li>通过优化支付页面加载速度和交互反馈，用户支付成功率提升<strong>3%</strong>。</li><li>独立完成<strong>2个</strong>小型独立项目的全链路设计，从用户故事到最终交付，获得用户好评。</li><li>协同开发团队，确保设计方案的落地与实现，参与了<strong>50+</strong>次设计评审和技术讨论。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统UX重构项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>背景：针对市面上智能家居App操作复杂、用户体验不佳的问题，进行系统性的UX重构。</li><li>角色：项目负责人，负责用户研究、信息架构、交互原型、界面设计及可用性测试。</li><li>过程：开展了<strong>20+</strong>次用户访谈和情境可用性测试，识别核心痛点；设计了全新的信息架构和操作流程，大幅简化用户路径。</li><li>成果：将设备连接和控制时长缩短<strong>40%</strong>，用户首次使用成功率提升至<strong>95%</strong>，设计方案获得行业内专业人士高度评价。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "大学生兼职平台UI/UX设计",
+        "endDate": "2018-12",
+        "startDate": "2018-09",
+        "description": "<ul><li>背景：为解决大学生寻找兼职信息不对称、流程繁琐的问题，设计一款高效便捷的兼职平台。</li><li>角色：核心UI/UX设计师，负责用户画像、需求分析、线框图、高保真原型制作。</li><li>过程：运用亲和图、用户旅程图等方法进行用户研究；设计了<strong>3套</strong>不同风格的UI方案，并通过小范围测试选定最终方案。</li><li>成果：设计方案在课程答辩中获得高分，被评为<strong>“创新设计项目”</strong>，原型在可用性测试中获得<strong>90%</strong>的用户满意度。</li></ul>",
+        "organization": "大学课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "用户体验设计高级证书 (CXA)",
+        "issuer": "Nielsen Norman Group",
+        "description": ""
+      },
+      {
+        "date": "2021-08",
+        "name": "产品经理国际资格认证 (NPDP)",
+        "issuer": "产品开发管理协会 (PDMA)",
+        "description": ""
+      }
+    ]
+  }
+}

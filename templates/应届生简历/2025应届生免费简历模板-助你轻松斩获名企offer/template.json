@@ -1,0 +1,159 @@
+{
+  "id": "320",
+  "title": "2025应届生免费简历模板：助你轻松斩获名企Offer",
+  "description": "专为2025届应届毕业生量身定制的免费简历模板，设计简洁大方，内容突出重点，帮助你清晰展示教育背景、实习经历、项目经验和个人技能，快速吸引招聘官眼球，提升面试邀约率。本模板尤其适合初次求职或缺乏全职工作经验的同学，助你自信迈出职业生涯第一步。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-2025-yingjiesheng-mianfei-jianli-muban-preview.jpg",
+  "category": "应届生求职",
+  "features": [
+    "针对性优化：专为应届生设计，突出学术与实践",
+    "内容引导：提供撰写指引，助你组织简历信息",
+    "免费使用：零成本获取专业级简历模板",
+    "简洁排版：清晰易读，符合ATS系统识别",
+    "多场景适用：覆盖校招、实习等多种求职场景"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "计算机类",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/320.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学业上取得显著进步，综合素质全面发展的优秀学生。"
+      },
+      {
+        "date": "2023-05",
+        "title": "清华大学“挑战杯”课外学术科技作品竞赛二等奖",
+        "issuer": "清华大学",
+        "description": "凭借“基于深度学习的智能问答系统”项目，在全校范围内脱颖而出。"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级优秀学生干部",
+        "issuer": "清华大学",
+        "description": "表彰在学生会工作中表现突出，为学生集体做出重要贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Express",
+          "Spring Boot"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "NLP"
+        ],
+        "category": "机器学习/深度学习"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "VS Code"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "作为一名积极进取的应届毕业生，我渴望在充满活力的团队中贡献所学。我具备扎实的专业知识、卓越的学习能力和解决问题的热情。在校期间，积极参与多项实践项目与社团活动，培养了团队协作、沟通表达和项目管理能力。我致力于通过创新思维和不懈努力，为企业带来实际价值，并期待在实践中不断成长和突破自我。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>、<strong>软件工程</strong>等，成绩优异，多次获得<strong>校级奖学金</strong>。</li><li>积极参与学院组织的各类学术讲座和研讨会，拓宽专业视野。</li><li>毕业设计：基于<strong>深度学习</strong>的图像识别系统，成功实现<strong>92%</strong>的识别准确率。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于深度学习的智能问答系统",
+        "endDate": "2023-07",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有问答系统语义理解不足的问题，旨在开发一个能够更准确理解用户意图并提供精准答案的智能问答系统。</li><li><strong>个人角色：</strong>核心开发人员，负责<strong>自然语言处理（NLP）模型</strong>的选型、训练与优化，以及系统后端逻辑的实现。</li><li><strong>关键技术：</strong>采用<strong>Transformer</strong>架构及<strong>BERT</strong>预训练模型进行文本编码，结合<strong>Seq2Seq</strong>模型实现问答生成；使用<strong>Python</strong>和<strong>TensorFlow/PyTorch</strong>进行开发。</li><li><strong>项目成果：</strong>系统在测试集上的<strong>F1-Score</strong>达到<strong>88%</strong>，显著提升了问答的准确性和流畅性；成功处理了<strong>10万+</strong>条问答数据，响应时间缩短<strong>20%</strong>，提升了用户体验。</li></ul>",
+        "organization": "清华大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2023-09",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>职责定位：</strong>负责学生会各项线上平台的技术维护与开发，管理技术部团队，确保活动的顺利进行。</li><li><strong>主要工作：</strong>主导开发并维护学生会官方网站及活动报名系统，支持<strong>20+</strong>场大型校园活动，累计服务师生用户超过<strong>50000+</strong>人次。</li><li><strong>团队管理：</strong>组织并指导技术部成员完成多项技术任务，培训新成员<strong>10+</strong>名，提升团队整体技术能力和协作效率。</li><li><strong>成就亮点：</strong>成功上线“校园失物招领平台”，上线<strong>2个月</strong>内帮助<strong>100+</strong>名同学找回失物，获得师生一致好评，有效提升了学生会的服务职能。</li></ul>",
+        "organization": "清华大学学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "Web全栈开发自学项目",
+        "endDate": "2023-12",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目描述：</strong>为提升个人全栈开发能力，独立完成一个在线图书管理系统的设计与实现。</li><li><strong>技术栈：</strong>前端采用<strong>Vue.js</strong>和<strong>Element UI</strong>，后端使用<strong>Node.js</strong>（Express框架）和<strong>MongoDB</strong>数据库。</li><li><strong>实现功能：</strong>涵盖用户注册登录、图书信息增删改查、图书借阅管理、数据可视化报表等核心功能。</li><li><strong>成果：</strong>独立完成前后端开发、数据库设计与部署，系统运行稳定，功能完备，通过<strong>Postman</strong>测试，接口响应时间平均低于<strong>100ms</strong>，展现了扎实的编程和系统集成能力。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩<strong>580</strong>分，具备良好的英语阅读、写作和沟通能力。"
+      },
+      {
+        "date": "2021-12",
+        "name": "全国计算机等级考试二级 (Python)",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握<strong>Python</strong>编程语言及基本算法。"
+      }
+    ]
+  }
+}

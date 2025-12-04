@@ -1,0 +1,171 @@
+{
+  "id": "2524",
+  "title": "计算机视觉工程师简历模板：AI领域高薪优选",
+  "description": "本模板专为计算机视觉工程师量身定制，突出AI算法、深度学习和图像处理项目经验。版面简洁大气，重点突出技术栈与项目成果，助您在AI、计算机视觉和科技行业中脱颖而出，获得心仪的高薪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-jisuanji-shijue-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "AI/CV领域专业版面设计",
+    "突出算法与项目实践",
+    "强化技术栈与成果展示",
+    "适应不同经验级别",
+    "高薪职位匹配度高"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "技术开发",
+    "程序员简历",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "计算机视觉工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2524.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践方面的突出贡献。"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予学业成绩优异、综合素质突出的本科生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+1234567890",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "目标检测",
+          "图像分割",
+          "图像识别",
+          "风格迁移",
+          "GAN"
+        ],
+        "category": "计算机视觉"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "NumPy",
+          "Pandas",
+          "Matplotlib",
+          "OpenCV"
+        ],
+        "category": "数据处理与分析"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "AWS"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "CNN",
+          "RNN",
+          "Transformer",
+          "YOLO",
+          "U-Net"
+        ],
+        "category": "算法与模型"
+      }
+    ],
+    "summary": "资深计算机视觉工程师，在图像处理、深度学习算法开发和模型优化方面拥有<strong>X</strong>年经验。精通<strong>PyTorch</strong>、<strong>TensorFlow</strong>等主流深度学习框架，擅长目标检测、图像分割、图像生成等前沿技术。具备从算法设计到产品落地的全栈能力，致力于通过创新技术解决实际问题，推动产品智能化升级。成功主导并参与多个<strong>AI</strong>项目，实现了显著的性能提升和业务价值。",
+    "education": [
+      {
+        "major": "计算���科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>计算机视觉</strong>、<strong>模式识别</strong>、<strong>图像处理</strong>、<strong>自然语言处理</strong>。</li><li>参与导师的<strong>国家级科研项目</strong>，负责<strong>CV</strong>算法模块开发与性能优化。</li><li>多次荣获<strong>校级优秀学生奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>。</li><li>积极参与各类编程竞赛和科研项目，培养了扎实的编程基础和解决问题的能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级计算机视觉工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动核心产品线的<strong>图像识别</strong>和<strong>视频分析</strong>项目，负责<strong>计算机视觉算法</strong>的研发与优化，提升用户体验和内容质量。</li><li>主导开发并优化<strong>实时目标检测模型</strong>，在复杂场景下将检测精度提升了<strong>15%</strong>，推理速度提升了<strong>20%</strong>，成功应用于短视频内容审核和推荐系统。</li><li>负责<strong>图像分割算法</strong>的迭代升级，实现了对用户上传图片背景的精准识别与替换，将处理效率提高了<strong>25%</strong>，显著降低了人工成本。</li><li>研究并引入最新的<strong>生成对抗网络（GAN）</strong>技术，用于图像风格迁移和人像美化，将用户满意度评分提升了<strong>10%</strong>。</li><li>构建并维护<strong>大规模图像数据集</strong>，设计自动化标注流程，将数据准备周期缩短了<strong>30%</strong>。</li><li>与<strong>产品团队</strong>、<strong>后端团队</strong>紧密协作，推动算法模型从研发到线上部署的全流程，确保系统稳定性与高效运行。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "计算机视觉算法实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>人脸识别</strong>项目的研发，负责<strong>活体检测算法</strong>的优化，有效识别并抵御多种攻击手段。</li><li>协助团队进行<strong>模型训练与评估</strong>，对<strong>深度学习模型</strong>进行剪枝和量化，将模型大小减少了<strong>30%</strong>，推理速度提升了<strong>15%</strong>。</li><li>负责整理和清洗<strong>百万级图像数据</strong>，为算法训练提供高质量数据集。</li><li>撰写技术文档和实验报告，总结研究成果，并向团队成员分享。</li></ul>",
+        "organization": "旷视科技"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的智能交通流预测系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对城市交通拥堵问题，设计并实现一套基于<strong>卷积神经网络（CNN）</strong>和<strong>长短期记忆网络（LSTM）</strong>的<strong>交通流预测系统</strong>。</li><li>收集并处理<strong>城市道路监控视频数据</strong>，利用<strong>目标检测算法（YOLOv5）</strong>识别和计数车辆，提取交通流量信息。</li><li>构建时空序列预测模型，实现了对未来<strong>15分钟内</strong>交通流量的准确预测，预测精度达到<strong>92%</strong>。</li><li>开发<strong>可视化界面</strong>，实时展示交通流量和预测结果，为城市交通管理提供决策支持。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "医学影像辅助诊断系统",
+        "endDate": "2020-01",
+        "startDate": "2019-09",
+        "description": "<ul><li>与团队合作开发基于<strong>U-Net</strong>的<strong>医学图像分割系统</strong>，用于辅助医生对<strong>CT/MRI</strong>影像中的病灶进行识别和分割。</li><li>使用公开的<strong>医学图像数据集</strong>进行训练，模型在切片级分割任务上的<strong>Dice系数</strong>达到<strong>0.88</strong>。</li><li>实现了<strong>图像预处理</strong>、<strong>模型训练</strong>、<strong>结果可视化</strong>等功能模块。</li></ul>",
+        "organization": "课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "深度学习专业化课程认证",
+        "issuer": "Coursera（由吴恩达教授提供）",
+        "description": "涵盖神经网络与深度学习、改善深层神经网络、结构化机器学习项目、卷积神经网络、序列模型等内容。"
+      },
+      {
+        "date": "2018-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部",
+        "description": "中级职称，证明具备软件设计和开发能力。"
+      }
+    ]
+  }
+}

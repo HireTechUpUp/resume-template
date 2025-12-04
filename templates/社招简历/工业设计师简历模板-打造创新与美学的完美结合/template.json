@@ -1,0 +1,164 @@
+{
+  "id": "359",
+  "title": "工业设计师简历模板：打造创新与美学的完美结合",
+  "description": "此工业设计师简历模板专为追求创新与实用美学的工业设计专业人士设计。模板布局现代，突出设计作品集链接和项目经验，强调设计理念、创新能力和美学素养。适合有1-5年工作经验的工业设计师，帮助他们在竞争激烈的市场中脱颖而出，展示其独特的设计视角和解决复杂问题的能力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-gongye-shejishi-jianli-muban-chuangxin-meixue-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出作品集展示区域，方便HR快速查看设计成果",
+    "强调设计理念与创新能力，展现独特设计思维",
+    "优化项目经验呈现，清晰展示设计流程与成果",
+    "版面简洁专业，符合工业设计领域审美",
+    "兼容多种排版软件，方便用户自定义修改"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "制造业",
+    "1-3年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "工业设计师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/359.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-11",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛一等奖",
+        "issuer": "共青团中央、中国科协等",
+        "description": "参与智能穿戴设备创新设计项目"
+      },
+      {
+        "date": "2021-06",
+        "title": "国家级优秀毕业设计",
+        "issuer": "清华大学",
+        "description": "毕业设计《基于AI的智能厨房系统设计》"
+      },
+      {
+        "date": "2015-09",
+        "title": "校级奖学金",
+        "issuer": "中央美术学院",
+        "description": "连续四年获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Rhino",
+          "SolidWorks",
+          "Keyshot",
+          "C4D",
+          "AutoCAD"
+        ],
+        "category": "工业设计软件"
+      },
+      {
+        "items": [
+          "用户研究",
+          "设计思维",
+          "人机工程",
+          "CMF设计",
+          "产品策略"
+        ],
+        "category": "设计方法与理论"
+      },
+      {
+        "items": [
+          "3D打印",
+          "手板制作",
+          "结构设计",
+          "生产工艺",
+          "供应链管理"
+        ],
+        "category": "原型制作与验证"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Sketch",
+          "产品渲染",
+          "设计提案"
+        ],
+        "category": "视觉传达与表达"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "需求管理",
+          "设计评审",
+          "团队协作"
+        ],
+        "category": "项��管理与协作"
+      }
+    ],
+    "summary": "资深工业设计师，拥有丰富的创新产品设计与全生命周期管理经验。精通产品定义、概念设计、结构设计及量产导入，擅长将用户洞察与美学、工程技术深度融合。曾主导多款消费电子、智能硬件产品的成功上市，实现用户体验和市场表现的双重突破。致力于通过设计赋能产品，驱动商业价值增长。",
+    "education": [
+      {
+        "major": "工业设计",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修产品设计、人机工程学、设计心理学、材料与工艺、结构设计等核心课程。</li><li>参与多项校级及国家级设计竞赛，荣获“挑战杯”全国大学生课外学术科技作品竞赛<strong>一等奖</strong>。</li><li>深入研究智能家居产品的人机交互界面与用户体验优化，完成毕业设计《基于AI的智能厨房系统设计》，获得<strong>优秀毕业设计</strong>称号。</li></ul>"
+      },
+      {
+        "major": "产品设计",
+        "degree": "本科",
+        "school": "中央美术学院",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习产品设计基础、造型艺术、设计史、设计管理等专业知识。</li><li>连续四年获得<strong>校级奖学金</strong>，并被评为<strong>优秀毕业生</strong>。</li><li>积极参与学院设计实践项目，积累了扎实的设计理论基础和实践能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级工业设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导<strong>小米智能穿戴</strong>产品线（手环、手表）的工业设计，从概念到量产的全流程管理，包括用户研究、竞品分析、草图绘制、3D建模、渲染、手板制作及供应链对接。</li><li>成功推出<strong>3款</strong>新品，其中某智能手环上市首月销量突破<strong>100万台</strong>，市场占有率提升<strong>5%</strong>。</li><li>负责产品CMF（颜色、材料、表面处理）创新与应用，引入新型环保材料，将产品成本降低<strong>8%</strong>同时提升产品质感。</li><li>与工程团队紧密协作，优化产品结构和生产工艺，将产品不良率降低<strong>15%</strong>。</li><li>指导初级设计师，建立并完善团队设计规范和流程，提升整体设计效率<strong>20%</strong>。</li></ul>",
+        "organization": "小米科技有限责任公司"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制中心设计项目",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心设计师，负责<strong>智能家居控制中心</strong>的工业设计与用户体验优化。</li><li>通过深度用户访谈和场景分析，识别核心痛点，提出创新的交互和外观解决方案。</li><li>主导外观造型、结构布局、按键排布及显示界面设计，并完成<strong>3D渲染图</strong>和<strong>手板制作</strong>。</li><li>该项目设计方案在内部评审中获得高度评价，并被选定为未来产品迭代方向，预计可提升用户满意度<strong>10-15%</strong>。</li></ul>",
+        "organization": "小米科技有限责任公司"
+      },
+      {
+        "type": "project",
+        "title": "模块化智能音箱概念设计",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>独立完成模块化智能音箱的概念设计，旨在解决传统音箱功能单一、升级困难的问题。</li><li>设计了多种可插拔的功能模块（如电池模块、投影模块、显示屏模块），提升产品可玩性和生命周期。</li><li>运用<strong>Rhino、Keyshot</strong>进行建模与渲染，并制作了功能性手板进行验证。</li><li>该设计荣获<strong>国家级优秀毕业设计</strong>称号，并在全国工业设计大赛中获得<strong>二等奖</strong>。</li></ul>",
+        "organization": "清华大学（毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "国家职业资格证书：工业设计师（高级）",
+        "issuer": "人力资源和社会保障部",
+        "description": ""
+      },
+      {
+        "date": "2021-03",
+        "name": "Rhino 3D高级建模认证",
+        "issuer": "McNeel Asia",
+        "description": ""
+      }
+    ]
+  }
+}

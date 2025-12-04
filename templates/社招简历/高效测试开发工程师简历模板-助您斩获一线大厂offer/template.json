@@ -1,0 +1,150 @@
+{
+  "id": "2069",
+  "title": "高效测试开发工程师简历模板：助您斩获一线大厂Offer",
+  "description": "本模板专为测试开发工程师量身定制，突出DevOps、自动化测试、性能测试等核心技能，并强调项目经验与数据成果。清晰的结构和专业的排版，助您在众多求职者中脱颖而出，快速获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-gaoxiao-ceshi-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出自动化测试与DevOps经验",
+    "强调项目成果与数据量化",
+    "技术栈模块清晰展示专业能力",
+    "适配大厂招聘偏好",
+    "简洁专业，易于HR快速筛选"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "1-3年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "测试开发工程师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2069.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "因在核心产品自动化测试体系建设中的突出贡献，有效提升测试效率与质量。"
+      },
+      {
+        "date": "2020-03",
+        "title": "腾讯技术创新奖",
+        "issuer": "腾讯科技",
+        "description": "表彰在接口自动化测试框架优化与应用方面的创新实践。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Pytest",
+          "TestNG",
+          "Selenium",
+          "Appium",
+          "JMeter",
+          "Locust",
+          "Postman",
+          "Fiddler"
+        ],
+        "category": "测试框架与工具"
+      },
+      {
+        "items": [
+          "Jenkins",
+          "Git",
+          "Docker",
+          "GitLab CI"
+        ],
+        "category": "自动化与CI/CD"
+      },
+      {
+        "items": [
+          "自动化测试",
+          "性能测试",
+          "接口测试",
+          "UI测试",
+          "功能测试",
+          "兼容性测试"
+        ],
+        "category": "测试类型"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      }
+    ],
+    "summary": "资深测试开发工程师，拥有<strong>5年</strong>以上软件测试与质量保障经验，精通自动化测试框架设计与开发，具备深厚的<strong>Python、Java</strong>编程功底。在<strong>性能测试、接口测试、UI测试</strong>领域积累了丰富实践，擅长通过技术手段提升测试效率与产品质量。致力于构建高效、稳定的测试体系，为产品快速迭代保驾护航。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修软件工程、数据结构、算法分析、操作系统等核心课程，奠定扎实专业基础。</li><li>参与多项校级科研项目，在软件测试方法、系统可靠性方面进行深入研究。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2015-07",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习软件开发全生命周期，掌握软件设计、编码、测试等关键技能。</li><li>担任班级学习委员，积极组织技术交流活动。</li><li>荣获<strong>“校级优秀学生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级测试开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责核心短视频产品线的<strong>自动化测试体系</strong>建设与维护，主导设计并开发了基于<strong>Python/Pytest</strong>的<strong>UI自动化测试框架</strong>，有效覆盖产品核心业务流程，将测试执行效率提升<strong>40%</strong>。</li><li>深度参与<strong>接口自动化测试平台</strong>的迭代与优化，集成<strong>Jenkins CI/CD</strong>流程，日均执行测试用例超<strong>10000+</strong>，缺陷发现率提升<strong>25%</strong>。</li><li>针对大型并发场景，利用<strong>JMeter</strong>和<strong>Locust</strong>进行<strong>性能测试</strong>，识别并定位了<strong>3处</strong>核心服务性能瓶颈，优化后系统QPS提升<strong>30%</strong>，响应时间降低<strong>15%</strong>。</li><li>引入<strong>灰度发布测试策略</strong>，设计并实施线上监控与报警机制，将线上问题发现时间缩短<strong>50%</strong>，显著降低故障影响范围。</li><li>指导和培训初级测试工程师，提升团队整体技术水平和测试效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "测试开发工程师",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与微信支付核心业务的<strong>功能测试、接口测试和回归测试</strong>，独立完成<strong>200+</strong>测试用例设计与执行，确保版本质量。</li><li>开发并维护基于<strong>Java/TestNG</strong>的<strong>接口自动化测试脚本</strong>，覆盖<strong>80%</strong>以上核心支付接口，累计发现并推动修复<strong>50+</strong>高优先级缺陷。</li><li>负责<strong>专项测试</strong>（如兼容性测试、安全性测试）方案的制定与执行，有效识别潜在风险，为产品上线提供有力保障。</li><li>协助搭建<strong>测试环境</strong>，定位并分析测试过程中遇到的复杂问题，与开发团队紧密协作，确保问题快速解决。</li><li>撰写测试报告和缺陷分析文档，提供详细的测试数据和质量分析，为产品决策提供支持。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "软件测试工程师（高级）认证",
+        "issuer": "中国软件评测中心",
+        "description": ""
+      },
+      {
+        "date": "2020-05",
+        "name": "Python程序设计能力证书",
+        "issuer": "中国计算机学会",
+        "description": ""
+      }
+    ]
+  }
+}

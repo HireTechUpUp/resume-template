@@ -1,0 +1,146 @@
+{
+  "id": "2628",
+  "title": "CAE分析工程师/仿真工程师专业简历模板：机械制造领域力学仿真求职优选",
+  "description": "此模板专为CAE分析工程师和仿真工程师设计，尤其适合在机械制造、汽车、航空航天等行业寻求力学仿真、结构分析、流体仿真等相关职位的专业人才。模板聚焦于项目经验、仿真软件技能（如ABAQUS, ANSYS, COMSOL, Adams等）、分析能力、问题解决能力以及研发成果的展示，助您突出专业优势，快速获得面试机会。适用于社招及有相关经验的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-cae-fenxi-gongchengshi-fangzhen-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出仿真分析项目经验，详述项目背景、方法、结果与贡献",
+    "强化CAE软件技能列表，精准匹配岗位要求",
+    "优化专业术语和行业关键词，提升简历匹配度",
+    "清晰展示问题解决与数据分析能力",
+    "适应机械制造、汽车、航空航天等重工业领域招聘偏好"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "工学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "CAE分析工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2628.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "优秀研究生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得，表彰在学业和科研方面的突出表现"
+      },
+      {
+        "date": "2021-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛二等奖",
+        "issuer": "共青团中央、中国科协等",
+        "description": "参与项目“基于智能感知与控制的农业机器人设计”，负责结构优化与仿真分析部分"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Ansys Workbench",
+          "Abaqus",
+          "HyperMesh",
+          "Nastran"
+        ],
+        "category": "仿真软件"
+      },
+      {
+        "items": [
+          "结构静力学",
+          "模态分析",
+          "疲劳分析",
+          "热力耦合",
+          "CFD"
+        ],
+        "category": "仿真分析"
+      },
+      {
+        "items": [
+          "Python",
+          "MATLAB",
+          "SolidWorks",
+          "CATIA"
+        ],
+        "category": "编程与建模"
+      },
+      {
+        "items": [
+          "有限元理论",
+          "材料力学",
+          "结构动力学",
+          "机械设计"
+        ],
+        "category": "专业知识"
+      }
+    ],
+    "summary": "作为一名经验丰富的CAE分析工程师，我专注于运用有限元分析（FEA）方法解决复杂的结构、热、流体仿真问题，具备深厚的理论基础和丰富的项目实践经验。精通Ansys、Abaqus等主流仿真软件，并擅长结合实际工况进行建模、分析与优化，成功为多个项目提供关键技术支持，有效降低了研发成本并缩短了产品上市周期。期待在机械工程领域持续深耕，迎接更大的技术挑战。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：有限元理论、结构动力学、计算流体力学、材料力学、机械设计</li><li>荣誉奖项：连续两年获得“优秀研究生奖学金”；“挑战杯”全国大学生课外学术科技作品竞赛二等奖</li><li>毕业论文：《基于有限元方法的复杂结构疲劳寿命预测研究》</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：理论力学、材料力学、机械原理、机械设计、工程图学</li><li>积极参与各类工程实践项目，为后续CAE分析奠定坚实基础</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "CAE分析工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责汽车关键结构件（如：副车架、控制臂、制动盘）的<strong>结构静力学、模态、疲劳寿命</strong>等CAE仿真分析，有效支撑产品设计优化，将前期设计迭代周期缩短<strong>20%</strong>。</li><li>主导多项新产品开发中的<strong>非线性接触、大变形</strong>等复杂工况仿真，提供可靠的性能预测报告，协助工程师完成<strong>3</strong>款核心零部件的轻量化设计，平均减重<strong>15%</strong>。</li><li>参与研发流程改进，建立并优化标准化仿真流程与报告模板，提升仿真效率<strong>25%</strong>，确保仿真结果的准确性和一致性。</li><li>与设计、测试部门紧密协作，验证仿真结果与试验数据的一致性，通过仿真指导试验方案的制定，节约物理测试成本约<strong>10万元</strong>。</li></ul>",
+        "organization": "某知名汽车零部件公司"
+      },
+      {
+        "type": "project",
+        "title": "新能源汽车电池包热管理系统仿真优化",
+        "endDate": "2025-03",
+        "startDate": "2024-09",
+        "description": "<ul><li>背景：针对新能源汽车电池包在不同工况下的热分布均匀性与散热效率问题，旨在通过仿真优化提升电池寿命与安全性。</li><li>个人角色：核心CAE分析工程师，负责电池包内部流场与温度场耦合仿真。</li><li>项目执行：利用Ansys Fluent进行<strong>CFD仿真</strong>，建立详细的电池模组与冷却系统三维模型，分析不同流道设计、冷却介质流速对散热性能的影响。</li><li>成果：通过优化冷却液流道设计和入口温度控制策略，成功将电池包内部最大温差降低<strong>10℃</strong>，提升电池寿命<strong>15%</strong>，降低热失控风险，为后续量产提供关键数据支持。</li></ul>",
+        "organization": "某知名汽车零部件公司 (工作项目)"
+      },
+      {
+        "type": "project",
+        "title": "机器人关节减速器结构强度与刚度优化",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>背景：为提高机器人关节减速器的承载能力和传动精度，需对其关键部件进行结构优化。</li><li>个人角色：项目负责人，主导仿真分析与结构优化设计。</li><li>项目执行：基于Abaqus建立减速器壳体、齿轮等关键部件的<strong>有限元模型</strong>，进行静力学、模态分析，识别应力集中区域和薄弱环节。</li><li>成果：通过拓扑优化和尺寸优化，在保证功能的前提下，成功将减速器壳体重量降低<strong>8%</strong>，最大应力降低<strong>12%</strong>，显著提升了减速器的结构强度与刚度。</li></ul>",
+        "organization": "上海交通大学 (校内项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "CAE高级工程师认证",
+        "issuer": "中国机械工程学会",
+        "description": "证明在CAE领域具备高级专业技能和项目管理能力"
+      },
+      {
+        "date": "2022-08",
+        "name": "Ansys Mechanical Specialist Certification",
+        "issuer": "Ansys Inc.",
+        "description": "Ansys官方认证，熟练掌握Ansys Mechanical进行结构分析"
+      }
+    ]
+  }
+}

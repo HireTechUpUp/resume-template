@@ -1,0 +1,142 @@
+{
+  "id": "2296",
+  "title": "985名校教研产品经理专属简历模板",
+  "description": "本模板专为985高校背景、志向教育教研产品经理岗位的精英人才设计。模板版式简洁专业，突出教育行业特性和产品经理所需的项目管理、数据分析能力。特别优化了教育背景和项目经验模块，帮助求职者清晰展示在教研领域的成果和影响力，助力您在竞争激烈的教研产品经理岗位中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-985-jiaoyan-chanpin-jingli-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出985高校教育背景，彰显学术优势",
+    "优化教研项目经验展示，强调教育产品设计与落地能力",
+    "专业排版，符合教育行业严谨风格",
+    "适配教研产品经理核心技能与职责，快速匹配岗位要求",
+    "易于编辑和个性化定制"
+  ],
+  "tags": [
+    "产品经理",
+    "教育行业",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "教研产品经理",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2296.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩优异、综合素质突出的研究生"
+      },
+      {
+        "date": "2024-06",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间表现优异、综合素质全面的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品设计",
+          "PRD撰写",
+          "Scrum"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "A/B测试",
+          "数据可视化",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "学习科学",
+          "智能教育系统",
+          "自适应学习",
+          "课程设计"
+        ],
+        "category": "教育技术"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure",
+          "Jira",
+          "Confluence",
+          "MindManager"
+        ],
+        "category": "工具使用"
+      },
+      {
+        "items": [
+          "沟通协调",
+          "团队协作",
+          "解决问题",
+          "逻辑思维"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名具备深厚教育背景和产品思维的复合型人才，我致力于将前沿技术与教育场景深度融合，驱动教研产品的创新与迭代。我在用户需求分析、产品规划、跨部门协作及数据驱动优化方面拥有扎实能力。期待将我的专业知识和实践经验应用于教研产品领域，助力产品实现用户价值与商业目标双赢。",
+    "education": [
+      {
+        "major": "教育技术学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：教育产品设计与开发、学习科学与技术、数据分析与教育评估、人机交互、教育心理学</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>（2022-2023学年）</li><li>参与多项<strong>国家级科研项目</strong>，发表<strong>SCI论文1篇</strong>、<strong>EI论文2篇</strong>，深入研究智能教育系统与适应性学习技术</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>亿级日活核心教育产品</strong>的用户增长优化项目，面对用户增长瓶颈挑战，负责<strong>K12在线教育产品</strong>的迭代与优化。</li><li>独立负责<strong>“个性化学习路径”</strong>模块的需求分析、竞品调研与功能设计，与研发团队紧密协作，确保功能按时上线。该模块上线后，用户学习完成率提升了<strong>15%</strong>，日均使用时长增加<strong>10分钟</strong>。</li><li>协助完成<strong>A/B测试方案</strong>设计与数据分析，通过迭代优化用户引导流程，使新用户转化率提升了<strong>8%</strong>，<strong>跳出率降低了5%</strong>。</li><li>撰写详细的产品需求文档（PRD），绘制原型图，并跟踪产品开发进度，确保产品质量与用户体验。</li><li>通过此经历，使个人在<strong>数据驱动决策</strong>、<strong>用户行为分析</strong>及<strong>跨职能沟通</strong>方面的能力从熟练提升至精通。</li></ul>",
+        "organization": "字节跳动（教育业务线）"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的自适应学习系统设计与开发",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>担任<strong>核心产品设计师</strong>，主导设计一款面向高中生数学学习的<strong>AI自适应学习系统</strong>，旨在解决传统学习模式中个性化不足的问题。</li><li>负责用户调研、需求分析，结合学习科学理论与AI技术，设计了<strong>知识图谱构建</strong>、<strong>智能错题推荐</strong>、<strong>学习路径动态调整</strong>等核心功能模块。</li><li>与算法工程师、前端开发协作，完成了系统的原型设计与部分功能开发，实现了<strong>95%</strong>的题库知识点覆盖率，并能根据学生学习情况动态调整推荐内容。</li><li>成功在校内组织<strong>50名</strong>高中生进行内测，用户满意度评分达到<strong>4.5/5分</strong>，有效提升了学生的学习效率和兴趣。</li><li>通过该项目，深化了对<strong>教育技术前沿</strong>的理解，并锻炼了将<strong>理论知识转化为产品实践</strong>的能力。</li></ul>",
+        "organization": "清华大学（校级重点项目）"
+      },
+      {
+        "type": "organization",
+        "title": "学习部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责策划并组织<strong>10余场</strong>学术讲座及职业发展分享会，平均每场活动吸引<strong>100+</strong>学生参与，有效提升了研究生群体的学术氛围与就业竞争力。</li><li>组建并管理<strong>5人</strong>的部门团队，制定工作计划，协调资源，确保各项活动顺利进行。</li><li>建立并维护与校内外学术机构、知名企业的合作关系，拓展资源，为学生提供更多学习与实践机会。</li></ul>",
+        "organization": "清华大学研究生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "获得国际认可的产品经理专业认证"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "1752",
+  "title": "房地产结构工程师专业简历模板：助您精准匹配高薪职位",
+  "description": "这份房地产结构工程师简历模板专为土木工程、结构设计领域的专业人士设计。模板布局清晰，重点突出项目经验、结构分析能力和规范应用。适用于寻求房地产行业内结构工程师、项目工程师等职位的求职者，特别是拥有工程设计、施工管理经验的专业人士。帮助您在众多简历中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-fang-di-chan-jie-gou-gong-cheng-shi-jian-li-mo-ban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "突出项目经验与成果：专设项目模块，强调工程案例和量化成果。",
+    "强化专业技能展示：细化结构分析、BIM应用、规范理解等核心技能。",
+    "优化排版，易读性强：专业布局，确保简历信息高效传达。",
+    "适应行业特点：针对房地产行业招聘需求，优化内容侧重点。",
+    "个性化定制空间：可根据个人经历灵活调整模块，打造专属简历。"
+  ],
+  "tags": [
+    "土木类",
+    "房地产",
+    "3-5年经验",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "房地产结构工程师",
+  "experience": "不限",
+  "industry": "房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1752.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-03",
+        "title": "上海市优质结构工程奖",
+        "issuer": "上海市建设协会",
+        "description": "表彰在上海滨江国际金融中心项目中，结构设计与施工质量的卓越贡献。"
+      },
+      {
+        "date": "2023-01",
+        "title": "万科集团优秀员工",
+        "issuer": "万科地产",
+        "description": "表彰在结构优化和成本控制方面的突出贡献。"
+      },
+      {
+        "date": "2015-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在硕士期间的优秀学业表现和科研成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "PKPM",
+          "YJK",
+          "SAP2000",
+          "MIDAS",
+          "ANSYS"
+        ],
+        "category": "结构设计与分析"
+      },
+      {
+        "items": [
+          "混凝土结构设计规范",
+          "钢结构设计规范",
+          "建筑抗震设计规范",
+          "高层建筑混凝土结构技术规程"
+        ],
+        "category": "结构规范与标准"
+      },
+      {
+        "items": [
+          "Revit Structure",
+          "Navisworks",
+          "Tekla Structures",
+          "BIM协同平台"
+        ],
+        "category": "BIM与协同"
+      },
+      {
+        "items": [
+          "成本控制",
+          "进度管理",
+          "技术方案评审",
+          "风险评估"
+        ],
+        "category": "项目管理与优化"
+      },
+      {
+        "items": [
+          "技术文档阅读",
+          "国际规范理解",
+          "会议沟通"
+        ],
+        "category": "专业英语"
+      }
+    ],
+    "summary": "资深房地产结构工程师，拥有<strong>8年</strong>以上房地产项目结构设计与管理经验，精通<strong>结构计算、BIM技术</strong>及<strong>国家规范</strong>。擅长复杂高层建筑、商业综合体的结构优化与成本控制，主导并交付多个千万级项目，通过创新设计方案，平均为项目节约成本<strong>10%</strong>，确保工程质量与安全，致力于将理论知识与实践经验相结合，推动项目高效落地。",
+    "education": [
+      {
+        "major": "结构工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修结构力学、弹性力学、有限元分析、高层建筑结构设计等课程，成绩优异。</li><li>参与国家级科研项目“基于<strong>BIM</strong>的超高层建筑结构性能化设计与优化”，负责数据建模与仿真分析。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "哈尔滨工业大学",
+        "endDate": "2013-06",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习土木工程专业知识，包括钢筋混凝土结构、钢结构、地基基础等。</li><li>担任班级学习委员，组织多次专业技能竞赛，提升同学实践能力。</li><li>获得<strong>“校级三好学生”</strong>荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级结构工程师",
+        "endDate": "2024-05",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责上海区域多个大型<strong>商业综合体</strong>及<strong>超高层住宅项目</strong>的结构设计管理与优化，总建筑面积超过<strong>100万平方米</strong>。</li><li>主导结构方案评审与技术论证，针对复杂地质条件和高烈度设防区域，成功引入<strong>隔震/消能减震技术</strong>，提升结构安全性与抗震性能。</li><li>通过精细化设计与材料优化，平均为项目节约结构成本<strong>8%-12%</strong>，累计节约采购成本超过<strong>5000万元</strong>。</li><li>协调设计院、施工单位及监理方，解决施工过程中出现的结构技术难题<strong>100+项</strong>，确保工程进度与质量。</li><li>推广并应用<strong>BIM技术</strong>进行结构模型协同与碰撞检测，减少返工率<strong>15%</strong>，提升设计效率<strong>20%</strong>。</li><li>参与编制公司内部结构设计标准与技术导则，提升团队整体设计水平。</li></ul>",
+        "organization": "万科地产"
+      },
+      {
+        "type": "work",
+        "title": "结构工程师",
+        "endDate": "2019-06",
+        "startDate": "2016-07",
+        "description": "<ul><li>参与多个大型公共建筑（如体育馆、会展中心）及高层住宅项目的初步设计、施工图设计。</li><li>独立完成<strong>钢结构、混凝土结构</strong>的计算分析与配筋设计，熟练运用<strong>PKPM、YJK、SAP2000</strong>等结构分析软件。</li><li>负责项目设计变更的审核与技术支持，确保变更方案的合理性与安全性，平均每季度处理变更<strong>20+项</strong>。</li><li>协助项目经理进行现场技术指导与质量把控，累计参与<strong>5个</strong>项目的施工阶段技术服务。</li><li>参与<strong>“某市标志性超高层建筑”</strong>的结构设计，负责核心筒及巨型柱的配筋优化，成功通过专家评审。</li></ul>",
+        "organization": "中建八局设计院"
+      },
+      {
+        "type": "project",
+        "title": "上海滨江国际金融中心项目",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景与角色：</strong>作为核心结构工程师，负责总建筑面积<strong>30万平方米</strong>，包含<strong>2栋200米超高层塔楼</strong>及商业裙房的结构全流程管理。</li><li><strong>关键技术与挑战：</strong>应对复杂深基坑支护、超高层结构侧向刚度控制及大跨度转换层设计挑战。</li><li><strong>行动与贡献：</strong><ul><li>主导结构体系选型与优化，采用<strong>框筒-伸臂桁架混合结构</strong>，有效控制层间位移角在<strong>1/1000</strong>以内。</li><li>引入高性能混凝土与高强钢筋，优化截面尺寸，节约主体结构材料成本<strong>10%</strong>，约合<strong>2500万元</strong>。</li><li>与BIM团队紧密协作，进行结构模型深化，提前发现并解决管线碰撞问题<strong>50+处</strong>，减少现场返工<strong>15%</strong>。</li><li>独立完成复杂节点详图设计及施工技术交底，确保施工精度与质量。</li></ul></li><li><strong>项目成果：</strong>项目结构主体提前<strong>1个月</strong>封顶，结构质量评定为<strong>优良</strong>，荣获<strong>“上海市优质结构工程奖”</strong>。</li></ul>",
+        "organization": "万科地产"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的结构健康监测系统研究",
+        "endDate": "2016-06",
+        "startDate": "2014-09",
+        "description": "<ul><li><strong>项目背景与角色：</strong>硕士毕业设计项目，旨在开发一套基于机器学习的结构健康监测与损伤识别系统，本人负责核心算法设计与模型验证。</li><li><strong>关键技术与挑战：</strong>利用传感器数据进行特征提取和模式识别，克服噪声干扰和数据缺失问题，提高损伤识别精度。</li><li><strong>行动与贡献：</strong><ul><li>收集并分析了<strong>3000组</strong>桥梁振动数据，构建数据集。</li><li>开发并优化了基于<strong>支持向量机(SVM)</strong>和<strong>神经网络(NN)</strong>的损伤识别算法，识别准确率达到<strong>95%</strong>以上。</li><li>搭建了原型系统，并通过实验室模型验证了算法的有效性与鲁棒性。</li></ul></li><li><strong>项目成果：</strong>研究成果发表于核心期刊<strong>《工程力学》</strong>，并获得<strong>“校级优秀硕士论文”</strong>。</li></ul>",
+        "organization": "同济大学 (硕士期间)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-05",
+        "name": "国家注册结构工程师(一级)",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": "具备从事大型结构设计与审查的资质。"
+      },
+      {
+        "date": "2021-08",
+        "name": "BIM高级工程师",
+        "issuer": "中国图学学会",
+        "description": "掌握BIM技术在建筑全生命周期中的应用与管理。"
+      }
+    ]
+  }
+}

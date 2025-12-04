@@ -1,0 +1,155 @@
+{
+  "id": "2762",
+  "title": "AI产品经理专属简历模板：211高校热门岗求职利器",
+  "description": "此模板专为AI产品经理量身定制，特别是针对211高校背景的求职者，旨在突出其在人工智能领域的产品规划、设计及项目管理能力。模板设计简洁专业，重点突出AI项目经验和数据分析能力，助您在激烈的市场竞争中脱颖而出，轻松斩获心仪的AI产品经理热门岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-ai-chanpin-jingli-211-gaoxiao-remen-gang-qiuzhi-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI项目经验突出展示模块",
+    "数据驱动型产品思维强调",
+    "针对性优化AI产品经理核心技能",
+    "简洁专业的设计风格",
+    "适配211高校求职者背景"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "AI产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2762.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀产品经理",
+        "issuer": "字节跳动",
+        "description": "表彰在AI产品创新和业务增长方面的杰出贡献。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合表现方面的卓越成就。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "LLM",
+          "NLP",
+          "CV",
+          "推荐系统",
+          "知识图谱"
+        ],
+        "category": "AI/机器学习"
+      },
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "PRD撰写",
+          "竞品分析",
+          "A/B测试"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python(Pandas)",
+          "Tableau",
+          "Google Analytics"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "云计算(AWS)",
+          "API设计"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深AI产品经理，专注于将前沿人工智能技术与商业需求深度融合，具备从0到1构建AI产品全生命周期管理经验。擅长用户需求分析、产品规划、数据驱动决策及跨部门协作，成功推动多个AI产品落地并实现显著业务增长。致力于通过创新AI解决方案，提升用户体验和企业效率。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、深度学习、数据结构等核心课程，成绩优异。</li><li>参与多项国家级科研项目，在自然语言处理和计算机视觉领域积累深厚理论与实践经验。</li><li>荣获校级“优秀毕业生”称号及“国家奖学金”。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件工程、算法设计与分析、数据库原理等专业知识。</li><li>积极参与各类编程竞赛和创新项目，培养了扎实的编程基础和项目实践能力。</li><li>曾获“优秀学生干部”荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI产品经理",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>核心短视频推荐算法产品</strong>的迭代与优化，通过A/B测试和数据分析，推动用户<strong>停留时长提升12%</strong>，带动<strong>日活跃用户（DAU）增长8%</strong>。</li><li>主导构建<strong>智能内容审核SaaS平台</strong>，引入多模态AI技术，使审核效率提升<strong>30%</strong>，违规内容识别准确率达到<strong>98.5%</strong>，并成功服务<strong>10+</strong>外部企业。</li><li>从0到1设计并上线<strong>AI驱动的个性化广告推荐系统</strong>，通过精准的用户画像和行为预测，使得广告点击率（CTR）平均提升<strong>15%</strong>，广告收入增长<strong>20%</strong>。</li><li>管理跨职能团队，包括算法工程师、研发工程师、设计师等，协调资源，确保项目按时高质量交付。</li><li>深入分析用户反馈和市场趋势，撰写高质量产品需求文档（PRD）和用户故事，有效指导研发团队开发。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能客服机器人项目",
+        "endDate": "2022-10",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为<strong>核心产品负责人</strong>，主导设计和开发基于知识图谱和自然语言理解（NLU）的智能客服机器人，旨在提升用户服务效率和满意度。</li><li>负责需求调研、技术选型（如BERT、GPT系列模型应用），与算法团队紧密合作，优化意图识别和实体抽取模型，使问答准确率达到<strong>90%以上</strong>。</li><li>协调研发、测试、运营团队，确保项目顺利上线。上线后，机器人解决率达到<strong>75%</strong>，人工客服咨询量下降<strong>30%</strong>，显著降低运营成本。</li><li>通过数据分析和用户反馈，持续迭代优化机器人对话流程和知识库，提升用户体验。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "AI辅助内容创作工具",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>负责孵化并落地AI辅助内容创作工具，赋能创作者高效生成高质量文案、标题和脚本，提升创作效率。</li><li>深入分析创作者痛点，设计了基于<strong>GPT-3.5/4</strong>和<strong>Stable Diffusion</strong>的文本生成、图片生成和视频脚本辅助功能。</li><li>通过内部测试和用户反馈，工具上线后，内容创作效率平均提升<strong>40%</strong>，用户满意度达到<strong>85%</strong>。</li><li>持续关注AI前沿技术，探索新的应用场景，为产品迭代提供创新思路。</li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "PMP国际项目管理师",
+        "issuer": "PMI",
+        "description": "掌握项目管理核心知识体系和实践方法。"
+      },
+      {
+        "date": "2021-09",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "具备在AWS上设计和部署可伸缩、高可用、容错且成本效益高的分布式系统的能力。"
+      }
+    ]
+  }
+}

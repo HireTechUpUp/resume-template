@@ -1,0 +1,150 @@
+{
+  "id": "1473",
+  "title": "生成式AI产品经理：创新力与技术深度的完美结合简历模板",
+  "description": "本模板专为生成式AI产品经理量身定制，突出展示您在AI产品规划、大模型技术理解、用户需求洞察及跨团队协作方面的卓越能力。通过清晰的项目案例和数据支撑，帮助您在激烈的AI人才竞争中脱颖而出，展现您将前沿AI技术转化为实际产品价值的专业素养。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-shengchengshi-ai-chanpinjingli-chuangxinli-jishu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI产品规划与落地能力",
+    "强化大模型、AIGC等技术理解",
+    "优化项目经验展示，量化成果",
+    "强调数据驱动与用户洞察",
+    "适应生成式AI领域最新趋势"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AI产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1473.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "在校期间学术表现优异，综合素质突出。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等奖学金",
+        "issuer": "清华大学",
+        "description": "基于学业成绩和综合表现获得校级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "PRD撰写",
+          "产品生命周期管理"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "生成式AI",
+          "大模型",
+          "NLP",
+          "机器学习",
+          "深度学习"
+        ],
+        "category": "AI/ML技术"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "数据可视化",
+          "A/B测试",
+          "指标体系构建"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "项目协调",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure",
+          "Jira",
+          "Confluence",
+          "Google Analytics"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深产品经理，专注于生成式AI领域的产品规划、设计与落地。具备从0到1构建AI产品全生命周期的经验，擅长将复杂技术转化为用户价值，推动业务增长。精通AI模型理解、数据飞轮构建及用户体验设计，致力于通过创新AI解决方案赋能企业，实现产品与技术的双轮驱动。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等核心课程。</li><li>参与多项国家级科研项目，在<strong>核心期刊</strong>发表论文<strong>2篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>一等奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导设计并落地<strong>基于大模型的个性化内容推荐系统</strong>，使用户点击率提升<strong>15%</strong>，日均使用时长增加<strong>10%</strong>。</li><li>负责<strong>AIGC</strong>（<strong>AI Generated Content</strong>）内容创作工具的产品规划与迭代，从用户需求出发，引入<strong>Diffusion Model</strong>和<strong>Transformer</strong>架构，实现图片、文本、视频的智能生成，上线后<strong>3个月内</strong>吸引<strong>100万+</strong>创作者，内容生产效率提升<strong>40%</strong>。</li><li>构建并优化<strong>数据飞轮机制</strong>，通过用户反馈和行为数据持续优化AI模型，确保产品迭代的科学性和高效性，将模型准确率从<strong>85%</strong>提升至<strong>92%</strong>。</li><li>管理跨职能团队，包括AI算法工程师、前端工程师、后端工程师和设计师，确保项目按时高质量交付，完成<strong>5个</strong>核心版本迭代。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>AI智能客服</strong>系统产品设计与功能优化，通过引入<strong>NLP</strong>（<strong>自然语言处理</strong>）技术，识别用户意图并提供精准回复，使用户问题解决率从<strong>70%</strong>提升至<strong>85%</strong>，人工客服压力降低<strong>20%</strong>。</li><li>主导用户调研与竞品分析，撰写产品需求文档（PRD）和用户故事，规划<strong>AI产品路线图</strong>，为团队提供清晰的方向指引。</li><li>与研发团队紧密协作，推动产品从概念到上线全过程，确保产品质量与用户体验，成功上线<strong>2个</strong>核心功能模块。</li><li>监控产品核心数据指标，如用户活跃度、留存率、转化率等，发现并解决产品问题，累计优化<strong>10+</strong>个用户体验痛点。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "智能编程助手（个人项目）",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>背景：针对程序员在开发过程中频繁查阅文档、编写重复代码的问题，设计并开发一款基于<strong>GPT-3</strong>模型的智能编程助手。</li><li>技术实现：利用<strong>Python</strong>和<strong>PyTorch</strong>构建核心AI模型，实现代码自动补全、错误检测、文档查询等功能。</li><li>成果：在GitHub上开源，获得<strong>500+ Star</strong>，用户反馈代码编写效率提升<strong>30%</strong>，有效降低开发难度。</li><li>价值：锻炼了从需求分析、技术选型到实际开发的<strong>AI产品落地</strong>能力。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "PMP国际项目管理师认证",
+        "issuer": "PMI",
+        "description": "获得国际认可的项目管理专业资质认证。"
+      },
+      {
+        "date": "2021-01",
+        "name": "高级数据分析师认证",
+        "issuer": "CDA数据分析师认证",
+        "description": "掌握高级数据分析方法与工具，具备数据驱动决策能力。"
+      }
+    ]
+  }
+}

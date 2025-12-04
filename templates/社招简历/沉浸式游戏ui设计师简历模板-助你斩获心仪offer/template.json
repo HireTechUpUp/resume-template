@@ -1,0 +1,148 @@
+{
+  "id": "1081",
+  "title": "沉浸式游戏UI设计师简历模板：助你斩获心仪Offer",
+  "description": "本游戏UI设计师简历模板专为追求卓越的游戏UI/UX设计师量身打造。模板设计注重视觉表现力与用户体验，排版简洁大方，突出您的设计作品集、项目经验和专业技能。无论您是资深设计师还是初入行业的新秀，本模板都能助您在众多求职者中脱颖而出，获得游戏公司的青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-youxi-ui-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "高度可定制化，适应不同风格作品集",
+    "突出设计技能与工具掌握",
+    "优化项目经验展示，强调成果与贡献",
+    "适配游戏行业招聘偏好",
+    "简洁专业，易于HR快速筛选"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏UI设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1081.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "网易游戏年度优秀设计师",
+        "issuer": "网易游戏",
+        "description": "表彰在《XX手游》UI设计项目中的杰出贡献，显著提升了用户体验和游戏DAU。"
+      },
+      {
+        "date": "2020-07",
+        "title": "腾讯游戏设计创新奖",
+        "issuer": "腾讯游戏",
+        "description": "因在《XX休闲游戏》UI风格创新方面的突出表现而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe After Effects",
+          "Spline"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "游戏UI设计",
+          "交互设计",
+          "用户体验（UX）",
+          "动效设计",
+          "设计系统"
+        ],
+        "category": "UI/UX设计"
+      },
+      {
+        "items": [
+          "Unity UGUI",
+          "Unreal Engine UI",
+          "Spine",
+          "Cocos Creator"
+        ],
+        "category": "游戏引擎与工具"
+      },
+      {
+        "items": [
+          "设计心理学",
+          "人机工程学",
+          "可用性测试",
+          "设计规范制定",
+          "用户研究"
+        ],
+        "category": "设计理论与方法"
+      }
+    ],
+    "summary": "资深游戏UI设计师，拥有<strong>5年</strong>以上游戏UI设计、用户体验和交互设计经验。精通多款主流设计软件，擅长将复杂的游戏系统转化为直观、美观的用户界面。在<strong>多款成功游戏项目</strong>中负责UI视觉风格定义、界面原型设计及动效实现，有效提升用户满意度和游戏沉浸感。致力于通过创新设计驱动产品价值，追求卓越的视觉呈现与用户体验的完美结合。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国美术学院",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修数字媒体艺术、交互设计、游戏设计原理等课程。</li><li>深入研究<strong>用户体验（UX）设计</strong>、人机交互、视觉传达等领域，奠定扎实理论基础。</li><li>参与多项<strong>跨学科设计项目</strong>，培养团队协作与创新思维能力。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习产品设计、人机工程学、设计心理学等知识，为用户界面设计打下坚实基础。</li><li>多次获得<strong>学业奖学金</strong>，积极参与校内外设计竞赛并获奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏UI设计师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多款<strong>大型MMORPG</strong>及<strong>休闲竞技手游</strong>的整体UI设计与视觉风格定义，主导从概念到落地的全流程UI美术产出。</li><li>主导设计并优化核心战斗UI、系统功能UI、社交UI等多模块界面，通过迭代优化使<strong>用户操作流畅度提升15%</strong>，显著减少用户学习成本。</li><li>协同产品、程序团队，将复杂的游戏系统（如技能树、装备强化、交易系统）转化为直观易懂的界面，提升用户体验，<strong>用户满意度调研得分提高8%</strong>。</li><li>负责UI动效及特效设计与实现，增强界面交互反馈和视觉表现力，提升游戏沉浸感。</li><li>建立并维护UI设计规范和资源库，确保多平台、多分辨率下的<strong>UI一致性达95%以上</strong>，有效提升开发效率。</li><li>参与<strong>跨部门协作</strong>，进行用户测试与反馈收集，根据数据分析持续优化UI设计。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏UI设计师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>3款</strong>休闲手游及<strong>1款</strong>中度RPG手游的UI设计工作，包括界面布局、图标、按钮、字体等视觉元素设计。</li><li>根据项目需求和用户反馈，进行UI界面迭代与优化，协助提升游戏的用户留存率。</li><li>配合主设计师完成UI设计稿的绘制、切图输出及资源规范整理，确保资源交付的准确性与及时性。</li><li>与程序团队紧密合作，解决UI在不同分辨率和设备上的适配问题，确保UI效果的<strong>高度还原</strong>。</li><li>积极学习行业前沿设计趋势和技术，将创新元素融入设计中，提升作品的视觉吸引力。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《星际探险》UI设计与交互优化",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有科幻题材MMORPG游戏UI普遍存在的复杂性与操作不便问题，自主设计一套更具未来感且用户友好的UI系统。</li><li><strong>个人角色：</strong>独立完成产品分析、竞品研究、用户画像定义、UI视觉风格设定、原型设计、高保真界面绘制及动效演示。</li><li><strong>项目价值：</strong>设计了一套模块化、可扩展的UI方案，包含主界面、背包、任务系统、技能树、社交界面等核心模块。</li><li><strong>核心成果：</strong></li><ul><li>设计并实现游戏内<strong>HUD（平视显示器）</strong>，提升信息传递效率<strong>20%</strong>。</li><li>优化背包管理系统，采用智能分类与快速搜索功能，预估操作效率提升<strong>30%</strong>。</li><li>运用<strong>Figma</strong>、<strong>Unity UGUI</strong>进行原型与高保真制作，并使用<strong>After Effects</strong>制作关键动效，展现流畅的交互体验。</li><li>项目成果获得行业社群内<strong>高度评价</strong>，被认为是简洁与美学兼备的优秀范例。</li></ul></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "用户体验设计师（CXD）认证",
+        "issuer": "国际交互设计协会（IxDA）",
+        "description": "高级认证，证明在用户体验设计领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2018-09",
+        "name": "Adobe认证专家（ACE）- Photoshop",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Adobe Photoshop软件的高级功能和应用。"
+      }
+    ]
+  }
+}

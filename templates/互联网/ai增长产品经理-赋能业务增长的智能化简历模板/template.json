@@ -1,0 +1,165 @@
+{
+  "id": "1509",
+  "title": "AI增长产品经理：赋能业务增长的智能化简历模板",
+  "description": "本简历模板专为AI增长产品经理量身定制，突出展示您在人工智能、数据分析和增长策略方面的专业能力。模板设计简洁现代，重点突出项目成果和数据支撑，助力您在激烈的市场竞争中脱颖而出，获得心仪的AI增长产品经理职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-ai-zengzhang-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "产品经理类",
+  "features": [
+    "AI/数据能力突出模块",
+    "增长案例量化呈现",
+    "项目经验重点展现",
+    "适应AI行业最新趋势",
+    "专业排版，易于阅读"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "互联网",
+    "产品经理简历"
+  ],
+  "primaryTag": "互联网",
+  "position": "AI增长产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1509.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在用户增长项目中的突出贡献和创新成果。"
+      },
+      {
+        "date": "2020-09",
+        "title": "清华大学学业奖学金",
+        "issuer": "清华大学",
+        "description": "连续两次获得校级学业奖学金，表彰优秀的学业表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品生命周期管理",
+          "需求分析",
+          "竞品分析",
+          "产品路线图",
+          "PRD撰写"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "AARRR模型",
+          "A/B测试",
+          "用户增长",
+          "留存优化",
+          "转化率提升"
+        ],
+        "category": "增长策略"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "Google Analytics",
+          "AI产品设计",
+          "机器学习"
+        ],
+        "category": "数据分析与AI"
+      },
+      {
+        "items": [
+          "Scrum",
+          "敏捷开发",
+          "跨团队协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure RP",
+          "Jira",
+          "Confluence",
+          "Mixpanel"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深AI增长产品经理，专注于利用数据驱动和AI技术优化产品增长策略。精通用户行为分析、A/B测试、增长模型搭建及AI产品设计，具备从0到1构建增长体系的经验。擅长跨职能团队协作，通过创新解决方案实现用户增长和商业价值提升。期待在AI领域深耕，助力产品实现爆发式增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据挖掘、产品管理等课程，在校期间多次获得<strong>学业奖学金</strong>。</li><li>参与多项<strong>校级科研项目</strong>，专注于AI算法在用户行为预测中的应用。</li><li>毕业论文主题：<strong>《基于深度学习的用户增长预测模型研究》</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件开发、数据结构、算法设计、操作系统等基础课程，奠定扎实技术基础。</li><li>积极参与<strong>数学建模竞赛</strong>并获得<strong>省级二等奖</strong>，培养了强大的逻辑分析和问题解决能力。</li><li>担任班级学习委员，协助组织多场技术分享会。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级增长产品经理",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责<strong>抖音电商</strong>核心用户增长策略的制定与落地，主导用户获取、激活、留存及变现全链路优化。</li><li>基于大数据分析和用户画像，识别增长机会点，设计并实施了<strong>30+项A/B测试</strong>，累计带来<strong>15%</strong>的新用户增长和<strong>8%</strong>的付费转化率提升。</li><li>引入<strong>AI推荐算法</strong>，优化商品推荐逻辑，使用户点击率提升<strong>12%</strong>，GMV增长<strong>7%</strong>。</li><li>搭建用户分层运营体系，针对不同用户群体设计个性化召回策略，将次日留存率提升<strong>5%</strong>，周活跃用户增长<strong>3%</strong>。</li><li>与数据科学家、工程师紧密协作，推动增长工具平台化建设，提升团队效率<strong>20%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2022-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与<strong>微信小程序生态</strong>增长项目，负责用户拉新与活跃度提升。</li><li>通过数据分析发现用户流失瓶颈，设计并优化了新手引导流程，使新用户完成核心任务的比例提升<strong>10%</strong>。</li><li>负责用户反馈收集与分析，迭代产品功能，累计处理超过<strong>500条</strong>用户建议，并上线<strong>5+个</strong>重要优化版本。</li><li>协助团队完成竞品分析，撰写产品需求文档（PRD），协调UI/UX设计及开发资源，确保项目按时交付。</li><li>积累了扎实的<strong>产品全生命周期管理</strong>经验和跨部门协作能力。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "AI智能问答系统（个人项目）",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li>独立设计并开发了一款基于<strong>LLM（大型语言模型）</strong>的智能问答系统，旨在提供个性化学习辅助。</li><li>负责从需求分析、技术选型（Python, TensorFlow, Flask）到模型训练、部署的全过程。</li><li>通过<strong>RAG（检索增强生成）</strong>技术优化问答准确性，并在<strong>1000条</strong>测试数据上实现了<strong>90%</strong>的准确率。</li><li>实现了用户历史对话记录存储与分析功能，为后续个性化推荐打下基础。</li><li>项目开源并获得<strong>50+</strong>星，证明了良好的代码质量和实用性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "用户行为预测模型优化（学术项目）",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>参与校级科研项目，负责基于<strong>深度学习</strong>的用户行为预测模型优化工作。</li><li>收集并清洗<strong>10万+条</strong>用户行为数据，构建特征工程。</li><li>尝试多种神经网络结构（如LSTM, Transformer），将预测准确率从<strong>75%</strong>提升至<strong>88%</strong>。</li><li>撰写研究报告，并在<strong>CCF C类会议</strong>上发表论文一篇。</li><li>提升了在复杂数据处理、模型优化和学术研究方面的能力。</li></ul>",
+        "organization": "清华大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-01",
+        "name": "产品经理国际资格认证(NPDP)",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "国际认可的产品管理专业资格认证。"
+      },
+      {
+        "date": "2021-08",
+        "name": "Google Analytics Individual Qualification (GAIQ)",
+        "issuer": "Google",
+        "description": "证明在Google Analytics数据分析工具方面的专业能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "2669",
+  "title": "精工细作：焊工岗位专业机械类简历模板",
+  "description": "本模板专为焊工及相关机械类岗位设计，突出工作技能、项目经验和安全意识。版面简洁、专业，重点强调持证上岗、焊接技术特长和实际操作能力。适合有经验的焊工或机械制造领域的技术工人使用，帮助您在众多求职者中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-han-gong-gang-wei-zhuanye-jixie-lei-jianli-muban-preview.jpg",
+  "category": "机械制造",
+  "features": [
+    "突出技能证书与资质",
+    "强化项目经验与成果展示",
+    "强调安全生产意识",
+    "专业排版，易于HR快速浏览",
+    "适配各类焊接技术（电焊、氩弧焊等）"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "焊工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2669.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "优秀员工",
+        "issuer": "上海重型机械有限公司",
+        "description": "表彰在焊接质量和效率方面的突出贡献。"
+      },
+      {
+        "date": "2017-05",
+        "title": "焊接技能竞赛二等奖",
+        "issuer": "上海市高级技工学校",
+        "description": "在校级焊接技能竞赛中展现出扎实的理论基础和实践操作能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "TIG (钨极氩弧焊)",
+          "MIG/MAG (熔化极惰性/活性气体保护焊)",
+          "SMAW (焊条电弧焊)",
+          "气体保护焊"
+        ],
+        "category": "焊接技术"
+      },
+      {
+        "items": [
+          "不锈钢",
+          "碳钢",
+          "铝合金",
+          "铸铁"
+        ],
+        "category": "焊接材料"
+      },
+      {
+        "items": [
+          "焊机操作",
+          "切割设备",
+          "焊接机器人辅助",
+          "设备日常保养"
+        ],
+        "category": "设备操作与维护"
+      },
+      {
+        "items": [
+          "焊接缺陷分析与预防",
+          "焊接检验",
+          "安全操作规范",
+          "5S管理"
+        ],
+        "category": "质量与安全"
+      }
+    ],
+    "summary": "资深焊工，具备<strong>5年以上</strong>各类焊接操作经验，精通<strong>TIG、MIG、MAG</strong>等多种焊接技术，擅长处理<strong>不锈钢、碳钢、铝合金</strong>等多种材料。熟悉焊接规范和安全操作流程，能够独立完成复杂结构件的焊接任务。注重焊接质量和效率，致力于通过精湛的技艺，确保产品达到最高标准，为团队和项目贡献核心价值。",
+    "education": [
+      {
+        "major": "焊接技术与自动化",
+        "degree": "中级技工",
+        "school": "上海市高级技工学校",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习了<strong>焊接原理、焊接工艺、焊接设备操作</strong>及<strong>焊接质量检测</strong>等专业知识。</li><li>掌握了<strong>TIG、MIG、MAG、SMAW</strong>等多种焊接方法，并在实训中进行了大量操作练习。</li><li>多次参与校内焊接技能竞赛，获得<strong>优秀奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级焊工",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责大型机械设备结构件的<strong>TIG、MIG、MAG</strong>焊接工作，包括<strong>高压容器、重型钢结构</strong>等关键部件，确保焊接质量符合<strong>ISO 9606</strong>国际标准。</li><li>独立完成复杂管路系统及异形结构件的焊接任务，通过精细化操作，将焊缝缺陷率降低了<strong>10%</strong>，提升了整体生产效率。</li><li>参与新焊接工艺的试验与优化，成功导入<strong>脉冲MIG焊接技术</strong>，将特定产品的焊接时间缩短了<strong>15%</strong>，同时减少了材料变形。</li><li>对焊接设备进行日常维护和故障排除，确保设备正常运行，有效降低了设备停机时间<strong>8%</strong>。</li><li>指导新入职焊工进行技能培训和安全规范学习，提升团队整体焊接水平和安全意识。</li></ul>",
+        "organization": "上海重型机械有限公司"
+      },
+      {
+        "type": "work",
+        "title": "焊工",
+        "endDate": "2020-02",
+        "startDate": "2018-08",
+        "description": "<ul><li>主要负责<strong>碳钢和不锈钢</strong>产品的<strong>SMAW和TIG</strong>焊接，包括结构件和管道的组对与焊接。</li><li>严格按照图纸和工艺要求进行操作，确保焊接尺寸精度和外观质量，产品一次合格率达到<strong>95%</strong>以上。</li><li>参与车间<strong>5S管理</strong>活动，优化工位布局，提高了工作效率和安全性。</li><li>学习并掌握了常用的焊接测量工具使用，如游标卡尺、角度尺等，确保焊缝符合技术规范。</li></ul>",
+        "organization": "江苏精密制造有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-06",
+        "name": "高级焊工证",
+        "issuer": "国家职业技能鉴定中心",
+        "description": "国家认可的高级职业技能等级证书。"
+      },
+      {
+        "date": "2021-03",
+        "name": "特种设备作业人员证（焊接）",
+        "issuer": "特种设备安全监督管理部门",
+        "description": "具备从事特种设备焊接作业的资质。"
+      }
+    ]
+  }
+}

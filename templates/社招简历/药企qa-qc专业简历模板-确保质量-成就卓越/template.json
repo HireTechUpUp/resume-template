@@ -1,0 +1,142 @@
+{
+  "id": "1530",
+  "title": "药企QA/QC专业简历模板：确保质量，成就卓越",
+  "description": "本QA/QC简历模板专为医药行业质量保证/质量控制专业人士设计。深入理解药企对产品质量的严苛要求，模板结构清晰，重点突出，助您有效展示质量管理、合规性、风险控制及问题解决能力。确保产品符合质量标准是药企的生命线，此模板将助您在众多求职者中脱颖而出，彰显您在维护药品安全与有效性方面的核心价值。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-yao-qi-qa-qc-zhuanye-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出质量管理体系（QMS）经验",
+    "强调合规性与法规知识（GMP, GCP等）",
+    "展示风险评估与控制能力",
+    "优化项目质量改进成果",
+    "量化质量审计与检验经验"
+  ],
+  "tags": [
+    "医疗行业",
+    "工学类",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "质量保证/质量控制（QA/QC）",
+  "experience": "未指定",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1530.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "华海药业",
+        "description": "表彰在质量体系建设和风险管理方面的突出贡献。"
+      },
+      {
+        "date": "2022-06",
+        "title": "质量管理创新奖",
+        "issuer": "华海药业",
+        "description": "因在引入先进质量控制技术方面取得显著成效而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "GMP",
+          "GLP",
+          "GSP",
+          "ICH",
+          "ISO9001"
+        ],
+        "category": "质量管理体系"
+      },
+      {
+        "items": [
+          "偏差管理",
+          "CAPA",
+          "OOS",
+          "OOT",
+          "风险管理",
+          "内外部审计"
+        ],
+        "category": "质量工具与方法"
+      },
+      {
+        "items": [
+          "HPLC",
+          "GC",
+          "UV",
+          "IR",
+          "ICP-MS",
+          "微生物检测"
+        ],
+        "category": "分析检测技术"
+      },
+      {
+        "items": [
+          "中国药典",
+          "美国药典",
+          "欧盟药典",
+          "FDA法规",
+          "NMPA法规"
+        ],
+        "category": "法规与标准"
+      },
+      {
+        "items": [
+          "LIMS",
+          "SAP QM",
+          "Office Suite"
+        ],
+        "category": "软件与应用"
+      }
+    ],
+    "summary": "资深质量保证/质量控制（QA/QC）专业人士，在制药行业拥有<strong>5年</strong>以上丰富经验。精通GMP、GLP、GSP等质量管理体系，擅长质量体系建立、内外部审计、偏差处理及CAPA管理。致力于确保产品符合最高质量标准，通过优化流程和风险管理，持续提升产品质量和生产效率，为企业创造卓越价值。",
+    "education": [
+      {
+        "major": "药学",
+        "degree": "硕士",
+        "school": "中国药科大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修药物分析、药物化学、药事管理等核心课程，奠定坚实专业基础。</li><li>参与“新型药物制剂质量控制方法研究”科研项目，负责实验设计、数据采集与分析，发表<strong>SCI论文1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "质量保证（QA）经理",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>全面负责公司质量保证体系的建立、维护与持续改进，确保符合<strong>GMP/GLP/GSP</strong>等行业法规要求，成功通过<strong>3次</strong>国家药监局飞行检查及<strong>2次</strong>国际认证。</li><li>主导偏差调查、CAPA（纠正预防措施）管理，有效降低产品不合格率<strong>15%</strong>，提升生产过程稳定性。</li><li>组织内外部审计，包括供应商审计和客户审计，识别并推动改进，确保供应链质量<strong>99%</strong>可控。</li><li>负责质量管理体系文件（SOP、批记录等）的起草、修订与审核，确保文件体系的合规性与可操作性，提升文件管理效率<strong>20%</strong>。</li><li>提供质量相关培训，提升全员质量意识和操作规范性，培训覆盖率达<strong>100%</strong>。</li></ul>",
+        "organization": "华海药业"
+      },
+      {
+        "type": "work",
+        "title": "质量控制（QC）工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责原辅料、中间体、成品及稳定性样品的检验工作，熟练操作HPLC、GC、UV等精密分析仪器，确保检验结果的准确性与可靠性，检验准确率达<strong>99.5%</strong>。</li><li>参与检验方法验证与确认，协助建立新的检验方法<strong>5项</strong>，提升检验效率<strong>10%</strong>。</li><li>严格执行检验操作规程，对检验数据进行记录、整理与分析，及时发现并上报异常情况。</li><li>维护实验室设备，确保设备处于良好运行状态，并协助进行设备校准与验证。</li><li>协助处理实验室偏差和异常情况，参与原因分析及纠正预防措施的制定。</li></ul>",
+        "organization": "上海医药集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-09",
+        "name": "国家注册质量工程师",
+        "issuer": "中国质量协会",
+        "description": "证明具备专业的质量管理理论知识和实践能力。"
+      },
+      {
+        "date": "2019-11",
+        "name": "GMP内审员证书",
+        "issuer": "中国食品药品检定研究院",
+        "description": "获得进行药品生产质量管理规范内部审计的资格。"
+      }
+    ]
+  }
+}

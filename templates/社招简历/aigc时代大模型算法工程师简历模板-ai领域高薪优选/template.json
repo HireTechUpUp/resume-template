@@ -1,0 +1,169 @@
+{
+  "id": "2526",
+  "title": "AIGC时代大模型算法工程师简历模板：AI领域高薪优选",
+  "description": "本模板专为大模型算法工程师量身定制，深度契合AI和大数据领域前沿技术岗位需求。设计简洁专业，突出算法能力、项目经验和创新思维，助力您在激烈的AI人才竞争中脱颖而出，获得心仪的高薪职位。适用于AI算法、机器学习、深度学习等相关方向的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-ai-da-mo-xing-suan-fa-gong-cheng-shi-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "AI算法核心能力突出展示",
+    "项目经验与技术栈深度匹配",
+    "创新思维与研究成果重点呈现",
+    "数据驱动的量化成就表达",
+    "适应大模型、深度学习领域最新趋势"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI助手开发",
+    "程序员简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "大模型算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2526.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业、科研及社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "表彰学习成绩优异、综合表现突出的学生。"
+      },
+      {
+        "date": "2017-11",
+        "title": "全国大学生程序设计竞赛二等奖",
+        "issuer": "中国计算机学会",
+        "description": "在全国性编程竞赛中取得优异成绩，展现扎实的编程能力和算法功底。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "JAX"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Transformer",
+          "Diffusion Models",
+          "LLM Fine-tuning",
+          "Prompt Engineering",
+          "RAG"
+        ],
+        "category": "大模型技术"
+      },
+      {
+        "items": [
+          "DeepSpeed",
+          "Megatron-LM",
+          "Horovod",
+          "PyTorch DDP"
+        ],
+        "category": "分布式训练"
+      },
+      {
+        "items": [
+          "ONNX",
+          "TensorRT",
+          "模型量化",
+          "模型剪枝",
+          "模型蒸馏"
+        ],
+        "category": "模型优化与部署"
+      },
+      {
+        "items": [
+          "AWS",
+          "Kubernetes",
+          "Docker",
+          "Git"
+        ],
+        "category": "云平台与工具"
+      }
+    ],
+    "summary": "资深��模型算法工程师，在深度学习、自然语言处理和大规模模型训练与优化方面拥有五年以上经验。精通Transformer架构、扩散模型等前沿技术，具备从模型设计、训练、部署到性能优化的全栈能力。致力于通过创新算法解决复杂业务挑战，曾成功将模型推理速度提升<strong>30%</strong>，并有效降低<strong>20%</strong>的运营成本。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修深度学习、自然语言处理、机器学习、计算机视觉等课程。</li><li>参与多项国家级科研项目，在<strong>核心期刊</strong>发表论文<strong>1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习数据结构、算法、操作系统、计算机网络等基础知识。</li><li>积极参与各类编程竞赛，获得<strong>全国大学生程序设计竞赛二等奖</strong>。</li><li>担任班级学习委员，协助组织多场学术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级大模型算法工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心AI产品线的大模型研发与优化，主导<strong>GPT系列模型</strong>、<strong>扩散模型</strong>在内容生成、智能客服等业务场景的应用。</li><li>负责模型架构设计、预训练、微调及蒸馏等工作，成功将模型在特定任务上的<strong>准确率提升8%</strong>，并<strong>降低推理延迟15%</strong>。</li><li><p>构建并优化大规模模型训练基础设施，引入<strong>混合精度训练</strong>和<strong>分布式训练策略</strong>，使模型训练效率提高<strong>25%</strong>，计算资源利用率提升<strong>20%</strong>。</p></li><li><p>与产品团队紧密协作，将算法能力落地为用户可见的功能，显著提升用户体验，例如在某内容推荐系统中，其模型优化使得用户点击率增加<strong>10%</strong>。</p></li><li><p>负责大模型部署与线上性能监控，通过模型压缩（如<strong>剪枝、量化</strong>）技术，将模型体积<strong>缩小30%</strong>，同时保持性能稳定。</p></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于Transformer的中文文本摘要系统",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li><p><strong>项目背景：</strong>针对新闻资讯平台海量文本内容，提升用户阅读效率，实现自动生成高质量摘要。</p></li><li><p><strong>个人角色：</strong>核心算法工程师，负责模型选型、数据处理、模型训练与优化。</p></li><li><p><strong>技术栈：</strong>Python, PyTorch, Hugging Face Transformers, SentencePiece, BLEU, ROUGE。</p></li><li><p><strong>主要工作：</strong></p><ul><li><p>调研并选择<strong>BART模型</strong>作为基准模型，针对中文特点进行预训练语料清洗与扩充。</p></li><li><p>设计并实现<strong>多任务学习策略</strong>，融合摘要生成与关键词抽取任务，提升摘要质量。</p></li><li><p>在<strong>百万级新闻数据集</strong>上进行模型训练，采用<strong>梯度累积</strong>和<strong>混合精度训练</strong>，有效利用计算资源。</p></li><li><p>通过<strong>束搜索（Beam Search）</strong>和<strong>长度惩罚机制</strong>优化解码策略，提高摘要连贯性和信息完整性。</p></li></ul></li><li><p><strong>项目成果：</strong></p><ul><li><p>系统上线后，摘要的<strong>ROUGE-1分数提升4.5%</strong>，ROUGE-L分数提升<strong>3.8%</strong>，摘要质量达到业界领先水平。</p></li><li><p>有效提升用户阅读效率，用户对摘要的点击率增加<strong>12%</strong>，用户满意度调查中，摘要质量评分提升<strong>0.5分</strong>（满分5分）。</p></li></ul></li></ul>",
+        "organization": "字节跳动（内部项目）"
+      },
+      {
+        "type": "project",
+        "title": "多模态大模型预训练框架搭建",
+        "endDate": "2022-11",
+        "startDate": "2022-03",
+        "description": "<ul><li><p><strong>项目背景：</strong>应对日益增长的多模态内容处理需求，构建一个统一的、可扩展的多模态大模型训练框架。</p></li><li><p><strong>个人角色：</strong>核心开发工程师，负责框架设计、模块实现及性能优化。</p></li><li><p><strong>技术栈：</strong>PyTorch, DeepSpeed, Megatron-LM, FFMPEG, OpenCV, Kubernetes。</p></li><li><p><strong>主要工作：</strong></p><ul><li><p>设计并实现<strong>数据并行与模型并行结合</strong>的分布式训练策略，支持<strong>千亿级参数模型</strong>的训练。</p></li><li><p>开发<strong>统一的多模态数据加载与预处理模块</strong>，支持图像、视频、文本等多种数据格式的融合与对齐。</p></li><li><p>集成<strong>DeepSpeed</strong>和<strong>Megatron-LM</strong>等高性能训练库，优化内存管理和通信效率。</p></li><li><p>构建<strong>自动化模型Checkpoint与恢复机制</strong>，确保长时间训练的鲁棒性。</p></li></ul></li><li><p><strong>项目成果：</strong></p><ul><li><p>成功搭建支持<strong>万亿级数据</strong>、<strong>千亿级参数</strong>的多模态大模型预训练框架，训练效率相比传统框架提升<strong>30%</strong>。</p></li><li><p>框架支持多种Transformer变体和多模态融合模块，为后续多个AI产品的多模态能力提供了坚实基础，加速了<strong>3个新产品</strong>的研发周期。</p></li><li><p>显著降低了模型训练过程中的<strong>内存占用25%</strong>，提升了GPU利用率。</p></li></ul></li></ul>",
+        "organization": "字节跳动（内部项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "深度学习工程师认证",
+        "issuer": "NVIDIA DLI",
+        "description": "掌握深度学习基础，包括模型训练、优化和部署。"
+      },
+      {
+        "date": "2022-09",
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS平台上设计、实现、部署和维护机器学习解决方案的专业能力。"
+      }
+    ]
+  }
+}

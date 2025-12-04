@@ -1,0 +1,144 @@
+{
+  "id": "294",
+  "title": "应届大学生求职简历表格模板：清晰、专业、高效的求职利器",
+  "description": "专为应届大学生量身定制的求职简历表格模板。本模板采用清晰的表格化布局，结构简洁明了，信息呈现高效有序，帮助大学生快速填写个人信息、教育背景、实习经历、项目经验和技能特长。其专业的设计风格，让您的简历在众多求职者中脱颖而出，是您迈向职场的第一步的理想选择。适用于各类求职场景，助您轻松应对校招和社招。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-yingjie-daxuesheng-qiuzhi-jianli-biaoge-moban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "表格化布局，信息一目了然",
+    "内容模块清晰，填写便捷高效",
+    "专业设计风格，提升简历质感",
+    "高度可编辑，支持个性化定制",
+    "适用于多种求职场景，通用性强"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生",
+  "experience": "应届生",
+  "industry": "不限行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/294.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "优秀学生奖学金",
+        "issuer": "清华大学",
+        "description": "表彰在学业和综合表现上的突出成就，成绩排名专业前<strong>10%</strong>。"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀学生干部",
+        "issuer": "校学生会",
+        "description": "表彰在学生会工作中积极奉献、表现突出的干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "C"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Vue.js"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "VS Code"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "Microsoft Office",
+          "Photoshop",
+          "Premiere"
+        ],
+        "category": "软件应用"
+      }
+    ],
+    "summary": "作为一名积极上进的应届毕业生，UP简历 小U在校期间积极参与各项实践活动，掌握了扎实的专业知识与实践技能。具备出色的学习能力、团队协作精神和解决问题的能力，渴望在挑战中不断成长。期待将所学知识和技能应用于实际工作，为贵公司贡献力量，并实现个人职业价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>等核心课程。</li><li>获得“<strong>优秀学生奖学金</strong>”<strong>2</strong>次，成绩排名专业前<strong>10%</strong>。</li><li>积极参与学院各项学术交流活动，拓展计算机前沿知识视野。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能问答系统开发",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责基于<strong>Python</strong>和<strong>自然语言处理（NLP）技术</strong>，设计并开发了一款能够理解用户提问并给出准确回答的智能问答系统。</li><li>通过构建<strong>知识图谱</strong>和<strong>相似度匹配算法</strong>，系统回答准确率达到<strong>85%</strong>以上。</li><li>优化了数据预处理流程，将处理时间缩短了<strong>30%</strong>，提升了系统响应速度。</li><li>独立完成了系统的前后端开发与部署，提升了全栈开发能力。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "宣传部干事",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责校学生会各项活动的海报设计、宣传文案撰写及推广工作，共计完成<strong>20</strong>余场大型活动的线上线下宣传。</li><li>参与策划并组织了“<strong>迎新晚会</strong>”、“<strong>校园文化节</strong>”等大型活动，确保活动顺利进行，累计吸引超过<strong>5000</strong>名师生参与。</li><li>熟练运用<strong>Photoshop</strong>、<strong>Premiere</strong>等工具进行图片和视频编辑，提升了视觉传达能力。</li><li>有效提升了部门宣传材料的制作效率<strong>15%</strong>，并获得了“<strong>优秀学生干部</strong>”称号。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "编程竞赛志愿者",
+        "endDate": "2022-10",
+        "startDate": "2022-10",
+        "description": "<ul><li>协助组织和协调<strong>ACM/ICPC区域赛</strong>的现场工作，包括设备调试、场地布置和选手引导等。</li><li>负责解决比赛过程中出现的紧急技术问题，确保比赛顺利进行，服务了超过<strong>100</strong>支参赛队伍。</li><li>高效的问题解决能力和团队协作精神得到了赛事组委会的高度认可。</li></ul>",
+        "organization": "ACM/ICPC区域赛"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩优秀，具备良好的英语听、说、读、写能力。"
+      },
+      {
+        "date": "2021-09",
+        "name": "全国计算机等级考试二级 C语言",
+        "issuer": "教育部考试中心",
+        "description": "掌握扎实的C语言编程基础和程序设计能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "900",
+  "title": "AIGC游戏资产设计师专属简历模板：创意与技术融合，助您脱颖而出",
+  "description": "本模板专为AIGC游戏资产设计师量身定制，融合了最新的AIGC技术应用与游戏设计理念。版面设计突出创意作品展示，强调AI工具使用能力和项目成果。适用于希望在游戏行业中利用AIGC技术，打造创新游戏资产的专业人士，帮助您清晰展示技术实力与艺术才华，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-aigc-youxi-zichan-shejishi-zhuan%20Shu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC工具应用能力，如Midjourney、Stable Diffusion",
+    "强化游戏资产设计作品集展示区域",
+    "强调跨学科（设计+AI）融合优势",
+    "简洁专业的设计风格，适应游戏行业审美",
+    "易于编辑和个性化定制"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历",
+    "游戏行业",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AIGC游戏资产设计师",
+  "experience": "未指定",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/900.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯互娱“年度杰出贡献奖”",
+        "issuer": "腾讯互娱",
+        "description": "表彰在AIGC资产管线优化及技术创新方面的显著贡献。"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家奖学金",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学术研究和综合表现方面的卓越成就。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Diffusion Model",
+          "GAN",
+          "NeRF",
+          "ControlNet",
+          "3DGS"
+        ],
+        "category": "AIGC技术"
+      },
+      {
+        "items": [
+          "Maya",
+          "ZBrush",
+          "Substance Painter",
+          "Substance Designer",
+          "Blender"
+        ],
+        "category": "3D美术软件"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity",
+          "渲染管线优化"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Python",
+          "Mel Script",
+          "C#",
+          "数据处理"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "PBR材质",
+          "资产管线",
+          "角色建模",
+          "场景构建",
+          "动画制作"
+        ],
+        "category": "设计与制作"
+      }
+    ],
+    "summary": "资深AIGC游戏资产设计师，在人工智能生成内容领域拥有超过5年的实践经验。擅长利用前沿AI技术大规模生产高质量游戏美术资产，精通3D建模、材质渲染与PBR流程。具备丰富的项目管理和跨团队协作经验，曾主导多个百万级用户量级项目的资产管线优化，有效提升内容生产效率和美术表现力。致力于将创新AI技术与游戏艺术深度融合，打造沉浸式虚拟体验。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修数字媒体理论、游戏设计与开发、虚拟现实技术、人工智能艺术等课程。</li><li>深入研究AIGC在游戏美术领域的应用，完成了关于“基于GAN的三维模型自动生成”的毕业论文。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>国家奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "动画艺术",
+        "degree": "学士",
+        "school": "北京电影学院",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习动画原理、角色设计、场景构建、故事板创作以及三维动画制作流程。</li><li>熟练掌握Maya、ZBrush、Substance Painter等主流美术软件。</li><li>参与多个学生动画短片制作，其中作品<strong>《光影之间》</strong>入围<strong>“北京大学生电影节”</strong>动画单元。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AIGC游戏资产设计师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导构建并优化<strong>AIGC游戏资产生产管线</strong>，将模型、纹理、动画的生成效率提升<strong>40%</strong>，缩短了内容迭代周期。</li><li>负责基于<strong>Diffusion Model</strong>和<strong>GAN</strong>等技术研发<strong>AI生成PBR材质</strong>和<strong>环境资产</strong>，累计生成超过<strong>10000+</strong>高质量游戏素材，大幅降低美术成本。</li><li>与AI算法团队紧密协作，参与设计<strong>AI工具</strong>及<strong>插件</strong>，提升美术团队的工作效率达<strong>35%</strong>，并支持定制化需求。</li><li>在大型MMORPG项目中，利用AIGC技术实现场景物件和道具的<strong>程序化生成</strong>，丰富世界细节，同时确保美术风格统一性。</li><li>组织并实施内部AIGC技术培训，赋能美术师掌握新工具，团队整体<strong>AIGC应用能力</strong>提升<strong>30%</strong>。</li><li>成功将<strong>AI驱动的角色面部生成系统</strong>集成到生产流程，缩短了角色自定义选项的开发时间<strong>20%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "《元界探索者》AIGC场景生成项目",
+        "endDate": "2023-09",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为核心设计师，负责利用AIGC技术实现<strong>开放世界场景的快速构建</strong>与<strong>细节填充</strong>。</li><li>设计并实现了基于<strong>语义分割</strong>和<strong>风格迁移</strong>的场景元素生成算法，使设计师能够通过简单指令生成多样化的地形、植被和建筑。</li><li>通过该项目，将场景资产的生成速度提升了<strong>60%</strong>，同时保证了美术质量符合项目要求。</li><li>优化了生成资产的LOD策略，确保了游戏运行时的<strong>高性能表现</strong>，平均帧率提升<strong>15%</strong>。</li><li>项目成果在内部技术分享会中获得高度评价，并被推广至其他游戏项目组。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "《未来战场》AI角色服装与道具生成系统",
+        "endDate": "2022-10",
+        "startDate": "2022-03",
+        "description": "<ul><li>参与研发一套<strong>AI驱动的角色服装与道具生成系统</strong>，旨在快速创建多样化的游戏内装备。</li><li>负责与算法工程师协作，定义<strong>数据集标准</strong>和<strong>训练参数</strong>，确保AI模型能生成符合PBR材质规范的资产。</li><li>系统上线后，成功将角色服装和道具的迭代周期缩短了<strong>25%</strong>，设计师可在数小时内生成数千种变体。</li><li>生成的资产在<strong>美术风格一致性</strong>和<strong>细节精度</strong>上均达到项目预期，提升了用户自定义体验。</li></ul>",
+        "organization": "腾讯互娱"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-08",
+        "name": "Autodesk Maya认证专家",
+        "issuer": "Autodesk",
+        "description": "掌握Maya高级建模、动画、渲染技术。"
+      },
+      {
+        "date": "2021-03",
+        "name": "PBR材质工作流认证",
+        "issuer": "Allegorithmic (Adobe)",
+        "description": "精通Substance Painter和Designer的PBR材质创建与应用。"
+      }
+    ]
+  }
+}

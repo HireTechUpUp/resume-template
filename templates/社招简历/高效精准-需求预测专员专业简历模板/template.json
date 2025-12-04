@@ -1,0 +1,131 @@
+{
+  "id": "632",
+  "title": "高效精准：需求预测专员专业简历模板",
+  "description": "本模板专为需求预测专员量身定制，强调数据分析、市场洞察和供应链协同能力。版面设计简洁专业，突出关键成就和量化结果，助您在众多求职者中脱颖而出，迅速获得面试机会。适用于零售、制造、电商等行业的供应链或运营部门。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-xuqiu-yuce-zhuanyuan-zhuan-ye-jian-li-muban-preview.jpg",
+  "category": "运营/供应链类",
+  "features": [
+    "突出数据分析与建模能力",
+    "强调跨部门协作与沟通",
+    "量化预测准确率与业务影响",
+    "优化供应链效率的实践案例",
+    "简洁专业的设计，易于阅读"
+  ],
+  "tags": [
+    "数据分析师",
+    "制造业",
+    "数据分析师",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "需求预测专员",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/632.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "预测建模",
+          "S&OP",
+          "库存优化",
+          "供应链管理"
+        ],
+        "category": "需求预测与规划"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Excel",
+          "Tableau"
+        ],
+        "category": "数据分析与可视化"
+      },
+      {
+        "items": [
+          "时间序列分析",
+          "回归分析",
+          "分类算法",
+          "模型评估"
+        ],
+        "category": "统计与机器学习"
+      },
+      {
+        "items": [
+          "SAP APO (DP)",
+          "Power BI",
+          "SAS",
+          "JMP"
+        ],
+        "category": "软件与工具"
+      },
+      {
+        "items": [
+          "快消品",
+          "零售",
+          "供应链",
+          "市场分析"
+        ],
+        "category": "业务领域"
+      }
+    ],
+    "summary": "资深需求预测专员，具备五年快消品与零售行业经验，精通数据分析、统计建模与供应链优化。擅长运用先进预测工具（如SAP APO、Python）提升预测准确率，优化库存管理，为企业实现显著的成本节约与效率提升。致力于通过精准的需求洞察，驱动业务增长与决策优化。",
+    "education": [
+      {
+        "major": "统计学",
+        "degree": "硕士",
+        "school": "上海财经大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>时间序列分析</strong>、<strong>多元统计分析</strong>、<strong>数据挖掘</strong>、<strong>商务预测</strong>、<strong>供应链管理</strong></li><li>荣获<strong>“优秀毕业生”</strong>称号，并多次获得<strong>校级奖学金</strong></li><li>参与<strong>“基于大数据的人工智能预测模型”</strong>科研项目，负责数据清洗与模型构建，发表相关论文<strong>1篇</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级需求预测专员",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责集团核心产品线的<strong>需求预测</strong>，涵盖<strong>300+ SKU</strong>，通过精细化预测管理，将整体预测准确率（MAPE）提升了<strong>12%</strong>，减少了<strong>15%</strong>的库存积压。</li><li>主导引进并优化<strong>SAP APO DP模块</strong>，结合历史销售数据、市场趋势、促销活动等多元因素，构建<strong>先进预测模型</strong>，实现预测流程自动化与智能化。</li><li>与销售、市场、供应链团队紧密协作，定期进行<strong>S&OP会议</strong>，协调预测与实际销售偏差，确保生产计划与市场需求高度匹配，有效缩短订单交付周期<strong>5天</strong>。</li><li>开发并维护<strong>预测数据报表与仪表盘</strong>，利用<strong>Tableau</strong>进行数据可视化，为管理层提供直观的<strong>决策支持</strong>，提升决策效率<strong>20%</strong>。</li><li>通过深度分析异常销售数据，识别并解决了<strong>3起</strong>重大预测偏差事件，避免了潜在的<strong>数十万</strong>级库存损失。</li></ul>",
+        "organization": "某知名快消品集团"
+      },
+      {
+        "type": "work",
+        "title": "需求预测分析师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>区域门店</strong>的商品<strong>需求预测</strong>，涉及<strong>500+</strong>种商品，运用<strong>时间序列模型</strong>（如ARIMA、指数平滑）提高预测精度，帮助门店降低缺货率<strong>8%</strong>。</li><li>参与<strong>零售供应链优化项目</strong>，通过精准预测指导商品补货策略，优化了<strong>30%</strong>的商品周转效率，降低了<strong>10%</strong>的仓储成本。</li><li>利用<strong>Python</strong>编写自动化脚本，实现数据抓取、清洗与初步分析，将原先<strong>半天</strong>的数据处理工作缩短至<strong>1小时</strong>。</li><li>定期对市场活动、节假日等<strong>外部因素</strong>对需求的影响进行量化分析，并将其纳入预测模型，提升预测的<strong>鲁棒性</strong>。</li><li>与采购部门协作，根据预测结果调整采购计划，有效减少了<strong>5%</strong>的过期库存损失。</li></ul>",
+        "organization": "某大型零售连锁企业"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的零售商品销售预测系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对零售行业商品销售数据特点，设计并开发一套<strong>基于机器学习的销售预测系统</strong>，旨在提高预测准确性和效率。</li><li>使用<strong>Python</strong>语言，集成<strong>Pandas、Numpy</strong>进行数据处理，利用<strong>Scikit-learn</strong>实现多种机器学习模型（如<strong>Random Forest、XGBoost</strong>）的训练与评估。</li><li>项目通过<strong>特征工程</strong>，整合了历史销售、价格、促销、节假日等<strong>20+</strong>个特征，模型在测试集上的<strong>MAPE</strong>达到<strong>5.8%</strong>，优于传统统计方法<strong>15%</strong>。</li><li>构建了<strong>Web界面</strong>，用户可上传数据并查看预测结果，提升了系统的<strong>可用性</strong>与<strong>交互性</strong>。</li><li>此系统为未来在实际业务中应用<strong>AI驱动的需求预测</strong>打下了坚实基础。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "SAP APO DP模块认证",
+        "issuer": "SAP"
+      },
+      {
+        "date": "2020-11",
+        "name": "高级数据分析师（CDA）",
+        "issuer": "中国商业统计学会"
+      }
+    ]
+  }
+}

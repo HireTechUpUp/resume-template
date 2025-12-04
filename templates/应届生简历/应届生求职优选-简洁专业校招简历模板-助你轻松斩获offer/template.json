@@ -1,0 +1,145 @@
+{
+  "id": "327",
+  "title": "应届生求职优选：简洁专业校招简历模板，助你轻松斩获Offer",
+  "description": "本模板专为广大应届毕业生精心设计，版面简洁大方，内容布局清晰，突出教育背景、实习经历和项目经验，帮助应届生扬长避短，有效展示自身潜力与优势。适用于各类校招、春招、秋招，助你轻松制作出HR青睐的简历。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-yingjiesheng-qiuzhi-youxuan-jianjie-zhuanye-xiaozhao-jianli-muban-preview.jpg",
+  "category": "通用",
+  "features": [
+    "针对应届生特点优化，突出教育与实践",
+    "简洁专业设计，提升阅读体验",
+    "易于个性化编辑，快速适配不同岗位",
+    "高适配性，覆盖主流校招需求"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "计算机类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/327.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、社会实践和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "国家教育部",
+        "description": "授予学业成绩优异、综合表现突出的优秀学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "原型设计",
+          "数据驱动决策"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas)",
+          "Tableau",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure RP",
+          "Sketch",
+          "Visio"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Scrum",
+          "敏捷开发",
+          "Jira",
+          "跨团队协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "作为一名充满激情和创造力的应届毕业生，UP简历 小U在产品设计和用户体验领域展现出卓越的潜质。通过扎实的理论学习和丰富的项目实践，熟练掌握产品全生命周期管理，具备优秀的数据分析和问题解决能力。积极主动，善于团队协作，渴望将所学应用于实际产品开发，为用户创造价值，助力企业实现业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>、<strong>人工智能</strong>、<strong>机器学习</strong>等。</li><li>荣获<strong>校级优秀毕业生</strong>称号（2024年），GPA <strong>3.8/4.0</strong>。</li><li>积极参与<strong>学术研讨会</strong>，发表高质量论文<strong>1篇</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>字节跳动某亿级日活核心产品</strong>的用户增长优化项目，面对用户增长瓶颈挑战，负责新功能迭代和用户体验优化。</li><li>主导进行<strong>竞品分析</strong>和<strong>用户调研</strong>，收集并分析了<strong>200+</strong>用户反馈，产出<strong>3份</strong>详细的用户洞察报告，为产品决策提供数据支持。</li><li>独立负责<strong>“推荐流内容优化”</strong>模块的需求定义、原型设计及PRD撰写，与研发、设计团队紧密协作，确保功能按时上线，<strong>项目交付率达100%</strong>。</li><li>通过A/B测试验证，该优化方案有效提升了用户点击率<strong>15%</strong>，日均使用时长增加<strong>5%</strong>，显著改善了用户参与度。</li><li>协助进行产品数据监控与分析，利用SQL和Tableau构建数据看板，实时追踪核心指标，识别并解决潜在问题<strong>5个</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手App",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>独立策划并开发一款基于<strong>AI技术</strong>的智能学习助手App，旨在帮助学生高效管理学习任务和资源。</li><li>负责从<strong>市场调研</strong>、<strong>用户画像</strong>构建到<strong>产品功能设计</strong>、<strong>原型制作</strong>及<strong>UI/UX设计</strong>的全流程。</li><li>引入<strong>自然语言处理（NLP）</strong>技术实现智能问答和学习资料推荐，集成了日程管理、番茄工作法等功能。</li><li>通过迭代优化，App在内部测试中用户满意度达到<strong>90%</strong>，学习效率平均提升<strong>10%</strong>。</li><li>项目GitHub Star数达到<strong>50+</strong>，展示了良好的技术实现和用户价值。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会科技部部长",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>组织策划并执行<strong>3场</strong>大型校园科技活动，包括“创新创业大赛”和“科技文化节”，参与人数超过<strong>1000人次</strong>。</li><li>负责部门<strong>10名</strong>成员的日常管理和任务分配，有效提升团队协作效率<strong>20%</strong>。</li><li>成功引入<strong>2家</strong>知名科技企业赞助，获得<strong>5万元</strong>活动经费，确保活动顺利进行。</li><li>建立并维护校内科技爱好者社区，促成<strong>5+</strong>跨专业合作项目，激发学生创新热情。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "证明在产品创新、开发和管理方面的专业知识和技能。"
+      },
+      {
+        "date": "2022-06",
+        "name": "高级英语口语证书（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "展现优秀的英语听、说、读、写能力。"
+      }
+    ]
+  }
+}

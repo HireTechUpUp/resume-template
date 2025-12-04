@@ -1,0 +1,157 @@
+{
+  "id": "971",
+  "title": "产品专员/产品助理简历模板：开启产品生涯，打造个人亮点",
+  "description": "本模板专为渴望进入产品领域或处于职业初期的产品专员/助理设计。模板结构清晰，突出产品思维与项目经验，帮助你有效展示对产品生命周期的理解、用户研究能力和跨部门沟通协作能力。无论你是应届生、实习生，还是希望转行产品，此模板都能助你突出核心竞争力，吸引招聘官的目光，顺利开启产品职业生涯。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-chanpin-zhuanyuan-zhuli-jianli-muban-kaipi-shengai-preview.jpg",
+  "category": "产品类",
+  "features": [
+    "突出产品思维与项目经验",
+    "强化用户研究与数据分析能力展示",
+    "简洁专业，聚焦核心能力",
+    "适用于产品岗位的多场景应聘"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "互联网",
+    "产品经理简历",
+    "转行简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "产品专员/产品助理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/971.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "清华大学",
+        "description": "奖励在学业成绩和综合素质方面表现突出的学生。"
+      },
+      {
+        "date": "2021-10",
+        "title": "校级三好学生",
+        "issuer": "北京大学",
+        "description": "连续三年获得此荣誉，表彰在思想品德、学业成绩和身体素质等方面的全面发展。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户研究",
+          "竞品分析",
+          "需求分析",
+          "PRD/BRD撰写",
+          "产品规划",
+          "数据分析"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "Visio",
+          "XMind"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Google Analytics",
+          "A/B测试",
+          "数据埋点"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "作为一名具备扎实产品理论基础和敏锐市场洞察力的产品专员/助理，我渴望将所学知识与实践相结合，深度参与产品全生命周期管理。我擅长用户需求分析、竞品研究和原型设计，并具备出色的沟通协调能力。我正积极寻求一个充满挑战和成长机会的平台，致力于通过创新思维和严谨执行，为产品带来显著的用户价值和商业成功。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2025-07",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>产品管理</strong>、<strong>用户体验设计</strong>、<strong>数据结构与算法</strong>、<strong>软件工程</strong>、<strong>市场营销</strong>、<strong>经济学原理</strong></li><li>荣获<strong>校级优秀学生奖学金</strong>（2023年），表彰在学术和综合表现上的突出成就。</li><li>积极参与<strong>创新创业项目</strong>，锻炼了产品从概念到落地的全链路思维。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2022-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>面向对象程序设计</strong>、<strong>数据库系统</strong>、<strong>人机交互</strong>、<strong>计算机网络</strong>、<strong>操作系统</strong></li><li>连续三年获得<strong>校级三好学生</strong>荣誉， GPA排名专业前<strong>5%</strong>。</li><li>担任<strong>学生会科技部部长</strong>，组织策划多场技术分享会和编程竞赛，参与人数超过<strong>500</strong>人次。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品实习生",
+        "endDate": "2024-09",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与<strong>抖音本地生活</strong>业务线，协助产品经理进行<strong>用户研究</strong>、<strong>竞品分析</strong>，撰写<strong>需求文档（BRD/PRD）</strong>，并进行<strong>产品原型设计（Axure/Figma）</strong>。</li><li>负责新功能模块的<strong>数据埋点需求梳理</strong>与<strong>效果追踪</strong>，通过A/B测试验证产品迭代效果，累计优化<strong>3</strong>个核心用户路径，提升用户转化率<strong>约8%</strong>。</li><li>协助进行<strong>版本发布管理</strong>和<strong>线上问题反馈收集</strong>，协调研发、测试、运营团队，确保产品迭代顺利进行，缩短迭代周期<strong>约10%</strong>。</li><li>通过用户访谈和问卷调研，收集了超过<strong>200</strong>份用户反馈，提炼出<strong>5</strong>个高优先级产品优化点，其中<strong>2</strong>个已成功上线。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手APP开发",
+        "endDate": "2024-01",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong>针对大学生学习效率低下和资源分散问题，设计并开发一款集课程管理、知识笔记、学习打卡于一体的智能学习助手APP。</li><li><strong>个人角色：</strong>独立产品经理兼部分前端开发，负责<strong>产品规划、需求分析、UI/UX设计、原型制作、功能测试</strong>。</li><li><strong>项目成果：</strong><ul><li>完成APP的<strong>核心功能设计</strong>与<strong>原型搭建</strong>，包括课程表、笔记系统、任务提醒、学习数据可视化等模块。</li><li>采用<strong>敏捷开发</strong>模式，通过用户测试迭代了<strong>3</strong>个主要版本，优化了用户交互流程<strong>约15%</strong>。</li><li>上线后获得<strong>500+</strong>用户下载，用户反馈积极，平均日活跃用户达<strong>15%</strong>。</li><li>通过此项目，熟练掌握了<strong>Axure、Figma</strong>等产品设计工具，以及<strong>用户画像、用户旅程图</strong>等分析方法。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "项目部部长",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>负责策划并组织<strong>10余场</strong>大型校园活动，包括迎新晚会、科技文化节等，累计参与人数超过<strong>10000</strong>人次。</li><li>管理<strong>15人</strong>的项目团队，负责项目预算编制与执行，确保活动成本控制在预算内，平均节省开支<strong>5%</strong>。</li><li>协调校内外资源，与<strong>5家</strong>知名企业建立合作关系，成功引入<strong>20万元</strong>赞助资金。</li><li>通过活动组织，提升了<strong>团队协作、沟通协调和危机处理</strong>能力，获得“<strong>优秀学生干部</strong>”称号。</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2024-01",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品经理国际资格认证协会（NPDP）",
+        "description": "具备产品经理专业知识和实践能力的国际认证。"
+      },
+      {
+        "date": "2020-05",
+        "name": "全国计算机等级考试（NCRE）二级C语言",
+        "issuer": "教育部考试中心",
+        "description": "证明具备C语言程序设计的基本能力和应用技能。"
+      }
+    ]
+  }
+}

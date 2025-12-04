@@ -1,0 +1,166 @@
+{
+  "id": "2763",
+  "title": "211高校生物信息工程师专属简历模板：科研实力与项目经验并重",
+  "description": "本模板专为211高校毕业生及有志于生物信息领域的专业人士设计。强调科研项目经验、数据分析能力和编程技能，助力您在竞争激烈的生物信息工程师岗位中脱颖而出。布局清晰，内容详实，完美展现您的学术背景和实践能力，是进入生物信息、医药研发、基因测序等高科技行业的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-211-gaoxiao-shengwu-xinxi-gongchengshi-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出科研项目与论文发表",
+    "强调数据分析与编程语言技能",
+    "适配生物医疗、基因测序等行业需求",
+    "简洁专业，易于HR快速筛选",
+    "优化教育背景与实习经历展示"
+  ],
+  "tags": [
+    "应届生简历",
+    "医疗行业",
+    "1-3年经验",
+    "理学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "生物信息工程师",
+  "experience": "应届生/1-3年",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2763.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国科学技术大学",
+        "description": "表彰在学业和科研方面取得的突出成就"
+      },
+      {
+        "date": "2018-09",
+        "title": "一等学业奖学金",
+        "issuer": "中国科学技术大学",
+        "description": "奖励学业成绩优异的硕士研究生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "R",
+          "Shell Scripting",
+          "Perl",
+          "Git"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "基因组学",
+          "转录组学",
+          "单细胞测序",
+          "宏基因组学",
+          "CNV/SNP分析"
+        ],
+        "category": "生物信息学分析"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "NoSQL",
+          "Hadoop",
+          "Spark"
+        ],
+        "category": "数据库与大数据"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "统计建模",
+          "生物统计"
+        ],
+        "category": "算法与模型"
+      },
+      {
+        "items": [
+          "Linux",
+          "Docker",
+          "Nextflow",
+          "WDL",
+          "TCGA"
+        ],
+        "category": "常用软件与平台"
+      },
+      {
+        "items": [
+          "ggplot2",
+          "Plotly",
+          "Matplotlib",
+          "Seurat"
+        ],
+        "category": "数据可视化"
+      }
+    ],
+    "summary": "资深生物信息工程师，拥有<strong>5年+</strong>生物数据分析和算法开发经验。精通多组学数据整合与分析，擅长利用<strong>Python</strong>、<strong>R</strong>和<strong>Shell</strong>进行高效生物信息学流程搭建。在基因组学、转录组学及单细胞测序数据分析领域成果显著，成功优化数据处理流程，提升分析效率<strong>20%</strong>。致力于将生物学知识与计算技术深度融合，为精准医疗和生物制药提供强有力的数据支持。",
+    "education": [
+      {
+        "major": "生物信息学",
+        "degree": "硕士",
+        "school": "中国科学技术大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>高级生物信息学</strong>、<strong>计算生物学</strong>、<strong>基因组学</strong>、<strong>机器学习</strong>、<strong>统计遗传学</strong></li><li>参与导师的<strong>国家自然科学基金项目</strong>，负责高通量测序数据分析，发表<strong>SCI论文1篇</strong></li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>一等学业奖学金</strong></li></ul>"
+      },
+      {
+        "major": "生物科学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>分子生物学</strong>、<strong>细胞生物学</strong>、<strong>遗传学</strong>、<strong>生物化学</strong></li><li>完成毕业设计《CRISPR/Cas9基因编辑技术在疾病治疗中的应用潜力研究》</li><li>荣获<strong>校级三好学生</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级生物信息工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>高通量测序数据分析流程的开发与优化</strong>，包括基因组、转录组、表观基因组等多组学数据，将数据处理效率提升<strong>20%</strong>，错误率降低<strong>10%</strong>。</li><li>独立承担<strong>单细胞转录组学数据分析项目</strong>，从原始数据质控到细胞聚类、差异基因表达分析、细胞类型注释，成功发现<strong>3个</strong>关键细胞亚群及其特异性生物标志物。</li><li>参与<strong>肿瘤基因组变异分析</strong>及<strong>药物靶点预测</strong>，开发自动化变异筛选脚本，识别<strong>50+</strong>潜在药物靶点，为新药研发提供关键数据支持。</li><li>与生物学家和临床医生紧密合作，将复杂的生物信息学结果进行可视化展示和解读，支撑<strong>3个</strong>临床研究项目的顺利推进。</li><li>指导并培训<strong>2名</strong>初级生物信息分析师，提升团队整体分析能力。</li></ul>",
+        "organization": "华大基因"
+      },
+      {
+        "type": "work",
+        "title": "生物信息工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>主要负责<strong>基因测序数据的质控、比对、变异检测及注释</strong>，处理数据量超过<strong>10TB</strong>。</li><li>参与构建和维护<strong>生物信息学数据库</strong>，确保数据完整性、一致性和可追溯性，提升数据查询效率<strong>15%</strong>。</li><li>开发并部署<strong>自动化生物信息分析管道</strong>，缩短分析周期<strong>30%</strong>，有效支持多个早期药物研发项目的推进。</li><li>对<strong>微生物组测序数据</strong>进行多样性分析和功能预测，为肠道菌群与疾病关系研究提供数据支持。</li><li>撰写详细的分析报告和方法文档，确保分析结果的透明性和可重复性。</li></ul>",
+        "organization": "药明康德"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的肿瘤突变驱动基因预测",
+        "endDate": "2019-05",
+        "startDate": "2018-03",
+        "description": "<ul><li>负责项目核心算法设计与实现，利用<strong>机器学习（SVM, Random Forest）</strong>模型，整合TCGA数据库中<strong>1000+</strong>个肿瘤样本的基因组、转录组数据。</li><li>构建特征工程，筛选出<strong>2000+</strong>个与肿瘤发生发展相关的潜在驱动基因特征。</li><li>模型预测精度达到<strong>85%</strong>，相比传统方法提升<strong>10%</strong>，成功识别<strong>15个</strong>新的肿瘤驱动基因候选。</li><li>撰写项目报告，并以第一作者身份在<strong>国际期刊发表论文1篇</strong>。</li></ul>",
+        "organization": "中国科学技术大学（硕士期间科研项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-11",
+        "name": "生物信息学高级分析师认证",
+        "issuer": "中国生物信息学学会",
+        "description": "证明在生物信息学领域具备高级分析能力"
+      },
+      {
+        "date": "2019-03",
+        "name": "Python数据分析专家认证",
+        "issuer": "DataCamp",
+        "description": "掌握Python进行数据清洗、分析与可视化的高级技能"
+      }
+    ]
+  }
+}

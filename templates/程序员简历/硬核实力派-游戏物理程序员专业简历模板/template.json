@@ -1,0 +1,161 @@
+{
+  "id": "1113",
+  "title": "硬核实力派：游戏物理程序员专业简历模板",
+  "description": "本模板专为游戏物理程序员量身定制，突出展示候选人在物理引擎开发、算法优化、游戏编程等方面的核心技术能力与项目经验。版面设计简洁高效，重点突出技术栈与实际成果，助力您在竞争激烈的游戏行业中脱颖而出。适用于有一定工作经验，旨在加入知名游戏公司或独立游戏工作室的物理程序员。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-yinghe-shilipai-youxi-wuli-chengxuyuan-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出物理引擎开发与优化经验",
+    "强化算法设计与实现能力展示",
+    "优化项目经验与技术栈呈现",
+    "简洁专业的设计风格",
+    "易于个性化编辑与内容填充"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "游戏物理程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1113.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度技术创新奖",
+        "issuer": "腾讯游戏",
+        "description": "因在游戏物理系统优化和创新方面的突出贡献而获得。"
+      },
+      {
+        "date": "2021-01",
+        "title": "网易游戏优秀员工",
+        "issuer": "网易游戏",
+        "description": "因在物理引擎开发项目中表现出色，获得公司年度优秀员工称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "CUDA",
+          "HLSL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PhysX",
+          "Box2D",
+          "Havok Physics",
+          "Bullet Physics"
+        ],
+        "category": "物理引擎"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity3D",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "计算机图形学",
+          "线性代数",
+          "微积分",
+          "数值分析"
+        ],
+        "category": "图形学与数学"
+      },
+      {
+        "items": [
+          "多线程编程",
+          "SIMD优化",
+          "GPU计算",
+          "内存管理"
+        ],
+        "category": "性能优化"
+      }
+    ],
+    "summary": "资深游戏物理程序员，在游戏引擎开发、物理系统集成与优化方面拥有<strong>5年</strong>以上经验。精通C++、CUDA等编程语言，熟练运用PhysX、Box2D等物理引擎，具备卓越的<strong>性能优化</strong>和<strong>复杂问题解决</strong>能力。致力于通过技术创新，为玩家带来极致沉浸的游戏体验。在多个大型项目中成功实现物理特效和<strong>交互逻辑</strong>，有效提升游戏品质和用户满意度。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：高级计算机图形学、物理引擎设计与实现、并行计算、数据结构与算法、操作系统、计算机网络等。</li><li>参与<strong>“基于GPU的实时流体模拟”</strong>科研项目，负责核心算法设计与实现，成功将模拟速度提升<strong>30%</strong>。</li><li>荣获<strong>“校级优秀毕业生”</strong>称号，并多次获得<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：C++程序设计、算法与数据结构、离散数学、线性代数、概率论与数理统计、计算机组成原理等。</li><li>完成<strong>“3D游戏引擎基础框架设计”</strong>毕业设计，实现了渲染、输入、物理等模块的初步集成。</li><li>多次参与校内编程竞赛，获得<strong>“程序设计大赛二等奖”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级物理程序员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与<strong>3A级开放世界游戏项目</strong>（代号：<strong>“Project Nebula”</strong>）的物理系统研发与优化，负责布料、流体、刚体、软体等复杂物理行为的实现与性能调优。</li><li>主导开发并集成<strong>定制化布料模拟系统</strong>，优化算法后，模拟性能提升<strong>40%</strong>，同时保持视觉真实度。</li><li>负责基于<strong>PhysX 5.0</strong>的碰撞检测与响应系统优化，将单位帧碰撞计算时间缩短<strong>25%</strong>，有效降低CPU开销。</li><li>设计并实现了<strong>GPU加速的粒子物理系统</strong>，利用CUDA并行计算能力，支持<strong>上万个粒子</strong>的实时交互，帧率提升<strong>30%</strong>。</li><li>与策划、美术团队紧密协作，将物理效果与游戏机制深度融合，提升玩家沉浸感，获得核心玩家<strong>95%</strong>以上的好评。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "物理引擎开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>大型多人在线竞技游戏</strong>（代号：<strong>“Project Arena”</strong>）的物理模块开发，主要负责角色运动、物体破坏、载具物理等功能实现。</li><li>基于<strong>Box2D</strong>和<strong>Havok Physics</strong>引擎进行二次开发与定制，满足游戏独特的物理需求，减少<strong>15%</strong>的物理BUG率。</li><li>优化了游戏内大量<strong>刚体碰撞检测</strong>和<strong>响应逻辑</strong>，通过引入空间划分算法，将复杂场景的物理更新效率提高<strong>20%</strong>。</li><li>设计并实现了可扩展的<strong>物理事件回调系统</strong>，支持多种游戏内物理交互（如爆炸冲击、重力场等），提升游戏可玩性。</li><li>参与物理系统<strong>性能瓶颈分析</strong>与<strong>优化</strong>，通过内存池和对象复用技术，降低物理内存占用<strong>10%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于神经网络的实时角色布料模拟",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立研究并开发了利用<strong>深度学习</strong>技术实现实时布料模拟的原型系统，旨在克服传统物理模拟的计算开销大的问题。</li><li>构建了基于<strong>Graph Neural Network (GNN)</strong>的布料模型，训练模型学习布料的形变规律，实现了高真实感的布料动画。</li><li>在NVIDIA GTX 3080显卡上，模拟速度达到<strong>60FPS</strong>，相较于传统基于物理的模拟方法，性能提升<strong>200%</strong>。</li><li>项目成果发表于个人技术博客，获得行业内<strong>1000+</strong>次点赞与转发，展示了前沿技术研究能力。</li></ul>",
+        "organization": "个人研究项目"
+      },
+      {
+        "type": "project",
+        "title": "多线程物理模拟框架",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>在网易游戏任职期间，主导设计并实现了<strong>多线程物理模拟框架</strong>，旨在充分利用多核CPU性能。</li><li>引入了<strong>任务调度器</strong>和<strong>并行碰撞检测算法</strong>，将物理更新任务分解到多个线程并行执行。</li><li>经测试，在复杂场景下，物理更新速度提升了<strong>35%</strong>，有效缓解了主线程的计算压力。</li><li>该框架被成功应用于多个游戏项目，显著提升了游戏的整体性能和稳定性。</li></ul>",
+        "organization": "工作项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "NVIDIA CUDA编程高级认证",
+        "issuer": "NVIDIA",
+        "description": ""
+      },
+      {
+        "date": "2021-08",
+        "name": "PhysX SDK高级开发工程师认证",
+        "issuer": "Epic Games",
+        "description": ""
+      }
+    ]
+  }
+}

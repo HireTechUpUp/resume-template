@@ -1,0 +1,141 @@
+{
+  "id": "870",
+  "title": "计算机辅助翻译 (CAT) 工具专家简历模板：高效展现语言科技专长",
+  "description": "此模板专为计算机辅助翻译（CAT）工具专家设计，强调候选人在翻译技术、项目管理和多语言内容处理方面的专业能力。模板结构清晰，能有效突出对Trados、MemoQ、Wordfast等主流CAT工具的熟练掌握，以及在提高翻译效率和质量方面的贡献。适用于希望在语言服务、本地化、技术文档翻译等领域发展的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-jisuanji-fuzhu-fanyi-cat-gongju-zhuanjia-jianli-muban-preview.jpg",
+  "category": "语言服务/技术类",
+  "features": [
+    "突出CAT工具熟练度专区",
+    "优化语言项目管理经验展示",
+    "强调多语言能力及本地化经验",
+    "清晰展示技术贡献与效率提升案例",
+    "专业排版，易于ATS系统识别"
+  ],
+  "tags": [
+    "技术开发",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "计算机辅助翻译 (CAT) 工具专家",
+  "experience": "不限",
+  "industry": "语言服务, 科技, 教育",
+  "sourceUrl": "https://upcv.tech/jianlimoban/870.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "北京外国语大学"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "北京外国语大学"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "SDL Trados Studio",
+          "memoQ",
+          "Phrase TMS",
+          "Across",
+          "XTM Cloud"
+        ],
+        "category": "CAT工具"
+      },
+      {
+        "items": [
+          "TM/TB管理",
+          "MTPE工作流",
+          "QA工具",
+          "本地化工程",
+          "语料管理"
+        ],
+        "category": "翻译技术"
+      },
+      {
+        "items": [
+          "Python",
+          "XML",
+          "正则表达式",
+          "API集成"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "敏捷方法",
+          "跨文化沟通"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深计算机辅助翻译（CAT）工具专家，精通各类CAT工具的应用、管理与优化，具备深厚的翻译技术背景。在翻译项目管理、TM/TB维护、MTPE流程优化、以及翻译技术培训方面拥有丰富经验。致力于通过技术创新提升翻译效率和质量，实现项目交付的卓越表现。",
+    "education": [
+      {
+        "major": "翻译技术",
+        "degree": "硕士",
+        "school": "北京外国语大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修翻译技术、本地化工程、计算语言学、项目管理等课程。</li><li>深入研究机器翻译译后编辑（MTPE）工作流优化与质量评估。</li><li>参与多项翻译技术相关科研项目，如“基于AI的CAT工具效率提升研究”。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "英语翻译",
+        "degree": "学士",
+        "school": "北京语言大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习笔译、口译理论与实践，打下坚实语言基础。</li><li>参与国际交换生项目，提升跨文化沟通能力。</li><li>担任学生会学习部部长，组织多场学术讲座和翻译竞赛。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "CAT工具专家",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责公司全球化产品线的<strong>CAT工具选型、部署与维护</strong>，确保翻译流程高效运行，支持超过<strong>50个</strong>语言对的本地化项目。</li><li>主导开发并实施<strong>自动化翻译记忆库（TM）和术语库（TB）管理策略</strong>，TM匹配率平均提升<strong>15%</strong>，TB准确率达<strong>98%</strong>。</li><li>设计并优化<strong>机器翻译译后编辑（MTPE）工作流</strong>，通过引入定制化MT引擎和QA工具，使译员效率平均提高<strong>25%</strong>，同时保持高质量产出。</li><li>为内部翻译团队及外部供应商提供<strong>CAT工具培训和技术支持</strong>，累计培训超过<strong>200名</strong>译员，显著提升团队整体工具应用水平。</li><li>参与跨部门协作，为<strong>产品本地化</strong>提供技术咨询和解决方案，成功支持<strong>3个</strong>大型新产品线的全球同步发布。</li><li>积极探索<strong>AI在翻译技术中的应用</strong>，引入并测试了基于大语言模型的翻译辅助功能，旨在未来提升<strong>10-20%</strong>的翻译效率。</li></ul>",
+        "organization": "甲骨文（中国）软件系统有限公司"
+      },
+      {
+        "type": "internship",
+        "title": "翻译技术实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>协助团队进行<strong>CAT工具（如Trados Studio, memoQ）</strong>的日常维护与故障排除。</li><li>参与<strong>翻译记忆库和术语库的整理与清洗</strong>，提高数据质量。</li><li>协助进行<strong>机器翻译引擎的语料准备和模型训练</strong>，支持特定业务场景的翻译需求。</li><li>整理并分析翻译项目数据，为流程优化提供数据支持，协助项目经理完成<strong>5个</strong>以上大型本地化项目。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的CAT工具效率提升研究",
+        "endDate": "2020-05",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统CAT工具在处理特定领域文本时效率瓶颈。</li><li><strong>个人角色：</strong>项目负责人，主导研究设计、数据收集与分析。</li><li><strong>项目价值：</strong>探索AI技术（如自然语言处理、机器学习）在CAT工具中的应用潜力。</li><li><strong>项目执行：</strong><ul><li>收集并标注<strong>10万句对</strong>的行业特定语料，用于训练定制化的AI辅助翻译模型。</li><li>开发并测试了原型系统，集成了AI驱动的术语提取和上下文匹配功能。</li><li>通过对比实验，验证了该系统在特定任务中能够将翻译速度提升<strong>18%</strong>，同时保持翻译质量。</li></ul></li><li><strong>项目成果：</strong>撰写研究报告并发表于校级学术会议，为后续研究奠定基础。</li></ul>",
+        "organization": "北京外国语大学（校内项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "SDL Trados Studio 2021认证专家",
+        "issuer": "RWS Group"
+      },
+      {
+        "date": "2023-01",
+        "name": "memoQ认证高级用户",
+        "issuer": "memoQ Ltd."
+      }
+    ]
+  }
+}

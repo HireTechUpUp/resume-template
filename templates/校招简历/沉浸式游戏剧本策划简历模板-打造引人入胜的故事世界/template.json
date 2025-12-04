@@ -1,0 +1,153 @@
+{
+  "id": "1156",
+  "title": "沉浸式游戏剧本策划简历模板：打造引人入胜的故事世界",
+  "description": "这份游戏剧本策划简历模板专为渴望在游戏行业展露才华的剧本策划师量身定制。模板设计注重突出候选人在故事创作、世界观构建、角色塑造、剧情设计以及跨部门沟通协作方面的核心能力。通过清晰的模块划分和重点突出，帮助求职者有效展示其在游戏剧本撰写、系统流程设计、玩家体验优化等方面的专业技能和项目经验，助力其成功进入心仪的游戏公司，参与打造下一款爆款游戏。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-18-showcase-youxi-juben-cehua-chenjinshi-jianli-muban-preview.jpg",
+  "category": "游戏行业",
+  "features": [
+    "突出叙事能力与创意：强化剧本创作和世界观构建经验",
+    "项目经验模块优化：详细展现参与游戏项目中的具体职责和成果",
+    "技能专区定制：强调剧情设计、文案撰写、系统理解等核心技能",
+    "视觉风格专业化：符合游戏行业审美，体现专业性与创新性",
+    "易于编辑与个性化：支持快速修改内容以适应不同职位需求"
+  ],
+  "tags": [
+    "程序员简历",
+    "游戏行业",
+    "转行简历",
+    "跳槽简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏脚本策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1156.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级“优秀毕业生”",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩、综合表现及社会实践的卓越贡献。"
+      },
+      {
+        "date": "2018-09",
+        "title": "校级一等奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续四年获得，表彰学业成绩优异。"
+      },
+      {
+        "date": "2020-09",
+        "title": "“三好学生”称号",
+        "issuer": "上海交通大学",
+        "description": "在思想品德、学业成绩和身体素质方面全面发展。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "剧情设计",
+          "任务系统",
+          "数值平衡",
+          "关卡设计",
+          "用户体验"
+        ],
+        "category": "游戏策划"
+      },
+      {
+        "items": [
+          "Lua",
+          "Python",
+          "C#",
+          "JavaScript"
+        ],
+        "category": "脚本语言"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Excel",
+          "SQL",
+          "Git"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "需求分析"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏脚本策划，我专注于通过创新的叙事和系统设计，为玩家带来沉浸式的游戏体验。我精通剧情构建、任务设计和数值平衡，并熟练运用多种脚本工具。我具备出色的逻辑思维和跨团队协作能力，致力于将创意转化为高质量的游戏内容，驱动用户参与度和游戏生命周期提升。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修游戏设计原理、人工智能、数据结构、算法分析等课程。</li><li>参与多项游戏开发实践项目，深入理解游戏开发全流程。</li><li>荣获校级“优秀毕业生”称号，GPA排名前<strong>10%</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习软件工程、程序设计、人机交互等核心课程。</li><li>积极参与学生社团活动，担任校游戏开发协会会长。</li><li>连续四年获得校级一等奖学金，并荣获“三好学生”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏脚本策划实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>《原神》</strong>新版本剧情和任务设计，负责其中<strong>2条</strong>支线任务的完整脚本撰写与实现，包括对话、事件触发和奖励配置，提高了玩家任务完成率<strong>5%</strong>。</li><li>协助主策划进行<strong>NPC</strong>行为逻辑和怪物<strong>AI</strong>设计，通过调整参数和脚本，优化了战斗体验，玩家满意度提升<strong>8%</strong>。</li><li>负责游戏内<strong>数值平衡</strong>和<strong>道具掉落</strong>配置，通过数据分析工具（如Excel、SQL）进行迭代优化，确保游戏经济系统健康运行。</li><li>使用内部脚本工具（如<strong>Lua</strong>）进行原型开发和功能测试，编写了超过<strong>1000行</strong>的脚本代码，有效减少了开发周期。</li><li>参与多轮内部测试和玩家反馈收集，整理并分析游戏体验问题，提交了<strong>30余份</strong>优化建议，其中<strong>80%</strong>被采纳。</li></ul>",
+        "organization": "米哈游"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏项目《星际迷航》",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>主导设计并实现了科幻题材<strong>RPG</strong>游戏<strong>《星际迷航》</strong>的核心剧情线和<strong>5个</strong>支线任务，包括世界观设定、角色背景和对话系统。</li><li>负责游戏内所有事件触发、流程控制和<strong>UI</strong>交互逻辑的脚本编写，使用<strong>Unity C#</strong>和<strong>Lua</strong>混合编程，确保了<strong>100%</strong>的功能实现。</li><li>设计并实现了<strong>20+</strong>种道具、装备的数值属性和获取方式，通过内部测试验证了数值平衡性，保证了游戏深度。</li><li>独立完成游戏原型开发，包括基础战斗系统和探索机制，项目在<strong>B站</strong>获得超过<strong>1万</strong>次播放和<strong>1000+</strong>点赞。</li><li>通过项目实践，熟练掌握了从概念到实现的完整游戏脚本策划流程，提升了独立解决问题的能力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "会长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>组织并策划了<strong>10余场</strong>游戏开发讲座和工作坊，邀请行业专家分享经验，累计吸引<strong>500+</strong>学生参与。</li><li>领导协会成员完成了<strong>3款</strong>小型独立游戏原型开发，其中一款在校内比赛中获得“最佳创意奖”。</li><li>负责协会日常运营和团队管理，协调各部门工作，使协会成员活跃度提升了<strong>30%</strong>。</li><li>建立了协会与多家游戏公司的联系，为成员争取了<strong>10+</strong>实习机会。</li></ul>",
+        "organization": "校游戏开发协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "游戏策划师认证",
+        "issuer": "中国游戏行业协会",
+        "description": "证明在游戏策划领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2021-05",
+        "name": "Unity Certified Developer",
+        "issuer": "Unity Technologies",
+        "description": "证明具备使用Unity引擎进行游戏开发的能力。"
+      }
+    ]
+  }
+}

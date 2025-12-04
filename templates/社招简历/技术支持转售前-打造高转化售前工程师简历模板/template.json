@@ -1,0 +1,128 @@
+{
+  "id": "973",
+  "title": "技术支持转售前：打造高转化售前工程师简历模板",
+  "description": "本模板专为有技术支持背景，希望转型成为售前工程师的求职者设计。模板突出技术理解能力、客户沟通与解决方案呈现能力，强调技术支持经验在售前工作中的转化优势，帮助求职者清晰展现从“解决问题者”到“方案提供者”的职业跃迁，助你成功拿到售前工程师面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-jishizhichi-zhuan-shouqian-shouqian-gongchengshi-jianli-preview.jpg",
+  "category": "转型类",
+  "features": [
+    "突出技术支持经验与售前技能的关联性",
+    "强化客户沟通、需求分析与方案呈现能力",
+    "优化项目经验描述，展现技术方案解决能力",
+    "引导性内容填充，助力技术背景快速转型"
+  ],
+  "tags": [
+    "销售经理",
+    "转行简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "售前工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/973.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工奖",
+        "issuer": "某知名IT解决方案公司",
+        "description": "表彰在售前工作中为公司业绩增长做出的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "技术支持之星",
+        "issuer": "某大型软件服务公司",
+        "description": "表彰在客户服务和问题解决方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "解决方案设计",
+          "需求分析",
+          "技术演示",
+          "POC测试",
+          "招投标支持"
+        ],
+        "category": "售前咨询"
+      },
+      {
+        "items": [
+          "云计算（IaaS/PaaS）",
+          "大数据（Hadoop/Spark）",
+          "AI/机器学习",
+          "数据库"
+        ],
+        "category": "技术领域"
+      },
+      {
+        "items": [
+          "项目协调",
+          "风险管理",
+          "进度控制",
+          "客户沟通"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Office Suite",
+          "Visio"
+        ],
+        "category": "编程与工具"
+      }
+    ],
+    "summary": "资深售前工程师，拥有扎实的技术背景和丰富的客户沟通经验。擅长将复杂技术方案转化为清晰的商业价值，具备卓越的方案演示、需求分析和项目管理能力。从技术支持成功转型，致力于通过创新技术方案赋能客户业务增长，实现双赢。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "华南理工大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程等。</li><li>连续三年获得“<strong>优秀学生奖学金</strong>”</li><li>参与“<strong>智能交通系统</strong>”科研项目，负责数据采集模块开发。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "售前工程师",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责公司核心<strong>云计算解决方案</strong>、<strong>大数据平台</strong>及<strong>AI产品线</strong>的售前技术支持工作，覆盖金融、制造、零售等行业。</li><li>深入分析客户业务需求与痛点，设计并输出定制化技术解决方案，成功支持<strong>20+</strong>个大型项目招投标，累计中标金额超过<strong>5000万元</strong>。</li><li>主导并执行技术方案演示、POC测试、技术交流会等活动，提升客户对公司产品技术优势的认知度，促成<strong>5+</strong>个百万级订单的成功转化。</li><li>与销售团队紧密协作，提供专业技术咨询，有效缩短销售周期<strong>15%</strong>，提高客户满意度<strong>20%</strong>。</li><li>收集市场及客户反馈，协同研发团队进行产品优化，推动<strong>3</strong>项核心功能迭代，提升产品竞争力。</li></ul>",
+        "organization": "某知名IT解决方案公司"
+      },
+      {
+        "type": "work",
+        "title": "高级技术支持工程师",
+        "endDate": "2022-02",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责企业级软件产品的<strong>技术支持与故障排查</strong>，处理<strong>200+</strong>个高优先级客户技术问题，解决率达<strong>95%</strong>以上。</li><li>撰写并维护技术文档、FAQ和解决方案库，有效降低重复性问题处理时间<strong>30%</strong>。</li><li>提供客户培训和技术指导，帮助客户高效使用产品，提升客户满意度至<strong>90%</strong>。</li><li>参与产品测试与版本发布，发现并报告<strong>50+</strong>个潜在缺陷，确保产品质量及稳定性。</li><li>通过积极主动的客户沟通和问题解决，为后续转型售前工程师奠定扎实的技术基础与客户服务经验。</li></ul>",
+        "organization": "某大型软件服务公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "阿里云高级解决方案架构师认证",
+        "issuer": "阿里云",
+        "description": "验证具备设计和部署复杂云解决方案的能力。"
+      },
+      {
+        "date": "2022-08",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "验证项目管理知识和实践能力。"
+      }
+    ]
+  }
+}

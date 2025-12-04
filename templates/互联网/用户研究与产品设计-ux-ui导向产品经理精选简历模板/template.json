@@ -1,0 +1,157 @@
+{
+  "id": "510",
+  "title": "用户研究与产品设计：UX/UI导向产品经理精选简历模板",
+  "description": "本模板专为用户研究与产品设计导向的产品经理量身定制。突出UX/UI设计能力、用户洞察和产品全生命周期管理经验。设计简洁专业，重点强调项目成果、数据支撑和用户体验改进。适用于寻求互联网、科技等领域产品经理职位，尤其注重用户体验和设计思维的候选人。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-yonghu-yanjiu-chanpin-sheji-pm-uxui-jianli-preview.jpg",
+  "category": "产品经理",
+  "features": [
+    "突出用户研究与UX/UI设计技能",
+    "强调数据驱动的产品决策能力",
+    "优化项目成果与影响力展示",
+    "清晰的产品生命周期管理叙述",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "UI/UX设计师",
+    "设计师简历"
+  ],
+  "primaryTag": "互联网",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/510.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研能力和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2017-11",
+        "title": "ACM国际大学生程序设计竞赛区域赛三等奖",
+        "issuer": "ACM ICPC组委会",
+        "description": "在团队协作和算法编程能力方面取得优异成绩。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "版本迭代",
+          "数据驱动"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "用户研究",
+          "原型设计",
+          "线框图",
+          "可用性测试",
+          "Figma",
+          "Sketch"
+        ],
+        "category": "用户体验设计 (UX/UI)"
+      },
+      {
+        "items": [
+          "SQL",
+          "Google Analytics",
+          "Amplitude",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨团队协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "HTML/CSS",
+          "API设计",
+          "软件架构理解"
+        ],
+        "category": "编程与技术"
+      }
+    ],
+    "summary": "资深产品经理，深耕用户研究与产品设计领域，具备丰富的UX/UI导向产品规划与落地经验。擅长通过用户洞察驱动产品创新，精通从需求分析、原型设计到产品发布全生命周期管理。具备卓越的跨团队协作与沟通能力，致力于打造卓越用户体验的创新产品，实现业务目标与用户价值的双赢。",
+    "education": [
+      {
+        "major": "设计学 (人机交互方向)",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>人机交互设计</strong>、<strong>用户体验研究方法</strong>、<strong>服务设计</strong>、<strong>数据可视化</strong>、<strong>产品创新与管理</strong>。</li><li>参与多项国家级科研项目，深入研究<strong>情感化设计</strong>与<strong>智能产品交互模式</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号，发表核心期刊论文<strong>1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习<strong>软件工程理论</strong>、<strong>数据结构</strong>、<strong>算法设计</strong>、<strong>面向对象编程</strong>等。</li><li>参与<strong>ACM国际大学生程序设计竞赛</strong>，获得<strong>区域赛三等奖</strong>。</li><li>担任班级学习委员，组织多次学习分享会，提升班级整体学习效率<strong>15%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>核心社交产品的用户增长与体验优化</strong>，深度参与从0到1的产品孵化及迭代。</li><li>主导进行<strong>用户研究</strong>（问卷、访谈、可用性测试等），识别用户痛点与需求，撰写<strong>20+份</strong>用户研究报告，为产品决策提供数据支持。</li><li>基于用户洞察，设计并优化产品功能模块，通过A/B测试验证，使<strong>DAU提升8%</strong>，<strong>用户留存率提升5%</strong>。</li><li>与UX/UI团队紧密协作，产出高质量的<strong>产品原型</strong>、<strong>交互流程图</strong>及<strong>PRD文档</strong>，确保设计与开发的高效落地。</li><li>推动上线<strong>个性化推荐系统</strong>，用户点击率提升<strong>12%</strong>，内容消费时长增加<strong>10%</strong>。</li><li>构建并维护产品数据指标体系，利用<strong>数据分析</strong>工具监控产品表现，及时调整产品策略。</li></ul>",
+        "organization": "字节跳动 (ByteDance)"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统UX优化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>背景：针对现有智能家居App操作复杂、用户体验不佳的问题，旨在设计一套更直观、易用的控制系统。</li><li>角色：<strong>独立产品设计师/用户体验研究员</strong>。</li><li>行动：<ul><li>通过<strong>用户访谈</strong>与<strong>竞品分析</strong>，识别核心用户需求与现有系统痛点。</li><li>设计并绘制<strong>用户旅程图</strong>、<strong>信息架构图</strong>及<strong>低/高保真原型</strong>，优化交互流程。</li><li>进行<strong>可用性测试</strong>，收集用户反馈并迭代设计，提升操作效率<strong>30%</strong>。</li><li>输出详细的<strong>UX设计规范</strong>与<strong>UI设计稿</strong>，并基于<strong>Figma</strong>完成可交互原型。</li></ul></li><li>成果：设计方案获得潜在用户高度认可，操作学习成本降低<strong>40%</strong>，为后续产品开发奠定基础。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "UP AI智能简历平台用户体验改进",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>背景：作为志愿产品顾问，协助UP AI智能简历平台进行用户体验优化。</li><li>行动：<ul><li>组织并执行<strong>用户焦点小组</strong>与<strong>深度访谈</strong>，收集用户对简历生成流程、模板选择等方面的反馈。</li><li>针对用户痛点，提出<strong>3项关键产品优化建议</strong>，包括引导式填写流程和智能推荐模块。</li><li>协助设计团队进行<strong>原型迭代</strong>与<strong>界面优化</strong>，提升用户操作流畅性。</li></ul></li><li>成果：优化方案上线后，用户完成简历生成时间缩短<strong>15%</strong>，用户满意度提升<strong>10%</strong>。</li></ul>",
+        "organization": "志愿项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "产品经理国际资格认证 (NPDP)",
+        "issuer": "产品开发与管理协会 (PDMA)",
+        "description": "证明在产品开发和管理领域具备国际专业能力。"
+      },
+      {
+        "date": "2022-09",
+        "name": "Google UX Design Professional Certificate",
+        "issuer": "Coursera",
+        "description": "涵盖UX研究、线框图、原型、可用性测试等核心设计技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "802",
+  "title": "高效体验设计：UX/UI设计师简历模板（实战派）",
+  "description": "本模板专为体验设计师（UX/UI设计师）量身定制，突出用户研究、交互设计、原型制作、用户测试等核心技能。版面简洁大气，信息聚焦，旨在帮助设计师有效展示项目经验和设计成果，快速吸引招聘方眼球，提升面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-tiyan-shejishi-jianli-muban-shizhan-pai-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出项目成果与设计流程",
+    "清晰展示用户研究与交互设计能力",
+    "预留作品集链接展示区域",
+    "专业排版，提升简历视觉吸引力",
+    "兼容多种设计工具经验展示"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "UI/UX设计师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/802.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯WXG优秀设计师",
+        "issuer": "腾讯科技（深圳）有限公司",
+        "description": "表彰在微信小程序用户体验设计中做出的突出贡献。"
+      },
+      {
+        "date": "2020-08",
+        "title": "阿里巴巴集团创新设计奖",
+        "issuer": "阿里巴巴集团",
+        "description": "因在淘宝APP用户体验优化项目中的创新设计和显著成果而获奖。"
+      },
+      {
+        "date": "2018-06",
+        "title": "清华大学校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰学业优秀及在校期间的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe XD",
+          "Principle",
+          "Axure"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "设计思维",
+          "可用性测试",
+          "信息架构",
+          "交互设计"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "友盟+",
+          "GrowingIO",
+          "A/B测试",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript (基础)"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Scrum",
+          "敏捷开发",
+          "需求管理",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深体验设计师，拥有<strong>5年</strong>以上<strong>用户体验设计</strong>、<strong>产品设计</strong>和<strong>用户研究</strong>经验。擅长将复杂的产品逻辑转化为直观、易用的用户界面，并通过数据驱动的方法持续优化用户体验。在多个项目中成功提升用户满意度、转化率和产品活跃度。致力于通过创新设计推动业务增长，并具备优秀的团队协作和沟通能力。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修产品设计、交互设计、用户研究、人机交互等课程。</li><li>深入学习<strong>设计思维</strong>与用户中心设计方法论。</li><li>参与多项校级科研项目，探索<strong>人工智能</strong>在设计领域的应用。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "本科",
+        "school": "浙江大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习产品形态、人机工程学、设计心理学等基础知识。</li><li>参与<strong>多学科交叉设计项目</strong>，培养跨领域协作能力。</li><li>担任班级学习委员，获得<strong>“三好学生”</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级体验设计师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导负责微信小程序生态中核心业务模块的<strong>用户体验设计</strong>，包括需求分析、<strong>用户画像</strong>构建、<strong>流程设计</strong>、<strong>原型绘制</strong>及<strong>可用性测试</strong>。</li><li>通过深度用户研究和数据分析，识别用户痛点和机会点，成功优化某核心功能的用户路径，使<strong>用户完成率提升18%</strong>，<strong>跳出率降低12%</strong>。</li><li>与产品、研发团队紧密协作，确保设计方案的落地性与高效执行，参与迭代<strong>30+</strong>个版本，平均迭代周期缩短<strong>20%</strong>。</li><li>负责设计规范和设计组件库的维护与更新，确保产品设计风格的一致性和高效性，提升设计效率<strong>25%</strong>。</li><li>指导并培养初级设计师，分享<strong>设计方法论</strong>和实践经验，提升团队整体设计水平。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "work",
+        "title": "体验设计师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与淘宝APP多个核心模块的<strong>用户体验设计</strong>，包括购物车、订单管理、评价体系等，重点关注用户转化和留存。</li><li>执行<strong>A/B测试</strong>和<strong>数据分析</strong>，根据用户行为数据和反馈持续优化设计方案，通过优化支付流程，使<strong>支付转化率提升5%</strong>。</li><li>协同产品经理进行需求评审，与前端工程师紧密沟通，确保设计稿高质量还原。</li><li>进行用户访谈、问卷调研，撰写用户研究报告，为产品决策提供设计依据，累计完成<strong>50+</strong>份用户调研报告。</li><li>参与设计系统构建与维护，推动设计标准化，支持多条业务线产品快速迭代。</li></ul>",
+        "organization": "阿里巴巴集团"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统UX优化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对市面上主流智能家居APP的用户痛点，独立完成一项<strong>用户体验优化项目</strong>。</li><li>通过在线问卷和用户深度访谈，收集了<strong>100+</strong>条用户反馈，识别出设备连接复杂、场景设置不灵活等核心问题。</li><li>设计了一套全新的设备配网引导流程和场景自动化配置界面，绘制<strong>高保真原型</strong>并进行<strong>可用性测试</strong>。</li><li>测试结果显示，新设计将设备连接成功率从<strong>60%提升至90%</strong>，用户设置智能场景的平均时间<strong>缩短30%</strong>。</li><li>项目成果包括<strong>交互原型、设计规范文档</strong>及<strong>用户测试报告</strong>，展示了从研究到实现的完整设计流程。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "“健康生活”APP用户行为分析与设计改进",
+        "endDate": "2018-03",
+        "startDate": "2017-09",
+        "description": "<ul><li>作为团队核心成员，负责一款健康管理APP的<strong>用户行为数据分析</strong>与<strong>设计改进</strong>。</li><li>运用<strong>埋点数据分析</strong>工具，识别用户在运动打卡、饮食记录模块的流失原因。</li><li>通过<strong>眼动追踪</strong>和用户访谈，发现信息过载和操作路径不清晰是主要问题。</li><li>重新设计了信息架构和核心功能的用户界面，简化操作步骤，提升信息可读性。</li><li>改进方案在小范围测试中，将用户<strong>日活跃度提升了15%</strong>，功能使用率<strong>提升20%</strong>。</li></ul>",
+        "organization": "校内项目（硕士期间）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "用户体验设计高级证书",
+        "issuer": "Nielsen Norman Group",
+        "description": "获得国际权威机构Nielsen Norman Group颁发的用户体验设计高级证书，证明在用户研究、交互设计、可用性测试等方面的专业能力。"
+      },
+      {
+        "date": "2019-09",
+        "name": "产品经理认证（PMP）",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升产品设计过程中的项目规划与执行能力。"
+      }
+    ]
+  }
+}

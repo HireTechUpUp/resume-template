@@ -1,0 +1,162 @@
+{
+  "id": "2726",
+  "title": "211高校专属：游戏开发工程师校招简历模板，助你斩获热门Offer！",
+  "description": "此简历模板专为211高校计算机、软件工程及相关专业的应届毕业生设计，旨在帮助游戏开发工程师求职者突出技术实力、项目经验和学习能力。模板结构清晰，重点突出，排版专业，尤其适合申请一线游戏大厂及热门游戏开发岗位的同学。它能有效展示你在游戏引擎、编程语言、图形学等方面的专业技能，以及参与游戏项目开发、算法优化等实践经验。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-youxi-kaifa-gongchengshi-211-xiaozhao-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对游戏开发岗位优化，突出技术栈与项目经验",
+    "校招友好设计，强调学术背景与潜力",
+    "专业排版，提升简历阅读体验",
+    "突出211高校背景优势，助力求职",
+    "适配热门游戏公司招聘要求"
+  ],
+  "tags": [
+    "应届生简历",
+    "程序员简历",
+    "游戏行业",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "游戏开发工程师",
+  "experience": "应届生",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2726.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "华中科技大学",
+        "description": "表彰在学术成绩和综合表现方面的突出成就。"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业、品德和综合素质方面表现优异的学生。"
+      },
+      {
+        "date": "2020-07",
+        "title": "全国大学生软件创新大赛二等奖",
+        "issuer": "中国计算机学会",
+        "description": "在团队项目中展现出卓越的软件设计与开发能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 5",
+          "Photon PUN 2"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "图形学",
+          "网络通信",
+          "AI行为树",
+          "ECS架构",
+          "性能优化"
+        ],
+        "category": "游戏开发技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce"
+        ],
+        "category": "版本控制"
+      },
+      {
+        "items": [
+          "Windows",
+          "Linux"
+        ],
+        "category": "操作系统"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏开发工程师，我专注于游戏客户端和服务器端开发，精通C++、Unity3D和Unreal Engine，熟悉网络通信和游戏逻辑设计。我渴望将技术专长与创新思维相结合，在充满挑战与机遇的游戏行业中，为玩家创造沉浸式体验和卓越的游戏作品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>游戏引擎原理与实践</strong>、<strong>高级图形学</strong>、<strong>网络游戏架构</strong>、<strong>人工智能</strong>、<strong>分布式系统</strong>。</li><li>荣获<strong>校级优秀学生奖学金</strong>（2022-2023学年），GPA排名前<strong>10%</strong>。</li><li>参与多个校级科研项目，掌握了从理论到实践的完整开发流程。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>面向对象程序设计</strong>。</li><li>获得<strong>国家励志奖学金</strong>（2019-2020学年），连续三年被评为<strong>校级三好学生</strong>。</li><li>担任<strong>软件学院学生会技术部部长</strong>，组织并参与多项技术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏客户端开发实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>《王者荣耀》</strong>新英雄技能系统开发与优化，独立完成<strong>2个</strong>新英雄的技能逻辑实现，并修复<strong>30+</strong>个技能相关bug，提升游戏稳定性。</li><li>负责基于<strong>Unity3D</strong>引擎的UI系统性能优化，通过合批、图集优化等手段，使平均帧率提升<strong>8%</strong>，UI加载时间缩短<strong>15%</strong>。</li><li>协助团队进行<strong>C++</strong>底层渲染管线优化，参与多线程渲染模块的开发，有效降低CPU占用达<strong>10%</strong>。</li><li>参与<strong>跨平台</strong>（iOS/Android）兼容性测试与问题排查，确保游戏在不同设备上的流畅运行。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "多人在线竞技游戏（MOBA）",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并实现了基于<strong>Unity3D</strong>引擎的MOBA游戏原型，包括英雄选择、技能系统、小兵AI、地图机制等核心玩法。</li><li>利用<strong>Photon PUN 2</strong>技术栈，实现了<strong>5v5</strong>实时同步的多人在线对战功能，平均延迟控制在<strong>50ms</strong>以内。</li><li>构建了基于<strong>ECS（Entity Component System）</strong>架构的游戏逻辑层，提升了游戏性能和可扩展性，帧率稳定在<strong>60FPS</strong>。</li><li>负责美术资源整合与优化，通过<strong>LOD</strong>、遮挡剔除等技术，确保游戏在不同配置设备上的流畅运行。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于Unreal Engine 5的开放世界RPG游戏DEMO",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心开发者，使用<strong>Unreal Engine 5</strong>和<strong>C++</strong>开发了包含角色控制、战斗系统、任务系统及简单的AI行为的RPG游戏DEMO。</li><li>实现了基于<strong>Behavior Tree</strong>和<strong>NavMesh</strong>的敌人AI，支持巡逻、追击、攻击等多种行为模式。</li><li>应用<strong>PBR材质</strong>和<strong>Lumen全局光照</strong>技术，提升场景视觉表现力，渲染效果达到电影级标准。</li><li>负责性能分析与优化，通过<strong>Profiling</strong>工具识别并解决了<strong>2个</strong>主要性能瓶颈，使游戏帧率提升<strong>20%</strong>。</li></ul>",
+        "organization": "课程项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2020-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>策划并组织了<strong>5场</strong>技术分享会，涵盖游戏开发、Web开发、数据科学等领域，累计吸引<strong>500+</strong>师生参与。</li><li>负责学生会官方网站的日常维护和功能迭代，新增<strong>2个</strong>实用功能模块，提升了网站的用户体验和信息发布效率。</li><li>指导<strong>10+</strong>名低年级同学完成编程入门项目，培养其编程兴趣和实践能力。</li></ul>",
+        "organization": "软件学院学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "C++高级程序设计认证",
+        "issuer": "国际软件测试认证委员会（ISTQB）",
+        "description": "掌握C++高级特性与最佳实践。"
+      },
+      {
+        "date": "2023-01",
+        "name": "Unity Certified Developer",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity引擎开发方面的专业能力。"
+      }
+    ]
+  }
+}

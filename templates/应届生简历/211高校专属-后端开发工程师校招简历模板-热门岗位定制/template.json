@@ -1,0 +1,155 @@
+{
+  "id": "2718",
+  "title": "211高校专属：后端开发工程师校招简历模板（热门岗位定制）",
+  "description": "本模板专为211高校的应届毕业生及校招求职者量身定制，聚焦后端开发工程师热门岗位。模板结构清晰，突出项目经验和技术能力，旨在帮助211高校学子在竞争激烈的校招中脱颖而出，获得心仪的后端开发职位。内容排版符合大厂招聘偏好，强调专业技能、实习经历和学术成就，助你直击目标企业。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-27-showcase-211-gaoxiao-houduan-kaifa-gongchengshi-zhaopin-dingzhi-preview.jpg",
+  "category": "高校定向",
+  "features": [
+    "针对211高校背景优化，突出学校优势",
+    "强化项目经验和技术栈展示，符合后端开发要求",
+    "简历内容模块化设计，易于根据岗位JD快速调整",
+    "适配校招流程，助力应届生高效求职",
+    "提供优秀案例参考，指导简历内容填充"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "校招简历",
+    "后端工程师"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "后端开发工程师",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2718.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在订单履约系统重构项目中做出的突出贡献，显著提升了系统性能与稳定性。"
+      },
+      {
+        "date": "2019-01",
+        "title": "腾讯科技优秀新人奖",
+        "issuer": "腾讯科技",
+        "description": "表彰在用户登录认证模块开发中的创新性贡献和高效执行力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.dev@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Go",
+          "Python",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Spring Cloud",
+          "MyBatis",
+          "Dubbo"
+        ],
+        "category": "后端框架"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "Elasticsearch",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Kafka",
+          "RabbitMQ",
+          "ZooKeeper",
+          "Nacos"
+        ],
+        "category": "中间件"
+      },
+      {
+        "items": [
+          "Docker",
+          "Kubernetes",
+          "Git",
+          "Jenkins",
+          "Grafana"
+        ],
+        "category": "云平台与工具"
+      },
+      {
+        "items": [
+          "微服务",
+          "高并发",
+          "分布式",
+          "高可用"
+        ],
+        "category": "架构设计"
+      }
+    ],
+    "summary": "资深后端开发工程师，拥有<strong>5年</strong>以上互联网大厂后端系统设计、开发与优化经验。精通Java、Spring Cloud微服务体系，具备高并发、高可用系统构建能力。擅长<strong>性能调优</strong>、<strong>问题排查</strong>及<strong>架构演进</strong>，在保障系统稳定运行的同时，持续推动业务创新与效率提升。致力于以技术驱动业务增长，寻求后端开发领域深度挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、操作系统、计算机网络、数据库原理、分布式系统</li><li>参与导师的<strong>国家重点研发计划子课题</strong>，负责分布式数据存储模块的开发与优化</li><li>获得<strong>国家奖学金</strong>、校级“优秀毕业生”荣誉称号</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>主修课程：<strong>Java程序设计</strong>、软件工程、编译原理、离散数学</li><li>参与“<strong>大学生创新创业训练计划</strong>”项目，主导开发一款基于Android的校园服务App</li><li>连续三年获得校级“<strong>三好学生</strong>”称号，并获得“优秀学生干部”荣誉</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级后端开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心业务线订单履约系统的设计与开发，支撑日均<strong>千万级</strong>交易量。通过引入<strong>消息队列</strong>和<strong>分布式事务</strong>，确保数据一致性和系统高可用，成功将订单处理成功率提升<strong>99.99%</strong>。</li><li>主导旧系统微服务化改造，将<strong>20+</strong>个模块拆分为独立服务，采用<strong>Spring Cloud Alibaba</strong>技术栈，优化服务间通信机制，使系统响应时间缩短<strong>30%</strong>，开发效率提升<strong>25%</strong>。</li><li>深度参与系统性能瓶颈定位与优化，通过<strong>JVM参数调优</strong>、<strong>数据库索引优化</strong>、<strong>缓存策略调整</strong>，使核心接口QPS提升<strong>2倍</strong>，峰值并发支持<strong>5万/秒</strong>。</li><li>负责线上故障排查与应急响应，建立完善的<strong>监控告警体系</strong>，及时发现并解决生产问题，保障系统<strong>99.9%</strong>的SLA。</li><li>指导<strong>2名</strong>初级工程师进行技术学习与项目开发，带领团队完成多个关键功能迭代，跨部门协作能力显著提升。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "后端开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与社交产品后端服务开发，负责用户关系链、消息推送模块的迭代与维护。优化好友推荐算法，使用户活跃度提升<strong>10%</strong>。</li><li>负责高并发用户登录认证模块的开发，采用<strong>OAuth2.0</strong>协议，支持<strong>百万级</strong>并发用户登录，平均响应时间控制在<strong>50ms</strong>以内。</li><li>参与数据库表结构设计与SQL优化，通过分库分表策略，有效支撑PB级数据存储和查询，查询性能提升<strong>40%</strong>。</li><li>负责接口文档编写与单元测试，确保代码质量和可维护性，单元测试覆盖率达到<strong>85%</strong>。</li><li>积极参与技术分享与知识沉淀，贡献<strong>5篇</strong>内部技术文章，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-08",
+        "name": "Oracle Certified Professional, Java SE 8 Programmer",
+        "issuer": "Oracle",
+        "description": "证明具备扎实的Java编程核心能力。"
+      },
+      {
+        "date": "2022-03",
+        "name": "阿里云高级架构师认证",
+        "issuer": "阿里云大学",
+        "description": "掌握云原生架构设计、容器化部署、微服务管理等高级技能。"
+      }
+    ]
+  }
+}

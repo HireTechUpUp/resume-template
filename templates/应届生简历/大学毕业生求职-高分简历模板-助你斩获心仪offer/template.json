@@ -1,0 +1,149 @@
+{
+  "id": "279",
+  "title": "【大学毕业生求职】高分简历模板，助你斩获心仪offer！",
+  "description": "专为大学毕业生量身打造的求职简历模板，注重突出教育背景、实习经历和项目实践，帮助应届生清晰展现个人优势和潜力，快速吸引招聘官眼球。模板设计简洁专业，内容结构清晰，确保您的第一份简历就能脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-daxue-biyesheng-qiuzhi-jianli-moban-preview.jpg",
+  "category": "通用求职",
+  "features": [
+    "突出教育背景与学术成就",
+    "强化实习与项目经验展示",
+    "简洁专业的设计风格",
+    "引导式内容填充，降低制作难度",
+    "适配各类求职场景"
+  ],
+  "tags": [
+    "应届生简历",
+    "工学类",
+    "理学类",
+    "文学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学毕业生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/279.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生干部",
+        "issuer": "清华大学",
+        "description": "表彰在学生工作和社会实践中的突出贡献。"
+      },
+      {
+        "date": "2022-09",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学业和综合素质方面的优异表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "HTML",
+          "CSS",
+          "Axios"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Flask",
+          "Spring Boot",
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "后端框架与数据库"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow",
+          "Keras"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "Jira",
+          "Linux"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "作为一名充满活力和求知欲的应届毕业生，我具备扎实的专业基础和出色的学习能力。在校期间，通过参与多个项目和社团活动，不仅培养了解决问题的能力和团队协作精神，更在实践中掌握了数据分析、编程开发等多种技能。我渴望将所学知识应用于实际工作，为贵公司带来价值，并在此过程中不断学习和成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括：数据结构、算法设计与分析、操作系统、计算机网络、数据库系统、软件工程、人工智能</li><li>在校期间平均成绩绩点<strong>3.8/4.0</strong>，专业排名前<strong>10%</strong></li><li>积极参与各类学术讲座和研讨会，拓展专业视野，紧跟技术发展前沿</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能学习辅助系统开发",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>背景：针对学生复习效率低、知识点掌握不牢固的问题，设计并开发了一款智能学习辅助系统。</li><li>负责系统前端和后端模块的<strong>设计与实现</strong>，包括用户界面、题库管理、错题本功能和学习进度跟踪。</li><li>采用Python (Flask) 作为后端框架，Vue.js构建前端界面，MySQL进行数据存储。</li><li>通过<strong>优化算法</strong>，实现个性化习题推荐，系统上线后，参与测试的<strong>50名</strong>同学平均学习效率提升了<strong>15%</strong>，错题率降低<strong>8%</strong>。</li><li>该项目在课程设计中获得<strong>“优秀项目”</strong>评价。</li></ul>",
+        "organization": "清华大学计算机系（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会技术部成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会官方网站的日常维护与功能迭代，确保网站<strong>99.9%</strong>的可用性。</li><li>参与策划并组织<strong>3场</strong>大型校园活动的技术支持工作，包括线上报名系统搭建和现场设备调试，保障活动顺利进行，累计服务师生超过<strong>5000人次</strong>。</li><li>协调团队成员完成<strong>2个</strong>内部管理工具的开发，提升部门工作效率<strong>20%</strong>。</li></ul>",
+        "organization": "清华大学学生会"
+      },
+      {
+        "type": "project",
+        "title": "基于图像识别的垃圾分类系统",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>背景：响应环保号召，利用计算机视觉技术解决垃圾分类难题。</li><li>作为核心开发成员，负责图像数据采集与预处理，构建并训练卷积神经网络模型（CNN），实现对常见垃圾的智能识别。</li><li>使用Python和TensorFlow/Keras框架，模型识别准确率达到<strong>92%</strong>。</li><li>开发基于Web的演示界面，用户可以通过上传图片进行垃圾分类识别，项目获得学校<strong>“创新实践奖”</strong>。</li></ul>",
+        "organization": "清华大学创新实践项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩：<strong>580</strong>分"
+      },
+      {
+        "date": "2022-05",
+        "name": "全国计算机等级考试二级 (Python)",
+        "issuer": "教育部考试中心",
+        "description": "掌握Python语言的基本语法和编程技巧，具备初步的程序设计能力。"
+      }
+    ]
+  }
+}

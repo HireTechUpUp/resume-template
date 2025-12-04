@@ -1,0 +1,129 @@
+{
+  "id": "1480",
+  "title": "精选推荐系统产品经理简历模板：助你斩获AI/互联网大厂Offer",
+  "description": "此简历模板专为推荐系统产品经理量身定制，突出你在AI、大数据、算法理解和产品落地方面的核心竞争力。设计简洁专业，内容结构清晰，旨在帮助你快速吸引招聘官眼球，提升面试邀约率，轻松应对互联网和AI行业的产品经理职位竞争。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-tuijian-xitong-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI与算法产品经验",
+    "强化数据驱动决策能力",
+    "优化项目成果量化表达",
+    "适配大厂招聘偏好",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "3-5年经验",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "产品经理",
+  "experience": "3-5年",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1480.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀产品经理",
+        "issuer": "字节跳动",
+        "description": "表彰在推荐系统优化和用户增长方面做出的突出贡献"
+      },
+      {
+        "date": "2019-06",
+        "title": "创新项目奖",
+        "issuer": "腾讯",
+        "description": "奖励在社交媒体推荐流改版项目中提出的创新性解决方案"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "A/B测试"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "召回策略",
+          "排序模型",
+          "冷启动",
+          "多目标优化"
+        ],
+        "category": "推荐系统"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "数据可视化",
+          "指标体系构建"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "算法原理",
+          "大数据平台"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深推荐系统产品经理，具备<strong>5年+</strong>互联网产品设计与管理经验，专注于推荐算法、策略优化及用户增长。擅长从数据中发现问题、驱动产品迭代，主导多个推荐系统从0到1的搭建及优化项目，实现用户体验和商业价值的双重提升。对<strong>机器学习</strong>、<strong>深度学习</strong>在推荐领域的应用有深入理解，致力于通过技术创新赋能业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "主修数据结构、算法设计与分析、机器学习、深度学习、自然语言处理等课程，参与多项校级科研项目，掌握扎实的计算机科学理论基础。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级推荐系统产品经理",
+        "endDate": "2024-05",
+        "startDate": "2020-08",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的<strong>用户增长优化项目</strong>，面对用户增长瓶颈挑战，主导<strong>推荐系统</strong>策略升级，负责从需求分析、方案设计到上线验证的全生命周期管理。</li><li>通过引入<strong>多目标优化模型</strong>及<strong>召回、排序策略迭代</strong>，成功将用户人均使用时长提升<strong>8%</strong>，内容消费转化率提升<strong>12%</strong>。</li><li>负责<strong>推荐系统A/B测试平台</strong>的设计与优化，制定科学的实验评估指标体系，支持<strong>50+</strong>项推荐策略并行测试，确保迭代效率与效果。</li><li>与算法、工程团队紧密协作，落地<strong>用户画像系统</strong>与<strong>内容标签体系</strong>的建设，提升推荐精准度，新用户留存率提高<strong>5%</strong>。</li><li>负责<strong>推荐系统</strong>的<strong>冷启动策略</strong>设计与优化，通过多维度数据融合和模型集成，将新用户首日点击率提升<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "推荐产品经理",
+        "endDate": "2020-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>作为核心成员，参与某头部社交媒体产品的<strong>推荐流改版项目</strong>，负责用户行为数据分析、需求挖掘与产品原型设计。</li><li>通过优化<strong>内容召回UGC推荐策略</strong>和<strong>排序模型</strong>，将用户的互动率（点赞、评论、分享）提升<strong>15%</strong>，日活跃用户（DAU）增长<strong>3%</strong>。</li><li>与数据团队合作，建立<strong>推荐系统</strong>核心指标监控体系，定期进行数据复盘，并根据数据表现及时调整产品策略。</li><li>推动<strong>推荐系统</strong>的个性化内容分发，提升用户满意度，用户反馈投诉率下降<strong>20%</strong>。</li><li>负责<strong>推荐系统</strong>的策略效果评估与分析，通过定性与定量分析结合，为产品决策提供有力支撑。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-10",
+        "name": "机器学习工程师认证",
+        "issuer": "Google",
+        "description": "掌握机器学习核心算法与实践能力"
+      },
+      {
+        "date": "2018-03",
+        "name": "产品经理高级认证",
+        "issuer": "中国产品经理联盟",
+        "description": "具备产品全生命周期管理能力"
+      }
+    ]
+  }
+}

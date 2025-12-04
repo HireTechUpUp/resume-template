@@ -1,0 +1,184 @@
+{
+  "id": "2011",
+  "title": "全栈开发工程师（偏前端）简历模板：技术栈全面，项目经验丰富",
+  "description": "本全栈开发工程师简历模板专注于前端技术栈，同时兼顾后端开发能力。模板设计简洁专业，突出项目经验和技术广度。适合具备JavaScript、React、Vue等前端框架经验，并熟悉Node.js、Python等后端语言的全栈工程师。通过清晰的模块划分，帮助候选人有效展示其在全栈开发领域的综合实力，尤其适合在互联网和科技行业寻求发展机会的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-quanzhan-kaifa-pianqianduan-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出前端技术栈与项目经验",
+    "清晰展示全栈开发能力",
+    "适用于互联网/科技行业",
+    "可灵活调整模块以适应后端侧重",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "全栈开发工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2011.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在核心项目中的突出贡献和技术创新。"
+      },
+      {
+        "date": "2021-06",
+        "title": "技术创新奖",
+        "issuer": "腾讯科技",
+        "description": "认可在电商平台用户行为分析系统中的关键技术突破。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "React.js",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack",
+          "Vite",
+          "Ant Design",
+          "Element UI",
+          "小程序开发"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Python",
+          "Java",
+          "Spring Boot",
+          "Flask",
+          "Koa",
+          "Django",
+          "RESTful API",
+          "GraphQL"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "ClickHouse",
+          "SQL"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Git",
+          "CI/CD",
+          "Jenkins",
+          "Nginx",
+          "Linux"
+        ],
+        "category": "云平台与DevOps"
+      },
+      {
+        "items": [
+          "数据结构与算法",
+          "设计模式",
+          "性能优化",
+          "系统架构",
+          "单元测试",
+          "TDD",
+          "敏捷开发",
+          "项目管理"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深全栈开发工程师，专注于前端技术栈并精通后端开发。在快速迭代环境中，具备从需求分析到产品上线的全周期开发能力，尤其擅长高并发、高性能Web应用的构建与优化。追求卓越的用户体验与代码质量，致力于通过技术创新驱动业务增长，已成功交付多个复杂项目，累计提升系统性能<b>30%</b>以上，用户满意度提升<b>20%</b>。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2020-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：数据结构与算法、操作系统、计算机网络、数据库原理、编译原理、人工智能、机器学习、软件工程、分布式系统、云计算。</li><li>研究生期间积极参与实验室科研项目，多次在国际会议和期刊上发表论文，专注于Web性能优化与大数据处理技术。</li><li>荣获<b>“优秀毕业生”</b>称号及<b>“校级一等奖学金”</b>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2017-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修课程：C/C++程序设计、Java程序设计、离散数学、线性代数、概率论与数理统计、算法设计与分析、软件测试、软件项目管理。</li><li>积极参与各类编程竞赛，多次在<b>ACM/ICPC</b>区域赛中获奖，培养了扎实的编程基础和问题解决能力。</li><li>担任班级学习委员，协助组织多场技术分享会，增强团队协作与沟通能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级全栈开发工程师",
+        "endDate": "2024-03",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责核心产品线<b>Web前端架构</b>设计与优化，主导技术选型与框架升级，将页面加载速度提升<b>25%</b>，用户体验显著改善。</li><li>参与后端<b>API接口</b>设计与开发，使用<b>Node.js/Koa</b>构建高性能服务，支持日均<b>百万级</b>并发请求，系统稳定性达<b>99.9%</b>。</li><li>主导开发内部<b>UI组件库</b>，提高前端开发效率<b>30%</b>，确保跨项目UI一致性。</li><li>优化<b>CI/CD流程</b>，引入自动化测试与部署，发布周期缩短<b>50%</b>，降低线上事故率。</li><li>指导并培养初级工程师，提升团队整体技术水平和协作效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "全栈开发工程师",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与<b>微信小程序</b>与<b>H5页面</b>开发，负责核心业务模块的前端实现与交互逻辑，支撑<b>千万级</b>用户访问。</li><li>使用<b>Vue.js/React</b>开发响应式Web应用，实现复杂业务逻辑和数据可视化，确保多端适配。</li><li>负责<b>后端服务</b>开发与维护，利用<b>Python/Django</b>和<b>MySQL</b>构建RESTful API，优化数据库查询性能<b>40%</b>。</li><li>独立完成多个<b>数据分析报表</b>系统的开发，为运营决策提供及时、准确的数据支持。</li><li>积极参与代码评审，推动团队技术规范和最佳实践的落地。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能简历匹配系统",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li><b>项目背景</b>：为解决企业招聘效率低下问题，开发一套基于AI的简历与岗位智能匹配系统。</li><li><b>个人角色</b>：独立负责<b>全栈开发</b>，包括前端界面、后端服务、数据库设计与AI模型集成。</li><li><b>技术栈</b>：前端使用<b>React.js/Ant Design</b>，后端采用<b>Python/Flask</b>，数据存储<b>PostgreSQL</b>，AI部分集成<b>BERT</b>模型进行文本匹配。</li><li><b>成果</b>：系统实现简历自动解析、关键词提取、岗位智能推荐等功能。内部测试显示，匹配准确率达<b>85%</b>以上，预计可将HR筛选简历时间缩短<b>60%</b>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "电商平台用户行为分析系统",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li><b>项目背景</b>：针对电商平台用户行为数据庞大且难以分析的痛点，旨在构建一套实时用户行为分析与可视化系统。</li><li><b>个人角色</b>：核心开发人员，主要负责<b>前端数据可视化</b>模块和<b>后端数据处理</b>模块。</li><li><b>技术栈</b>：前端使用<b>Vue.js</b>结合<b>ECharts</b>进行数据图表展示；后端使用<b>Java/Spring Boot</b>处理大数据流，并与<b>Kafka</b>、<b>ClickHouse</b>集成。</li><li><b>成果</b>：系统成功上线后，实时处理用户行为日志<b>亿级</b>，为产品和运营团队提供了多维度用户画像和行为趋势分析，辅助制定精准营销策略，转化率提升<b>5%</b>。</li></ul>",
+        "organization": "腾讯科技 (内部项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "AWS Certified Developer – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "验证在AWS平台上开发和维护应用程序的能力。"
+      },
+      {
+        "date": "2020-03",
+        "name": "Oracle Certified Professional, Java SE 11 Developer",
+        "issuer": "Oracle",
+        "description": "证明具备使用Java SE 11进行应用程序开发的专业技能。"
+      }
+    ]
+  }
+}

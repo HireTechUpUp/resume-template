@@ -1,0 +1,132 @@
+{
+  "id": "518",
+  "title": "医疗健康产品经理简历模板：赋能数字医疗解决方案",
+  "description": "本模板专为医疗健康领域的产品经理设计，重点突出您在数字医疗解决方案方面的专业能力和项目经验。模块化设计支持清晰展示产品规划、市场分析、技术理解和跨部门协作能力，助您在竞争激烈的医疗科技领域脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-yiliao-jiankang-chanpin-jingli-shuzi-yiliao-jiejue-fangan-jianli-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出数字医疗解决方案设计与落地能力",
+    "强化医疗健康行业知识与合规性理解",
+    "清晰展示产品生命周期管理经验",
+    "强调跨职能团队协作和沟通能力",
+    "优化项目成果量化与数据支撑"
+  ],
+  "tags": [
+    "产品经理",
+    "产品经理简历",
+    "医疗行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "医疗健康产品经理",
+  "experience": "未指定",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/518.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀产品经理",
+        "issuer": "某知名数字医疗科技公司",
+        "description": "表彰在慢病管理平台创新和AI辅助诊断模块落地上的突出贡献。"
+      },
+      {
+        "date": "2022-06",
+        "title": "产品创新奖",
+        "issuer": "某知名数字医疗科技公司",
+        "description": "奖励在数字疗法产品孵化项目中的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@upresume.com",
+      "phone": "+86 188-8888-8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "用户研究",
+          "产品路线图"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "慢病管理",
+          "AI辅助诊断",
+          "在线问诊",
+          "数字疗法",
+          "医疗数据安全"
+        ],
+        "category": "数字医疗解决方案"
+      },
+      {
+        "items": [
+          "Axure",
+          "Sketch",
+          "Jira",
+          "Confluence",
+          "SQL"
+        ],
+        "category": "技术工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "跨职能协作",
+          "风险管理",
+          "团队领导"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深<strong>医疗健康产品经理</strong>，拥有<strong>6年</strong>以上数字医疗产品全生命周期管理经验。精通<strong>数字医疗解决方案</strong>的设计与落地，擅长用户需求分析、市场趋势洞察及跨职能团队协作。成功主导多个亿级用户规模的医疗健康产品创新与优化，致力于通过科技赋能提升医疗服务效率和用户体验，实现商业与社会价值双赢。",
+    "education": [
+      {
+        "major": "生物医学工程",
+        "degree": "硕士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修生物医学电子学、医学图像处理、生物信号分析等课程，为数字医疗产品设计奠定坚实基础。</li><li>参与“基于AI的糖尿病视网膜病变筛查系统”科研项目，负责数据采集与模型优化，发表相关学术论文<strong>1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责公司核心<strong>慢病管理平台</strong>的产品规划与迭代，该平台用户规模超<strong>5000万</strong>，营收贡献占比<strong>40%</strong>。</li><li>主导设计并上线<strong>AI辅助诊断模块</strong>，通过集成医学影像识别技术，将医生诊断效率提升<strong>25%</strong>，误诊率降低<strong>5%</strong>。</li><li>牵头完成<strong>线上问诊与处方流转系统</strong>的优化，提升用户就医体验，月活跃用户增长<strong>15%</strong>，医生复购率提高<strong>10%</strong>。</li><li>深度参与<strong>数字疗法产品</strong>的孵化，从市场调研到产品原型、MVP发布，成功获得<strong>3000万</strong>天使轮融资，并与多家三甲医院建立合作试点。</li><li>建立并优化产品需求管理流程，有效缩短产品开发周期<strong>20%</strong>，提升团队协作效率。</li></ul>",
+        "organization": "某知名数字医疗科技公司"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>健康科普内容平台</strong>的产品设计与运营，通过精准用户画像分析，内容点击率提升<strong>30%</strong>，用户停留时长增加<strong>20%</strong>。</li><li>参与<strong>在线药房模块</strong>的需求分析与功能实现，优化药品搜索、下单、配送流程，促使药品销售额环比增长<strong>20%</strong>。</li><li>协同市场团队策划并执行线上健康活动，成功吸引<strong>100万+</strong>新用户注册，提升品牌知名度。</li><li>定期进行用户访谈和可用性测试，收集用户反馈，迭代产品功能，用户满意度提升<strong>10%</strong>。</li></ul>",
+        "organization": "某互联网医疗平台"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-10",
+        "name": "PMP (项目管理专业人士)",
+        "issuer": "PMI",
+        "description": "证明在项目管理领域的专业知识和技能。"
+      },
+      {
+        "date": "2019-05",
+        "name": "产品经理高级认证",
+        "issuer": "中国产品经理协会",
+        "description": "国家级产品经理专业认证。"
+      }
+    ]
+  }
+}

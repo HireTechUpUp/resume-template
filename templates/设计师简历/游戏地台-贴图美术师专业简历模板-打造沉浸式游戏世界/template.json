@@ -1,0 +1,142 @@
+{
+  "id": "1095",
+  "title": "游戏地台/贴图美术师专业简历模板：打造沉浸式游戏世界",
+  "description": "此模板专为游戏地台和贴图美术师量身定制，突出展示您的环境艺术设计能力、纹理绘制技巧以及在游戏项目中的实际贡献。通过作品集链接和项目经验的清晰呈现，帮助您在众多求职者中脱颖而出，获得心仪的游戏美术职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-youxi-ditai-tietu-meishushi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出作品集链接，直观展示艺术实力",
+    "强化项目经验描述，体现实战能力",
+    "专业技能列表，精准匹配岗位要求",
+    "简洁排版，聚焦核心美术素养"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "设计师简历",
+  "position": "游戏地台/贴图美术师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1095.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-07",
+        "title": "学院优秀毕业设计奖",
+        "issuer": "中央美术学院",
+        "description": "凭借《古城遗迹》次世代场景项目获得此荣誉，表彰在游戏美术设计与技术应用方面的突出表现。"
+      },
+      {
+        "date": "2019-11",
+        "title": "“明日之星”游戏美术大赛三等奖",
+        "issuer": "中国游戏行业协会",
+        "description": "在全国性游戏美术大赛中，以高品质的地台与环境美术作品获得认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138-xxxx-xxxx",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PBR流程",
+          "次世代材质",
+          "程序化纹理",
+          "高精度贴图"
+        ],
+        "category": "地台/贴图制作"
+      },
+      {
+        "items": [
+          "Substance Designer",
+          "Substance Painter",
+          "ZBrush",
+          "Photoshop"
+        ],
+        "category": "专业软件"
+      },
+      {
+        "items": [
+          "Unreal Engine 4/5",
+          "Unity3D",
+          "材质编辑器"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Maya",
+          "3ds Max",
+          "Blender"
+        ],
+        "category": "三维建模"
+      },
+      {
+        "items": [
+          "色彩理论",
+          "光影表现",
+          "构图",
+          "解剖学"
+        ],
+        "category": "美术理论"
+      }
+    ],
+    "summary": "资深游戏地台/贴图美术师，拥有深厚的美术功底与扎实的专业技能，精通次世代游戏地台及贴图制作流程。擅长运用PBR流程创作高质量贴图，并能高效融入引擎，优化游戏场景表现。追求极致的视觉效果与用户体验，期待在充满挑战与创新的环境中，贡献专业所长，共同打造引人入胜的虚拟世界。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修数字媒体艺术，系统学习了游戏美术、三维动画、交互设计等课程，打下坚实的美术理论与实践基础。</li><li>深入研究了游戏地台、贴图绘制、PBR材质等专业技术，为游戏美术设计方向奠定专业基础。</li><li>毕业设计项目《古城遗迹》荣获学院优秀毕业设计奖项，展示了卓越的场景搭建与材质表现能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级地台/贴图美术师",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>深度参与多款S级次世代游戏项目，负责核心场景的<strong>地台</strong>、<strong>材质</strong>及<strong>贴图制作</strong>，确保美术风格统一与质量标准。</li><li>主导开发了<strong>30+</strong>套高精度地台材质与<strong>50+</strong>种环境贴图，完美适配PBR渲染流程，显著提升了游戏场景的真实感与沉浸感。</li><li>优化了现有<strong>地台制作流程</strong>，通过引入程序化纹理生成工具，将地台迭代效率提升了<strong>25%</strong>，有效缩短了开发周期。</li><li>与技术美术团队紧密协作，攻克了多项<strong>贴图渲染</strong>及<strong>资源加载优化</strong>难题，使场景帧率平均提升<strong>10%</strong>，同时保持视觉效果无损。</li><li>负责新入职地台美术师的培训与指导，帮助团队成员快速掌握PBR流程及内部工具，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "地台/贴图美术师",
+        "endDate": "2022-02",
+        "startDate": "2020-08",
+        "description": "<ul><li>参与大型MMORPG项目《天谕》的地台与环境贴图制作，负责<strong>野外场景</strong>、<strong>地下城</strong>及<strong>特殊地形</strong>的贴图绘制与材质调试。</li><li>独立完成了<strong>50余块</strong>区域的地台纹理绘制与<strong>200+</strong>张环境贴图的制作，严格遵循项目美术规范与风格要求。</li><li>熟练运用Substance Designer和Painter进行材质创作，实现了<strong>95%</strong>的贴图精度与<strong>80%</strong>的PBR标准符合度。</li><li>积极响应项目需求，高效迭代美术资源，平均每周完成<strong>3-5个</strong>地台区域的贴图更新与优化，确保版本按时交付。</li><li>协助场景团队进行资源整合与优化，通过精简贴图尺寸和优化UV布局，将场景资源包大小降低了<strong>15%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "《古城遗迹》次世代场景项目",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>项目背景：</strong>独立完成的次世代场景项目，旨在探索废弃古城遗迹的视觉表现，重点在于地台与材质的真实感。</li><li><strong>个人角色：</strong>项目主美，负责概念设计、场景搭建、材质绘制与灯光渲染。</li><li><strong>项目价值：</strong>通过PBR流程，使用Substance Painter、Designer、ZBrush和UE4等工具，从零开始搭建并渲染了整个场景，展现了个人在<strong>地台</strong>、<strong>贴图</strong>和<strong>场景美术</strong>方面的综合能力。</li><li><strong>项目执行：</strong><br/>  - 独立设计并制作了<strong>8种</strong>不同风格的地台材质（如石砖、泥土、青苔、沙砾等），确保纹理细节与PBR参数的准确性。<br/>  - 绘制了<strong>超过30张</strong>高分辨率环境贴图与细节贴图，并将其高效整合到UE4场景中，实现了复杂的材质混合与分层。<br/>  - 优化了场景中的LOD设置与材质球性能，将场景渲染帧率稳定在<strong>60FPS以上</strong>，确保流畅的游戏体验。</li><li><strong>项目成果：</strong>项目作品在学院毕业设计展中获得高度评价，并被多家游戏公司关注，充分展示了对次世代游戏美术流程的熟练掌握与创新能力。</li></ul>",
+        "organization": "个人项目/毕业设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-05",
+        "name": "Adobe Certified Professional (ACP) - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Photoshop进行图像处理与创作的能力。"
+      },
+      {
+        "date": "2021-09",
+        "name": "Unreal Engine 4 基础开发认证",
+        "issuer": "Epic Games",
+        "description": "证明具备使用UE4进行场景搭建、材质编辑和渲染的基本能力。"
+      }
+    ]
+  }
+}

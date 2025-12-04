@@ -1,0 +1,160 @@
+{
+  "id": "463",
+  "title": "AIGC生成艺术师求职模板：AI辅助创意设计，释放无限可能",
+  "description": "此模板专为AIGC生成艺术师量身打造，突出AI辅助创意设计能力，强调作品集链接和跨学科背景。模板设计简洁现代，注重视觉呈现，帮助您在众多竞争者中脱颖而出，展现您在人工智能与艺术融合领域的独特才华。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-aigc-shengcheng-yishushi-qiuzhi-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI辅助创意设计能力",
+    "预留作品集展示模块",
+    "强调跨学科背景与创新思维",
+    "简洁现代，视觉冲击力强",
+    "适配AIGC领域最新趋势"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC生成艺术师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/463.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研创新和社会实践方面的突出表现。"
+      },
+      {
+        "date": "2021-06",
+        "title": "学院优秀毕业设计奖",
+        "issuer": "中国美术学院",
+        "description": "基于毕业设计作品《未来都市意象》获得，该作品探索数字媒体艺术与城市文化结合。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "DALL-E 3",
+          "RunwayML"
+        ],
+        "category": "AI绘画工具"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Figma",
+          "Blender"
+        ],
+        "category": "图像处理与设计"
+      },
+      {
+        "items": [
+          "ControlNet",
+          "LoRA模型训练",
+          "图像生成",
+          "风格迁移"
+        ],
+        "category": "AI技术应用"
+      },
+      {
+        "items": [
+          "概念艺术",
+          "视觉传达",
+          "色彩理论",
+          "构图原理"
+        ],
+        "category": "艺术与设计理论"
+      },
+      {
+        "items": [
+          "Python",
+          "Prompt Engineering",
+          "WebUI"
+        ],
+        "category": "编程与脚本"
+      }
+    ],
+    "summary": "作为一名AIGC生成艺术师，我致力于探索人工智能在创意设计领域的无限可能。精通Stable Diffusion、Midjourney等主流AI绘画工具，具备扎实的艺术理论基础和图像处理能力。我擅长将抽象概念转化为具象视觉作品，通过AI辅助创意设计，高效产出高质量的艺术内容，期待在创新团队中贡献我的专业知识和创造力。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数字媒体艺术</strong>、<strong>人机交互设计</strong>、<strong>艺术史与理论</strong>、<strong>计算机图形学</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li><li>参与多项<strong>跨学科设计项目</strong>，探索AI在艺术创作中的应用。</li></ul>"
+      },
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习<strong>艺术设计基础</strong>、<strong>数字图像处理</strong>、<strong>动画原理</strong>、<strong>交互设计</strong>等课程。</li><li>毕业设计作品《<strong>未来都市意象</strong>》获得<strong>学院优秀毕业设计奖</strong>。</li><li>培养了扎实的艺术功底和对新技术的敏锐洞察力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "AIGC数字艺术展览项目『未来回响』",
+        "endDate": "2024-01",
+        "startDate": "2023-10",
+        "description": "<ul><li><strong>项目背景：</strong>独立策划并执行了一场以“AI与人类共创艺术”为主题的线上数字艺术展览，旨在探索AIGC技术在艺术创作中的前沿应用与表达潜力。</li><li><strong>个人角色：</strong>项目负责人、主创艺术家。</li><li><strong>项目价值：</strong>通过实践验证AIGC技术在艺术创作中的可行性与创新性，提升个人在AI艺术领域的实践能力与影响力。</li><li><strong>项目执行：</strong><ul><li>使用<strong>Stable Diffusion</strong>、<strong>Midjourney</strong>等工具，生成<strong>100+</strong>幅高质量数字艺术作品，涵盖概念艺术、插画、抽象艺术等多种风格。</li><li>创新性地运用<strong>ControlNet</strong>进行图像结构和姿态控制，实现艺术风格的精准把控与迭代，提升作品的艺术表现力<strong>20%</strong>。</li><li>独立完成展览网站的<strong>UI/UX设计</strong>与前端开发，确保用户体验流畅，并通过<strong>社交媒体推广</strong>，吸引<strong>5000+</strong>独立访客，获得广泛好评。</li><li>撰写并发布<strong>3篇</strong>关于AIGC艺术创作流程与心得的技术博客，累计阅读量突破<strong>10000+</strong>，有效提升了个人在AIGC领域的知名度。</li></ul></li><li><strong>项目成果：</strong>展览作品在多个艺术社区获得推荐，其中<strong>2幅</strong>作品被数字艺术平台收录，为个人积累了丰富的AIGC创作经验和行业认可。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "AI创意设计师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>公司简介：</strong>腾讯光子工作室群是腾讯游戏旗下的知名游戏研发工作室，致力于打造高品质、创新型的游戏产品。</li><li><strong>职责定位：</strong>作为AI创意设计师实习生，我主要负责协助团队探索AIGC技术在游戏概念设计、角色原画及场景渲染中的应用，提升设计效率与创意表现。</li><li><strong>核心挑战：</strong>如何在保持艺术风格一致性的前提下，利用AI工具快速产出大量高质量的概念设计素材，并与现有美术管线有效结合。</li><li><strong>主要工作内容：</strong><ul><li>参与<strong>《和平精英》未来版本概念设计</strong>，运用<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>等工具，在<strong>24小时内</strong>快速迭代<strong>30+</strong>组环境概念图和<strong>15+</strong>个角色设计草图，大幅缩短前期创意周期<strong>30%</strong>。</li><li>负责<strong>AI绘画工具的参数调优与模型训练</strong>，根据项目需求，对特定风格数据集进行训练，使AI生成图像的<strong>风格准确度提升15%</strong>，与团队现有美术风格高度契合。</li><li>协同资深设计师，将AI生成的概念图转化为可用于后续制作的<strong>高精度原画</strong>，并进行后期处理与细节完善，确保交付质量。</li><li>参与构建<strong>AI艺术资产库</strong>，整理并标注<strong>1000+</strong>张高质量AI生成图像，为团队提供丰富的参考资源，提升资源检索效率<strong>25%</strong>。</li></ul></li><li><strong>突出成就：</strong>通过引入并优化AIGC工作流，协助团队将<strong>游戏概念图的产出效率提升了约25%</strong>，同时保证了创意多样性和艺术质量，获得了团队的高度认可。</li></ul>",
+        "organization": "腾讯光子工作室群"
+      },
+      {
+        "type": "project",
+        "title": "基于Stable Diffusion的个性化头像生成器",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>作为数字媒体艺术课程设计的一部分，旨在开发一个能够根据用户输入文本描述，生成个性化二次元风格头像的系统。</li><li><strong>个人角色：</strong>核心开发者、艺术风格把控者。</li><li><strong>项目执行：</strong><ul><li>基于<strong>Stable Diffusion</strong>模型，进行<strong>LoRA模型训练</strong>，专门针对二次元头像风格进行优化，实现特定风格图像的生成。</li><li>设计并实现了用户友好的<strong>Web界面</strong>，允许用户输入文本提示词、选择风格参数，并实时预览生成结果。</li><li>优化生成算法，将单张头像的生成时间从<strong>30秒</strong>缩短至<strong>8秒</strong>，提升用户体验。</li><li>通过<strong>1000+</strong>张高质量二次元头像数据集进行训练，显著提升生成头像的<strong>细节丰富度和美观度</strong>，并成功处理了<strong>90%</strong>的图像模糊和结构不合理问题。</li></ul></li><li><strong>项目成果：</strong>该项目获得课程<strong>最高分</strong>，并在学院开放日展示，吸引了<strong>200+</strong>名师生体验，验证了AI在个性化内容生成方面的潜力。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "数字媒体艺术系学生会宣传部部长",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责策划并执行系内各类活动的<strong>视觉宣传</strong>工作，包括海报设计、视频制作、新媒体运营等。</li><li>带领团队完成<strong>10+</strong>场大型活动（如迎新晚会、毕业展）的宣传物料设计，确保宣传效果和品牌形象一致性。</li><li>引入<strong>设计规范</strong>和<strong>素材管理体系</strong>，提升宣传物料制作效率<strong>20%</strong>，并确保高质量输出。</li><li>组织并指导部门成员进行<strong>设计软件培训</strong>，提升团队整体设计水平。</li></ul>",
+        "organization": "中国美术学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "Adobe认证平面设计师",
+        "issuer": "Adobe",
+        "description": "证明在Photoshop、Illustrator和InDesign等设计软件方面的专业能力。"
+      },
+      {
+        "date": "2019-03",
+        "name": "全国计算机等级考试二级",
+        "issuer": "教育部考试中心",
+        "description": "掌握计算机基础知识和基本操作技能。"
+      }
+    ]
+  }
+}

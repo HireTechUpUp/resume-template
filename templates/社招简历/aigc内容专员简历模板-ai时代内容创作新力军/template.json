@@ -1,0 +1,125 @@
+{
+  "id": "890",
+  "title": "AIGC内容专员简历模板：AI时代内容创作新力军",
+  "description": "本AIGC内容专员简历模板专为AI时代的内容创作者设计，突出您在AIGC工具运用、内容策划与生成、数据分析优化等方面的核心能力。模板布局简洁现代，重点强调项目经验和AIGC实战成果，助力您在数字内容领域脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-aigc-neirong-zhuanyuan-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC工具使用经验",
+    "强化内容策划与创新能力",
+    "强调数据驱动的内容优化",
+    "适配多平台内容展示需求",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "新媒体",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "AIGC内容专员",
+  "experience": "不限",
+  "industry": "AIGC内容创作",
+  "sourceUrl": "https://upcv.tech/jianlimoban/890.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间学业成绩优异，综合表现突出。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩名列前茅而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 1234",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ChatGPT",
+          "Midjourney",
+          "Stable Diffusion",
+          "文心一言",
+          "AI绘画"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "文案撰写",
+          "短视频脚本",
+          "内容策划",
+          "Prompt Engineering",
+          "SEO内容"
+        ],
+        "category": "内容创作"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "内容效果评估",
+          "用户行为分析",
+          "增长黑客"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "内容迭代",
+          "敏捷开发",
+          "Asana"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深AIGC内容专员，拥有<strong>3年+</strong>AIGC内容创作与优化经验，熟练运用主流AI工具（如ChatGPT、Midjourney、Stable Diffusion）进行高效内容生产。擅长结合用户需求与平台特性，输出高质量、高转化率的文本、图片及视频内容。在内容策略制定、创意文案撰写、跨部门协作和数据分析方面表现卓越，致力于通过AI技术赋能内容营销，实现业务目标。",
+    "education": [
+      {
+        "major": "新闻传播学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：新媒体理论与实践、传播效果研究、数字营销、用户行为分析等。</li><li>参与多项科研项目，深入研究<strong>AIGC</strong>技术在内容生产中的应用与伦理挑战。</li><li>获得<strong>“优秀毕业生”</strong>荣誉，发表学术论文<strong>1篇</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC内容专员",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责公司核心产品<strong>（DAU过亿）</strong>的<strong>AIGC内容</strong>策略制定与执行，通过AI工具（如<strong>ChatGPT、文心一言</strong>）高效产出营销文案、短视频脚本、产品介绍等，平均内容生产效率提升<strong>30%</strong>。</li><li>主导或参与至少<strong>3个</strong>大型内容营销项目，利用<strong>Midjourney、Stable Diffusion</strong>等AI绘画工具生成高质量视觉素材，其中一个项目在<strong>3个月内</strong>，通过AIGC内容驱动的<strong>用户转化率提升了15%</strong>。</li><li>持续优化<strong>AI内容生成</strong>流程和提示词（Prompt），撰写并维护<strong>AI内容生成规范</strong>，确保内容质量与品牌调性高度一致。</li><li>协同产品、运营、市场团队，根据数据反馈迭代内容策略，成功将用户互动率提升<strong>20%</strong>。</li><li>定期进行竞品分析和行业研究，洞察<strong>AIGC</strong>内容发展趋势，提出创新性内容形式，为团队带来<strong>2-3个</strong>新的内容增长点。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "内容运营实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>协助团队进行内容选题策划、素材收集与编辑，参与<strong>30+</strong>篇原创文章的发布工作。</li><li>负责社群运营，通过活跃话题引导和内容分享，使社群活跃度提升<strong>10%</strong>。</li><li>初步接触<strong>AIGC</strong>工具在辅助内容创作方面的应用，利用AI工具进行基础文案润色和标题优化。</li><li>定期收集用户反馈和数据，协助分析内容效果，参与<strong>2次</strong>内容策略调整，提升内容阅读量<strong>8%</strong>。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "高级内容营销师证书",
+        "issuer": "中国营销协会",
+        "description": "证明在内容营销领域的专业知识和实践能力。"
+      }
+    ]
+  }
+}

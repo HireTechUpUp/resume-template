@@ -1,0 +1,140 @@
+{
+  "id": "1300",
+  "title": "专业游戏语言主管简历模板：掌控文字，驱动全球游戏体验",
+  "description": "本简历模板专为游戏行业语言主管设计，突出候选人在多语言项目管理、本地化策略制定、跨文化沟通以及团队领导方面的核心能力。模板结构清晰，强调项目成果和数据支撑，助力您在竞争激烈的游戏市场中脱颖而出，彰显您在提升全球用户游戏体验方面的关键作用。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-youxi-yuyan-zhuguan-zhuanye-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出多语言项目管理经验",
+    "强调本地化策略与执行能力",
+    "展现跨文化团队领导力",
+    "优化项目成果与数据展示",
+    "适配游戏行业前沿趋势"
+  ],
+  "tags": [
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏语言主管",
+  "experience": "5年以上",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1300.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "英语 (精通)",
+          "日语 (商务)",
+          "中文 (母语)"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "SDL Trados Studio",
+          "MemoQ",
+          "Smartling",
+          "XTM Cloud"
+        ],
+        "category": "本地化工具"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "甘特图"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "游戏文本本地化",
+          "文化适应性",
+          "LQA",
+          "术语管理"
+        ],
+        "category": "游戏领域知识"
+      },
+      {
+        "items": [
+          "跨文化沟通",
+          "招聘",
+          "绩效评估",
+          "人才培养"
+        ],
+        "category": "团队管理"
+      }
+    ],
+    "summary": "资深游戏本地化专家，拥有8年行业经验，精通多语言游戏内容管理与质量控制。擅长团队领导与项目协调，成功交付多款千万级用户游戏本地化项目。致力于优化本地化流程，提升用户体验，确保全球市场内容精准传达与文化适应性，驱动产品国际化成功。",
+    "education": [
+      {
+        "major": "翻译学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>系统学习翻译理论与实践，尤其专注于本地化与跨文化传播</li><li>参与多项翻译项目，提升多种语言间的��换能力与文化敏感度</li><li>毕业论文主题：<strong>《游戏本地化中的文化适应性研究》</strong>，获得优秀论文奖</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级本地化经理",
+        "endDate": "2024-07",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责<strong>3款</strong>重点手游的全球本地化策略制定与实施，覆盖<strong>10+</strong>语言，确保内容质量与文化适应性。</li><li>组建并管理<strong>15人</strong>的本地化团队，优化工作流程，使项目交付周期平均缩短<strong>15%</strong>，效率提升<strong>20%</strong>。</li><li>主导引入<strong>CAT工具</strong>和<strong>TM/TB管理系统</strong>，实现翻译记忆库和术语库的有效积累，提高翻译一致性与效率。</li><li>与研发、运营团队紧密协作，在多个海外市场成功推广游戏，助力海外营收增长<strong>超过30%</strong>。</li><li>处理并解决了<strong>50+</strong>项复杂语言问题和文化冲突，提升用户满意度<strong>10%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "本地化项目主管",
+        "endDate": "2020-06",
+        "startDate": "2016-07",
+        "description": "<ul><li>管理<strong>5-8个</strong>游戏本地化项目，包括PC端和移动端游戏，确保项目按时按质交付。</li><li>负责供应商管理和质量控制，评估并筛选<strong>5+</strong>家外部翻译服务商，确保翻译质量达到内部标准。</li><li>制定并执行本地化测试计划，发现并修复了<strong>200+</strong>个语言和UI方面的缺陷，提升用户体验。</li><li>参与游戏内容本地化规范的制定，为新入职同事提供培训，提升团队整体专业水平。</li><li>成功支持<strong>2款</strong>大型MMORPG游戏在海外市场的上线，贡献了<strong>超过10%</strong>的用户增长。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "《星辰纪元》全球本地化项目",
+        "endDate": "2023-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为项目负责人，全面统筹<strong>《星辰纪元》</strong>手游在<strong>12个</strong>主要语言区域的本地化工作。</li><li>建立了跨部门协作机制，与产品、研发、运营团队紧密合作，确保本地化内容与游戏版本同步更新。</li><li>引入<strong>AI辅助翻译工具</strong>，结合人工审校，将翻译效率提升了<strong>25%</strong>，同时保持高质量输出。</li><li>组织并执行了<strong>3轮</strong>用户本地化测试（LQA），根据玩家反馈迭代优化内容，玩家满意度提升<strong>15%</strong>。</li><li>成功支撑游戏在全球<strong>100+</strong>国家和地区顺利上线，首月海外营收突破<strong>5000万美元</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《魔兽争霸》本地化质量提升项目",
+        "endDate": "2019-12",
+        "startDate": "2018-09",
+        "description": "<ul><li>主导《魔兽争霸》系列产品的中文本地化质量提升，针对历史遗留问题进行全面梳理与优化。</li><li>与暴雪官方团队紧密合作，校对并修订了超过<strong>50万字</strong>的游戏文本，确保术语一致性和文化忠实性。</li><li>建立了<strong>专属术语库</strong>和<strong>风格指南</strong>，为后续版本更新提供了统一标准，减少了<strong>20%</strong>的返工率。</li><li>通过社区反馈收集与分析，精准定位用户痛点，最终提升玩家对中文本地化内容的认可度<strong>10%</strong>。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2016-12",
+        "name": "CATTI 一级笔译证书",
+        "issuer": "中国外文局翻译专业资格考评中心",
+        "description": "国家级翻译专业最高级别证书，证明在笔译领域的专业能力与水平。"
+      },
+      {
+        "date": "2018-08",
+        "name": "项目管理专业人士 (PMP)",
+        "issuer": "项目管理协会 (PMI)",
+        "description": "获得国际认可的项目管理资质，掌握项目启动、规划、执行、监控和收尾的专业知识与技能。"
+      }
+    ]
+  }
+}

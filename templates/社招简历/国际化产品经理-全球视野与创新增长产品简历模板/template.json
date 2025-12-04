@@ -1,0 +1,143 @@
+{
+  "id": "512",
+  "title": "国际化产品经理：全球视野与创新增长产品简历模板",
+  "description": "本模板专为具备国际化产品经验和全球视野的产品经理设计。突出展示跨文化沟通能力、全球市场洞察力以及在复杂国际环境中推动产品成功上线的实战经验。结构清晰，内容专业，助您在全球化竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-guojihua-chanpin-jingli-quanqiu-shiye-chanpin-jianli-preview.jpg",
+  "category": "职业发展",
+  "features": [
+    "突出国际化产品项目经验",
+    "强调全球市场分析与战略制定能力",
+    "展现跨文化团队协作与领导力",
+    "优化多语言工作环境下的沟通优势",
+    "适用于寻求全球化发展机会的产品经理"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/512.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "因在国际化产品用户增长方面做出突出贡献而获得此项荣誉。"
+      },
+      {
+        "date": "2020-05",
+        "title": "腾讯产品创新奖",
+        "issuer": "腾讯",
+        "description": "表彰在微信国际版功能创新与优化方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "产品路线图",
+          "竞品分析"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "本地化策略",
+          "跨文化沟通",
+          "全球市场洞察"
+        ],
+        "category": "国际化产品"
+      },
+      {
+        "items": [
+          "SQL",
+          "Google Analytics",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英语（流利）"
+        ],
+        "category": "语言"
+      }
+    ],
+    "summary": "资深产品经理，具备<strong>5年</strong>以上国际化产品经验，专注于全球市场。精通产品全生命周期管理，擅长跨文化团队协作与敏捷开发。成功推动多款产品从0到1及多区域增长，提升用户体验和商业价值。致力于将全球视野与本地洞察相结合，打造具有竞争力的创新产品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修软件工程、数据结构、人工智能等核心课程，成绩优异。</li><li>参与多项校级科研项目，在国际会议发表论文<strong>1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责<strong>全球化短视频产品</strong>的用户增长与变现策略，深入分析海外市场特点，成功拓展<strong>3个</strong>新兴市场，用户增长率提升<strong>25%</strong>。</li><li>主导多项A/B测试和用户行为分析，优化产品核心功能和用户体验，使次日留存率提高<strong>8%</strong>，用户活跃度提升<strong>12%</strong>。</li><li>与<strong>美国、欧洲、东南亚</strong>等地的本地运营及研发团队紧密协作，确保产品迭代符合当地文化和法规，实现产品本地化适配。</li><li>通过数据驱动的产品决策，引入新的广告投放策略和内容推荐算法，将产品月收入提升<strong>15%</strong>，ROI提高<strong>20%</strong>。</li><li>管理产品路线图，协调跨部门资源，确保项目按时交付，高质量上线<strong>5个</strong>大型迭代版本。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>微信国际版</strong>的产品规划与功能设计，负责国际支付、社交分享等核心模块的迭代升级。</li><li>协同研发团队完成<strong>20+</strong>项功能开发与优化，提升产品稳定性与用户满意度。</li><li>收集并分析全球用户反馈，发现并解决产品痛点，优化用户旅程，用户投诉率降低<strong>10%</strong>。</li><li>撰写详细的产品需求文档（PRD）和用户故事，进行竞品分析，为产品决策提供数据支持。</li><li>协助市场团队进行国际市场推广活动，参与制定上线策略，助力产品在<strong>10+</strong>国家和地区实现用户增长。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": ""
+      },
+      {
+        "date": "2021-09",
+        "name": "敏捷项目管理师（PMP-ACP）",
+        "issuer": "美国项目管理协会（PMI）",
+        "description": ""
+      }
+    ]
+  }
+}

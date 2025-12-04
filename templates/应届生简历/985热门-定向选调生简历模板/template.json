@@ -1,0 +1,170 @@
+{
+  "id": "2279",
+  "title": "985热门-定向选调生简历模板",
+  "description": "本模板专为985高校毕业生申请定向选调生职位设计。模板结构严谨，突出政治素养、社会实践和学术成就，旨在帮助优秀应届生全面展示自身优势，精准匹配选调生岗位要求，助力其顺利进入国家基层选调体系，开启服务人民的职业生涯。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-985-remen-dingxiang-xuandiao-sheng-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出政治素养与社会责任感",
+    "强化实践经验与领导力展现",
+    "优化教育背景与学术成就呈现",
+    "简洁专业的设计风格",
+    "适配定向选调生招录要求"
+  ],
+  "tags": [
+    "应届生简历",
+    "法学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "定向选调生",
+  "experience": "应届生",
+  "industry": "政府/公共事业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2279.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华东师范大学",
+        "description": "授予在学业成绩、社会实践和综合素质方面表现突出的毕业生"
+      },
+      {
+        "date": "2023-09",
+        "title": "一等奖学金",
+        "issuer": "华东师范大学",
+        "description": "连续两年获得，表彰学业成绩排名专业前5%"
+      },
+      {
+        "date": "2023-01",
+        "title": "创新创业大赛二等奖",
+        "issuer": "华东师范大学",
+        "description": "凭借“智慧社区”政务服务优化项目获得"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级“三好学生”",
+        "issuer": "华东师范大学",
+        "description": "表彰在思想品德、学习成绩和身体素质方面全面发展的学生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "公共政策分析",
+          "基层治理",
+          "行政法",
+          "社会调查"
+        ],
+        "category": "公共管理与政策"
+      },
+      {
+        "items": [
+          "项目策划",
+          "资源整合",
+          "团队协作",
+          "沟通协调"
+        ],
+        "category": "项目管理与协调"
+      },
+      {
+        "items": [
+          "数据收集",
+          "Excel",
+          "SPSS",
+          "报告撰写"
+        ],
+        "category": "数据分析与研究"
+      },
+      {
+        "items": [
+          "Microsoft Office",
+          "WPS Office",
+          "PPT制作",
+          "公文写作"
+        ],
+        "category": "办公软件"
+      },
+      {
+        "items": [
+          "普通话",
+          "英语（CET-6）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名具有卓越领导力、扎实理论基础和丰富实践经验的985高校毕业生，我致力于投身基层治理与公共服务。在校期间，我积极参与社会实践和志愿服务，展现出优秀的组织协调、沟通表达和解决问题能力。我渴望将所学知识与实践相结合，为国家建设贡献力量，实现个人价值与社会价值的统一。",
+    "education": [
+      {
+        "major": "公共管理",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>公共政策分析</strong>、<strong>行政法</strong>、<strong>社会调查方法</strong>、<strong>地方政府管理</strong>、<strong>应急管理</strong></li><li>连续两年荣获<strong>校级一等奖学金</strong>（排名前<strong>5%</strong>），并获评“<strong>优秀毕业生</strong>”称号</li><li>参与导师“<strong>基层治理现代化研究</strong>”课题，负责数据收集与分析，撰写研究报告<strong>2篇</strong></li></ul>"
+      },
+      {
+        "major": "行政管理",
+        "degree": "本科",
+        "school": "华东师范大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>管理学原理</strong>、<strong>政治学原理</strong>、<strong>经济学基础</strong>、<strong>组织行为学</strong>、<strong>公共经济学</strong></li><li>荣获<strong>校级“三好学生”</strong>称号，积极参与社会实践活动<strong>3项</strong></li><li>毕业论文《<strong>数字乡村建设中的政府职能研究</strong>》获评校级<strong>优秀论文</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "基层治理实习生",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>协助街道党工委处理<strong>社区党建日常事务</strong>，参与组织<strong>10余次</strong>居民议事会，收集居民意见<strong>100余条</strong>，并形成<strong>5份</strong>专题报告</li><li>深度参与<strong>社区矛盾纠纷调解工作</strong>，成功协助调解<strong>8起</strong>邻里纠纷，居民满意度提升<strong>15%</strong></li><li>负责社区文化活动的策划与执行，组织<strong>3场</strong>大型社区活动，参与居民超过<strong>500人次</strong>，提升社区凝聚力</li><li>协助完成<strong>基层党建档案整理与信息化录入</strong>工作，提升档案管理效率<strong>20%</strong></li></ul>",
+        "organization": "上海市徐汇区某街道办事处"
+      },
+      {
+        "type": "organization",
+        "title": "学生会主席",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>全面负责学院学生会日常运营与管理，领导<strong>5个</strong>部门、<strong>30余名</strong>干事，成功组织各类活动<strong>20余项</strong></li><li>策划并执行<strong>学院迎新晚会</strong>、<strong>学术讲座</strong>、<strong>社会实践活动</strong>等，其中大型活动参与人数均超过<strong>300人</strong></li><li>建立并完善学生会<strong>内部管理制度</strong>，优化工作流程，提升部门间协作效率<strong>25%</strong></li><li>积极听取学生意见，有效沟通学院与学生之间的需求，成功解决<strong>50余项</strong>学生实际困难，学生满意度显著提升</li></ul>",
+        "organization": "华东师范大学公共管理学院学生会"
+      },
+      {
+        "type": "project",
+        "title": "“智慧社区”政务服务优化项目",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，参与“<strong>智慧社区</strong>”政务服务优化研究项目，旨在提升基层政务服务效率与居民满意度</li><li>主导对上海<strong>3个</strong>典型社区的<strong>实地调研与访谈</strong>，收集居民与社区工作者意见<strong>200余份</strong>，梳理核心需求与痛点</li><li>参与设计基于<strong>大数据分析</strong>的社区服务供需匹配模型，提出<strong>10余条</strong>可行的优化建议，并形成<strong>项目报告</strong></li><li>项目成果获得校级<strong>创新创业大赛二等奖</strong>，并在部分社区试点推广，初步提升居民服务体验<strong>10%</strong></li></ul>",
+        "organization": "华东师范大学（校级科研项目）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "“美丽乡村”志愿服务项目",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>作为项目负责人，组织<strong>15名</strong>志愿者前往上海市郊区开展为期<strong>1个月</strong>的“<strong>美丽乡村</strong>”志愿服务活动</li><li>协助村民进行<strong>环境整治、科普宣传、农产品电商推广</strong>等工作，累计服务时长超过<strong>300小时</strong></li><li>成功协助当地农户搭建<strong>线上销售平台</strong>，帮助销售农产品<strong>5000余元</strong>，提升村民收入</li><li>撰写项目总结报告，获得当地政府与村民的高度评价，提升团队社会影响力</li></ul>",
+        "organization": "上海市某郊区（志愿服务）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩优秀"
+      },
+      {
+        "date": "2018-06",
+        "name": "计算机二级证书 (MS Office)",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握办公软件操作"
+      }
+    ]
+  }
+}

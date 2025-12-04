@@ -1,0 +1,183 @@
+{
+  "id": "891",
+  "title": "资深AIGC设计师简历模板：解锁创意与技术融合，打造未来设计新范式",
+  "description": "此模板专为资深AIGC设计师量身定制，强调创意与技术的完美融合。版面设计现代、专业，突出AIGC项目经验、AI工具应用能力和设计成果。适用于希望在AIGC领域深耕、追求创新设计理念的资深设计师，助您在众多求职者中脱颖而出，展现您在AI时代的设计领导力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-zhishen-aigc-shejishi-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出AIGC项目经验与成果展示",
+    "强调AI工具应用能力与技术栈",
+    "专业现代的设计风格与排版",
+    "适配多场景的简历模块化设计",
+    "量化您的设计影响力和业务价值"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "AIGC创作者",
+    "UI/UX设计师",
+    "设计师简历",
+    "3-5年经验"
+  ],
+  "primaryTag": "AIGC内容创作",
+  "position": "资深AIGC设计师",
+  "experience": "3-5年",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/891.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动突出贡献奖",
+        "issuer": "字节跳动",
+        "description": "表彰在AIGC产品线创新及用户增长方面做出的卓越贡献。"
+      },
+      {
+        "date": "2020-11",
+        "title": "腾讯科技年度创新奖",
+        "issuer": "腾讯科技",
+        "description": "奖励在AI设计工具研发和效率提升方面的突出表现。"
+      },
+      {
+        "date": "2019-06",
+        "title": "中国美术学院优秀毕业生",
+        "issuer": "中国美术学院",
+        "description": "表彰在学术研究和综合表现方面的杰出成就。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "ControlNet",
+          "LoRA",
+          "Text-to-Image",
+          "Text-to-Video",
+          "3D Generation"
+        ],
+        "category": "AIGC技术"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe Creative Suite (PS, AI, AE)",
+          "Blender",
+          "Cinema 4D"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "产品设计",
+          "用户研究",
+          "竞品分析",
+          "敏捷开发",
+          "需求分析",
+          "项目管理"
+        ],
+        "category": "产品与项目"
+      },
+      {
+        "items": [
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "Generative AI Models",
+          "Diffusion Models",
+          "Transformer"
+        ],
+        "category": "编程与模型"
+      },
+      {
+        "items": [
+          "UI/UX设计",
+          "交互设计",
+          "数字媒体艺术",
+          "视觉传达",
+          "创意策略"
+        ],
+        "category": "专业领域"
+      }
+    ],
+    "summary": "资深AIGC设计师，拥有<strong>5年+</strong>的AIGC设计及产品开发经验，精通AI绘画、3D建模、文本生成等技术，擅长将前沿AI技术融入设计工作，提升效率和创意。主导并参与多个<strong>高并发</strong>AIGC项目，实现<strong>用户增长15%</strong>，营收提升<strong>20%</strong>。致力于探索AI在设计领域的无限可能，驱动产品创新与业务增长。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国美术学院",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修数字媒体理论、交互设计、动画设计、虚拟现实等课程，深入理解数字艺术与科技融合。</li><li>参与多项<strong>校级科研项目</strong>，探索AI在艺术创作中的应用，并发表<strong>2篇</strong>相关论文。</li><li>荣获<strong>优秀毕业生</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "艺术设计",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习设计基础、视觉传达、工业设计等，奠定扎实的设计理论与实践基础。</li><li>多次获得<strong>国家励志奖学金</strong>及<strong>校级优秀学生</strong>称号。</li><li>担任学生会宣传部部长，负责校园文化活动策划与视觉设计，提升组织协调能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "资深AIGC设计师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导AIGC设计工具的研发与应用。</li><li>负责<strong>AIGC产品线</strong>的设计策略制定与执行，包括AI绘画、AI视频生成、AI文本辅助创作等功能模块，提升内容生产效率<strong>30%</strong>。</li><li>通过引入<strong>Diffusion Model</strong>和<strong>Transformer架构</strong>，优化AI生成内容质量，用户满意度提升<strong>15%</strong>，内容采纳率达<strong>70%</strong>。</li><li>与算法团队紧密协作，迭代优化<strong>AIGC模型</strong>，成功将模型推理时间缩短<strong>20%</strong>，支持高并发场景。</li><li>主导用户研究与需求分析，将用户反馈融入产品迭代，驱动产品创新，实现新功能上线后活跃用户增长<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AIGC产品设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责腾讯某创新实验室的<strong>AIGC产品原型设计与迭代</strong>，探索AI在游戏、社交领域的应用。</li><li>参与构建<strong>AI设计资产库</strong>，通过AI技术实现设计素材的快速生成与管理，缩短设计周期<strong>25%</strong>。</li><li>协作开发团队实现AI生成<strong>3D模型</strong>和<strong>游戏场景</strong>的功能，提升开发效率<strong>18%</strong>。</li><li>进行用户体验测试与数据分析，根据反馈迭代设计方案，提升产品易用性和用户粘性。</li><li>组织内部<strong>AIGC技术分享会</strong>，促进团队成员对AI设计工具的理解与应用。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "AI个性化服装设计平台",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并开发基于<strong>Stable Diffusion</strong>和<strong>ControlNet</strong>的AI个性化服装设计平台，用户可输入文本描述生成定制服装图案。</li><li>负责从前端界面设计到后端AI模型集成的全流程开发，实现<strong>端到端</strong>的AI设计服务。</li><li>通过优化算法参数和推理效率，将单次设计生成时间控制在<strong>5秒内</strong>，提升用户体验。</li><li>上线后获得<strong>1000+</strong>注册用户，用户满意度评分达<strong>4.8/5.0</strong>，验证了AI在个性化设计领域的商业潜力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "智能图像风格迁移系统",
+        "endDate": "2019-05",
+        "startDate": "2018-09",
+        "description": "<ul><li>负责设计并实现基于<strong>GAN（生成对抗网络）</strong>的智能图像风格迁移系统，能够将任意图像转换为指定艺术风格。</li><li>收集并整理<strong>10000+</strong>艺术风格图像数据集，进行模型训练与优化。</li><li>系统在测试中展现出<strong>90%以上</strong>的风格迁移准确率，并获得毕业设计<strong>优秀论文</strong>奖。</li><li>该项目为后续AIGC设计研究奠定了坚实基础。</li></ul>",
+        "organization": "硕士毕业设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "Midjourney高级认证设计师",
+        "issuer": "Midjourney官方",
+        "description": "掌握Midjourney高级指令与模型调优，精通AI绘画艺术创作。"
+      },
+      {
+        "date": "2022-10",
+        "name": "Stable Diffusion高级应用工程师",
+        "issuer": "AI Design Academy",
+        "description": "熟练运用Stable Diffusion进行模型训练、LoRA微调及ControlNet应用。"
+      },
+      {
+        "date": "2017-08",
+        "name": "Adobe认证产品专家",
+        "issuer": "Adobe",
+        "description": "精通Photoshop、Illustrator、After Effects等设计软件。"
+      }
+    ]
+  }
+}

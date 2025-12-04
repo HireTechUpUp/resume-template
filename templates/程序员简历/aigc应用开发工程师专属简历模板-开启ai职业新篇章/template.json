@@ -1,0 +1,163 @@
+{
+  "id": "2063",
+  "title": "AIGC应用开发工程师专属简历模板：开启AI职业新篇章",
+  "description": "本模板专为AIGC应用开发工程师量身打造，融合了AI技术前沿与实用性。设计简洁大气，重点突出项目经验、技术栈以及在AIGC领域的实际应用能力。帮助求职者精准展现自身优势，快速获得面试机会，在AI时代脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-aigc-yingyong-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "AI技术栈突出：清晰展示LLM、机器学习等核心技能",
+    "项目经验模块优化：强化AIGC项目成果与贡献",
+    "专业术语精准：使用行业认可的AIGC相关词汇",
+    "排版简洁高效：快速捕捉招聘官眼球",
+    "适应性强：支持多种AIGC子领域职位"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "技术开发",
+    "AI助手开发",
+    "程序员简历"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "AIGC应用开发工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2063.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术研究和综合素质方面的突出表现"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级优秀学生干部",
+        "issuer": "清华大学",
+        "description": "担任学生会技术部部长，在组织活动和团队管理方面的卓越贡献"
+      },
+      {
+        "date": "2022-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛二等奖",
+        "issuer": "共青团中央、中国科协、教育部、全国学联",
+        "description": "项目“基于深度学习的智能医疗诊断辅助系统”获得全国二等奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Go",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Scikit-learn",
+          "Hugging Face Transformers"
+        ],
+        "category": "AI/ML框架"
+      },
+      {
+        "items": [
+          "LangChain",
+          "LlamaIndex",
+          "大模型微调",
+          "RAG",
+          "Prompt Engineering"
+        ],
+        "category": "AIGC技术"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Git",
+          "Jira"
+        ],
+        "category": "云平台与工具"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "RESTful API",
+          "系统设计",
+          "性能优化",
+          "敏捷开发"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深AIGC应用开发工程师，精通大模型API调用与微调、LangChain/LlamaIndex等框架应用，具备深厚的Python开发功底和前沿AI技术洞察力。在AI产品研发与落地方面拥有丰富经验，致力于通过创新的人工智能解决方案驱动业务增长。善于将复杂需求转化为高效、可扩展的AIGC应用，提升用户体验和运营效率，期待在AIGC领域持续深耕，迎接挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：人工智能、机器学习、深度学习、自然语言处理、数据结构与算法、计算机网络。</li><li>参与多项国家级科研项目，在顶会发表论文<strong>2篇</strong>，并获得<strong>优秀毕业生</strong>称号。</li><li>荣获<strong>国家奖学金</strong>（2021年）和<strong>校级优秀学生干部</strong>（2022年）。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC应用开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责公司核心<strong>AIGC产品</strong>的后端服务开发与优化，基于<strong>LangChain</strong>和<strong>LlamaIndex</strong>框架，整合<strong>GPT-4</strong>、<strong>Claude</strong>等主流大模型API，实现智能问答、内容生成、代码辅助等功能，支持日均<strong>百万级请求</strong>。</li><li>主导开发内部<strong>知识库问答系统</strong>，通过<strong>RAG（检索增强生成）</strong>技术，将企业文档转化为可检索向量，使模型回答准确率提升<strong>25%</strong>，响应时间缩短<strong>15%</strong>。</li><li>参与设计并实现大模型微调流程，针对特定业务场景收集数据、训练模型，成功将特定任务的模型效果提升<strong>10-15个百分点</strong>。</li><li>优化现有AIGC应用的用户体验与性能，引入<strong>流式输出</strong>、<strong>缓存机制</strong>，将首字响应时间从<strong>3秒</strong>降低至<strong>0.5秒</strong>，用户满意度提升<strong>20%</strong>。</li><li>构建并维护AIGC应用监控与日志系统，及时发现并解决线上问题，保障系统<strong>99.9%</strong>的可用性。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能简历评估与优化系统",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对招聘过程中简历筛选效率低下、人工评估主观性强的问题，设计并开发一款基于AIGC的智能简历评估与优化系统。</li><li><strong>个人角色：</strong>独立负责系统架构设计、核心算法实现和前端界面开发。</li><li><strong>技术栈：</strong>Python, Flask, OpenAI API, Faiss, Streamlit。</li><li><strong>核心功能与成果：</strong><ul><li>利用<strong>GPT-3.5</strong>和<strong>Embedding模型</strong>，实现简历文本的自动解析、关键词提取和语义理解，并与岗位JD进行匹配度分析，匹配准确率达到<strong>85%</strong>。</li><li>开发简历优化建议模块，根据评估结果自动生成针对性的内容改进、关键词补充等建议，帮助用户提升简历质量，系统上线后，用户简历投递成功率提升了<strong>10%</strong>。</li><li>构建向量数据库存储海量职位描述，实现毫秒级相似度检索，支持<strong>10万+</strong>简历的快速处理与评估。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于Stable Diffusion的图像风格迁移应用",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>探索生成式AI在视觉艺术领域的应用，开发一个能够将用户上传图片转换为特定艺术风格的Web应用。</li><li><strong>个人角色：</strong>核心算法实现者和后端服务搭建者。</li><li><strong>技术栈：</strong>Python, PyTorch, Hugging Face Transformers, Stable Diffusion, FastAPI。</li><li><strong>核心功能与成果：</strong><ul><li>集成<strong>Stable Diffusion模型</strong>，实现文本到图像和图像到图像的风格迁移功能，支持多种预设风格和自定义风格输入。</li><li>优化模型推理速度，通过<strong>GPU并行计算</strong>和<strong>模型量化</strong>，将单张图像生成时间从<strong>10秒</strong>缩短至<strong>3秒</strong>，提升用户体验。</li><li>构建RESTful API接口，实现前后端分离，确保服务的稳定性和可扩展性，支持<strong>500+并发请求</strong>。</li></ul></li></ul>",
+        "organization": "学校实验室项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-09",
+        "name": "高级软件架构师认证",
+        "issuer": "国家工业和信息化部",
+        "description": "证明在软件架构设计与实践方面的专业能力"
+      },
+      {
+        "date": "2022-12",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "掌握AWS云平台解决方案设计与部署能力"
+      }
+    ]
+  }
+}

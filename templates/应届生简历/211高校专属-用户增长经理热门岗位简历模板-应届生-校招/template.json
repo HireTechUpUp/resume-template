@@ -1,0 +1,145 @@
+{
+  "id": "2731",
+  "title": "211高校专属：用户增长经理热门岗位简历模板（应届生/校招）",
+  "description": "专为211高校应届生及校招用户增长经理岗位量身定制的简历模板。该模板聚焦用户增长核心能力与项目经验，突出数据分析、策略制定与执行能力，助力你在竞争激烈的校招中脱颖而出，获得心仪的用户增长经理职位。模板设计简洁专业，内容结构清晰，强调量化成果。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-211-gaoxiao-yonghu-zengzhang-jingli-jianli-preview.jpg",
+  "category": "高校分类",
+  "features": [
+    "突出数据分析与量化成果",
+    "强化增长策略与执行能力",
+    "适配校招/应届生项目经验",
+    "简洁专业的设计风格",
+    "助力211高校学生求职"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "产品经理",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "用户增长经理",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2731.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "中国人民大学",
+        "description": "在校期间综合表现优异，获得学校授予的最高荣誉"
+      },
+      {
+        "date": "2019-09",
+        "title": "学业奖学金（多次）",
+        "issuer": "中国人民大学",
+        "description": "因学业成绩突出，多次获得校级奖学金"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "AARRR模型",
+          "A/B测试",
+          "用户生命周期管理",
+          "增长黑客"
+        ],
+        "category": "用户增长策略"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "Tableau",
+          "Google Analytics"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "渠道拓展",
+          "营销策划",
+          "竞品分析",
+          "品牌推广"
+        ],
+        "category": "市场营销"
+      },
+      {
+        "items": [
+          "需求分析",
+          "用户调研",
+          "产品迭代",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "Scrum",
+          "OKR",
+          "跨部门协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深用户增长经理，精通产品增长策略制定与落地，具备卓越的数据分析、市场洞察及团队协作能力。擅长通过A/B测试、渠道优化和用户生命周期管理，实现用户规模与活跃度的显著提升。在互联网产品领域拥有丰富的实战经验，致力于驱动业务核心增长。",
+    "education": [
+      {
+        "major": "市场营销",
+        "degree": "硕士",
+        "school": "中国人民大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修市场研究、消费者行为、数字营销、品牌管理等核心课程。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“学业奖学金”</strong>。</li><li>参与<strong>“数字营销策略”</strong>研究项目，负责<strong>数据收集与分析</strong>，撰写研究报告。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "用户增长经理",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导制定并实施多项增长策略。</li><li>负责新用户获取渠道的拓展与优化，通过精细化运营，使<strong>新用户注册转化率提升了15%</strong>，获客成本降低<strong>10%</strong>。</li><li>策划并执行多轮A/B测试，优化产品新手指引及核心功能路径，使用户<strong>次日留存率提升了3个百分点</strong>，产品核心功能使用率提升<strong>20%</strong>。</li><li>构建用户画像及行为分析模型，识别高价值用户群体，并针对性设计召回与促活方案，<strong>成功召回100万+流失用户</strong>，用户活跃度提升<strong>8%</strong>。</li><li>跨部门协作，与产品、研发、运营团队紧密配合，推动产品功能迭代与用户增长目标达成，主导上线<strong>3个</strong>关键增长功能。</li><li>定期进行市场竞品分析，洞察行业趋势，为产品增长策略提供前瞻性建议。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "短视频内容推荐算法优化项目",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对短视频平台用户观看时长增长停滞问题，旨在通过优化内容推荐算法提升用户粘性。</li><li><strong>个人角色：</strong>项目负责人，负责用户行为数据分析、增长策略制定与效果评估。</li><li><strong>项目价值：</strong>通过数据驱动的算法优化，显著提升用户体验和平台活跃度。</li><li>收集并分析<strong>1000万+</strong>用户行为数据，识别用户观看偏好和痛点，为算法优化提供数据支撑。</li><li>设计并实施多因子推荐算法的A/B测试，包括内容新鲜度、用户兴趣匹配度等，测试覆盖<strong>500万+</strong>用户。</li><li>根据测试结果，协同算法工程师调整推荐模型参数，使用户<strong>平均观看时长提升了8%</strong>，<strong>点赞率提升了5%</strong>。</li><li>撰写项目总结报告，量化分析优化效果，为后续产品迭代提供决策依据。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "电商平台用户拉新与转化项目",
+        "endDate": "2022-11",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>为新上线的电商平台快速获取初期用户，并提升用户首次购买转化率。</li><li><strong>个人角色：</strong>核心增长策略师，负责渠道拓展、营销活动设计与数据监控。</li><li><strong>项目价值：</strong>在短时间内实现用户规模的快速突破和商业价值的初步验证。</li><li>拓展并评估<strong>10+</strong>线上线下获客渠道，包括社交媒体推广、联盟营销、线下地推等，最终筛选出<strong>3个</strong>高效渠道。</li><li>策划并执行<strong>5场</strong>大型用户拉新活动，包括限时秒杀、新人专享优惠等，活动期间<strong>新增用户达200万+</strong>。</li><li>通过精细化运营，优化用户首单转化路径，将<strong>新用户首次购买转化率提升了7%</strong>，实现平台销售额的初期增长。</li><li>建立了用户拉新效果评估模型，定期分析渠道ROI，为后续营销投入提供优化方向。</li></ul>",
+        "organization": "字节跳动"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "Google Analytics (GA4) 认证",
+        "issuer": "Google",
+        "description": "掌握GA4数据分析与报告生成，优化营销策略"
+      },
+      {
+        "date": "2021-11",
+        "name": "SQL数据分析师认证",
+        "issuer": "中国数据分析师联盟",
+        "description": "熟练运用SQL进行复杂数据查询与分析"
+      }
+    ]
+  }
+}

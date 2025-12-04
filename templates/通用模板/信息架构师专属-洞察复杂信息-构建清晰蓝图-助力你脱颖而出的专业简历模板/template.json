@@ -1,0 +1,127 @@
+{
+  "id": "3080",
+  "title": "信息架构师专属：洞察复杂信息，构建清晰蓝图，助力你脱颖而出的专业简历模板",
+  "description": "专为信息架构师量身定制的简历模板，突出您在信息组织、用户体验设计和复杂系统规划方面的核心能力。模板设计简洁专业，强调逻辑性和结构化思维，帮助您清晰呈现项目经验、分析能力和解决方案。无论是资深专家还是初级IA，都能通过此模板有效展示其洞察力与构建清晰信息架构的独特价值。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-xin-xi-jia-gou-shi-zhuan-shu-jian-li-mo-ban-preview.jpg",
+  "category": "信息架构",
+  "features": [
+    "突出信息组织与分析能力",
+    "强调用户体验与产品思维",
+    "清晰展示项目经验与成果",
+    "专业简洁的设计风格",
+    "适应复杂信息呈现"
+  ],
+  "tags": [],
+  "primaryTag": "通用模板",
+  "position": "信息架构师",
+  "experience": "不限",
+  "industry": "互联网, 软件开发, 用户体验设计, 产品管理",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3080.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在信息架构重构项目中做出的卓越贡献，显著提升了用户体验和数据检索效率。"
+      },
+      {
+        "date": "2020-08",
+        "title": "年度创新奖",
+        "issuer": "腾讯科技",
+        "description": "因在SaaS产品信息架构创新设计方面的突出表现而获奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "信息架构设计",
+          "内容策略",
+          "用户研究",
+          "可用性测试",
+          "原型设计"
+        ],
+        "category": "信息架构与UX"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Sketch",
+          "Figma",
+          "Miro",
+          "Jira"
+        ],
+        "category": "设计与协作工具"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "SQL",
+          "数据可视化",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨部门协作",
+          "需求管理",
+          "沟通协调"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深信息架构师，拥有超过<strong>5年</strong>的产品设计和用户体验优化经验。擅长复杂信息系统规划、内容策略与分类、用户研究和原型设计，致力于通过结构化思维提升产品可用性和用户满意度。主导过多个大型互联网产品的架构重塑与功能迭代，成功提升用户转化率和数据检索效率。",
+    "education": [
+      {
+        "major": "信息科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人机交互、数据结构、算法设计、软件工程、认知心理学等课程。</li><li>参与多项国家级科研项目，专注于<strong>信息检索效率优化</strong>与<strong>知识图谱构建</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“研究生国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习编程语言、数据库、操作系统、计算机网络等基础知识。</li><li>担任<strong>学生会科技部部长</strong>，组织多场技术交流活动和编程竞赛。</li><li>连续四年获得<strong>“校级优秀学生”</strong>奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级信息架构师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心产品线（日活用户超<strong>2亿</strong>）的信息架构设计与优化，主导用户画像、内容分类体系和导航结构的重构，使<strong>用户任务完成效率提升18%</strong>。</li><li>通过深度用户研究、竞品分析和可用性测试，识别产品信息痛点，并提出<strong>创新性解决方案10余项</strong>。</li><li>与产品、设计、研发团队紧密协作，将复杂业务需求转化为清晰、可落地的<strong>信息架构蓝图</strong>和<strong>交互原型</strong>，确保设计与开发的高效衔接。</li><li>负责产品内容策略制定和关键词体系优化，提升内容可发现性，使得<strong>内容检索成功率提升25%</strong>。</li><li><strong>主导</strong>了新功能模块的信息架构设计，从概念到落地，确保用户路径的流畅与一致性。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "信息架构师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与多个SaaS企业级产品的信息架构设计，包括后台管理系统和数据可视化平台，有效降低用户学习成本和操作错误率。</li><li>负责用户旅程地图、线框图和原型制作，确保信息流的清晰和用户体验的连贯性，<strong>减少用户咨询量约15%</strong>。</li><li>协助进行用户访谈、问卷调查和数据分析，将用户反馈转化为可行的<strong>架构优化建议50余条</strong>。</li><li>撰写并维护<strong>信息架构规范文档</strong>和<strong>内容清单</strong>，确保产品迭代的一致性和可维护性。</li><li>参与<strong>新员工培训</strong>，分享信息架构设计经验和最佳实践。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "用户体验设计专业认证 (UXDC)",
+        "issuer": "UXPA中国",
+        "description": "获得用户体验设计领域专业认证，掌握前沿设计理论与实践。"
+      }
+    ]
+  }
+}

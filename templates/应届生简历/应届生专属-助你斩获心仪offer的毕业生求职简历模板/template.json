@@ -1,0 +1,155 @@
+{
+  "id": "307",
+  "title": "应届生专属：助你斩获心仪Offer的毕业生求职简历模板",
+  "description": "本毕业生求职简历模板专为应届毕业生设计，聚焦校招需求，突出学术成果、实习经验和项目经历。模板结构清晰，内容排版简洁专业，帮助毕业生有效展示个人潜力与能力，轻松应对各类校园招聘，快速获得面试机会，是毕业生迈向职场的第一步。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-yingjiesheng-zhuanzhu-zhu-ni-zhanhuo-xinyi-offer-de-biyesheng-qiuzhi-jianli-muban-preview.jpg",
+  "category": "通用模板",
+  "features": [
+    "专为应届生优化，突出教育背景与项目经验",
+    "简洁专业设计，提升简历可读性",
+    "内容引导清晰，帮助毕业生快速填充",
+    "支持个性化定制，适应不同行业需求",
+    "兼容多种导出格式，方便投递"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "经济学类",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "毕业生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/307.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得校级奖学金，表彰优秀的学业成绩和综合表现。"
+      },
+      {
+        "date": "2022-05",
+        "title": "ACM程序设计竞赛省级二等奖",
+        "issuer": "中国计算机学会",
+        "description": "在省级ACM程序设计竞赛中获得二等奖，体现了扎实的编程功底和算法解决能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML/CSS",
+          "React",
+          "Vue.js",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Node.js",
+          "Django",
+          "RESTful API"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis",
+          "SQL Server"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "IntelliJ IDEA"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow/PyTorch"
+        ],
+        "category": "数据分析与机器学习"
+      }
+    ],
+    "summary": "作为一名充满活力的应届毕业生，我具备扎实的专业基础和快速学习能力。通过在校期间的多个项目实践和社团活动，积累了团队协作、问题解决和沟通表达经验。我渴望将所学知识应用于实际工作，积极迎接挑战，为组织创造价值，并致力于在职业生涯中持续成长和突破。对技术和创新充满热情，期待在充满活力的环境中贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，负责核心算法模块开发。</li><li>积极参与<strong>ACM程序设计竞赛</strong>，获得<strong>省级二等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于深度学习的图像识别系统",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统图像识别效率低、准确率不足的问题，独立设计并开发一套基于深度学习的图像识别系统，旨在提高识别的自动化程度和精度。</li><li><strong>个人角色：</strong>核心开发者，负责系统架构设计、模型选择与训练、前端界面开发及部署。</li><li><strong>项目价值：</strong>验证并实践了深度学习在图像识别领域的应用，提升了个人在AI领域的实战能力。</li><li><strong>核心技术与方法：</strong>采用 <strong>Python</strong> 语言，基于 <strong>TensorFlow/PyTorch</strong> 深度学习框架，使用 <strong>CNN</strong> (卷积神经网络) 模型进行图像分类任务。数据预处理采用<strong>数据增强技术</strong>，有效扩大训练集。</li><li><strong>项目成果：</strong>在公开数据集（如 CIFAR-10）上，模型识别准确率达到<strong>92%</strong>，相较于传统图像处理方法提升了<strong>15%</strong>。系统响应时间优化至平均<strong>0.5秒</strong>以内，提升了用户体验。</li></ul>",
+        "organization": "个人项目/课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "宣传部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>对外宣传工作</strong>，策划并执行各类校园活动宣传方案。</li><li>成功组织<strong>10余场</strong>大型校园活动（如迎新晚会、毕业典礼），累计覆盖学生超过<strong>10000人次</strong>。</li><li>管理学生会官方微信公众号，内容推送阅读量平均提升<strong>30%</strong>，粉丝增长<strong>20%</strong>。</li><li>协调<strong>5人</strong>团队，负责海报设计、文案撰写、视频制作等工作，确保宣传材料高质量产出。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "RoboMaster机器人大赛参赛队员",
+        "endDate": "2023-05",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员参与<strong>RoboMaster机器人大赛</strong>，负责机器人运动控制算法的开发与优化。</li><li>熟练运用 <strong>C++</strong> 语言进行嵌入式系统编程，实现机器人精准定位与路径规划。</li><li>与团队成员紧密协作，在比赛中获得<strong>全国三等奖</strong>，展现了卓越的团队协作和问题解决能力。</li><li>通过比赛实践，深刻理解了<strong>多传感器融合</strong>和<strong>实时控制系统</strong>的设计原理。</li></ul>",
+        "organization": "校机器人协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩优秀，具备良好的英语阅读、写作和听力能力。"
+      },
+      {
+        "date": "2023-11",
+        "name": "计算机技术与软件专业技术资格（水平）考试 - 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "通过国家级软件设计师资格认证，掌握软件工程基础知识和系统设计能力。"
+      }
+    ]
+  }
+}

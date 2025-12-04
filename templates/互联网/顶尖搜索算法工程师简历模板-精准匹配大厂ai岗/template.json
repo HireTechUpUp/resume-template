@@ -1,0 +1,156 @@
+{
+  "id": "2061",
+  "title": "顶尖搜索算法工程师简历模板：精准匹配大厂AI岗",
+  "description": "本模板专为资深或有潜力的搜索算法工程师量身定制，突出算法设计、模型优化、大数据处理和机器学习等核心能力。结构清晰，重点突出项目经验和技术栈，帮助您在众多求职者中脱颖而出，精准匹配互联网大厂及AI前沿岗位的招聘需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-dingjian-sousuo-suanfa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出算法设计与优化能力",
+    "强化项目经验与技术栈展示",
+    "适配大厂招聘偏好",
+    "简洁专业，易于HR快速筛选",
+    "支持个性化内容定制"
+  ],
+  "tags": [
+    "AI人工智能",
+    "互联网",
+    "计算机类",
+    "技术开发",
+    "程序员简历"
+  ],
+  "primaryTag": "互联网",
+  "position": "搜索算法工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2061.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在搜索算法优化项目中的突出贡献，显著提升了产品核心指标。"
+      },
+      {
+        "date": "2020-10",
+        "title": "百度技术创新奖",
+        "issuer": "百度",
+        "description": "因在查询扩展算法方面的创新工作而获得，有效提升了长尾查询的召回效果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost"
+        ],
+        "category": "机器学习与深度学习"
+      },
+      {
+        "items": [
+          "Transformer",
+          "BERT",
+          "语义匹配",
+          "查询理解"
+        ],
+        "category": "自然语言处理 (NLP)"
+      },
+      {
+        "items": [
+          "Hadoop",
+          "Spark",
+          "Hive",
+          "Kafka"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "信息检索",
+          "排序模型",
+          "召回策略",
+          "特征工程"
+        ],
+        "category": "搜索与推荐系统"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "Jupyter"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "资深搜索算法工程师，拥有超过<strong>5年</strong>的搜索、推荐系统研发经验。精通<strong>自然语言处理（NLP）</strong>、<strong>机器学习</strong>和<strong>深度学习</strong>技术，致力于通过创新算法提升搜索质量和用户体验。主导并优化多项核心搜索算法，实现<strong>点击率提升15%</strong>、<strong>召回率增加20%</strong>等显著业务增长。擅长大规模数据处理和高并发系统设计，具备从算法研究到工程落地的全栈能力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>高级算法设计与分析</strong>、<strong>机器学习</strong>、<strong>自然语言处理</strong>、<strong>深度学习</strong>、<strong>信息检索</strong></li><li>参与实验室<strong>智能问答系统</strong>研发，负责<strong>语义匹配算法</strong>设计与实现</li><li>获得<strong>“优秀毕业论文”</strong>称号</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法导论</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong></li><li>参与<strong>ACM国际大学生程序设计竞赛</strong>，荣获<strong>区域赛二等奖</strong></li><li>连续三年获得<strong>“校级优秀学生”</strong>奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级搜索算法工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与公司核心<strong>搜索推荐系统</strong>的算法研发与优化，负责<strong>搜索排序模型</strong>、<strong>查询理解</strong>和<strong>召回策略</strong>的迭代与创新。</li><li>主导基于<strong>Transformer</strong>架构的<strong>跨模态语义匹配模型</strong>研发，应用于短视频搜索场景，使搜索结果<strong>点击率提升了15%</strong>，<strong>用户停留时长增加10%</strong>。</li><li>负责<strong>实时查询意图识别系统</strong>的构建与优化，引入<strong>多任务学习</strong>和<strong>知识图谱</strong>技术，将意图识别准确率从<strong>85%提升至92%</strong>，显著优化了长尾查询的用户体验。</li><li>设计并实现<strong>多阶段召回策略</strong>，结合用户行为历史和内容特征，将搜索<strong>召回率提升了20%</strong>，同时降低了<strong>离线计算成本18%</strong>。</li><li>负责<strong>AB/Test平台</strong>上的实验设计、数据分析及效果评估，累计完成<strong>50+次</strong>线上实验，为核心业务决策提供数据支持。</li><li>指导<strong>2名</strong>初级工程师，协助其成长并成功交付项目，有效提升团队整体研发效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "搜索算法工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>百度搜索引擎</strong>核心<strong>排序算法</strong>的研发与改进，负责<strong>特征工程</strong>、<strong>模型训练</strong>和<strong>效果评估</strong>，提升搜索结果相关性。</li><li>负责基于<strong>深度学习</strong>的<strong>查询扩展</strong>和<strong>同义词挖掘</strong>算法，利用大规模用户日志数据，使<strong>查询覆盖率提升了10%</strong>，有效改善了搜索体验。</li><li>优化<strong>内容理解模块</strong>，引入<strong>文本分类</strong>和<strong>实体识别</strong>技术，使内容标签体系更加精准，支持个性化推荐和精准营销，带动<strong>广告点击率增长5%</strong>。</li><li>参与<strong>海量数据处理</strong>和<strong>分布式计算</strong>平台的建设，熟练运用<strong>Hadoop</strong>、<strong>Spark</strong>等大数据工具进行离线数据处理和模型训练。</li><li>撰写技术文档和专利，完成<strong>1项</strong>核心算法专利申请。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "个性化推荐系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>基于用户行为数据和内容特征，构建一个能够为用户提供个性化商品或内容推荐的系统。</li><li><strong>个人角色：</strong>独立负责系统设计、算法选型、数据处理、模型训练与部署。</li><li><strong>项目价值：</strong>模拟真实电子商务场景，提升用户体验并增加转化率。</li><li><strong>项目执行：</strong><ul><li>采用<strong>协同过滤</strong>与<strong>基于内容的推荐</strong>相结合的混合推荐策略，并引入<strong>因子分解机（FM）</strong>模型进行用户-物品交互预测。</li><li>使用<strong>Python</strong>和<strong>TensorFlow</strong>实现推荐算法，在公开数据集（如MovieLens）上进行验证，取得了<strong>Top-K召回率88%</strong>，<strong>准确率85%</strong>的良好效果。</li><li>设计并实现数据预处理流程，包括用户行为日志清洗、特征工程和负采样等，处理数据量达到<strong>百万级</strong>。</li><li>搭建<strong>RESTful API</strong>接口，支持实时推荐请求，平均响应时间控制在<strong>50ms</strong>以内。</li></ul></li><li><strong>项目成果：</strong>成功构建了一套具备可扩展性和高效率的个性化推荐系统原型，验证了混合推荐模型在实际应用中的有效性。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-05",
+        "name": "深度学习专业化课程结业证书",
+        "issuer": "Coursera (由吴恩达教授提供)",
+        "description": "完成深度学习五门核心课程，掌握神经网络、卷积网络、循环网络等理论与实践。"
+      }
+    ]
+  }
+}

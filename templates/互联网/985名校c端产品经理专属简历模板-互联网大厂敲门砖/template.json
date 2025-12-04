@@ -1,0 +1,158 @@
+{
+  "id": "2213",
+  "title": "985名校C端产品经理专属简历模板：互联网大厂敲门砖",
+  "description": "本模板专为985高校背景的C端产品经理量身定制，聚焦互联网大厂招聘需求。模板内容结构清晰，突出项目经验、数据分析能力和用户增长思维，旨在帮助求职者高效展示核心竞争力，轻松斩获心仪offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-985-cduan-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "C端产品经理",
+  "features": [
+    "针对性强调985高校背景优势",
+    "突出C端产品经理核心技能与项目经验",
+    "强化数据分析与用户增长成果展示",
+    "适配互联网大厂招聘偏好",
+    "简洁高效，信息呈现专业化"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历"
+  ],
+  "primaryTag": "互联网",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2213.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩优异、综合素质全面的优秀本科生。"
+      },
+      {
+        "date": "2020-06",
+        "title": "校级优秀学生干部",
+        "issuer": "四川大学",
+        "description": "表彰在学生工作中表现突出、贡献显著的学生干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 188 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "用户调研",
+          "原型设计",
+          "PRD撰写",
+          "产品路线图"
+        ],
+        "category": "产品设计与管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Tableau",
+          "A/B测试",
+          "用户行为分析",
+          "数据驱动"
+        ],
+        "category": "数据分析与决策"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨部门沟通",
+          "团队协作"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "Visio",
+          "XMind"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "SQL"
+        ],
+        "category": "编程语言（辅助）"
+      }
+    ],
+    "summary": "作为一名充满激情的C端产品经理，我专注于用户体验和数据驱动的产品增长。凭借对市场趋势的敏锐洞察和强大的执行力，我擅长从0到1构建产品，并通过精细化运营实现用户规模和业务价值的显著提升。期待在创新驱动的环境中，贡献我的产品设计与管理能力，共同打造卓越的用户产品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "主修数据结构、算法分析、软件工程、人机交互等课程，掌握扎实的计算机理论基础。积极参与创新项目与团队协作，培养了严谨的逻辑思维与高效的问题解决能力。"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "四川大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "系统学习了软件开发生命周期、数据库原理、操作系统等核心课程，为产品经理的技术理解打下坚实基础。多次获得校级奖学金，并积极参与学生会及社团活动，提升组织协调能力。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>字节跳动亿级日活核心产品</strong>的用户增长优化项目，面对用户增长瓶颈挑战，负责新功能迭代和用户留存策略制定。</li><li>独立负责<strong>A/B测试</strong>方案设计与执行，通过数据分析定位用户痛点，优化产品流程，使<strong>次日留存率提升了5%</strong>。</li><li>协同研发、设计团队，完成<strong>3个</strong>核心功能模块的需求文档撰写、原型设计及上线跟进，确保项目按时高质量交付。</li><li>定期进行<strong>竞品分析</strong>和<strong>用户调研</strong>，输出市场分析报告，为产品路线图提供数据支撑，协助团队识别新的增长机会，并成功将其中<strong>1项</strong>建议落地到产品迭代中。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能学习助手App",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景</strong>：针对大学生学习效率低下和信息碎片化问题，设计并开发一款集课程管理、任务提醒、学习资料聚合于一体的智能学习助手App。</li><li><strong>个人角色</strong>：产品负责人，主导产品从<strong>0到1</strong>的全生命周期管理，包括需求分析、产品设计、原型制作、功能测试及用户反馈收集。</li><li><strong>关键技术与方法</strong>：采用<strong>用户画像</strong>、<strong>场景分析</strong>等方法进行需求挖掘，使用<strong>Axure</strong>完成高保真原型，基于敏捷开发模式与技术团队协作。</li><li><strong>项目成果</strong>：App上线后，在校内推广获得<strong>500+</strong>注册用户，用户平均每日使用时长达<strong>30分钟</strong>，核心功能用户满意度达到<strong>85%</strong>以上。通过用户反馈迭代<strong>3个</strong>版本，显著提升了用户体验和学习效率。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会副主席",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责协调<strong>3个</strong>部门，管理<strong>50+</strong>名学生干部，组织策划并执行了<strong>10余场</strong>大型校园活动，包括迎新晚会、文化节等，累计服务师生超<strong>10000人次</strong>。</li><li>主导“校园文化推广”项目，引入创新互动形式，使活动参与度提升<strong>20%</strong>，获得校领导及师生一致好评。</li><li>培养了卓越的<strong>沟通协调</strong>、<strong>团队管理</strong>和<strong>危机处理</strong>能力，确保各项活动顺利进行。</li></ul>",
+        "organization": "四川大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "掌握新产品开发全流程知识体系，包括战略、概念、开发、上市及生命周期管理。"
+      },
+      {
+        "date": "2022-08",
+        "name": "数据分析师（CDA）",
+        "issuer": "中国商业统计学会",
+        "description": "熟练掌握数据采集、清洗、分析、可视化等技能，能独立完成数据驱动的决策支持。"
+      }
+    ]
+  }
+}

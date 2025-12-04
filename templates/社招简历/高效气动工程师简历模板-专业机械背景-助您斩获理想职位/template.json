@@ -1,0 +1,141 @@
+{
+  "id": "2634",
+  "title": "高效气动工程师简历模板：专业机械背景，助您斩获理想职位",
+  "description": "本简历模板专为气动工程师及机械类专业人才设计，突出展示您的专业技能、项目经验和解决问题的能力。模板结构清晰，逻辑严谨，旨在帮助您在众多求职者中脱颖而出，快速获得面试机会。适用于有一定工作经验的机械工程师、自动化工程师以及相关领域的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-gaoxiao-qidong-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出机械专业背景和气动系统设计能力",
+    "优化项目经验展示，强调成果和贡献",
+    "结构化技能列表，快速匹配职位要求",
+    "简洁专业的设计风格，提升简历可读性",
+    "兼容多种格式，便于修改和投递"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "气动工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2634.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀项目贡献奖",
+        "issuer": "中国航空工业集团有限公司",
+        "description": "表彰在高超声速飞行器气动热防护系统项目中的突出贡献。"
+      },
+      {
+        "date": "2022-06",
+        "title": "技术创新奖",
+        "issuer": "中国航空工业集团有限公司",
+        "description": "表彰在无人机涵道风扇气动性能优化项目中的创新成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "CFD",
+          "Fluent",
+          "Star-CCM+",
+          "Ansys Workbench",
+          "气动热分析"
+        ],
+        "category": "仿真与分析"
+      },
+      {
+        "items": [
+          "空气动力学",
+          "流体力学",
+          "气动布局",
+          "翼型设计",
+          "风洞试验"
+        ],
+        "category": "气动设计"
+      },
+      {
+        "items": [
+          "Python",
+          "MATLAB",
+          "CATIA",
+          "SolidWorks",
+          "CAD"
+        ],
+        "category": "编程与建模"
+      },
+      {
+        "items": [
+          "项目管理",
+          "团队协作",
+          "技术报告",
+          "问题解决"
+        ],
+        "category": "工程管理"
+      }
+    ],
+    "summary": "资深气动工程师，在流体力学、空气动力学和结构优化领域拥有<strong>5年</strong>以上丰富经验。精通CFD仿真分析、气动设计与测试，具备独立解决复杂工程问题的能力。曾主导多个高性能气动系统研发项目，成功提升产品<strong>20%</strong>的气动效率并降低<strong>15%</strong>的能耗。致力于运用前沿技术推动气动性能的��限，实现创新突破与价值创造。",
+    "education": [
+      {
+        "major": "流体力学/航空宇航科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li><strong>核心课程</strong>：流体力学、空气动力学、计算流体力学、工程热力学、振动与噪声控制、飞行器设计原理</li><li><strong>硕士论文</strong>：基于CFD技术的翼型气动性能优化研究，通过数值模拟和试验验证，提出了一种新型高升阻比翼型设计方案，相关成果发表于《流体力学》期刊。</li><li><strong>荣誉奖项</strong>：连续三年获得校级优秀研究生奖学金，校级优秀毕业生。</li></ul>"
+      },
+      {
+        "major": "机械工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li><strong>核心课程</strong>：工程力学、机械设计、材料力学、自动化控制原理、制造工艺学</li><li><strong>毕业设计</strong>：小型无人机螺旋桨气动效率提升研究，通过理论计算和实验验证，将螺旋桨效率提升了<strong>8%</strong>。</li><li><strong>荣誉奖项</strong>：连续两年获得国家励志奖学金，优秀学生干部。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级气动工程师",
+        "endDate": "2024-03",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责新型飞行器气动布局设计与优化，主导完成了<strong>3</strong>个重点型号的气动设计评审，确保设计方案满足性能指标要求。</li><li>运用<strong>CFD</strong>（计算流体力学）软件（如Fluent, Star-CCM+）进行复杂流场数值模拟与分析，优化了机翼、舵面等关键部件的气动特性，使升阻比平均提升了<strong>15%</strong>。</li><li>规划并执行风洞试验，对气动设计方案进行验证与校准，实验结果与仿真数据吻合度达<strong>95%</strong>以上，有效缩短了研发周期<strong>10%</strong>。</li><li>开发并维护气动性能评估工具和数据库，提高了设计效率<strong>20%</strong>，为后续项目提供了可靠的数据支持。</li><li>参与编写了多项气动设计标准和规范，推动了团队技术水平的提升。</li></ul>",
+        "organization": "中国航空工业集团有限公司"
+      },
+      {
+        "type": "project",
+        "title": "高超声速飞行器气动热防护系统设计",
+        "endDate": "2023-06",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景</strong>：面对高超声速飞行器极端气动热环境挑战，需设计高效可靠的防护系统。</li><li><strong>个人角色</strong>：核心气动设计工程师，负责气动热载荷分析与热防护方案集成。</li><li><strong>项目执行</strong>：<br>  - 运用CFD耦合传热分析，精确预测飞行器表面气动热流分布，识别热点区域。<br>  - 评估不同热防护材料和结构（如烧蚀材料、主动冷却系统）的气动影响，并进行优化。<br>  - 协同结构工程师进行热力耦合仿真，确保防护系统在高温载荷下的结构完整性。</li><li><strong>项目成果</strong>：<br>  - 成功设计出一种新型气动热防护系统，将关键部位的表面温度降低了<strong>30%</strong>，满足了苛刻的耐热要求。<br>  - 方案通过了多次地面试验验证，为后续飞行试验提供了坚实的技术支撑，项目被评为年度创新成果奖。</li></ul>",
+        "organization": "中国航空工业集团有限公司"
+      },
+      {
+        "type": "project",
+        "title": "无人机涵道风扇气动性能优化",
+        "endDate": "2021-08",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景</strong>：提升小型无人机涵道风扇的推力效率和降低噪音。</li><li><strong>个人角色</strong>：气动设计与优化负责人。</li><li><strong>项目执行</strong>：<br>  - 对涵道内流场进行CFD精细化建模与仿真，分析风扇叶片、涵道壁面和出口导流叶片的气动干扰。<br>  - 提出并实施了多项优化措施，包括叶片翼型改进、涵道入口设计优化、导流叶片角度调整等。<br>  - 通过多次迭代仿真与小尺度模型实验，验证优化效果。</li><li><strong>项目成果</strong>：<br>  - 成功将涵道风扇的推力效率提升了<strong>20%</strong>，同时噪音水平降低了<strong>5dB</strong>。<br>  - 优化后的设计方案已应用于公司最新一代无人机产品，显著提升了产品市场竞争力。</li></ul>",
+        "organization": "中国航空工业集团有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-09",
+        "name": "CFD高级工程师认证",
+        "issuer": "中国航空学会",
+        "description": "证明在计算流体力学领域的专业能力和实践经验。"
+      }
+    ]
+  }
+}

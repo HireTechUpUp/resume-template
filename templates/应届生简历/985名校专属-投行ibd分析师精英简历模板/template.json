@@ -1,0 +1,168 @@
+{
+  "id": "2235",
+  "title": "985名校专属：投行IBD分析师精英简历模板",
+  "description": "专为985高校毕业生及有志于投行（IBD）分析师职位的精英人才设计。此模板突出量化分析能力、项目经验与金融知识，排版专业严谨，助力您在竞争激烈的金融行业脱颖而出，直达理想Offer。模板结构清晰，强调数据与成就，符合投行严谨的招聘标准。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-985-touhang-fenxishi-jingying-jianli-muban-preview.jpg",
+  "category": "金融类",
+  "features": [
+    "金融行业定制化排版，专业严谨",
+    "突出量化分析能力与数据驱动成果",
+    "强化项目经验与实习经历呈现",
+    "适配高压、快节奏投行招聘要求",
+    "优化教育背景与荣誉展示"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "金融行业",
+    "经济学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "投行部分析师",
+  "experience": "应届生/实习生",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2235.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩和综合表现优异的学生。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀学生干部",
+        "issuer": "某985大学",
+        "description": "表彰在学生工作中表现突出，具有领导力和组织能力的学生。"
+      },
+      {
+        "date": "2023-05",
+        "title": "金融建模大赛一等奖",
+        "issuer": "某985大学",
+        "description": "在校级金融建模竞赛中荣获一等奖，展现出扎实的金融分析和建模能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-8888-8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "财务建模",
+          "公司估值",
+          "DCF",
+          "可比公司法",
+          "并购估值",
+          "经济分析",
+          "行业研究"
+        ],
+        "category": "金融专业技能"
+      },
+      {
+        "items": [
+          "Excel",
+          "Python (Pandas, NumPy)",
+          "Bloomberg",
+          "Wind",
+          "PPT"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (商务熟练)",
+          "CET-6 (600+分)"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "项目管理",
+          "沟通协调",
+          "团队协作",
+          "快速学习",
+          "抗压能力"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名985高校金融学硕士，我具备扎实的金融理论基础和财务分析能力，熟练掌握估值模型和资本市场运作。在顶级券商投行部和私募股权基金的实习���历，让我积累了丰富的项目实战经验，主导或参与了多项IPO、并购和私募融资项目，展现出卓越的快速学习能力和解决复杂问题的潜力。我渴望在投行领域深耕，为企业提供高质量的金融服务，实现个人与组织的共同成长。",
+    "education": [
+      {
+        "major": "金融学",
+        "degree": "硕士",
+        "school": "某985大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>公司金融</strong>、<strong>投资学</strong>、<strong>财务报表分析</strong>、<strong>固定收益证券</strong>、<strong>衍生品</strong>、<strong>金融工程</strong>、<strong>兼并与收购</strong>、<strong>私募股权投资</strong>、<strong>宏观经济学</strong>。</li><li>获得<strong>国家奖学金</strong>、<strong>优秀学生干部</strong>等多项荣誉，GPA位列专业前<strong>5%</strong>。</li><li>积极参与<strong>金融建模大赛</strong>、<strong>商业案例分析竞赛</strong>，多次获得<strong>一等奖</strong>。</li></ul>"
+      },
+      {
+        "major": "经济学",
+        "degree": "学士",
+        "school": "某985大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>微观经济学</strong>、<strong>宏观经济学</strong>、<strong>计量经济学</strong>、<strong>统计学</strong>、<strong>会计学</strong>、<strong>管理学</strong>。</li><li>连续四年获得<strong>校级奖学金</strong>，积极参与<strong>学生会</strong>工作，担任<strong>实践部部长</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "投行部实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与<strong>TMT行业某独角兽企业IPO项目</strong>，协助完成<strong>尽职调查</strong>、<strong>财务数据分析</strong>、<strong>估值模型搭建</strong>（DCF、可比公司法、可比交易法），撰写<strong>募投可行性研究报告</strong>，并协助完成招股说明书核心章节的修订，为项目推进提供关键支持。</li><li>参与<strong>某大型国有企业并购重组项目</strong>，协助梳理<strong>交易架构</strong>、分析<strong>标的公司财务状况</strong>，编制<strong>交易备忘录</strong>及<strong>估值报告</strong>，协助团队与多方中介机构进行沟通协调，有效推动项目进程。</li><li>负责<strong>行业研究</strong>和<strong>市场分析</strong>，撰写多份<strong>深度行业报告</strong>（如新能源、生物医药），为潜在客户开发提供<strong>数据支撑</strong>，协助团队成功锁定<strong>2个</strong>潜在IPO项目。</li><li>整理和归档项目文件，协助完成<strong>内核审批材料</strong>的准备，确保信息准确性和合规性。</li></ul>",
+        "organization": "某头部券商"
+      },
+      {
+        "type": "internship",
+        "title": "投资分析实习生",
+        "endDate": "2024-02",
+        "startDate": "2023-09",
+        "description": "<ul><li>参与<strong>消费升级领域多轮融资项目</strong>的投前分析，包括<strong>市场规模测算</strong>、<strong>竞争格局分析</strong>、<strong>商业模式拆解</strong>，并对<strong>目标公司进行估值</strong>，为投资决策提供有力支持。</li><li>协助完成<strong>尽职调查</strong>（DD），与被投企业管理层进行访谈，收集并核实财务、运营数据，撰写<strong>DD报告</strong>，揭示潜在风险与机遇。</li><li>跟踪已投项目的<strong>投后管理</strong>，定期收集并分析运营数据，撰写<strong>投后分析报告</strong>，评估投资回报及风险，提出优化建议。</li><li>独立完成<strong>某细分行业</strong>（如宠物经济）的<strong>深度研究报告</strong>，梳理产业链上下游，分析行业发展趋势及投资机会，获得团队高度认可。</li></ul>",
+        "organization": "某知名私募股权基金"
+      },
+      {
+        "type": "project",
+        "title": "上市公司并购案例研究",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>独立负责<strong>A股某上市公司跨行业并购案例</strong>的深入研究，收集并分析并购双方的<strong>财务报表</strong>、<strong>公告</strong>及<strong>行业数据</strong>。</li><li>运用<strong>事件研究法</strong>和<strong>多因子模型</strong>，分析并购事件对公司股价及长期绩效的影响，探究并购协同效应的实现路径。</li><li>撰写<strong>研究报告</strong>，提出并购成功或失败的关键因素，并基于数据分析提供<strong>策略建议</strong>，该报告获得课程<strong>A+</strong>评价。</li></ul>",
+        "organization": "某985大学"
+      },
+      {
+        "type": "organization",
+        "title": "实践部部长",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>成功策划并组织<strong>5场</strong>大型校园实践活动，包括企业参访、职业分享会等，累计吸引<strong>1000+</strong>学生参与，提升了学生职业发展视野。</li><li>负责与<strong>10余家</strong>企业建立合作关系，拓展实习和实践机会，为学生提供了宝贵的实践平台。</li><li>管理<strong>15人</strong>团队，协调资源，确保活动顺利进行，提升了团队协作和项目管理能力。</li></ul>",
+        "organization": "某985大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2024-01",
+        "name": "CPA (中国注册会计师) 会计、经济法、税法科目通过",
+        "issuer": "中国注册会计师协会",
+        "description": "已通过会计、经济法、税法科目考试，正在备考其他科目。"
+      },
+      {
+        "date": "2022-08",
+        "name": "证券从业资格证",
+        "issuer": "中国证券业协会",
+        "description": "通过证券市场基本法律法规、金融市场基础知识考试。"
+      },
+      {
+        "date": "2023-11",
+        "name": "FRM (金融风险管理师) 一级",
+        "issuer": "GARP",
+        "description": "通过金融风险管理师一级考试，掌握风险管理基础知识。"
+      }
+    ]
+  }
+}

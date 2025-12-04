@@ -1,0 +1,151 @@
+{
+  "id": "2748",
+  "title": "CAE仿真工程师求职利器：211高校热门岗位定制简历模板",
+  "description": "本简历模板专为CAE仿真工程师设计，尤其适用于211高校理工科毕业生及具备相关经验的专业人士。模板结构清晰，突出项目经验、仿真技能和专业软件应用能力，助您在竞争激烈的CAE仿真领域脱颖而出，直击名企热门岗位。内含项目案例展示区和技能量化表达建议，有效提升简历含金量。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-cae-fangzhen-gongchengshi-211-jiali-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出项目经验与成果",
+    "强化仿真技能与软件熟练度展示",
+    "量化工作成果与贡献",
+    "专为理工科背景优化结构",
+    "适配211高校热门岗位需求"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "CAE仿真工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2748.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面的突出表现"
+      },
+      {
+        "date": "2023-10",
+        "title": "硕士研究生国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "国家级最高荣誉奖学金，表彰学业成就和科研创新能力"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级“三好学生”",
+        "issuer": "华中科技大学",
+        "description": "表彰在思想品德、学业成绩和身体素质等方面的全面发展"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Abaqus",
+          "Fluent",
+          "Nastran",
+          "ANSYS Workbench",
+          "HyperMesh"
+        ],
+        "category": "仿真软件"
+      },
+      {
+        "items": [
+          "Python",
+          "MATLAB",
+          "CAD软件 (SolidWorks, CATIA)"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "有限元分析 (FEA)",
+          "计算流体动力学 (CFD)",
+          "多物理场耦合",
+          "疲劳分析",
+          "结构优化"
+        ],
+        "category": "仿真领域"
+      },
+      {
+        "items": [
+          "材料力学",
+          "弹性力学",
+          "断裂力学",
+          "结构动力学"
+        ],
+        "category": "工程力学"
+      }
+    ],
+    "summary": "作为一名经验丰富的CAE仿真工程师，我专注于运用有限元分析（FEA）和计算流体动力学（CFD）等先进仿真技术解决复杂工程问题。我精通主流仿真软件，具备深厚的力学理论基础和实际项目经验，擅长从概念设计到产品验证的全流程仿真优化。致力于通过精确的仿真预测，加速产品开发周期，降低研发成本，提升产品性能与可靠性，为企业创造卓越价值。",
+    "education": [
+      {
+        "major": "力学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：有限元方法、计算力学、材料力学、结构动力学、流体力学、工程热力学</li><li>参与多项国家级科研项目，掌握前沿仿真技术与理论</li><li>获得<strong>“优秀研究生”</strong>称号，并荣获<strong>一等学业奖学金</strong></li></ul>"
+      },
+      {
+        "major": "工程力学",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程：材料力学、弹性力学、结构力学、流体力学、传热学、数值分析</li><li>连续<strong>三年</strong>获得校级<strong>“优秀学生”</strong>称号及奖学金</li><li>积极参与科研实践，奠定扎实的力学与仿真基础</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "CAE仿真工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责大型客机结构件的静力、疲劳与损伤容限分析，采用<strong>Abaqus</strong>和<strong>Nastran</strong>进行非线性有限元仿真，确保设计符合适航标准，并优化结构重量达<strong>8%</strong>。</li><li>主导复合材料结构件的铺层优化与失效预测，通过多尺度建模方法，成功将仿真精度提升<strong>15%</strong>，有效支撑了新材料的应用。</li><li>参与航空发动机关键部件的热-结构耦合仿真，评估高温环境下材料性能与结构完整性，为设计迭代提供关键数据支持，缩短研发周期<strong>10%</strong>。</li><li>开发并维护自动化仿真流程与脚本（<strong>Python</strong>），显著提升仿真效率<strong>20%</strong>，降低人为错误率。</li><li>与设计、制造部门紧密协作，提供专业CAE咨询，共同解决工程难题，推动产品设计优化。</li></ul>",
+        "organization": "中国商飞上海飞机设计研究院"
+      },
+      {
+        "type": "project",
+        "title": "新能源汽车电池包热管理系统CFD仿真",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：针对新能源汽车电池包在快速充放电和极端环境下的热失控风险，开发高效、可靠的热管理系统。</li><li>个人角色：核心仿真工程师，负责系统级CFD建模与仿真分析。</li><li>项目执行：利用<strong>Fluent</strong>对不同冷却策略（液冷、风冷）下的电池模组温度场和流场进行精确模拟，评估冷却效率与均匀性。通过参数化研究，优化流道设计和冷却液流量，成功将电池最高温度降低<strong>10°C</strong>，并使温度均匀性提升<strong>12%</strong>。</li><li>项目成果：研究成果发表于<strong>EI检索期刊</strong>，为新型电池包热管理系统的设计提供了重要理论依据和工程指导，有效提升电池寿命和安全性。</li></ul>",
+        "organization": "上海交通大学（硕士研究项目）"
+      },
+      {
+        "type": "project",
+        "title": "风力发电机叶片结构强度与疲劳寿命分析",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>项目背景：提高大型风力发电机叶片的可靠性和服役寿命，降低运维成本。</li><li>个人角色：独立负责叶片结构建模与仿真分析。</li><li>项目执行：基于<strong>ANSYS Workbench</strong>对叶片进行静力学、模态和疲劳寿命分析，考虑风载荷的动态影响。通过对不同材料和截面设计的对比仿真，提出优化方案，使得叶片在相同载荷下的最大应力降低<strong>8%</strong>，疲劳寿命提升<strong>15%</strong>。</li><li>项目成果：毕业设计获得<strong>“优秀毕业论文”</strong>称号，为风电叶片的设计提供了有价值的参考。</li></ul>",
+        "organization": "华中科技大学（本科毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "CAE高级工程师认证",
+        "issuer": "中国力学学会",
+        "description": "证明具备扎实的CAE理论基础和丰富的项目实践经验"
+      },
+      {
+        "date": "2022-05",
+        "name": "Fluent高级应用工程师认证",
+        "issuer": "Ansys公司",
+        "description": "熟练掌握Fluent软件的各项高级功能及应用技巧"
+      }
+    ]
+  }
+}

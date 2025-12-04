@@ -1,0 +1,171 @@
+{
+  "id": "3022",
+  "title": "威胁猎人简历模板：深度安全分析师的专业之选",
+  "description": "专为网络安全领域的资深威胁猎人、安全分析师及应急响应专家量身定制。本模板强调入侵分析、威胁情报、溯源取证和安全架构等核心能力，通过清晰的模块划分和重点突出，帮助您在冷门但高需求的威胁狩猎岗位中脱颖而出。模板设计简洁专业，确保您的关键技能和项目经验一目了然，助力您精准匹配顶级安全团队。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-weixie-lieren-jianli-muban-lengmen-wangluo-anquan-preview.jpg",
+  "category": "信息安全",
+  "features": [
+    "突出威胁情报与分析能力",
+    "强化事件响应与溯源经验",
+    "强调逆向工程与恶意软件分析技能",
+    "优化项目经验展示，体现实战成果",
+    "专业排版，适配冷门高精尖岗位"
+  ],
+  "tags": [
+    "1-3年经验",
+    "3-5年经验",
+    "转行简历",
+    "跳槽简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "威胁猎人 (Threat Hunter)",
+  "experience": "3-5年及以上",
+  "industry": "信息安全/网络安全",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3022.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研能力和综合素质方面的突出表现"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "国家级最高荣誉奖学金，表彰学业成绩和综合表现优异的学生"
+      },
+      {
+        "date": "2017-05",
+        "title": "北京市大学生网络安全竞赛二等奖",
+        "issuer": "北京市教育委员会",
+        "description": "在团队竞赛中展现出卓越的网络攻防实战能力和团队协作精神"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "北京, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "APT分析",
+          "IOC/TTPs识别",
+          "行为分析",
+          "Log Analysis",
+          "威胁情报"
+        ],
+        "category": "威胁狩猎与分析"
+      },
+      {
+        "items": [
+          "渗透测试",
+          "漏洞分析",
+          "逆向工程",
+          "Web安全",
+          "内网安全"
+        ],
+        "category": "安全攻防技术"
+      },
+      {
+        "items": [
+          "SIEM (Splunk, ELK)",
+          "EDR (CrowdStrike)",
+          "NDR (Vectra)",
+          "Wireshark",
+          "Metasploit"
+        ],
+        "category": "安全工具与平台"
+      },
+      {
+        "items": [
+          "Python",
+          "Go",
+          "Shell",
+          "PowerShell",
+          "数据处理"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "TCP/IP",
+          "网络协议分析",
+          "云计算安全"
+        ],
+        "category": "操作系统与网络"
+      }
+    ],
+    "summary": "资深威胁猎人，具备深厚网络安全攻防知识及实战经验，擅长利用高级分析技术主动发现潜在威胁，构建威胁情报体系。精通SIEM、EDR、NDR等安全工具，熟悉TTPs分析与溯源，致力于通过前瞻性安全策略提升组织整体安全防御能力。具备优秀的应急响应、漏洞分析及团队协作能力，持续关注前沿安全技术发展。",
+    "education": [
+      {
+        "major": "信息安全",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：网络攻防技术、密码学、操作系统安全、数据结构与算法、计算机网络、软件安全、信息安全管理</li><li>参与国家级信息安全重点实验室科研项目，深入研究高级持续性威胁（APT）攻击模式与防御策略。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京邮电大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：计算机组成原理、数据结构、算法分析与设计、操作系统、数据库原理、网络安全基础。</li><li>积极参与学院组织的网络安全竞赛，曾获<strong>“北京市大学生网络安全竞赛”二等奖</strong>。</li><li>担任班级学习委员，协助老师组织学习活动，提升班级整体学术氛围。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级威胁猎人",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与<strong>字节跳动</strong>亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，负责构建并优化威胁狩猎体系，<strong>主动发现并遏制了超过15起高级持续性威胁（APT）攻击</strong>，有效保护了用户数据安全和平台稳定性。</li><li>主导开发并部署自动化威胁狩猎工具和脚本，利用机器学习和行为分析技术，将异常检测效率提升<strong>30%</strong>，误报率降低<strong>20%</strong>。</li><li>对海量安全日志（SIEM, EDR, NDR）进行深入分析，识别潜在威胁指标（IOCs）和攻击者战术、技术与过程（TTPs），成功溯源<strong>5起</strong>复杂供应链攻击，为应急响应团队提供关键情报。</li><li>负责撰写威胁情报报告，定期向管理层和相关团队汇报威胁态势和风险评估，推动安全策略的迭代和优化，使整体安全防御能力提升了<strong>10%</strong>。</li><li>指导并培训初级威胁猎人团队成员，提升团队整体分析能力和实战经验，团队效率在<strong>6个月内提升15%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "安全分析师",
+        "endDate": "2021-06",
+        "startDate": "2019-03",
+        "description": "<ul><li>负责集团内部安全事件的监控、分析与响应，每日处理<strong>超过1000条告警</strong>，对误报率进行优化，降低了<strong>25%</strong>的无效告警。</li><li>参与应急响应流程的制定与优化，在多次大规模网络攻击事件中，成功协助团队将攻击影响范围控制在<strong>最小，恢复时间缩短1小时以上</strong>。</li><li>利用安全信息和事件管理（SIEM）平台进行日志关联分析，识别异常行为模式，协助发现<strong>3起</strong>内部违规操作和数据泄露风险。</li><li>定期进行漏洞扫描和渗透测试，发现并报告<strong>超过50个</strong>高危安全漏洞，并提供修复建议，协助开发团队及时修复。</li><li>参与构建和维护威胁情报库，收集、整理并分析最新的安全威胁信息，提升团队对未知威胁的预警能力。</li></ul>",
+        "organization": "阿里巴巴集团"
+      },
+      {
+        "type": "project",
+        "title": "APT攻击行为模式分析与检测系统",
+        "endDate": "2021-05",
+        "startDate": "2020-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对日益复杂的APT攻击，现有检测手段存在滞后性，亟需一种能够主动识别并预测攻击行为的系统。</li><li><strong>个人角色：</strong>项目负责人，主导系统架构设计、算法选型、核心模块开发与测试。</li><li><strong>项目价值：</strong>旨在通过行为模式分析，提升APT攻击的早期发现能力。</li><li><strong>项目执行：</strong><ul><li>设计并实现了基于<strong>机器学习（SVM, Random Forest）</strong>的用户行为异常检测模型，利用NetFlow数据和系统调用日志训练模型，平均检测准确率达到<strong>92%</strong>。</li><li>构建了攻击者TTPs知识图谱，结合MITRE ATT&CK框架，实现了攻击链的可视化和关联分析，缩短了攻击路径识别时间<strong>30%</strong>。</li><li>开发了原型系统，能够实时监控网络流量和主机行为，并对可疑活动进行告警，系统在实验室环境下对已知APT样本的检出率达到<strong>95%</strong>。</li><li>撰写了毕业论文，并在<strong>《信息安全学报》</strong>发表相关研究成果。</li></ul></li><li><strong>项目成果：</strong>该系统为APT攻击的主动防御提供了新的思路和技术支持，在模拟环境中成功识别并阻止了多种APT攻击变种。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "CISP-PTE（注册信息安全专业人员-渗透测试工程师）",
+        "issuer": "中国信息安全测评中心",
+        "description": "国家级信息安全专业资质认证，专注于渗透测试技术"
+      },
+      {
+        "date": "2021-09",
+        "name": "OSCP（Offensive Security Certified Professional）",
+        "issuer": "Offensive Security",
+        "description": "国际公认的实践型渗透测试认证，侧重于真实攻防场景"
+      },
+      {
+        "date": "2020-07",
+        "name": "CEH（Certified Ethical Hacker）",
+        "issuer": "EC-Council",
+        "description": "国际认证的道德黑客证书，涵盖多种黑客技术和工具"
+      }
+    ]
+  }
+}

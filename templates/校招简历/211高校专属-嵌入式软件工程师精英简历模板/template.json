@@ -1,0 +1,159 @@
+{
+  "id": "2744",
+  "title": "211高校专属：嵌入式软件工程师精英简历模板",
+  "description": "本模板专为211高校的嵌入式软件工程师量身定制，突出项目经验、技术栈深度和解决问题能力。版面简洁专业，逻辑清晰，旨在帮助您在众多求职者中脱颖而出，获得心仪的嵌入式软件开发岗位。适用于应届生、1-3年经验的初中级工程师，助您快速进入热门科技企业。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-211-gaoxiao-qianrushi-ruanjian-gongchengshi-jingying-jianli-muban-preview.jpg",
+  "category": "热门岗位",
+  "features": [
+    "突出项目经验与技术栈",
+    "强调解决问题与调试能力",
+    "专业排版，适配主流ATS系统",
+    "针对211高校背景优化",
+    "提供常见面试问题准备建议"
+  ],
+  "tags": [
+    "程序员简历",
+    "1-3年经验",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "嵌入式软件工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2744.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "表彰在学业成绩、科研实践和社会服务等方面的突出表现。"
+      },
+      {
+        "date": "2018-10",
+        "title": "国家励志奖学金",
+        "issuer": "武汉理工大学",
+        "description": "表彰在校期间学习成绩优异，综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "RTOS (FreeRTOS, uC/OS)",
+          "Linux嵌入式",
+          "ARM Cortex-M/A"
+        ],
+        "category": "嵌入式系统"
+      },
+      {
+        "items": [
+          "I2C",
+          "SPI",
+          "UART",
+          "GPIO",
+          "ADC",
+          "PWM",
+          "CAN",
+          "USB"
+        ],
+        "category": "硬件与接口"
+      },
+      {
+        "items": [
+          "TCP/IP",
+          "UDP",
+          "MQTT",
+          "BLE",
+          "Zigbee"
+        ],
+        "category": "协议与总线"
+      },
+      {
+        "items": [
+          "Keil MDK",
+          "IAR EWARM",
+          "VS Code",
+          "Git",
+          "Jira",
+          "示波器",
+          "逻辑分析仪"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "作为一名经验丰富的嵌入式软件工程师，我精通C/C++编程，熟练掌握RTOS、Linux嵌入式系统开发，并具备深厚的硬件驱动和底层协议开发能力。我热衷于解决复杂技术挑战，致力于通过高效的代码和创新的解决方案，推动产品性能优化和功能迭代。在多个项目中，我成功实现了系统稳定性提升和资源利用率优化，期待将我的专业技能和实践经验应用于贵公司，共同实现技术突破。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>核心课程</strong>：嵌入式系统原理与应用、操作系统、数据结构与算法、计算机网络、数字信号处理</li><li><strong>研究方向</strong>：智能物联网终端的低功耗嵌入式系统设计与优化</li><li>在校期间积极参与科研项目，深入学习并实践了嵌入式系统开发的全流程，为后续职业发展奠定了坚实基础。</li></ul>"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "本科",
+        "school": "武汉理工大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li><strong>核心课程</strong>：电路原理、模拟电子技术、数字电子技术、微机原理与接口技术、单片机原理与应用</li><li>多次获得校级奖学金，积极参与各类电子设计竞赛，培养了扎实的理论基础和实践动手能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "嵌入式软件工程师",
+        "endDate": "2024-03",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>智能穿戴设备</strong>的<strong>嵌入式软件开发</strong>，包括底层驱动、RTOS任务调度、功耗管理及外设接口（I2C, SPI, UART）开发与调试。</li><li>主导优化系统启动时间，通过精简启动流程和优化内存访问，将设备启动时间缩短了<strong>25%</strong>，提升用户体验。</li><li>参与设计并实现<strong>低功耗蓝牙（BLE）通信协议栈</strong>，优化数据传输效率，降低模块功耗<strong>18%</strong>，延长设备续航时间。</li><li>解决多线程并发问题，通过引入互斥锁和信号量机制，减少系统死锁和资源竞争，提升系统稳定性达<strong>99.5%</strong>。</li><li>撰写详细的软件设计文档和测试报告，与硬件工程师紧密协作，确保软硬件协同工作的兼容性和可靠性。</li></ul>",
+        "organization": "华为技术有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能家居网关系统开发",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景</strong>：设计并实现一个基于<strong>ARM Cortex-M4</strong>的智能家居网关，用于连接和控制多种智能设备。</li><li><strong>个人角色</strong>：主导嵌入式软件架构设计与实现。</li><li><strong>技术栈</strong>：FreeRTOS、MQTT协议、C/C++、STM32。</li><li>实现了<strong>多设备接入管理</strong>（如Zigbee、Wi-Fi模块），支持设备自动发现与配网，提升设备兼容性<strong>30%</strong>。</li><li>开发了<strong>MQTT客户端</strong>，实现与云平台的数据双向通信，确保数据传输的实时性和稳定性，消息延迟降低<strong>15%</strong>。</li><li>设计并优化了<strong>电源管理模块</strong>，使网关在待机模式下功耗降低<strong>40%</strong>，符合绿色节能标准。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于Linux的工业控制系统",
+        "endDate": "2021-01",
+        "startDate": "2020-05",
+        "description": "<ul><li><strong>项目背景</strong>：开发一套应用于工业自动化领域的基于<strong>Linux嵌入式平台</strong>的控制系统。</li><li><strong>个人角色</strong>：负责底层驱动开发与系统移植。</li><li><strong>技术栈</strong>：Linux Kernel、C、Shell Script、GPIO、SPI。</li><li>成功将<strong>Linux 4.x内核</strong>移植到定制化硬件平台，并完成设备树配置和根文件系统构建。</li><li>开发了<strong>GPIO、SPI等外设驱动</strong>，实现对传感器数据的高速采集和执行器精确控制，数据采集精度提升<strong>99%</strong>。</li><li>编写了<strong>自动化测试脚本</strong>，验证系统稳定性和驱动兼容性，发现并修复<strong>10+</strong>个潜在bug。</li></ul>",
+        "organization": "校级科研项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "高级嵌入式系统工程师认证",
+        "issuer": "中国电子学会",
+        "description": "证明在嵌入式系统设计、开发、测试与维护方面具备高级专业能力。"
+      },
+      {
+        "date": "2021-07",
+        "name": "ARM认证工程师",
+        "issuer": "ARM公司",
+        "description": "证明对ARM架构处理器及工具链的熟练掌握。"
+      }
+    ]
+  }
+}

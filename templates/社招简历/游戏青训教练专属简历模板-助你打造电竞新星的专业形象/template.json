@@ -1,0 +1,124 @@
+{
+  "id": "1293",
+  "title": "游戏青训教练专属简历模板：助你打造电竞新星的专业形象",
+  "description": "本模板专为有志于游戏青训领域的教练设计，布局清晰，重点突出您在游戏技能、执教经验、团队管理和人才培养方面的优势。通过此模板，您可以系统展示对电竞行业的深刻理解、对青少年学员的独特指导方法以及成功培养电竞新星的潜力，助您在竞争激烈的电竞教育市场中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-youxi-qingxun-jiaolian-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "专业电竞元素设计，符合行业审美",
+    "突出执教理念与成果展示模块",
+    "强调团队协作与沟通能力的表达空间",
+    "清晰展示学员培养案例与成功经验",
+    "可定制化技能树展示，凸显个人游戏专长"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏青训教练",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1293.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海体育学院",
+        "description": "表彰在学业成绩、社会实践和综合素质方面的突出表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "英雄联盟",
+          "战术制定",
+          "BP策略",
+          "版本理解"
+        ],
+        "category": "游戏理解与战术"
+      },
+      {
+        "items": [
+          "Excel",
+          "PowerBI",
+          "Python (Pandas)",
+          "OP.GG"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "个性化训练",
+          "团队管理",
+          "心理辅导",
+          "职业素养培养"
+        ],
+        "category": "教学与管理"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "团队协作",
+          "问题解决",
+          "抗压能力"
+        ],
+        "category": "沟通与协作"
+      }
+    ],
+    "summary": "资深游戏青训教练，精通多款主流竞技游戏，具备卓越的教学、战术分析和团队管理能力。擅长发掘选手潜力，制定个性化训练方案，并通过数据驱动提升团队竞技水平。曾成功带领多支青训队伍在区域赛事中取得优异成绩，致力于培养具备职业素养和实战能力的电竞新星。",
+    "education": [
+      {
+        "major": "电子竞技运动与管理",
+        "degree": "学士",
+        "school": "上海体育学院",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程包括电竞产业概论、赛事组织与管理、运动心理学、数据分析与应用等。</li><li>深入学习了游戏战术分析、选手心理辅导、团队构建与协作等专业知识。</li><li>参与多项校内电竞社团活动，担任赛事解说员及团队分析师。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "游戏青训教练",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>英雄联盟</strong>青训队伍的日常训练、战术制定与执行，培养未来职业选手。</li><li>通过<strong>数据分析工具</strong>（如OP.GG、Score.gg）每日复盘训练赛和高分段Rank，针对性找出选手个人及团队问题，并提供<strong>个性化改进方案</strong>，使队员个人KDA平均提升<strong>8%</strong>，补刀数平均提升<strong>12%</strong>。</li><li>建立并完善青训梯队管理体系，制定详细的训练计划和评估标准，成功输送<strong>3名</strong>青训选手进入一线队试训，其中<strong>1名</strong>选手成功签约职业合同。</li><li>定期组织队内模拟赛和与其他青训队的交流赛，提升实战能力和抗压能力，带领队伍在<strong>2023年LDL青训营选拔赛</strong>中取得<strong>区域前五</strong>的成绩。</li><li>负责选手的<strong>心理辅导</strong>和<strong>职业素养</strong>培养，帮助队员建立积极的竞技心态和团队协作意识，减少队内矛盾<strong>20%</strong>。</li></ul>",
+        "organization": "天启电竞俱乐部"
+      },
+      {
+        "type": "project",
+        "title": "《英雄联盟》战术分析与数据可视化项目",
+        "endDate": "2021-10",
+        "startDate": "2021-03",
+        "description": "<ul><li>独立开发基于Python的数据抓取和分析工具，从公开API获取<strong>《英雄联盟》</strong>职业比赛数据及高分段玩家数据。</li><li>运用<strong>Excel</strong>和<strong>PowerBI</strong>进行数据清洗、处理与可视化，构建了英雄BP率、胜率、经济曲线、伤害转化率等关键指标的分析模型。</li><li>通过对<strong>2000+</strong>场职业比赛数据的分析，发现并总结了版本强势英雄与战术体系，形成<strong>15篇</strong>战术分析报告，并在电竞论坛获得<strong>20000+</strong>阅读量和广泛讨论。</li><li>该项目为后续青训教学提供了科学的数据支撑，有效提升了战术制定和选手选拔的效率，将战术制定周期缩短了<strong>10%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "电竞数据分析实习生",
+        "endDate": "2021-09",
+        "startDate": "2021-07",
+        "description": "<ul><li>协助数据分析师整理和分析<strong>LPL</strong>、<strong>LCK</strong>等顶级联赛的比赛数据，为内容创作提供数据支持。</li><li>参与构建选手表现评估模型，对选手的各项数据进行量化分析，辅助撰写<strong>5篇</strong>数据分析报告，被采纳并发布在官方平台。</li><li>熟悉电竞数据平台的操作与数据提取方法，提升了数据敏感度和分析能力。</li></ul>",
+        "organization": "玩加电竞"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "电竞教练员资格认证",
+        "issuer": "中国体育科学学会",
+        "description": "国家级电竞教练员职业技能认证"
+      }
+    ]
+  }
+}

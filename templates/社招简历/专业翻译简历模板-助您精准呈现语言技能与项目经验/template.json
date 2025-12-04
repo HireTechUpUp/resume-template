@@ -1,0 +1,141 @@
+{
+  "id": "437",
+  "title": "专业翻译简历模板：助您精准呈现语言技能与项目经验",
+  "description": "这款专业翻译简历模板专为各类翻译人才设计，无论您是笔译、口译、同声传译，还是本地化专家，都能帮助您清晰、有效地展示语言能力、专业领域知识和丰富的项目经验。模板采用简洁明了的布局，突出关键信息，确保招聘者能快速捕捉您的核心优势，助您在竞争激烈的翻译市场中脱颖而出。适用于应届毕业生、资深译员及希望转型的语言专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-26-showcase-zhuanye-fanyi-jianli-muban-yuyan-xiangmu-jingyan-preview.jpg",
+  "category": "通用模板",
+  "features": [
+    "突出语言能力与熟练程度",
+    "清晰展示翻译项目经验与成果",
+    "可定制化专业领域与擅长方向",
+    "简洁专业布局，易于阅读",
+    "支持多语种简历制作"
+  ],
+  "tags": [
+    "文学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "翻译",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/437.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "Excellent Student Scholarship",
+        "issuer": "Peking University",
+        "description": "Awarded for outstanding academic performance and active participation in university activities."
+      },
+      {
+        "date": "2020-05",
+        "title": "National English Debating Competition - First Prize",
+        "issuer": "China Debating Association",
+        "description": "Recognized for exceptional English proficiency, critical thinking, and persuasive communication skills."
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "Beijing, China"
+    },
+    "skills": [
+      {
+        "items": [
+          "Trados Studio",
+          "MemoQ",
+          "Xbench",
+          "Memsource"
+        ],
+        "category": "Translation Tools"
+      },
+      {
+        "items": [
+          "Technical Translation",
+          "Legal Translation",
+          "Marketing Localization",
+          "Financial Translation"
+        ],
+        "category": "Translation Fields"
+      },
+      {
+        "items": [
+          "English (Native-level)",
+          "Chinese (Native)",
+          "Japanese (Intermediate)"
+        ],
+        "category": "Languages"
+      },
+      {
+        "items": [
+          "Cross-cultural Communication",
+          "Attention to Detail",
+          "Project Management",
+          "Time Management"
+        ],
+        "category": "Soft Skills"
+      }
+    ],
+    "summary": "As a dedicated and detail-oriented translator with a strong linguistic background and a passion for cross-cultural communication, UP简历 小U excels in delivering high-quality, accurate, and culturally nuanced translations. Proficient in multiple CAT tools and experienced in various domains, including technical, legal, and marketing content. Committed to continuous learning and achieving linguistic excellence to facilitate seamless global communication.",
+    "education": [
+      {
+        "major": "Translation and Interpreting",
+        "degree": "Master of Arts",
+        "school": "Peking University",
+        "endDate": "2024-07",
+        "startDate": "2021-09",
+        "description": "<ul><li>Focused on advanced translation theories, interpreting techniques, and specialized translation fields (e.g., legal, medical, technical).</li><li>Completed a master's thesis on \"The Application of Machine Translation Post-Editing in Financial Translation.\"</li><li>Achieved a GPA of <strong>3.8/4.0</strong>, ranking in the top <strong>10%</strong> of the cohort.</li></ul>"
+      },
+      {
+        "major": "English Language and Literature",
+        "degree": "Bachelor of Arts",
+        "school": "Beijing Foreign Studies University",
+        "endDate": "2021-07",
+        "startDate": "2017-09",
+        "description": "<ul><li>Systematic study of English linguistics, literature, and cross-cultural communication.</li><li>Participated in various English debating competitions, winning the university-level championship.</li><li>Awarded \"Excellent Student Scholarship\" for three consecutive years.</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "Translation Intern",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>Translated over <strong>150,000 words</strong> of diverse content, including technical manuals, marketing brochures, and legal documents, from English to Chinese and vice versa, maintaining a <strong>98%</strong> accuracy rate.</li><li>Utilized CAT tools such as <strong>Trados Studio</strong> and <strong>MemoQ</strong> to enhance translation efficiency by <strong>20%</strong> and ensure terminology consistency across projects.</li><li>Assisted senior translators with quality assurance (QA) checks and proofreading, identifying and correcting an average of <strong>5-7 errors</strong> per 10,000 words.</li><li>Contributed to the development of client-specific glossaries and translation memory (TM) databases, improving future project turnaround times by <strong>10%</strong>.</li></ul>",
+        "organization": "Global Language Solutions Inc."
+      },
+      {
+        "type": "project",
+        "title": "Localization Project for E-commerce Platform",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>Led a team of <strong>3</strong> students to localize an English e-commerce platform into simplified Chinese, including product descriptions, UI elements, and customer service FAQs.</li><li>Conducted extensive cultural adaptation research to ensure content resonated with the target Chinese audience, resulting in a <strong>25%</strong> improvement in user engagement in simulated tests.</li><li>Managed project timelines and deliverables, completing the entire localization process <strong>1 week ahead of schedule</strong>.</li><li>Implemented a rigorous quality control process, achieving a translation quality score of <strong>95%</strong> based on industry standards.</li></ul>",
+        "organization": "Academic Project"
+      },
+      {
+        "type": "organization",
+        "title": "Head of Translation Department",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>Recruited and managed a team of <strong>15+</strong> student translators, organizing weekly training sessions on translation best practices and tool usage.</li><li>Oversaw the translation of official university documents, promotional materials, and international event summaries, ensuring timely delivery and high linguistic quality.</li><li>Coordinated with various university departments to provide translation support for over <strong>30</strong> events, including international conferences and exchange programs.</li><li>Developed a standardized workflow for translation requests, reducing processing time by <strong>15%</strong>.</li></ul>",
+        "organization": "Peking University Student Union"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "CATTI Level 2 (English-Chinese Translation)",
+        "issuer": "China Accreditation Test for Translators and Interpreters",
+        "description": "Demonstrates advanced proficiency in professional translation between English and Chinese."
+      },
+      {
+        "date": "2022-07",
+        "name": "Certificate in Localization Project Management",
+        "issuer": "Global Localization Institute",
+        "description": "Covers key principles and best practices in managing localization projects."
+      }
+    ]
+  }
+}

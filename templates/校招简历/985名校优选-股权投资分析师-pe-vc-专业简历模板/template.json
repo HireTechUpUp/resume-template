@@ -1,0 +1,159 @@
+{
+  "id": "2236",
+  "title": "985名校优选：股权投资分析师（PE/VC）专业简历模板",
+  "description": "专为985/211等名校背景，志向PE/VC行业的股权投资分析师打造。此模板突出量化分析能力、项目经验与金融市场洞察，助力求职者在竞争激烈的金融圈脱颖而出。结构清晰，内容专业，深度匹配投行、基金、券商等高端金融机构招聘需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-985-mingxiao-youxuan-guquan-touzi-fenxishi-pe-vc-zhuanye-jianli-muban-preview.jpg",
+  "category": "金融投资类",
+  "features": [
+    "高度适配PE/VC行业招聘标准",
+    "强化量化分析与财务建模能力展示",
+    "突出项目经验与投资逻辑",
+    "专业金融术语与数据呈现优化",
+    "支持个性化定制，适应不同投资方向"
+  ],
+  "tags": [
+    "金融行业",
+    "经济学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "股权投资分析师",
+  "experience": "不限",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2236.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践方面的突出表现。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "授予学业成绩名列前茅，综合表现优异的学生。"
+      },
+      {
+        "date": "2015-09",
+        "title": "校级奖学金",
+        "issuer": "北京大学",
+        "description": "连续四年获得，表彰在校期间的优秀学业表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "财务建模",
+          "现金流折现 (DCF)",
+          "可比公司分析",
+          "并购估值",
+          "LBO模型"
+        ],
+        "category": "金融分析与估值"
+      },
+      {
+        "items": [
+          "市场调研",
+          "行业分析",
+          "投资策略",
+          "投后管理",
+          "风险管理"
+        ],
+        "category": "行业研究与投资"
+      },
+      {
+        "items": [
+          "Bloomberg Terminal",
+          "Wind资讯",
+          "Excel",
+          "Python (数据处理)"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "汉语 (母语)",
+          "英语 (商务流利)"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "公司法",
+          "证券法",
+          "法律尽职调查",
+          "投资协议"
+        ],
+        "category": "法律与合规"
+      }
+    ],
+    "summary": "资深股权投资分析师，具备扎实的金融理论基础和丰富的项目实操经验。精通市场研究、财务分析及估值建模，擅长识别高成长性投资机会并推动项目成功落地。在TMT、消费、医疗等领域积累了深厚行业洞察，过往投资项目实现年化收益率超20%。致力于为投资机构带来卓越回报。",
+    "education": [
+      {
+        "major": "金融学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>高级公司金融</strong>、<strong>投资学</strong>、<strong>兼并与收购</strong>、<strong>私募股权与风险投资</strong>、<strong>财务报表分析</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等学业奖学金</strong>。</li><li>参与导师的<strong>科技创新企业估值模型研究项目</strong>，发表核心期刊论文一篇。</li></ul>"
+      },
+      {
+        "major": "经济学",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>宏观经济学</strong>、<strong>微观经济学</strong>、<strong>计量经济学</strong>、<strong>会计学</strong>、<strong>统计学</strong>。</li><li>连续四年获得<strong>校级奖学金</strong>。</li><li>担任学生会<strong>财务部部长</strong>，成功组织并管理多项大型校园活动预算。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级股权投资分析师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责TMT、消费和医疗健康行业的<strong>市场研究</strong>、<strong>行业分析</strong>及<strong>投资机会挖掘</strong>，撰写了超过<strong>20份</strong>深度行业研究报告。</li><li>主导或深度参与<strong>5个</strong>股权投资项目的<strong>尽职调查</strong>、<strong>财务分析</strong>和<strong>估值建模</strong>工作，包括<strong>DCF</strong>、<strong>可比公司法</strong>、<strong>交易乘数法</strong>等，为投资决策提供关键依据。</li><li>协助投资经理完成<strong>投资方案设计</strong>和<strong>投资协议谈判</strong>，成功推动<strong>3个</strong>项目交割，累计投资金额超过<strong>5亿元</strong>人民币。</li><li>参与已投项目的<strong>投后管理</strong>和<strong>风险监控</strong>，定期进行业绩跟踪和分析，协助被投企业优化运营，其中<strong>1个</strong>项目已成功通过并购退出，实现<strong>IRR 25%</strong>。</li><li>独立撰写并更新<strong>10余份</strong>投资备忘录和项目分析报告，为投资委员会提供专业建议。</li></ul>",
+        "organization": "中金资本"
+      },
+      {
+        "type": "internship",
+        "title": "投资银行部实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>协助分析师进行<strong>行业和公司研究</strong>，参与撰写<strong>IPO招股书</strong>和<strong>并购交易材料</strong>，累计处理<strong>100+页</strong>财务数据。</li><li>负责收集和整理<strong>市场数据</strong>、<strong>财务数据</strong>，协助构建<strong>估值模型</strong>，包括<strong>LBO</strong>和<strong>M&A模型</strong>。</li><li>参与<strong>3个</strong>潜在客户的<strong>路演准备</strong>，制作演示文稿，提升了对资本市场运作的理解。</li><li>熟练运用<strong>彭博终端</strong>、<strong>Wind资讯</strong>等金融数据工具进行数据检索和分析。</li></ul>",
+        "organization": "高盛（中国）"
+      },
+      {
+        "type": "project",
+        "title": "AI医疗诊断平台投资价值分析",
+        "endDate": "2020-01",
+        "startDate": "2019-10",
+        "description": "<ul><li>项目背景：针对<strong>AI医疗诊断</strong>领域的快速发展，独立选择一家早期AI医疗诊断平台进行投资价值评估。</li><li>个人角色：项目负责人，主导<strong>市场调研</strong>、<strong>技术壁垒分析</strong>、<strong>商业模式评估</strong>及<strong>财务预测</strong>。</li><li>项目成果：构建了详细的<strong>5年期财务预测模型</strong>，并运用<strong>DCF</strong>和<strong>可比交易法</strong>进行估值，得出该平台在未来五年内具备<strong>30%</strong>以上复合增长潜力，并撰写了<strong>50页</strong>的投资建议书。</li><li>价值突出：该项目被评为<strong>校级优秀毕业设计</strong>，展示了独立研究和投资分析能力。</li></ul>",
+        "organization": "独立研究项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "特许金融分析师 (CFA) III级",
+        "issuer": "CFA Institute",
+        "description": "全球金融投资行业最高等级证书之一。"
+      },
+      {
+        "date": "2022-03",
+        "name": "国家司法职业资格证书",
+        "issuer": "中华人民共和国司法部",
+        "description": "具备法律执业资格，有助于股权投资中的法律尽调与合规。"
+      }
+    ]
+  }
+}

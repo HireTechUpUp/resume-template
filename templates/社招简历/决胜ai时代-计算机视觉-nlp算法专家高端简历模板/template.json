@@ -1,0 +1,174 @@
+{
+  "id": "928",
+  "title": "决胜AI时代：计算机视觉/NLP算法专家高端简历模板",
+  "description": "本模板专为挑战计算机视觉/NLP算法专家岗位的高端人才设计。版面简洁大气，突出项目经验与技术深度，强调算法创新能力和解决实际问题的成果。通过结构化布局，有效展示您的专业技能、研究背景和核心竞争力，助力您在激烈的AI领域竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-jisuanji-shijue-nlp-suanfa-zhuanjia-gaoduan-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "AI算法项目经验突出展示",
+    "核心技术栈与研究方向清晰呈现",
+    "数据驱动的成果量化表达",
+    "适应前沿科技企业招聘偏好",
+    "专业且富有逻辑的模块布局"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "技术开发",
+    "程序员简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "计算机视觉/NLP算法专家",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/928.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面表现突出的毕业生。"
+      },
+      {
+        "date": "2020-09",
+        "title": "学业优秀奖学金",
+        "issuer": "清华大学",
+        "description": "因硕士期间学业成绩优异而获得。"
+      },
+      {
+        "date": "2018-07",
+        "title": "校级三好学生",
+        "issuer": "北京大学",
+        "description": "本科四年连续获得该荣誉，表彰在德、智、体全面发展的优秀学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 188-8888-8888",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras",
+          "MXNet"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "图像识别",
+          "目标检测",
+          "语义分割",
+          "姿态估计",
+          "OCR"
+        ],
+        "category": "计算机视觉"
+      },
+      {
+        "items": [
+          "文本分类",
+          "情感分析",
+          "实体识别",
+          "机器翻译",
+          "Bert/Transformer"
+        ],
+        "category": "自然语言处理"
+      },
+      {
+        "items": [
+          "SVM",
+          "决策树",
+          "聚类",
+          "XGBoost",
+          "LightGBM"
+        ],
+        "category": "机器学习算法"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "Google Cloud",
+          "Jupyter"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "资深计算机视觉/自然语言处理（NLP）算法专家，拥有<strong>5年</strong>以上在深度学习、机器学习领域的研发经验。擅长图像识别、目标检测、语义分割及文本理解、信息抽取等前沿技术，精通<strong>PyTorch</strong>、<strong>TensorFlow</strong>等主流框架。具备从模型设计、训练优化到部署落地的全栈能力，致力于通过创新算法解决复杂业务挑战，曾主导项目实现<strong>20%</strong>的性能提升和<strong>15%</strong>的成本节约，追求卓越的技术成果和商业价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>自然语言处理</strong>、<strong>计算机视觉</strong>、<strong>模式识别</strong>、<strong>数据结构与算法</strong>等。</li><li>参与导师的<strong>国家自然科学基金项目</strong>，负责图像识别算法的研发与优化，发表<strong>EI检索论文1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>面向对象程序设计</strong>等。</li><li>连续四年获得<strong>“校级三好学生”</strong>荣誉称号。</li><li>参与校级科研项目<strong>“基于深度学习的图像风格迁移研究”</strong>，负责模型构建与实验验证。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级算法工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责<strong>短视频内容理解</strong>方向的计算机视觉算法研发，包括<strong>多模态内容识别</strong>、<strong>行为分析</strong>、<strong>场景理解</strong>等，提升内容分发效率和用户体验。</li><li>主导开发<strong>新一代视频目标检测与跟踪模型</strong>，在COCO数据集上mAP提升<strong>3.5%</strong>，NMS-free推理速度提升<strong>20%</strong>，成功应用于核心推荐系统，每日处理<strong>亿级视频流</strong>。</li><li>优化<strong>图像语义分割模型</strong>，引入自监督学习和知识蒸馏，模型体积减少<strong>30%</strong>，推理速度加快<strong>15%</strong>，广泛应用于视频背景替换及特效生成，用户满意度提升<strong>10%</strong>。</li><li>参与构建<strong>多语言文本理解平台</strong>，负责<strong>文本情感分析</strong>、<strong>实体识别</strong>、<strong>意图识别</strong>等NLP任务，支持产品国际化战略，识别准确率达到<strong>92%</strong>。</li><li>通过<strong>A/B测试</strong>验证算法效果，根据线上数据持续迭代优化，累计为公司带来<strong>千万级</strong>用户增长及内容消费时长提升。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "算法工程师",
+        "endDate": "2022-02",
+        "startDate": "2021-08",
+        "description": "<ul><li>参与<strong>智能驾驶感知系统</strong>的计算机视觉算法研发，专注于<strong>高精度车道线检测</strong>和<strong>交通标志识别</strong>。</li><li>设计并实现基于<strong>Transformer架构</strong>的车道线检测模型，在内部数据集上F1-score提升<strong>8%</strong>，误检率降低<strong>5%</strong>，显著提升感知鲁棒性。</li><li>优化<strong>交通标志识别模型</strong>，引入<strong>数据增强策略和模型剪枝</strong>，模型精度提升<strong>2%</strong>，推理延时降低<strong>10ms</strong>，满足车载端实时性要求。</li><li>负责算法模块的<strong>单元测试与集成测试</strong>，确保代码质量和系统稳定性，参与<strong>代码评审</strong>和技术文档编写。</li><li>积极参与<strong>技术分享会</strong>，与团队成员共同学习前沿技术，提升整体研发能力。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "internship",
+        "title": "AI算法实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>微信小程序图像识别</strong>项目，负责<strong>物体分类与识别</strong>算法的实现与优化。</li><li>基于<strong>ResNet</strong>和<strong>Inception</strong>网络结构，对图像分类模型进行微调和迁移学习，实现了<strong>90%</strong>以上的识别准确率。</li><li>协助搭建<strong>数据标注平台</strong>，对<strong>5万+</strong>图片数据进行清洗、标注和预处理，为模型训练提供高质量数据。</li><li>使用<strong>TensorFlow</strong>框架进行模型训练和评估，并对模型进行<strong>量化</strong>和<strong>剪枝</strong>，使其适应移动端部署需求。</li><li>撰写技术报告和实验记录，定期向导师汇报项目进展和遇到的问题。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-12",
+        "name": "深度学习工程师认证",
+        "issuer": "NVIDIA DLI",
+        "description": "证明在深度学习框架使用、模型训练优化及部署方面的专业能力。"
+      },
+      {
+        "date": "2022-06",
+        "name": "阿里云大数据工程师认证",
+        "issuer": "阿里云",
+        "description": "掌握大数据处理、分析和应用技能，熟悉阿里云大数据产品。"
+      }
+    ]
+  }
+}

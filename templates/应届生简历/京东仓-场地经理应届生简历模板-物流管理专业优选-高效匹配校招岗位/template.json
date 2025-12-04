@@ -1,0 +1,137 @@
+{
+  "id": "2972",
+  "title": "京东仓/场地经理应届生简历模板：物流管理专业优选，高效匹配校招岗位",
+  "description": "本模板专为京东仓/场地经理应届生岗位设计，突出物流管理、供应链、仓储运营等相关专业背景和项目经验。采用简洁专业的布局，强调数据分析、团队协作和问题解决能力，帮助应届生在激烈的校招竞争中脱颖而出，直击京东等大型电商企业的招聘需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-jingdong-cang-changdi-jingli-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "物流管理",
+  "features": [
+    "针对性强调物流管理专业知识",
+    "预留项目经验和实习成果展示区",
+    "突出数据分析与运营优化能力",
+    "简洁专业布局，符合大型企业招聘偏好",
+    "适应校招场景，快速吸引HR目光"
+  ],
+  "tags": [
+    "应届生简历",
+    "管理学类",
+    "电商行业",
+    "运营专员",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "京东仓/场地经理",
+  "experience": "应届生",
+  "industry": "电商行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2972.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励品学兼优的在校大学生。"
+      },
+      {
+        "date": "2022-06",
+        "title": "校级优秀学生干部",
+        "issuer": "清华大学",
+        "description": "表彰在学生工作中表现突出的学生干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "WMS系统操作",
+          "库存控制",
+          "5S管理",
+          "拣货路径规划"
+        ],
+        "category": "仓储管理"
+      },
+      {
+        "items": [
+          "供应链分析",
+          "运输管理",
+          "成本控制",
+          "流程再造"
+        ],
+        "category": "物流优化"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "数据可视化",
+          "业务数据分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "项目策划",
+          "团队协作",
+          "沟通协调",
+          "问题解决"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名充满活力的应届毕业生，我具备扎实的供应链管理理论知识和卓越的组织协调能力。在校期间积极参与各类实践项目，积累了仓储管理、物流优化及团队协作经验。我渴望将所学应用于京东仓/场地经理岗位，通过精细化运营和创新思维，助力京东提升物流效率与客户满意度，实现个人与企业的共同成长。",
+    "education": [
+      {
+        "major": "物流管理与工程",
+        "degree": "管理学学士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>供应链管理</strong>、<strong>仓储规划与设计</strong>、<strong>运输管理</strong>、运营管理、数据分析与决策。</li><li>荣获<strong>校级优秀学生干部</strong>、<strong>国家励志奖学金</strong>。</li><li>毕业论文：<p>《基于大数据分析的电商仓储布局优化研究》</p></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "仓储运营实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助仓储经理进行日常运营管理，包括<strong>入库、出库、盘点</strong>等环节，确保操作流程符合SOP标准，并记录偏差。</li><li>参与仓库<strong>5S管理</strong>推行，负责区域规划与物料标识，将仓库整洁度提升<strong>20%</strong>，有效降低了寻找物料的时间成本。</li><li>协助进行库存数据分析，识别滞销品和畅销品，优化库位分配，使库存周转率提升<strong>8%</strong>。</li><li>参与自动化分拣设备的调试与维护，协助解决日常故障，确保设备正常运行时间达到<strong>98%</strong>以上。</li><li>撰写每日运营报告，汇总关键指标，为管理层提供决策支持。</li></ul>",
+        "organization": "顺丰速运（北京）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能仓储系统优化项目",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为项目核心成员，负责对某模拟电商仓库的<strong>WMS系统</strong>进行功能优化与流程再造。</li><li>通过<strong>数据建模</strong>与仿真分析，设计新的拣货路径和策略，使平均拣货效率提升了<strong>15%</strong>。</li><li>引入<strong>RFID技术</strong>进行库存实时追踪，减少了<strong>25%</strong>的人工盘点时间，提高了库存准确率。</li><li>参与编写项目报告，详细阐述系统优化方案及预期效益，获得导师高度评价。</li></ul>",
+        "organization": "清华大学（校内项目）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会实践部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>策划并组织了<strong>5场</strong>大型校园招聘会与实习宣讲活动，服务学生超过<strong>2000人次</strong>。</li><li>负责与<strong>30余家</strong>企业进行沟通协调，成功邀请多家知名企业入驻校园招聘。</li><li>管理部门团队<strong>10人</strong>，有效分配任务，确保各项活动顺利进行，提升了团队协作效率。</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩优秀，具备良好的英语沟通能力。"
+      },
+      {
+        "date": "2023-01",
+        "name": "供应链管理师（初级）",
+        "issuer": "中国物流与采购联合会",
+        "description": "掌握供应链管理基础理论与实践技能。"
+      }
+    ]
+  }
+}

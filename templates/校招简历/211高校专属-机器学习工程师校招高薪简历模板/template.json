@@ -1,0 +1,169 @@
+{
+  "id": "2723",
+  "title": "211高校专属：机器学习工程师校招高薪简历模板",
+  "description": "专为211高校计算机、人工智能、数据科学等相关专业应届毕业生和实习生设计的机器学习工程师简历模板。本模板突出项目经验、算法能力和实习成果，旨在帮助211高校学子在竞争激烈的AI领域脱颖而出，直达大厂热门岗位。结构清晰，重点突出，易于HR快速筛选。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-ji-qi-xue-xi-gong-cheng-shi-211-xiao-zhao-mo-ban-preview.jpg",
+  "category": "高校分类",
+  "features": [
+    "针对机器学习岗位定制化模块",
+    "突出项目经验和算法实现能力",
+    "优化教育背景和科研成果展示",
+    "适配211高校学生求职特点",
+    "易于HR快速捕捉核心竞争力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "数据科学类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "机器学习工程师",
+  "experience": "应届生/实习生",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2723.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动“年度技术创新奖”",
+        "issuer": "字节跳动",
+        "description": "表彰在短视频推荐系统优化中做出的突出贡献，显著提升了用户活跃度和产品竞争力。"
+      },
+      {
+        "date": "2020-07",
+        "title": "百度“优秀工程师”称号",
+        "issuer": "百度",
+        "description": "因在广告推荐系统算法优化方面表现卓越，获得公司级认可。"
+      },
+      {
+        "date": "2019-07",
+        "title": "清华大学“优秀毕业生”",
+        "issuer": "清华大学",
+        "description": "授予在校期间学习成绩优异、科研成果突出、综合素质全面的毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Scala"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost"
+        ],
+        "category": "机器学习框架"
+      },
+      {
+        "items": [
+          "CNN",
+          "RNN",
+          "Transformer",
+          "GAN",
+          "强化学习"
+        ],
+        "category": "深度学习"
+      },
+      {
+        "items": [
+          "SQL",
+          "Spark",
+          "Hadoop",
+          "Pandas",
+          "NumPy"
+        ],
+        "category": "数据处理与存储"
+      },
+      {
+        "items": [
+          "AWS",
+          "Google Cloud",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "云平台与部署"
+      },
+      {
+        "items": [
+          "推荐系统",
+          "NLP",
+          "图像识别",
+          "A/B测试"
+        ],
+        "category": "算法与模型"
+      }
+    ],
+    "summary": "资深机器学习工程师，在深度学习模型开发、优化及部署方面拥有<strong>5年</strong>以上经验。精通Python、TensorFlow、PyTorch等技术栈，擅长构建高效、可扩展的AI解决方案，在推荐系统、自然语言处理和图像识别领域取得显著成果。致力于通过创新技术驱动业务增长，实现数据价值最大化。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>自然语言处理</strong>、<strong>计算机视觉</strong>、<strong>数据结构与算法</strong>等</li><li>参与导师多项科研项目，发表高质量学术论文<strong>2篇</strong>，其中<strong>1篇</strong>被<strong>CCF A类会议</strong>录用</li><li>获得<strong>“优秀毕业生”</strong>、<strong>“学业优秀奖学金”</strong>等荣誉</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2016-07",
+        "startDate": "2012-09",
+        "description": "<ul><li>连续<strong>3年</strong>获得<strong>“校级优秀学生”</strong>称号，并荣获<strong>“国家励志奖学金”</strong></li><li>担任班级学习委员，组织多次技术分享活动，提升班级整体学习氛围</li><li>积极参与各类编程竞赛，获得<strong>“蓝桥杯”全国软件和信息技术专业人才大赛一等奖</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级机器学习工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责核心短视频推荐系统的算法设计与优化，通过引入<strong>多模态融合模型</strong>和<strong>强化学习策略</strong>，使视频点击率提升<strong>15%</strong>，用户停留时长增加<strong>10%</strong>，显著提升了用户体验和平台活跃度。</li><li>主导开发并部署了基于<strong>Transformer</strong>架构的自然语言处理模型，用于内容审核与语义理解，将违规内容识别准确率提升至<strong>98%</strong>，处理效率提高<strong>20%</strong>，有效降低了人工审核成本。</li><li>构建了大规模分布式机器学习训练平台，支持<strong>TB级数据</strong>处理和<strong>PB级模型</strong>训练，将模型训练周期从数天缩短至数小时，提升了算法迭代效率。</li><li>参与设计并实现了A/B测试平台，负责实验数据分析与模型效果评估，通过严谨的实验验证，确保新算法的稳定上线，为产品决策提供有力数据支持。</li><li>指导并培养<strong>3名</strong>初级工程师，协助团队成员提升机器学习理论与实践能力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "机器学习工程师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与广告推荐系统的算法研发，利用<strong>深度学习模型（如DNN、Wide&Deep）</strong>优化广告投放策略，使广告点击率提升<strong>8%</strong>，广告收入增加<strong>5%</strong>。</li><li>负责图像识别模型的迭代优化，应用于图片搜索和内容理解，通过引入<strong>ResNet、Inception</strong>等先进网络结构，将图像分类准确率提高<strong>5%</strong>。</li><li>设计并实现了特征工程平台，自动化处理海量数据，生成高质量特征，提升了模型训练效率和准确性。</li><li>与产品、数据团队紧密协作，将算法模型成功部署到线上服务，支持<strong>亿级用户</strong>请求，确保系统稳定运行。</li><li>撰写并维护技术文档，分享研究成果和最佳实践，促进团队内部知识共享。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "基于对抗生成网络(GAN)的图像风格迁移",
+        "endDate": "2019-06",
+        "startDate": "2018-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统图像风格迁移方法在细节保留和生成质量上的不足，探索基于GAN的更优解决方案。</li><li><strong>个人角色：</strong>独立完成项目设计、模型构建、实验验证及论文撰写，负责数据收集与预处理、模型训练与评估。</li><li><strong>技术栈：</strong>Python, TensorFlow, PyTorch, CycleGAN, Pix2Pix。</li><li><strong>项目过程：</strong><ul><li>设计并实现了基于<strong>CycleGAN</strong>的图像风格迁移模型，有效解决了配对数据稀缺的问题。</li><li>通过引入<strong>感知损失（Perceptual Loss）</strong>和<strong>内容损失（Content Loss）</strong>，显著提升了生成图像的视觉质量和风格一致性。</li><li>进行了大量实验，对比不同网络结构和损失函数对生成效果的影响，并进行参数调优。</li></ul></li><li><strong>项目成果：</strong><ul><li>模型在<strong>FID（Fréchet Inception Distance）</strong>指标上取得了<strong>15%</strong>的提升，生成图像在多个数据集上均获得用户较高的感知评分。</li><li>相关研究成果发表于<strong>CCF B类会议</strong>，为图像生成领域提供了新的思路。</li><li>成功将模型部署为Web服务，实现了实时风格迁移体验。</li></ul></li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "机器学习工程师认证（ML Engineer Certification）",
+        "issuer": "Google Cloud",
+        "description": "通过Google Cloud机器学习工程师专业认证，证明在设计、构建和部署机器学习解决方案方面的专业能力。"
+      },
+      {
+        "date": "2018-08",
+        "name": "深度学习专业化课程结业证书",
+        "issuer": "Coursera（吴恩达教授）",
+        "description": "完成由吴恩达教授主讲的深度学习系列课程，涵盖神经网络、卷积网络、序列模型等核心内容。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "324",
+  "title": "【应届生专属】校招求职简历模板：助你斩获心仪Offer",
+  "description": "本模板专为应届毕业生量身定制，简洁明了，突出教育背景、实习经历和项目成果。结构清晰，易于HR快速捕捉核心信息，助你完美展现个人潜力，在激烈的校招竞争中脱颖而出，成功斩获心仪Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-yingjiesheng-xiaozhao-qiuzhi-jianli-muban-preview.jpg",
+  "category": "通用求职",
+  "features": [
+    "突出教育背景与学术成就",
+    "强化实习与项目经验展示",
+    "简洁排版，易于阅读",
+    "匹配校招HR筛选习惯",
+    "展现个人潜力和学习能力"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/324.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生工作和社会实践中的突出表现和领导能力。"
+      },
+      {
+        "date": "2022-12",
+        "title": "全国大学生数学建模竞赛二等奖",
+        "issuer": "中国工业与应用数学学会",
+        "description": "在全国性竞赛中，展现了优秀的数学建模和解决实际问题的能力。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，表彰学业成绩优异，排名专业前10%。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Django",
+          "Spring Boot",
+          "MySQL",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "category": "后端开发"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow",
+          "NLP"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "UML",
+          "单元测试",
+          "敏捷开发"
+        ],
+        "category": "软件工程"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)"
+        ],
+        "category": "办公软件"
+      }
+    ],
+    "summary": "作为一名积极进取、学习能力强的应届生，我渴望将所学理论知识应用于实际工作。在校期间，我积极参与各项实践项目与社团活动，锻炼了团队协作、问题解决和沟通表达能力。我具备扎实的专业基础，熟练掌握多项专业技能，并对新知识保持高度热情。我期待在充满挑战和机遇的平台发挥自身潜力，为团队贡献价值并实现个人职业成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名前<strong>10%</strong>。</li><li>积极参与<strong>学科竞赛</strong>，荣获全国大学生<strong>数学建模竞赛</strong>二等奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能招聘系统开发",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景与个人角色</strong>：作为核心开发成员，参与构建一套基于<strong>机器学习</strong>的智能招聘系统，旨在提高企业招聘效率和匹配精准度。</li><li><strong>技术实现</strong>：负责后端数据接口设计与开发，使用 <strong>Python</strong> 和 <strong>Django</strong> 框架，实现用户、职位、简历等模块的CRUD操作，并优化数据库查询性能，将查询响应时间缩短了<strong>20%</strong>。</li><li><strong>核心功能</strong>：实现了简历智能解析、职位推荐和面试安排等功能。通过引入<strong>自然语言处理（NLP）技术</strong>，对简历文本进行关键词提取和特征向量化，使简历匹配准确率提升了<strong>15%</strong>。</li><li><strong>项目成果</strong>：系统在模拟测试环境中，将HR筛选简历的平均时间从<strong>10分钟</strong>缩短至<strong>2分钟</strong>，效率提升<strong>80%</strong>，并成功匹配到<strong>90%</strong>的合适候选人。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "组织部干事",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>负责</strong>校级活动的组织策划与执行，包括迎新晚会、校园开放日等<strong>大型活动</strong>。</li><li><strong>协调</strong>各部门资源，确保活动顺利进行，累计成功举办<strong>10余场</strong>活动，参与人数超过<strong>5000人次</strong>。</li><li><strong>撰写</strong>并发布活动宣传稿件和总结报告，提升活动的<strong>传播效果</strong>和<strong>影响力</strong>。</li><li><strong>管理</strong>学生会成员档案，负责内部会议的组织与记录，保障部门日常运作<strong>高效有序</strong>。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "志愿者",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>在暑假期间，作为志愿者参与上海市图书馆的日常管理与服务工作。</li><li>负责图书整理、借阅指导、读者咨询等服务，平均每天服务读者超过<strong>50人次</strong>。</li><li>协助组织了<strong>5场</strong>青少年阅读推广活动，提高了活动的<strong>参与度</strong>和<strong>影响力</strong>。</li><li>通过志愿服务，提升了沟通能力、责任心和公共服务意识，获得了读者和工作人员的<strong>一致好评</strong>。</li></ul>",
+        "organization": "上海市图书馆"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "分数：580"
+      },
+      {
+        "date": "2023-05",
+        "name": "全国计算机等级考试二级 (Python)",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握Python编程语言，具备基础算法设计与实现能力。"
+      }
+    ]
+  }
+}

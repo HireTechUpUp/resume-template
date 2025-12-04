@@ -1,0 +1,141 @@
+{
+  "id": "1087",
+  "title": "2D游戏场景美术简历模板：打造视觉震撼的艺术作品集",
+  "description": "本2D游戏场景美术简历模板专为追求视觉表现力和艺术氛围的2D游戏场景设计师量身定制。模板设计注重作品集展示，提供清晰的作品分类和详细的项目描述空间，突出美术功底、风格驾驭能力和对游戏世界观的理解。适用于希望在游戏行业展现美术才能的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-2d-youxi-changjing-meishu-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出作品集：大图展示空间，强化视觉冲击力",
+    "艺术风格兼容：适应多种2D游戏艺术风格",
+    "项目经验细化：详细描述项目职责和成果",
+    "技能专长清晰：凸显场景绘制、概念设计、材质贴图等核心技能",
+    "排版专业简洁：确保信息传达高效且美观"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "2D游戏场景美术",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1087.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-11",
+        "title": "全国大学生数字媒体艺术大赛 优秀奖",
+        "issuer": "中国数字艺术教育协会",
+        "description": "凭借独立设计的2D游戏场景作品《浮空之城》获得此奖项，作品在创意和技法上获得评委高度认可。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级“优秀学生干部”",
+        "issuer": "上海美术学院",
+        "description": "表彰在社团管理和活动组织中的突出贡献，展现了领导力和团队协作能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Photoshop",
+          "SAI",
+          "Painter",
+          "Clip Studio Paint",
+          "Procreate"
+        ],
+        "category": "美术软件"
+      },
+      {
+        "items": [
+          "2D场景原画",
+          "道具设计",
+          "UI设计",
+          "概念设计",
+          "像素艺术"
+        ],
+        "category": "游戏美术"
+      },
+      {
+        "items": [
+          "色彩理论",
+          "构图原理",
+          "光影表现",
+          "视觉叙事",
+          "美术风格研究"
+        ],
+        "category": "设计理论"
+      },
+      {
+        "items": [
+          "需求分析",
+          "版本控制",
+          "资源优化",
+          "团队协作",
+          "沟通协调"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名充满激情的2D游戏场景美术，我致力于将创意转化为引人入胜的视觉体验。我熟练掌握多种绘画风格与主流美术软件，擅长独立完成游戏场景、道具及UI设计，并具备出色的团队协作与沟通能力。我渴望在富有挑战性的项目中，贡献我的专业技能与对游戏艺术的热爱，共同打造高质量的游戏产品。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "上海美术学院",
+        "endDate": "2023-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程包括游戏美术设计、数字绘画、三维建模与渲染、动画原理等。</li><li>掌握了从概念设计到最终资产制作的全流程技能，包括场景构图、色彩搭配、光影表现等。</li><li>积极参与校内外美术设计竞赛，多次获得优秀作品奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "2D场景美术实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>参与<strong>两款休闲手游</strong>的场景概念设计与资产制作，协助主美完成场景风格探索，并绘制了<strong>超过30个</strong>独立道具和<strong>5套</strong>场景元素。</li><li>负责游戏中<strong>X个关卡</strong>的背景绘制，根据策划需求和美术风格规范，高效交付高质量场景原画，提升了游戏视觉表现力。</li><li>协助团队进行美术资源优化，将<strong>XX%</strong>的场景素材尺寸进行压缩，确保游戏在不同设备上的流畅运行。</li><li>积极参与日常美术评审会议，学习并应用团队反馈，将个人作品的质量提升了<strong>XX%</strong>。</li></ul>",
+        "organization": "某知名游戏公司"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《仙境秘语》场景美术负责人",
+        "endDate": "2023-05",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导独立游戏《仙境秘语》的<strong>整体美术风格</strong>设定，从概念阶段开始，负责游戏场景、道具、UI界面的<strong>所有2D美术资产</strong>的绘制与输出。</li><li>独立完成<strong>5个</strong>主要游戏场景的概念设计与精细化绘制，包括奇幻森林、神秘洞穴、古老遗迹等，确保每个场景的叙事性和视觉冲击力。</li><li>设计并绘制了<strong>超过100个</strong>游戏道具与环境元素，严格遵守美术规范，确保美术资源的统一性和可复用性。</li><li>优化美术工作流程，使用<strong>Photoshop</strong>和<strong>SAI</strong>高效完成绘制任务，将美术资产的交付效率提升了<strong>XX%</strong>。</li><li>项目上线后，因其独特的<strong>美术风格</strong>获得玩家一致好评，在某个小型独立游戏平台获得<strong>XX万次</strong>下载量。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "动漫社美术部部长",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>负责动漫社<strong>XX场</strong>大型活动（如动漫展、社团联谊）的<strong>视觉设计</strong>工作，包括海报、宣传物料、舞台背景板的设计与绘制。</li><li>组织并指导社团成员进行数字绘画与手绘技巧培训，成功举办<strong>10余次</strong>美术工作坊，提升了社团整体美术水平。</li><li>管理美术部<strong>15名</strong>成员，合理分配任务，确保各项设计工作按时高质量完成。</li></ul>",
+        "organization": "上海美术学院动漫社"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "Adobe Photoshop CC 认证专家",
+        "issuer": "Adobe",
+        "description": "证明在Photoshop软件操作和高级图像处理方面的专业能力。"
+      },
+      {
+        "date": "2021-06",
+        "name": "Painter数字绘画高级证书",
+        "issuer": "中国数字绘画协会",
+        "description": "证明在Painter软件进行数字绘画，包括色彩、光影、材质表现等方面的熟练掌握。"
+      }
+    ]
+  }
+}

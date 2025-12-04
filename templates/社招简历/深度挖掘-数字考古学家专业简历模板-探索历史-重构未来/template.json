@@ -1,0 +1,155 @@
+{
+  "id": "2981",
+  "title": "深度挖掘：数字考古学家专业简历模板 | 探索历史，重构未来",
+  "description": "专为数字考古学家量身定制的简历模板，完美展现您在历史数据挖掘、数字遗产保护、三维建模与GIS应用等领域的专业技能与项目经验。本模板强调研究能力、技术应用与跨学科合作，助您在这一新兴且冷门的专业领域中脱颖而出，成功探索并重构数字历史的未来。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-shuzi-kaogu-xuejia-zhuanye-jianli-muban-preview.jpg",
+  "category": "冷门专业",
+  "features": [
+    "突出技术与研究结合：专设模块展示数据挖掘、GIS、三维建模等技术能力",
+    "强调项目成果：清晰呈现数字考古项目、研究成果与实践经验",
+    "展现跨学科背景：预留空间突出历史学、考古学与计算机科学背景的融合",
+    "适应新兴领域：针对冷门但高潜力的数字考古岗位，优化内容呈现逻辑",
+    "专业且富有探索感的设计：视觉上体现数字与历史的交织，契合行业特性"
+  ],
+  "tags": [
+    "AI产品经理",
+    "UI/UX设计师",
+    "咨询行业",
+    "1-3年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "数字考古学家",
+  "experience": "不限",
+  "industry": "文化遗产保护, 历史研究, 信息技术",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2981.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "优秀研究生奖学金",
+        "issuer": "北京大学",
+        "description": "表彰在学术研究和综合表现方面取得的突出成就"
+      },
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "浙江大学",
+        "description": "授予在校期间学习成绩优异、综合素质全面的毕业生"
+      },
+      {
+        "date": "2023-03",
+        "title": "大学生创新创业大赛一等奖",
+        "issuer": "北京大学",
+        "description": "表彰“虚拟考古博物馆开发”项目在创新性、实用性和技术实现方面的卓越表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "三维建模 (Photogrammetry, LiDAR)",
+          "地理信息系统 (GIS)",
+          "虚拟现实 (VR)",
+          "增强现实 (AR)",
+          "数字图像处理"
+        ],
+        "category": "数字考古技术"
+      },
+      {
+        "items": [
+          "Agisoft Metashape",
+          "ArcGIS",
+          "Unity 3D",
+          "Blender",
+          "AutoCAD"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "Python (Pandas, NumPy)",
+          "R",
+          "SQL",
+          "数据可视化",
+          "机器学习基础"
+        ],
+        "category": "编程与数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "团队协作",
+          "技术文档撰写",
+          "跨文化沟通"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "作为一名数字考古学家，我专注于运用前沿技术重现和分析历史遗迹和文化遗产。我精通三维建模、数据可视化和地理信息系统（GIS），具备从海量数据中提取有价值信息的能力。在多个项目中，我成功实现了历史场景的数字化复原，并提升了文化遗产的公众可及性。我致力于将技术创新与考古研究深度融合，为数字人文领域带来突破性进展。",
+    "education": [
+      {
+        "major": "考古学与数字人文",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-07",
+        "startDate": "2021-09",
+        "description": "<ul><li>核心课程：数字考古学、文化遗产保护、地理信息系统（GIS）、三维建模与虚拟现实、数据分析与可视化</li><li>毕业论文：《数字技术在古建筑遗址复原中的应用研究与实践》</li><li>曾荣获<strong>“优秀研究生奖学金”</strong>，并参与<strong>“国家重点研发计划”</strong>子课题研究</li></ul>"
+      },
+      {
+        "major": "历史学",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2021-07",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修中国古代史、世界考古史、文物学等，为数字考古奠定坚实人文基础</li><li>参与<strong>“浙江省大学生创新创业训练计划项目”</strong>，负责历史文献数字化整理工作</li><li>荣获<strong>“校级优秀毕业生”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "数字考古项目经理",
+        "endDate": "2024-10",
+        "startDate": "2024-08",
+        "description": "<ul><li>负责<strong>“大运河遗产数字化保护项目”</strong>，主导项目规划、技术选型与团队协作，确保项目按时高质量完成</li><li>利用<strong>激光雷达（LiDAR）</strong>和<strong>无人机摄影测量技术</strong>，成功采集并处理了<strong>XX平方公里</strong>的运河沿线遗址数据，精度达到<strong>厘米级</strong></li><li>管理并优化数据处理流程，使三维模型重建效率提升了<strong>25%</strong>，数据处理周期缩短了<strong>15%</strong></li><li>与国内外专家团队紧密合作，共同开发了基于<strong>WebGIS</strong>的遗产信息管理平台，提升了遗产数据的可访问性和利用率</li></ul>",
+        "organization": "中国文化遗产研究院"
+      },
+      {
+        "type": "internship",
+        "title": "数字考古研究助理",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>“敦煌石窟数字化复原项目”</strong>，负责石窟壁画的高精度图像采集与后期处理，确保色彩还原度达到<strong>98%</strong>以上</li><li>运用<strong>Photogrammetry</strong>技术，协助团队完成<strong>10+</strong>洞窟的<strong>三维模型重建</strong>，为虚拟漫游和学术研究提供核心数据支持</li><li>协助开发<strong>AI图像识别算法</strong>，用于壁画病害自动检测，将识别效率提升了<strong>30%</strong>，为文物保护提供了新的技术路径</li><li>撰写并整理技术文档<strong>5篇</strong>，参与<strong>2次</strong>国际学术交流，拓展了数字考古前沿视野</li></ul>",
+        "organization": "字节跳动（数字人文实验室）"
+      },
+      {
+        "type": "project",
+        "title": "虚拟考古博物馆开发",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：响应数字文博趋势，创建沉浸式虚拟博物馆体验</li><li>个人角色：项目负责人兼主要技术开发，主导<strong>三维场景建模</strong>与<strong>交互设计</strong></li><li>项目执行：利用<strong>Unity 3D</strong>和<strong>Blender</strong>软件，对<strong>5处</strong>典型历史遗址进行<strong>高精度三维建模</strong>与场景搭建</li><li>项目成果：成功开发出包含<strong>3D模型展示</strong>、<strong>VR漫游</strong>、<strong>语音导览</strong>等功能的虚拟博物馆原型，用户体验满意度达到<strong>90%</strong>以上，项目成果在校级创新创业大赛中荣获<strong>一等奖</strong></li></ul>",
+        "organization": "北京大学（校级创新项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-06",
+        "name": "地理信息系统（GIS）高级工程师",
+        "issuer": "中国测绘学会",
+        "description": "认证在GIS数据采集、处理、分析与应用方面的专业技能"
+      },
+      {
+        "date": "2022-01",
+        "name": "Python数据分析师认证",
+        "issuer": "大数据技术协会",
+        "description": "掌握使用Python进行数据清洗、分析与可视化的能力"
+      }
+    ]
+  }
+}

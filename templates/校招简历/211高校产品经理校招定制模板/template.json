@@ -1,0 +1,150 @@
+{
+  "id": "2720",
+  "title": "211高校产品经理校招定制模板",
+  "description": "专为211高校毕业生量身打造的产品经理校招简历模板。本模板突出项目经验、实习经历和社团活动，强调数据分析、用户研究和产品设计能力，助力应届生在竞争激烈的产品经理岗位中脱颖而出，直击名企HR关注点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-211-gaoxiao-chanpin-jingli-xiaozhao-dingzhi-muban-preview.jpg",
+  "category": "高校定制",
+  "features": [
+    "突出校内项目与实践经验",
+    "强化量化成果展示",
+    "适配产品经理核心技能",
+    "简洁专业的设计风格",
+    "引导性内容填充建议"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "产品经理",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2720.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动“年度卓越贡献奖”",
+        "issuer": "字节跳动",
+        "description": "表彰在用户增长和产品创新方面做出的突出贡献。"
+      },
+      {
+        "date": "2020-08",
+        "title": "腾讯科技“最佳创新奖”",
+        "issuer": "腾讯科技",
+        "description": "奖励在广告创意工具优化项目中展现的创新思维和卓越成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "原型设计",
+          "PRD撰写"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Google Analytics",
+          "埋点设计",
+          "A/B测试",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "跨部门协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "用户画像",
+          "用户访谈",
+          "问卷调研",
+          "可用性测试",
+          "NPS"
+        ],
+        "category": "用户研究"
+      },
+      {
+        "items": [
+          "产品架构",
+          "API设计",
+          "前后端交互",
+          "机器学习",
+          "AI应用"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深产品经理，在互联网产品规划、设计与生命周期管理方面拥有<strong>5年</strong>以上经验。擅长用户需求分析、竞品研究、数据驱动的产品迭代和跨部门协作，主导多款<strong>百万级用户产品</strong>从<strong>0到1</strong>的孵化及持续增长。具备卓越的沟通协调能力、解决复杂问题的能力，致力于通过创新产品为用户创造价值，实现业务目标，尤其在<strong>AI产品</strong>和<strong>SaaS领域</strong>有深入理解。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、人工智能、机器学习、软件工程、数据库原理。</li><li>研究生期间积极参与多项科研项目，深入研究<strong>大数据分析</strong>与<strong>用户行为模式识别</strong>，为后续产品工作奠定坚实基础。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "南京大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：面向对象编程、网络编程、离散数学、概率论与数理统计、软件测试。</li><li>积极参与校内实践项目，培养了扎实的<strong>编程能力</strong>和<strong>团队协作精神</strong>。</li><li>获得<strong>“校级优秀学生”</strong>荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>核心短视频产品</strong>的用户增长策略与功能迭代，从用户行为数据中识别增长机会，并推动落地。</li><li>主导设计并上线<strong>“个性化推荐”</strong>引擎升级项目，通过A/B测试验证，实现用户<strong>停留时长提升15%</strong>，<strong>互动率增加8%</strong>。</li><li>负责<strong>社区UGC生态</strong>建设，通过引入激励机制和内容审核优化，成功将<strong>日均UGC内容量提升20%</strong>，用户活跃度显著提高。</li><li>跨部门协调研发、设计、运营、市场团队，确保产品需求准确传达与高效执行，并定期进行产品复盘与迭代。</li><li>深入分析海量用户数据，撰写详尽的产品需求文档（PRD）和原型设计，确保产品质量与用户体验。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>微信社交广告平台</strong>的产品规划与功能优化，负责广告投放效果分析及用户体验改进。</li><li>协同团队完成<strong>广告创意工具</strong>的迭代升级，新版本上线后，广告主<strong>素材制作效率提升30%</strong>，广告投放量<strong>增长10%</strong>。</li><li>负责用户反馈收集与分析，通过用户访谈和问卷调研，挖掘核心痛点并转化为产品需求。</li><li>定期进行竞品分析，关注行业动态，为产品创新提供策略支持。</li><li>独立负责<strong>内部数据看板</strong>的搭建与维护，为团队提供关键决策数据支持，<strong>数据可视化效率提升40%</strong>。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "PMP国际项目管理师认证",
+        "issuer": "PMI (项目管理协会)",
+        "description": "掌握项目管理知识体系，提升项目规划与执行能力。"
+      },
+      {
+        "date": "2021-09",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum.org",
+        "description": "熟练运用敏捷开发方法论，提升团队协作效率。"
+      }
+    ]
+  }
+}

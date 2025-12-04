@@ -1,0 +1,148 @@
+{
+  "id": "1499",
+  "title": "【教育AI产品经理】高阶复合型人才优选简历模板",
+  "description": "此模板专为教育AI领域的产品经理量身定制，突出AI技术、教育行业洞察及产品全生命周期管理能力。版面设计简洁专业，重点强调项目经验、数据分析能力和跨职能团队协作成果，助力您在竞争激烈的教育AI市场中脱颖而出，获得心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-jiaoyu-ai-chanpinjingli-gaojie-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI产品能力模块：突出算法理解与应用",
+    "教育行业深度融合：展现对教育场景的独特理解",
+    "项目成果量化展示：强调数据与实际价值",
+    "跨学科背景适配：适合复合型人才"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "教育行业",
+    "产品经理简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1499.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研能力和社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2018-09",
+        "title": "学业优秀奖学金",
+        "issuer": "清华大学",
+        "description": "连续两年获得校级学业优秀奖学金，表彰优异的学术表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13888888888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "原型设计",
+          "数据分析",
+          "用户体验设计",
+          "A/B测试"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "大语言模型(LLM)",
+          "机器学习",
+          "自然语言处理(NLP)",
+          "计算机视觉",
+          "推荐系统"
+        ],
+        "category": "AI技术"
+      },
+      {
+        "items": [
+          "Scrum",
+          "敏捷开发",
+          "Jira",
+          "Confluence",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python(Pandas)",
+          "Tableau",
+          "Google Analytics",
+          "Amplitude"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure RP",
+          "Sketch"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "资深教育AI产品经理，拥有<strong>5年</strong>以上产品全生命周期管理经验，专注于将人工智能技术与教育场景深度融合。擅长用户需求分析、竞品研究、产品规划与设计，具备从0到1搭建教育AI产品的实践能力。主导多款<strong>K12智能教育产品</strong>的迭代与优化，通过<strong>数据驱动</strong>提升用户体验和学习效率，实现用户活跃度与营收的显著增长。致力于用创新科技赋能个性化教育，驱动未来教育发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程包括<strong>人工智能原理</strong>、机器学习、数据结构与算法、人机交互等，奠定扎实的理论基础。</li><li>参与多项<strong>校级科研项目</strong>，在自然语言处理、图像识别等领域积累实践经验。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习软件开发生命周期、项目管理、数据库设计等核心知识。</li><li>积极参与<strong>创新创业实践</strong>，培养团队协作和解决问题的能力。</li><li>担任班级学习委员，协助同学提升专业技能。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与<strong>字节跳动亿级日活</strong>核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导用户画像分析与增长策略制定，推动新功能上线，实现<strong>次日留存率提升8%</strong>，<strong>活跃用户增长15%</strong>。</li><li>负责<strong>AI智能学习助手</strong>产品的全生命周期管理，从市场调研、需求分析到产品上线与迭代。通过引入<strong>大模型（LLM）技术</strong>，优化智能批改、个性化推荐功能，用户满意度提升<strong>20%</strong>。</li><li>协调研发、设计、运营团队，确保项目高效推进，成功上线<strong>AI口语评测模块</strong>，覆盖<strong>1000万+</strong>学生用户，准确率达<strong>95%</strong>以上。</li><li>通过<strong>A/B测试</strong>和数据分析，不断优化产品体验，推动产品核心数据指标持续增长，月活用户数增加<strong>25%</strong>，付费转化率提升<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>K12智能题库产品</strong>的需求收集与分析，撰写产品需求文档（PRD）和原型设计。通过用户访谈和数据分析，识别用户痛点，优化产品功能。</li><li>主导<strong>自适应学习路径</strong>功能的设计与落地，结合学生学习数据和AI算法，为学生提供个性化学习方案，平均学习效率提升<strong>15%</strong>。</li><li>与技术团队紧密协作，跟进产品开发进度，进行功能测试和验收，确保产品质量和按时交付。</li><li>参与市场推广和用户反馈收集，迭代产品功能，累计优化<strong>30+</strong>项功能点，用户好评率提升至<strong>90%</strong>。</li><li>协助完成<strong>竞品分析报告</strong>，为公司产品策略提供数据支持，帮助团队在市场竞争中保持优势。</li></ul>",
+        "organization": "好未来集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "产品经理高级认证 (NPDP)",
+        "issuer": "产品经理国际资格认证协会"
+      },
+      {
+        "date": "2020-11",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "项目管理协会 (PMI)"
+      }
+    ]
+  }
+}

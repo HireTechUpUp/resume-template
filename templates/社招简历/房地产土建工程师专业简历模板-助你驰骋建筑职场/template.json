@@ -1,0 +1,152 @@
+{
+  "id": "1761",
+  "title": "房地产土建工程师专业简历模板：助你驰骋建筑职场",
+  "description": "本模板专为房地产土建工程师量身定制，突出项目管理、施工经验和技术能力。简洁专业的布局，高效展现您的职业亮点，助力您在竞争激烈的房地产行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-fangdichan-tujian-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出项目经验与成果：专设项目模块，清晰展示工程项目职责与成就。",
+    "强调专业技能与证书：快速罗列土建相关技能、执业资格及专业软件使用能力。",
+    "简洁专业布局：结构清晰，易于HR快速抓取关键信息，提升阅读体验。",
+    "适应行业特点：针对房地产行业招聘需求，优化内容呈现方式。"
+  ],
+  "tags": [
+    "土木类",
+    "房地产",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "房地产土建工程师",
+  "experience": "不限",
+  "industry": "房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1761.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "万科集团优秀员工",
+        "issuer": "万科集团",
+        "description": "表彰在项目管理和成本控制方面的突出贡献。"
+      },
+      {
+        "date": "2018-12",
+        "title": "中海地产年度优秀项目经理",
+        "issuer": "中海地产",
+        "description": "因成功交付多个项目并实现零安全事故而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "进度控制",
+          "质量管理",
+          "成本控制",
+          "风险管理",
+          "合同管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "土建施工",
+          "结构设计",
+          "BIM技术",
+          "装配式建筑",
+          "工程测量"
+        ],
+        "category": "专业技能"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "Revit",
+          "Project",
+          "Excel",
+          "广联达"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "建筑规范",
+          "施工标准",
+          "验收规范",
+          "安全生产"
+        ],
+        "category": "法规标准"
+      }
+    ],
+    "summary": "资深房地产土建工程师，拥有<strong>8年</strong>以上房地产开发全周期项目管理经验，精通土建施工、质量控制、成本优化及团队协作。成功交付多个大型住宅及商业综合体项目，具备卓越的问题解决能力和跨部门沟通协调能力，致力于通过精细化管理提升项目价值。",
+    "education": [
+      {
+        "major": "土木工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修土木工程结构设计、施工管理、工程经济学等核心课程。</li><li>参与多项科研项目，包括“高层建筑结构抗震性能研究”，发表学术论文<strong>1</strong>篇。</li><li>荣获“优秀毕业生”称号及“国家奖学金”。</li></ul>"
+      },
+      {
+        "major": "土木工程",
+        "degree": "学士",
+        "school": "东南大学",
+        "endDate": "2012-06",
+        "startDate": "2008-09",
+        "description": "<ul><li>系统学习土木工程专业知识，包括工程力学、混凝土结构设计、钢结构设计等。</li><li>担任班级学习委员，积极组织专业学习活动，提升团队协作能力。</li><li>荣获“校级三好学生”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级土建工程师",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责上海区域多个大型住宅及商业综合体项目（总建筑面积逾<strong>50万平方米</strong>）的土建工程全周期管理，包括前期规划、施工图审核、现场施工、竣工验收等。</li><li>主导优化施工方案，通过引入<strong>BIM技术</strong>和<strong>装配式施工</strong>，将项目工期平均缩短<strong>15%</strong>，并降低施工成本<strong>8%</strong>。</li><li>严格执行项目质量控制体系，组织实施<strong>200</strong>余次现场质量检查和隐患排查，确保工程质量达到优良标准，项目<strong>一次性验收通过率达98%</strong>。</li><li>协调设计、监理、施工单位及政府部门，解决现场技术难题和突发事件<strong>50</strong>余项，保障项目顺利推进。</li><li>负责供应商和分包商管理，严格把控材料采购及施工进度，有效控制项目预算，累计节约成本<strong>超过1000万元</strong>。</li></ul>",
+        "organization": "万科集团"
+      },
+      {
+        "type": "work",
+        "title": "土建工程师",
+        "endDate": "2019-06",
+        "startDate": "2015-07",
+        "description": "<ul><li>参与多个高端住宅项目（总建筑面积约<strong>30万平方米</strong>）的土建施工管理，负责现场施工进度、质量、安全及成本控制。</li><li>协助制定并实施详细的施工计划和进度表，确保项目按时完成，项目交付率达<strong>95%</strong>以上。</li><li>独立完成施工图纸会审，发现并解决设计问题<strong>30</strong>余处，有效避免后期返工。</li><li>负责施工现场的日常巡查和隐患排查，及时纠正不规范操作，保障施工安全，<strong>实现零安全事故</strong>。</li><li>参与工程量核算与变更管理，协助控制项目成本，为公司节约采购成本<strong>约5%</strong>。</li><li>撰写并提交项目周报、月报及竣工报告，向上级汇报项目进展及风险。</li></ul>",
+        "organization": "中海地产"
+      },
+      {
+        "type": "project",
+        "title": "上海滨江国际社区项目",
+        "endDate": "2023-12",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景与个人角色</strong>：作为核心土建工程师，负责该<strong>30万平方米</strong>大型高端住宅社区的土建施工全过程管理，旨在打造绿色、智能的现代化社区。</li><li><strong>项目执行过程</strong>：主导引入<strong>装配式混凝土结构</strong>技术，大幅提升施工效率；应用<strong>智能监测系统</strong>实时监控地基沉降与结构变形，确保施工安全与质量。与设计院紧密协作，优化结构设计，实现<strong>材料用量降低8%</strong>。</li><li><strong>项目成果与业务影响</strong>：项目提前<strong>2个月</strong>竣工交付，并荣获“<strong>上海市优质结构工程奖</strong>”。通过精细化管理和技术创新，项目综合成本降低<strong>6%</strong>，为公司创造了<strong>数千万元</strong>的经济效益，提升了公司在高端住宅市场的品牌影响力。</li></ul>",
+        "organization": "万科集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-09",
+        "name": "国家注册一级建造师",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": null
+      },
+      {
+        "date": "2022-03",
+        "name": "高级工程师职称",
+        "issuer": "上海市人力资源和社会保障局",
+        "description": null
+      },
+      {
+        "date": "2020-05",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "1066",
+  "title": "游戏美术师求职优选：打造视觉冲击力简历模板",
+  "description": "本模板专为游戏美术师量身定制，突出视觉作品展示和项目经验。设计简洁大气，强调艺术作品集的呈现，帮助求职者快速吸引招聘官目光，展示专业技能与创意。适用于概念设计师、场景美术师、角色美术师等各类游戏美术岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-2-showcase-youxi-meishushi-qiuzhi-youxuan-jiangxian-meishu-chongjili-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "艺术作品集突出展示区域",
+    "项目经验与职责详细描述",
+    "技能树可视化呈现",
+    "专业排版，提升简历视觉冲击力",
+    "适配多种游戏美术细分方向"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "游戏美术师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1066.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "中国美术学院优秀毕业设计奖",
+        "issuer": "中国美术学院",
+        "description": "凭借毕业设计作品《未来都市》获得该荣誉，作品在艺术创意与技术实现上均表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Maya",
+          "3ds Max",
+          "ZBrush",
+          "Substance Painter",
+          "Marvelous Designer"
+        ],
+        "category": "3D建模与雕刻"
+      },
+      {
+        "items": [
+          "PBR流程",
+          "V-Ray",
+          "Arnold",
+          "Redshift",
+          "UE4/UE5材质系统"
+        ],
+        "category": "材质与渲染"
+      },
+      {
+        "items": [
+          "Unity",
+          "Unreal Engine",
+          "Lumberyard"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Clip Studio Paint",
+          "Blender"
+        ],
+        "category": "图形软件"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Perforce",
+          "Git",
+          "Scrum"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深游戏美术师，拥有<strong>5年</strong>以上游戏行业经验，精通<strong>3D建模、材质渲染、场景搭建</strong>等技能，擅长<strong>次世代游戏美术风格</strong>。深入理解游戏开发流程，具备卓越的<strong>团队协作</strong>和<strong>沟通能力</strong>，致力于通过<strong>艺术与技术的结合</strong>，打造引人入胜的视觉体验，曾主导并优化多款游戏的美术设计，有效提升<strong>用户沉浸感</strong>和<strong>产品口碑</strong>。",
+    "education": [
+      {
+        "major": "动画与数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程包括<strong>游戏美术设计、数字雕塑、三维动画、渲染技术</strong>等，奠定了扎实的艺术理论和实践基础。</li><li>多次参与学院<strong>游戏项目</strong>的研发，负责角色和场景的<strong>概念设计与模型制作</strong>。</li><li>荣获<strong>学业优秀奖学金</strong>，毕业设计作品《未来都市》获得<strong>优秀毕业设计奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏美术师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与多款<strong>A级手游项目</strong>（如���王者荣耀》、《和平精英》某迭代版本）的<strong>核心美术资产制作和优化</strong>，负责<strong>高精度角色、武器、场景模型</strong>的<strong>建模、贴图绘制和材质烘焙</strong>，确保模型精度和渲染效果达到行业领先水平。</li><li>主导并完成了<strong>3个大型资料片</strong>的<strong>场景环境设计与搭建</strong>，包括<strong>概念设定、资产制作、引擎集成与后期渲染</strong>，有效提升了游戏世界的<strong>沉浸感和视觉表现力</strong>，获得玩家一致好评。</li><li>优化现有美术资源管线，通过引入<strong>PBR（基于物理的渲染）流程</strong>和<strong>自动化工具</strong>，将美术资源制作效率提升了<strong>15%</strong>，同时将包体大小减少了<strong>8%</strong>，显著提升了游戏加载速度和性能。</li><li>负责<strong>美术团队内部的技术分享和培训</strong>，指导初级美术师进行<strong>次世代模型制作与贴图绘制</strong>，提升团队整体技术水平。</li><li>与<strong>策划、程序团队紧密协作</strong>，确保美术风格与玩法机制高度统一，并解决开发过程中遇到的各类技术挑战。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "游戏美术师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>MMORPG手游</strong>《阴阳师：百闻牌》的美术开发工作，负责<strong>角色、道具、特效</strong>的<strong>概念设计与3D模型制作</strong>，确保美术风格与原版IP高度一致。</li><li>配合主美术完成<strong>场景原画设计与资产拆分</strong>，并独立完成<strong>多个核心战斗场景</strong>的<strong>模型搭建与贴图绘制</strong>，确保项目按时交付。</li><li>协助进行<strong>引擎内材质调试与灯光烘焙</strong>，优化渲染效果，使游戏画面表现力提升<strong>10%</strong>。</li><li>积极参与<strong>用户反馈收集与美术迭代</strong>，根据玩家意见对模型细节和材质表现进行调整，提升用户满意度。</li><li>熟悉<strong>Unity引擎</strong>的美术资源导入、优化与使用，能够独立完成美术资产的引擎集成。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-08",
+        "name": "Adobe Certified Expert (ACE)",
+        "issuer": "Adobe",
+        "description": "认证掌握Adobe Photoshop, Illustrator等设计软件的高级应用。"
+      },
+      {
+        "date": "2022-03",
+        "name": "游戏美术高级研修班",
+        "issuer": "UGA游戏学院",
+        "description": "系统学习次世代游戏美术流程、PBR材质制作、高级渲染技术等。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "1072",
+  "title": "沉浸式体验，助你斩获游戏场景设计师Offer！",
+  "description": "本模板专为游戏场景设计师量身定制，突出视觉艺术与技术实现能力。设计风格现代、专业，强调作品集链接和项目经验展示，助力求职者在众多简历中脱颖而出，直击游戏公司招聘官的眼球。无论是资深设计师寻求突破，还是新锐设计师展望未来，此模板都能助你一臂之力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-youxi-changjing-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "视觉导向设计，突出作品集链接",
+    "专业技能模块，细化DCC工具与引擎掌握程度",
+    "项目经验模块，强调贡献与成果",
+    "简洁排版，聚焦核心设计能力"
+  ],
+  "tags": [
+    "设计师简历",
+    "3-5年经验",
+    "游戏行业",
+    "转行简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏场景设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1072.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-06",
+        "title": "优秀毕业设计奖",
+        "issuer": "中国美术学院",
+        "description": "凭借毕业设计项目《古城遗迹》获得学院颁发的优秀毕业设计奖，该项目在创新性和完成度上获得高度评价。"
+      },
+      {
+        "date": "2023-03",
+        "title": "腾讯游戏内部美术竞赛一等奖",
+        "issuer": "腾讯游戏",
+        "description": "在公司内部场景美术竞赛中，以创新性的设计和卓越的视觉表现力获得一等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Cocos Creator"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Maya",
+          "ZBrush",
+          "3ds Max",
+          "Blender"
+        ],
+        "category": "三维建模"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "Photoshop",
+          "Quixel Mixer"
+        ],
+        "category": "材质与贴图"
+      },
+      {
+        "items": [
+          "PBR流程",
+          "LOD",
+          "光照烘焙",
+          "性能优化"
+        ],
+        "category": "渲染与优化"
+      },
+      {
+        "items": [
+          "World Machine",
+          "SpeedTree",
+          "Perforce",
+          "Git"
+        ],
+        "category": "其他工具"
+      }
+    ],
+    "summary": "资深游戏场景设计师，拥有丰富的3D建模、材质贴图和场景搭建经验。精通Unity3D、Unreal Engine等主流游戏引擎，熟练运用Maya、ZBrush、Substance Painter等设计工具。擅长根据游戏风格和世界观，独立完成从概念设计到最终实现的全流程场景制作。追求极致的视觉表现和用户体验，致力于通过高质量的场景设计提升游戏沉浸感和市场竞争力。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程包括三维动画、游戏设计原理、数字图像处理、交互设计等。</li><li>深入学习了游戏美术各个环节，尤其在场景设计与建模方面表现突出。</li><li>毕业设计项目《古城遗迹》获得学院优秀毕业设计奖，并被多家游戏公司关注。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏场景设计师",
+        "endDate": "2024-07",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责大型MMORPG项目《幻境传说》核心场景的<strong>概念设计、高模、低模、UV拆分、材质绘制及引擎集成</strong>工作，确保场景风格与游戏世界观高度统一。</li><li>主导设计并实现了<strong>5个</strong>主要PVE区域和<strong>3个</strong>PVP战场场景，每个场景平均包含<strong>150+</strong>个独立可交互物件，显著提升了游戏环境的丰富度和可玩性。</li><li>优化场景加载流程和资源利用，通过精细化LOD和合批处理，使核心场景的帧率提升<strong>15%</strong>，同时内存占用降低<strong>10%</strong>，有效提升了玩家体验。</li><li>与策划、原画、程序团队紧密协作，参与制定场景美术规范，并对初级设计师进行指导，团队整体工作效率提升<strong>20%</strong>。</li><li>创新性地引入程序化生成工具，辅助制作了<strong>30%</strong>的自然环境元素，大幅缩短了迭代周期，节约了约<strong>150</strong>人天的工作量。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏场景设计师",
+        "endDate": "2022-08",
+        "startDate": "2020-08",
+        "description": "<ul><li>参与休闲竞技手游《萌宠大作战》的场景设计与制作，负责<strong>3D模型创建、贴图绘制、场景搭建</strong>。</li><li>独立完成了<strong>8张</strong>风格化地图的场景搭建与光照设置，确保了游戏独特的卡通风格和视觉表现力，游戏上线后首月下载量突破<strong>1000万</strong>。</li><li>根据用户反馈和数据分析，对现有场景进行迭代优化，累计更新<strong>12次</strong>场景细节和物件摆放，提升了用户活跃度<strong>8%</strong>。</li><li>协同程序团队，解决场景渲染和性能瓶颈问题，优化了<strong>300+</strong>个游戏内物件的资源，使游戏包体大小减少<strong>5%</strong>。</li><li>参与团队内部美术资源库的建设与维护，贡献了<strong>50+</strong>个高复用率的场景模块和材质预设。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "个人项目：废土都市",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立完成一个废土风格的城市场景设计与制作，涵盖概念设计、高模雕刻、低模拓扑、UV拆分、PBR材质绘制、引擎集成与渲染。</li><li>场景包含<strong>200+</strong>个独立物件，通过高级材质和光照烘焙技术，实现了电影级别的视觉效果。</li><li>使用<strong>Unreal Engine 5</strong>的Lumen和Nanite技术，实现了实时全局光照和高细节几何体渲染，场景平均帧率稳定在<strong>60FPS</strong>以上。</li><li>项目展示视频在ArtStation获得<strong>5000+</strong>次浏览和<strong>500+</strong>个赞。</li></ul>",
+        "organization": "独立项目"
+      },
+      {
+        "type": "project",
+        "title": "毕业设计：古城遗迹",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>作为核心成员，负责一个大型东方幻想风格场景的<strong>概念设计、建模、贴图和引擎整合</strong>。</li><li>设计并实现了<strong>3个</strong>核心区域，包含<strong>80%</strong>的场景资产制作，确保了场景的艺术性和完整性。</li><li>运用<strong>Maya和Substance Painter</strong>完成高精度模型和PBR材质制作，并通过<strong>Unity3D</strong>引擎进行场景搭建、光照渲染和性能优化。</li><li>作品获得学院优秀毕业设计奖，并被评为“最具商业潜力作品”之一。</li></ul>",
+        "organization": "中国美术学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-09",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": null
+      },
+      {
+        "date": "2022-01",
+        "name": "Unreal Engine 场景制作高级课程结业证书",
+        "issuer": "Epic Games",
+        "description": null
+      }
+    ]
+  }
+}

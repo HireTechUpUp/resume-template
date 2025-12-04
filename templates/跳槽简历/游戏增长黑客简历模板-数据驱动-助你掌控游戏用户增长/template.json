@@ -1,0 +1,151 @@
+{
+  "id": "1246",
+  "title": "游戏增长黑客简历模板：数据驱动，助你掌控游戏用户增长",
+  "description": "本模板专为游戏行业增长黑客设计，强调数据分析、用户获取、激活留存和变现能力。通过清晰的结构和重点突出，帮助你展示在游戏增长领域的实战经验和卓越成果，助力你脱颖而出，获得理想的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-youxi-zengzhang-heike-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出数据分析与实验设计能力",
+    "强化用户生命周期管理经验",
+    "强调游戏行业特有增长策略",
+    "优化项目成果量化展示",
+    "适配AB测试、用户行为分析等技能描述"
+  ],
+  "tags": [
+    "互联网",
+    "数据分析师",
+    "数据分析师",
+    "游戏行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "游戏增长黑客",
+  "experience": "未指定",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1246.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在游戏增长领域的突出贡献，成功推动核心产品用户规模和营收双增长。"
+      },
+      {
+        "date": "2021-06",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究、社会实践和综合素质方面的全面发展与卓越表现。"
+      },
+      {
+        "date": "2016-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰在校期间学习成绩优异，综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "A/B测试",
+          "用户生命周期管理",
+          "增长飞轮",
+          "渠道优化"
+        ],
+        "category": "增长策略"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "R",
+          "数据可视化 (Tableau, PowerBI)"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Google Ads",
+          "Facebook Ads",
+          "App Store Optimization (ASO)",
+          "SEO"
+        ],
+        "category": "营销技术"
+      },
+      {
+        "items": [
+          "用户行为分析",
+          "竞品分析",
+          "产品迭代",
+          "运营活动策划"
+        ],
+        "category": "产品与运营"
+      }
+    ],
+    "summary": "资深游戏增长黑客，专注于通过数据驱动和创新策略实现用户规模与营收的爆发式增长。精通用户行为分析、A/B测试、渠道优化及产品增长飞轮搭建，具备从0到1构建增长体系的实战经验。擅长跨部门协作，能够将复杂数据转化为 actionable insights，助力游戏产品在激烈市场中脱颖而出，实现商业目标并持续超越预期。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修数据结构、算法设计与分析、机器学习、数据库系统等核心课程，奠定扎实的理论基础。</li><li>参与多项校级科研项目，提升独立研究和问题解决能力。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件开发生命周期、面向对象编程、网络编程等专业知识。</li><li>积极参与ACM程序设计竞赛，培养高效解决问题的能力。</li><li>获得<strong>国家励志奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏增长经理",
+        "endDate": "2024-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导某款MMORPG手游的全球增长策略制定与执行，通过精细化用户分群和个性化推荐，实现<strong>DAU环比增长15%</strong>，<strong>ARRPU提升20%</strong>。</li><li>负责A/B测试平台搭建与优化，设计并执行超过<strong>100组</strong>实验，累积识别转化率提升点<strong>30+</strong>个，累计贡献新增营收<strong>超过5000万元</strong>。</li><li>建立并优化用户生命周期价值（LTV）模型，指导投放团队精准获客，ROI提升<strong>18%</strong>。</li><li>跨部门协作市场、产品和运营团队，推动产品功能迭代和活动设计，如通过优化新手引导流程，使新用户次日留存率提升<strong>5%</strong>。</li><li>引入机器学习模型预测用户流失风险，提前干预并降低用户流失率<strong>10%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "增长分析师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心休闲游戏的用户数据分析与洞察，通过漏斗分析和用户路径追踪，识别关键转化瓶颈，推动产品改进，使付费转化率提升<strong>8%</strong>。</li><li>参与用户获取渠道优化，通过数据分析筛选高效渠道，优化广告素材与落地页，<strong>CPA降低12%</strong>。</li><li>构建日常增长数据监控体系和异常预警机制，确保数据准确性与及时性，为决策提供有力支持。</li><li>撰写并提交<strong>20+份</strong>深度数据分析报告，为产品迭代和运营活动提供数据支撑。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "AI驱动的游戏个性化推荐系统",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>独立设计并开发基于用户行为和游戏属性的个性化推荐系统原型，采用协同过滤与深度学习混合模型。</li><li>爬取<strong>10万+</strong>游戏评论和用户评分数据进行模型训练。</li><li>系统在模拟环境下，推荐准确率（Precision@K）达到<strong>75%</strong>，召回率（Recall@K）达到<strong>68%</strong>。</li><li>验证了AI在提升用户体验和游戏内转化方面的潜力。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "Google Ads 认证",
+        "issuer": "Google",
+        "description": "掌握Google Ads平台的高级广告投放策略和优化技巧。"
+      },
+      {
+        "date": "2021-08",
+        "name": "SQL Server 数据库管理认证",
+        "issuer": "Microsoft",
+        "description": "熟练掌握SQL Server数据库的部署、管理和优化。"
+      }
+    ]
+  }
+}

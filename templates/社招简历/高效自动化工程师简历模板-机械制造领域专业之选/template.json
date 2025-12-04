@@ -1,0 +1,161 @@
+{
+  "id": "2630",
+  "title": "高效自动化工程师简历模板：机械制造领域专业之选",
+  "description": "此模板专为自动化工程师设计，尤其适用于机械制造及相关行业。模板结构清晰，突出项目经验和技术能力，助您在众多求职者中脱颖而出。布局专业严谨，重点强调自动化系统设计、PLC编程、机器人应用等核心技能，并能高效展示机械工程背景。是您求职自动化工程师、机械工程师等职位的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-zidonghua-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "专业化排版，突出技术亮点",
+    "项目经验模块，强调成果量化",
+    "核心技能清单，一目了然",
+    "适应机械制造行业特点",
+    "可扩展性强，支持个性化定制"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "自动化工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2630.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "ABB机器人（上海）有限公司",
+        "description": "表彰在多个自动化项目中的卓越贡献及创新能力"
+      },
+      {
+        "date": "2015-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰在校期间优异的学业成绩和社会实践表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "up.resume@example.com",
+      "phone": "+86 188-8888-8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "PLC编程 (Siemens S7, Rockwell AB)",
+          "SCADA系统 (Wonderware, WinCC)",
+          "HMI组态",
+          "运动控制",
+          "伺服系统"
+        ],
+        "category": "自动化控制"
+      },
+      {
+        "items": [
+          "ABB机器人",
+          "KUKA机器人",
+          "FANUC机器人",
+          "机器人示教",
+          "离线编程"
+        ],
+        "category": "工业机器人"
+      },
+      {
+        "items": [
+          "Halcon",
+          "Cognex VisionPro",
+          "图像处理算法",
+          "缺陷检测",
+          "尺寸测量"
+        ],
+        "category": "机器视觉"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "机械结构设计",
+          "工装夹具设计",
+          "有限元分析 (FEA)"
+        ],
+        "category": "机械设计"
+      },
+      {
+        "items": [
+          "Ethernet/IP",
+          "Profinet",
+          "Modbus",
+          "OPC UA"
+        ],
+        "category": "通信协议"
+      },
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Ladder Logic (梯形图)",
+          "Structured Text (结构化文本)"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "资深自动化工程师，在机械设计、自动化控制系统开发与优化方面拥有<strong>5年</strong>以上经验。精通PLC编程、SCADA系统集成、工业机器人应用及机器视觉技术。擅长解决复杂生产线自动化难题，通过优化流程和引入新技术，实现生产效率<strong>提升25%</strong>、成本降低<strong>15%</strong>。致力于利用先进自动化技术推动智能制造发展。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修机械设计、自动化控制、流体力学、材料科学等课程。</li><li>参与国家级科研项目“基于机器视觉的精密零件缺陷检测系统研究”，负责图像处理算法开发与系统集成，系统检测精度达到<strong>98.5%</strong>。</li><li>获得“优秀毕业生”荣誉称号，并在核心期刊发表论文<strong>1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>核心课程包括机械原理、机械设计、控制工程基础、电气控制与PLC等。</li><li>参与“智能搬运机器人设计与开发”项目，负责机器人结构设计与运动控制模块，项目成果在校级比赛中获得<strong>二等奖</strong>。</li><li>连续<strong>三年</strong>获得校级“优秀学生”奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "自动化工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>工业机器人</strong>（ABB IRB系列）在汽车制造、电子装配等领域的集成应用与系统调试，成功部署<strong>10+</strong>条自动化产线，提升生产效率<strong>20%</strong>。</li><li>主导开发基于<strong>机器视觉</strong>（Halcon、VisionPro）的缺陷检测与定位系统，将产品不良率降低<strong>15%</strong>，每年节约检测成本约<strong>50万元</strong>。</li><li>参与<strong>PLC</strong>（西门子S7-1500、AB ControlLogix）程序设计与优化，完成复杂逻辑控制与多轴同步控制，系统稳定性提升<strong>99.5%</strong>。</li><li>提供技术支持与培训，协助客户解决现场自动化难题，客户满意度保持在<strong>95%</strong>以上。</li></ul>",
+        "organization": "ABB机器人（上海）有限公司"
+      },
+      {
+        "type": "work",
+        "title": "助理自动化工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>协助高级工程师进行<strong>SCADA系统</strong>（Wonderware Intouch）的配置与上位机组态，实现生产数据实时监控与可视化，为管理层提供决策依据。</li><li>参与工厂<strong>自动化设备</strong>的日常维护与故障排除，确保设备OEE（设备综合效率）维持在<strong>85%</strong>以上。</li><li>负责自动化项目文档的编写与管理，包括设计规范、测试报告等，确保项目流程标准化。</li><li>学习并应用工业以太网（Ethernet/IP、Profinet）通信协议，实现不同品牌设备间的互联互通。</li></ul>",
+        "organization": "施耐德电气（中国）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "西门子S7-1500高级编程认证",
+        "issuer": "西门子（中国）有限公司"
+      },
+      {
+        "date": "2021-09",
+        "name": "ABB机器人操作与编程认证",
+        "issuer": "ABB大学"
+      },
+      {
+        "date": "2018-07",
+        "name": "电气工程师职业资格证书",
+        "issuer": "人力资源和社会保障部"
+      }
+    ]
+  }
+}

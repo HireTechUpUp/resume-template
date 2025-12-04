@@ -1,0 +1,160 @@
+{
+  "id": "1470",
+  "title": "精准匹配！细胞/基因治疗研发工程师专业简历模板（高级版）",
+  "description": "本模板专为细胞治疗及基因治疗领域的研发工程师量身打造，突出展示生物医学背景、分子生物学实验技能、细胞培养经验、基因编辑技术、临床前研究成果以及相关法规知识。版面设计简洁，逻辑清晰，旨在帮助求职者高效展现核心竞争力，迅速获得行业顶尖机构青睐。适用于生物医药、生物技术、科研院所等相关领域的研发职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-xibao-jiyin-zhiliao-yanfa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "突出科研项目与成果：优化排版，强调项目背景、职责、方法与具体成就",
+    "专业技能模块：细化生物实验技术、数据分析工具、软件应用等专业技能",
+    "学术背景与论文展示：预留空间，清晰呈现教育背景、学术发表及专利信息",
+    "合规与质量意识体现：引导性内容，帮助展现对GCP/GMP等法规的理解",
+    "定制化内容引导：提供行业关键词提示，确保简历内容与招聘需求高度匹配"
+  ],
+  "tags": [
+    "技术开发",
+    "医疗行业",
+    "工学类",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "细胞治疗/基因治疗研发工程师",
+  "experience": "不限",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1470.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励在学术研究和综合表现方面突出的优秀研究生。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "武汉大学",
+        "description": "表彰在校期间学业优秀、综合素质突出、社会实践积极的本科毕业生。"
+      },
+      {
+        "date": "2018-10",
+        "title": "校级一等奖学金",
+        "issuer": "武汉大学",
+        "description": "连续三年获得校级奖学金，表彰学业成绩和综合表现优异的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "CAR-T/NK细胞开发",
+          "慢病毒/AAV载体构建",
+          "细胞扩增与质控",
+          "基因编辑(CRISPR/Cas9)"
+        ],
+        "category": "细胞治疗技术"
+      },
+      {
+        "items": [
+          "PCR/qPCR",
+          "基因克隆",
+          "Western Blot",
+          "ELISA"
+        ],
+        "category": "分子生物学"
+      },
+      {
+        "items": [
+          "细胞培养",
+          "流式细胞术",
+          "细胞活力/增殖检测",
+          "免疫荧光"
+        ],
+        "category": "细胞生物学"
+      },
+      {
+        "items": [
+          "FlowJo",
+          "GraphPad Prism",
+          "ImageJ",
+          "Microsoft Office"
+        ],
+        "category": "数据分析与软件"
+      },
+      {
+        "items": [
+          "GLP/GMP规范",
+          "项目管理",
+          "实验设计",
+          "报告撰写"
+        ],
+        "category": "实验管理"
+      }
+    ],
+    "summary": "作为一名专注于细胞治疗和基因治疗领域的研发工程师，我具备扎实的分子生物学、细胞生物学及免疫学背景。精通CAR-T、CAR-NK等细胞产品的开发与优化，以及AAV、慢病毒载体构建和基因编辑技术。我致力于将前沿科研成果转化为临床应用，以严谨的科学态度和卓越的执行力，推动创新疗法的发展和转化，为患者带来新的希望。",
+    "education": [
+      {
+        "major": "生物医学工程",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>分子生物学</strong>、<strong>细胞生物学</strong>、<strong>免疫学</strong>、<strong>基因工程</strong>、<strong>生物材料学</strong>、<strong>生物医学光学</strong>。</li><li>参与多项国家级科研项目，掌握细胞治疗与基因治疗前沿技术。</li><li>发表SCI论文<strong>1篇</strong>，参与发明专利申请<strong>1项</strong>。</li></ul>"
+      },
+      {
+        "major": "生物技术",
+        "degree": "本科",
+        "school": "武汉大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>微生物学</strong>、<strong>生物化学</strong>、<strong>遗传学</strong>、<strong>细胞工程</strong>、<strong>药理学</strong>。</li><li>荣获“优秀毕业生”称号，连续三年获得校级奖学金。</li><li>参与大学生创新创业项目，完成“基于CRISPR/Cas9的基因编辑技术优化研究”。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "研发工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责<strong>CAR-T/CAR-NK细胞治疗产品</strong>的工艺开发与优化，包括慢病毒载体构建、T细胞转导、扩增及质控分析，成功将细胞扩增效率提升<strong>15%</strong>，降低生产成本<strong>10%</strong>。</li><li>主导<strong>AAV基因治疗载体</strong>的设计、构建及验证，优化腺相关病毒包装工艺，使病毒滴度平均提升<strong>20%</strong>，确保基因递送效率和安全性。</li><li>进行<strong>基因编辑技术</strong>（CRISPR/Cas9）在细胞治疗中的应用研究，探索靶点筛选与脱靶效应评估，为新型治疗方案提供技术支持。</li><li>参与新药IND申报资料的撰写，协助完成临床前研究报告，对<strong>2个</strong>细胞治疗项目和<strong>1个</strong>基因治疗项目提供关键数据支持。</li><li>与临床团队紧密合作，推动实验室研究成果向临床应用的转化，确保研发进度符合里程碑计划。</li></ul>",
+        "organization": "上海吉凯基因医学科技股份有限公司"
+      },
+      {
+        "type": "project",
+        "title": "CAR-T细胞治疗实体瘤的关键技术研究",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>针对实体瘤微环境的免疫抑制问题，设计并构建新型<strong>CAR-T载体</strong>，引入细胞因子分泌元件，增强CAR-T细胞的抗肿瘤活性。</li><li>优化慢病毒载体包装及T细胞转导效率，使转导效率达到<strong>70%以上</strong>，确保功能性CAR-T细胞的有效获取。</li><li>通过体外细胞杀伤实验及体内肿瘤模型验证，证明新型CAR-T细胞对实体瘤的抑制效果显著，肿瘤体积平均减小<strong>45%</strong>。</li><li>熟练掌握流式细胞术、ELISA、qPCR、Western Blot等实验技术，进行CAR-T细胞存活、增殖、细胞因子分泌及靶细胞杀伤能力评估。</li></ul>",
+        "organization": "华中科技大学（硕士毕业项目）"
+      },
+      {
+        "type": "project",
+        "title": "基于CRISPR/Cas9的基因编辑技术优化研究",
+        "endDate": "2021-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>探索不同sgRNA设计策略对基因编辑效率的影响，筛选出编辑效率最高的sgRNA序列，提高编辑效率<strong>18%</strong>。</li><li>优化Cas9蛋白递送方式，比较脂质体转染与电穿孔方法，确定最佳基因编辑方案。</li><li>通过测序验证基因编辑结果，确保靶向基因的精确敲除或插入，脱靶率控制在<strong>5%以下</strong>。</li><li>撰写并提交毕业论文，获得“优秀毕业设计”评价。</li></ul>",
+        "organization": "武汉大学（本科毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "实验动物从业人员上岗证",
+        "issuer": "国家实验动物专家委员会",
+        "description": "具备从事实验动物相关工作的专业资质和技能。"
+      },
+      {
+        "date": "2020-08",
+        "name": "高级英语证书",
+        "issuer": "剑桥大学考试委员会",
+        "description": "证明具备高级英语沟通能力，能够进行专业文献阅读和学术交流。"
+      }
+    ]
+  }
+}

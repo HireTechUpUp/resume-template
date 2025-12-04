@@ -1,0 +1,168 @@
+{
+  "id": "2747",
+  "title": "211高校结构工程师：打造专业与实力的简历模板",
+  "description": "本模板专为211高校结构工程师量身定制，突出工程专业背景和项目实践能力。版面简洁大气，内容逻辑清晰，旨在帮助求职者高效展示专业技能、项目经验和学术成果，助力您在激烈的求职竞争中脱颖而出，获得心仪的结构工程师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-211-gaoxiao-jiegou-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出工程项目经验和量化成果",
+    "强化专业技能与软件应用能力展示",
+    "优化教育背景与学术荣誉呈现",
+    "简洁专业的设计风格，符合工程领域审美",
+    "可灵活调整模块，适应不同求职需求"
+  ],
+  "tags": [
+    "土木类",
+    "工学类",
+    "1-3年经验",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "结构工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2747.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩和综合表现优异的本科生和研究生。"
+      },
+      {
+        "date": "2024-06",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "授予在校期间学业优秀、综合素质突出、社会实践积极的毕业生。"
+      },
+      {
+        "date": "2020-12",
+        "title": "哈尔滨工业大学优秀学生干部",
+        "issuer": "哈尔滨工业大学",
+        "description": "表彰在学生工作中表现突出、贡献显著的学生干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PKPM",
+          "MIDAS Civil/Gen",
+          "SAP2000",
+          "ETABS",
+          "ANSYS",
+          "ABAQUS"
+        ],
+        "category": "结构设计软件"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "Revit",
+          "Tekla Structures",
+          "SketchUp"
+        ],
+        "category": "设计与绘图"
+      },
+      {
+        "items": [
+          "Python (结构计算脚本)",
+          "MATLAB (数据处理)",
+          "有限元分析"
+        ],
+        "category": "编程与分析"
+      },
+      {
+        "items": [
+          "钢结构设计",
+          "混凝土结构设计",
+          "抗震设计",
+          "桥梁工程",
+          "地基基础"
+        ],
+        "category": "专业知识"
+      },
+      {
+        "items": [
+          "中国建筑结构荷载规范",
+          "混凝土结构设计规范",
+          "钢结构设计规范"
+        ],
+        "category": "行业标准"
+      }
+    ],
+    "summary": "经验丰富的结构工程师，精通结构设计、力学分析、施工图绘制与项目管理。在复杂工程项目中展现出卓越的解决问题能力，注重设计创新与成本效益。致力于将前沿技术与工程实践相结合，确保项目安全、高效、高质量完成，并持续优化设计流程以提升效率。熟悉行业规范，具备跨部门协作和团队领导潜力，期待在具有挑战性的环境中实现个人价值和职业成长。",
+    "education": [
+      {
+        "major": "结构工程",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>高等结构力学</strong>、<strong>有限元分析</strong>、<strong>钢结构设计原理</strong>、<strong>混凝土结构设计</strong>、<strong>抗震结构设计</strong>、<strong>桥梁工程</strong>。</li><li>参与导师多项科研项目，重点研究<strong>新型结构材料</strong>的力学性能及应用。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>（2022-2023学年）。</li></ul>"
+      },
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "哈尔滨工业大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习土木工程基础理论与实践，打下坚实专业基础。</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，负责结构优化设计部分。</li><li>获得<strong>“校级优秀学生干部”</strong>荣誉，积极参与社团活动，提升组织协调能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "结构设计实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助高级工程师进行<strong>大型商业综合体项目</strong>的结构初步设计与概念方案比选，熟悉<strong>PKPM</strong>、<strong>MIDAS</strong>等分析软件操作。</li><li>参与<strong>施工图深化设计</strong>，校核图纸<strong>200余张</strong>，确保设计符合国家规范和行业标准。</li><li>负责<strong>结构计算书的编制与复核</strong>，独立完成<strong>5个</strong>次要结构构件的配筋计算。</li><li>通过参与现场踏勘，加深对结构施工工艺与流程的理解，有效提升设计与施工的衔接效率。</li></ul>",
+        "organization": "中国建筑设计研究院有限公司"
+      },
+      {
+        "type": "project",
+        "title": "高层建筑抗震性能化设计研究",
+        "endDate": "2023-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心成员，负责<strong>超高层建筑</strong>在复杂地震荷载作用下的<strong>非线性动力分析</strong>，使用<strong>ABAQUS</strong>进行建模与计算。</li><li>创新性地提出一种基于<strong>能量耗散的阻尼器优化配置方案</strong>，有效降低结构层间位移角<strong>15%</strong>，提升抗震性能。</li><li>撰写研究报告，并在<strong>《土木工程学报》</strong>发表论文<strong>1篇</strong>，获得导师高度评价。</li><li>项目成果为实际工程项目提供了理论支撑，并在某实际高层项目中得到应用验证。</li></ul>",
+        "organization": "清华大学（科研项目）"
+      },
+      {
+        "type": "project",
+        "title": "大跨度钢结构屋盖稳定性分析与优化",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>独立负责某<strong>体育场馆大跨度钢结构屋盖</strong>的<strong>整体稳定性分析</strong>与<strong>局部屈曲校核</strong>，利用<strong>ANSYS</strong>进行有限元建模与仿真。</li><li>通过参数化优化设计，在保证结构安全性的前提下，成功将钢材用量降低<strong>8%</strong>，节约成本约<strong>30万元</strong>。</li><li>设计方案获校级优秀毕业设计，并被纳入学院教学案例库。</li></ul>",
+        "organization": "哈尔滨工业大学（毕业设计）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会学术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>策划并组织<strong>10余场</strong>学术讲座和专业竞赛，平均每场活动吸引<strong>100+</strong>学生参与。</li><li>负责协调学院资源与外部专家，成功邀请<strong>5位</strong>行业知名专家进行专题分享。</li><li>建立并维护学术资源共享平台，提升同学们的学习兴趣和专业素养。</li></ul>",
+        "organization": "清华大学土木工程系学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2024-01",
+        "name": "全国注册结构工程师（一级）专业考试合格",
+        "issuer": "住房和城乡建设部",
+        "description": "通过全国注册结构工程师专业考试，具备执业资格。"
+      },
+      {
+        "date": "2023-05",
+        "name": "BIM高级应用工程师",
+        "issuer": "中国图学学会",
+        "description": "掌握BIM技术在建筑全生命周期的应用，包括建模、分析、管理等。"
+      }
+    ]
+  }
+}

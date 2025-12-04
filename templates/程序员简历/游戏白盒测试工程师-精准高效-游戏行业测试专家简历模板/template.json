@@ -1,0 +1,168 @@
+{
+  "id": "1212",
+  "title": "游戏白盒测试工程师｜精准高效｜游戏行业测试专家简历模板",
+  "description": "本简历模板专为游戏白盒测试工程师精心设计，突出展现候选人在游戏系统架构、代码逻辑分析、漏洞挖掘与修复等方面的核心能力。模板结构清晰，强调项目经验与技术细节，帮助求职者快速吸引游戏公司招聘官的目光，精准匹配游戏开发团队对测试人才的需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-21-showcase-youxi-baihe-ceshi-gongchengshi-gaoxiao-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈与工具掌握能力",
+    "强化项目经验与成果展示",
+    "优化测试流程与方法论描述",
+    "强调游戏行业特有测试技能",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "游戏白盒测试工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1212.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "优秀研究生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研能力及综合素质方面的突出表现。"
+      },
+      {
+        "date": "2022-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "根据学业成绩和综合表现评定。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "表彰在校期间的卓越学业成就和积极参与校园活动。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Java",
+          "C#"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "游戏逻辑",
+          "渲染管线"
+        ],
+        "category": "游戏技术"
+      },
+      {
+        "items": [
+          "GTest",
+          "Pytest",
+          "Selenium",
+          "JIRA",
+          "TestLink"
+        ],
+        "category": "测试工具与框架"
+      },
+      {
+        "items": [
+          "白盒测试",
+          "黑盒测试",
+          "性能测试",
+          "自动化测试",
+          "缺陷管理"
+        ],
+        "category": "测试方法论"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "Git",
+          "SVN"
+        ],
+        "category": "操作系统与版本控制"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏白盒测试工程师，我精通C++、Python等编程语言，熟悉游戏引擎架构及测试方法论。拥有扎实的软件测试理论基础和丰富的游戏逻辑、性能、安全测试经验。我致力于通过严谨的测试流程和自动化工具，确保游戏产品的质量与稳定性，提升用户体验，并对游戏开发全生命周期中的质量保障拥有深刻理解。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>软件测试与质量保证</strong>、<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>游戏引擎原理</strong>、<strong>人工智能</strong>。</li><li>参与多项科研项目，深入研究软件缺陷检测与自动化测试技术，熟练掌握<strong>JUnit</strong>、<strong>Selenium</strong>等测试框架。</li><li>获得<strong>“优秀研究生”</strong>称号，并荣获<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习软件工程、程序设计、数据库等核心课程，为游戏开发与测试奠定坚实基础。</li><li>参与<strong>“智能教学系统”</strong>开发项目，负责模块测试与缺陷管理，提升了<strong>软件测试</strong>实践能力。</li><li>荣获<strong>“优秀毕业生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏白盒测试实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与大型MMORPG游戏<strong>《王者荣耀》</strong>核心模块的白盒测试工作，包括<strong>战斗系统</strong>、<strong>任务系统</strong>和<strong>AI逻辑</strong>。</li><li>负责阅读和分析<strong>C++</strong>游戏源代码，设计和执行针对性的单元测试和集成测试用例，累计定位并提交<strong>120+</strong>个高优先级缺陷，缺陷修复率达到<strong>95%</strong>。</li><li>使用<strong>Python</strong>编写测试脚本，实现部分游戏逻辑的自动化测试，将测试效率提升了<strong>20%</strong>。</li><li>协助开发团队进行缺陷的复现、定位及回归测试，确保修复质量，有效减少线上故障<strong>15%</strong>。</li><li>参与游戏性能测试，分析内存泄漏和CPU占用率等问题，为优化团队提供数据支持。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的NPC行为测试系统开发",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>针对游戏NPC行为复杂且难以全面测试的痛点，设计并开发了一套基于<strong>强化学习</strong>的<strong>NPC行为测试系统</strong>。</li><li>利用<strong>Python</strong>和<strong>PyTorch</strong>构建AI模型，模拟玩家行为与NPC进行交互，自动检测异常行为和逻辑漏洞。</li><li>该系统能够自动生成<strong>500+</strong>测试场景，发现传统人工测试难以触及的<strong>30+</strong>潜在逻辑缺陷。</li><li>项目成果发表于校级技术研讨会，获得<strong>“创新项目奖”</strong>，并被多位同学参考应用于课程设计。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "游戏引擎渲染模块自动化测试框架",
+        "endDate": "2022-03",
+        "startDate": "2021-11",
+        "description": "<ul><li>与团队合作，针对某开源游戏引擎的渲染模块，设计并实现了一套<strong>自动化测试框架</strong>。</li><li>采用<strong>C++</strong>和<strong>OpenGL</strong>进行开发，通过图像比对和像素分析技术，验证渲染效果的正确性。</li><li>框架覆盖了<strong>200+</strong>个渲染用例，测试效率提升了<strong>40%</strong>，有效减少了人工比对的误差率。</li><li>项目报告获得课程<strong>A+</strong>评价。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "软件学院学生会技术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责组织和协调技术部成员，成功举办了<strong>5+</strong>场技术分享会和编程竞赛，吸引了<strong>300+</strong>名学生参与。</li><li>管理学生会官方网站的日常维护与功能迭代，确保网站稳定运行，用户满意度提升<strong>10%</strong>。</li><li>指导低年级同学进行编程实践，培养团队协作能力和问题解决能力。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-11",
+        "name": "软件设计师 (中级)",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "国家级计算机技术与软件专业技术资格证书"
+      },
+      {
+        "date": "2020-06",
+        "name": "CET-6",
+        "issuer": "教育部考试中心",
+        "description": "大学英语六级证书"
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "1107",
+  "title": "游戏主程序简历模板：技术大牛的专属通行证",
+  "description": "本模板专为资深游戏主程序设计，突出核心技术能力、项目管理经验和团队领导力。排版清晰，重点突出，助您在众多候选人中脱颖而出，直击一线游戏大厂。适用于具备多年游戏开发经验，并承担过主程序或技术负责人角色的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-youxi-zhu-chengxu-jianli-muban-jishu-daniu-zhuan-shu-tong-xing-zheng-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目管理和团队领导能力",
+    "强调核心编程语言和技术栈",
+    "优化项目经验展示，凸显贡献",
+    "专业排版，符合游戏行业招聘偏好",
+    "可定制化模块，灵活适配个人亮点"
+  ],
+  "tags": [
+    "程序员简历",
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏主程序",
+  "experience": "5年以上",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1107.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "公司年度优秀员工",
+        "issuer": "腾讯互娱",
+        "description": "因在《幻世之境》项目中的卓越贡献，尤其是在性能优化和团队管理方面的突出表现而获得此荣誉。"
+      },
+      {
+        "date": "2017-06",
+        "title": "项目技术突破奖",
+        "issuer": "网易游戏",
+        "description": "表彰在《萌宠大乱斗》项目客户端稳定性与兼容性优化方面的关键技术突破。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python",
+          "Lua"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 4/5",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "DirectX",
+          "OpenGL",
+          "ShaderLab",
+          "PBR"
+        ],
+        "category": "图形与渲染"
+      },
+      {
+        "items": [
+          "内存优化",
+          "CPU优化",
+          "GPU优化",
+          "网络同步"
+        ],
+        "category": "性能优化"
+      },
+      {
+        "items": [
+          "高并发架构",
+          "多线程编程",
+          "跨平台开发",
+          "CI/CD"
+        ],
+        "category": "系统设计"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce",
+          "Jira",
+          "Visual Studio"
+        ],
+        "category": "工具与版本控制"
+      }
+    ],
+    "summary": "资深游戏主程序，拥有近10年游戏开发经验，精通C++、C#及主流游戏引擎（Unity3D、UE4），在高性能架构设计、底层优化、跨平台开发及团队管理方面具备深厚积累。主导多款百万级用户产品的核心研发与技术攻坚，善于将复杂需求转化为高效解决方案，致力于通过技术创新驱动产品卓越。期待在挑战性环境中发挥技术领导力，推动游戏项目成功。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>图形学</strong>等核心课程，奠定扎实专业基础。</li><li>参与<strong>智能机器人路径规划</strong>项目，负责核心算法设计与实现，优化路径规划效率<strong>20%</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2012-06",
+        "startDate": "2008-09",
+        "description": "<ul><li>系统学习<strong>软件工程</strong>、<strong>面向对象程序设计</strong>、<strong>数据库系统</strong>等专业知识。</li><li>参与<strong>在线教育平台</strong>开发，负责<strong>前端模块</strong>及<strong>用户认证</strong>功能实现。</li><li>获得<strong>国家奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "主程序",
+        "endDate": "2024-06",
+        "startDate": "2018-03",
+        "description": "<ul><li>主导大型MMORPG手游《<strong>幻世之境</strong>》核心技术架构设计与实现，支撑<strong>千万级</strong>DAU并发，确保游戏高稳定性与流畅性。</li><li>负责游戏客户端与服务器端性能优化，通过<strong>LOD优化</strong>、<strong>GC优化</strong>及<strong>网络同步算法改进</strong>，使平均帧率提升<strong>20%</strong>，内存占用降低<strong>15%</strong>。</li><li>建立并优化<strong>自动化测试</strong>与<strong>CI/CD流程</strong>，将版本迭代效率提升<strong>30%</strong>，代码质量提升<strong>25%</strong>。</li><li>管理并指导<strong>10人+</strong>的研发团队，负责技术选型、任务分配、代码审查及新人培养，确保项目按时高质量交付。</li><li>成功将游戏移植至<strong>iOS</strong>、<strong>Android</strong>、<strong>PC</strong>多平台，实现跨平台数据互通与体验一致性。</li><li>研究并引入<strong>PBR渲染管线</strong>与<strong>物理动画系统</strong>，显著提升游戏画面表现力与角色动态真实感。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "高级游戏客户端工程师",
+        "endDate": "2018-02",
+        "startDate": "2015-07",
+        "description": "<ul><li>参与休闲竞技手游《<strong>萌宠大乱斗</strong>》的开发，负责核心<strong>战斗系统</strong>、<strong>UI框架</strong>及<strong>资源管理模块</strong>的实现。</li><li>优化游戏资源加载策略，将首次加载时间缩短<strong>30%</strong>，并有效降低运行时内存消耗。</li><li>解决游戏在低端设备上的兼容性问题，扩大用户覆盖范围<strong>10%</strong>。</li><li>与策划、美术团队紧密协作，实现复杂的游戏逻辑与视觉效果，确保游戏玩法与表现力达到预期。</li><li>定期进行代码重构与性能分析，发现并修复潜在瓶颈，确保游戏代码的健壮性与可维护性。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研游戏引擎渲染模块优化",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对自研游戏引擎的渲染模块进行深度优化，目标是提升渲染效率和视觉效果。</li><li>引入<strong>延迟渲染管线</strong>，将场景中光源数量从<strong>50个</strong>提升至<strong>200个</strong>，同时保持帧率稳定。</li><li>实现基于<strong>Compute Shader</strong>的<strong>GPU裁剪技术</strong>，有效减少绘制调用，复杂场景下DrawCall降低<strong>40%</strong>。</li><li>集成<strong>屏幕空间环境光遮蔽（SSAO）</strong>和<strong>高动态范围（HDR）渲染</strong>，显著提升画面层次感与真实感。</li><li>优化<strong>材质系统</strong>，支持<strong>PBR材质</strong>与<strong>Shader Graph</strong>可视化编程，提高美术制作效率<strong>25%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "AI NPC行为树系统开发",
+        "endDate": "2022-12",
+        "startDate": "2022-07",
+        "description": "<ul><li>设计并实现一套模块化、可配置的<strong>AI NPC行为树系统</strong>，用于模拟复杂的游戏角色行为。</li><li>系统采用<strong>C++</strong>实现，结合<strong>Lua脚本</strong>进行行为配置，实现逻辑与数据分离，提高策划配置效率<strong>50%</strong>。</li><li>支持<strong>多线程</strong>并发执行，可同时管理<strong>数百个</strong>NPC的行为逻辑，确保性能。</li><li>通过该系统，成功模拟了游戏内NPC的巡逻、追击、攻击、躲避等复杂行为，提升游戏可玩性与真实感。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-09",
+        "name": "高级软件架构师认证",
+        "issuer": "中国软件行业协会",
+        "description": "证明在软件架构设计与实践方面的专业能力。"
+      },
+      {
+        "date": "2019-05",
+        "name": "Unity Certified Expert: Programmer",
+        "issuer": "Unity Technologies",
+        "description": "官方认证的Unity引擎高级编程专家。"
+      }
+    ]
+  }
+}

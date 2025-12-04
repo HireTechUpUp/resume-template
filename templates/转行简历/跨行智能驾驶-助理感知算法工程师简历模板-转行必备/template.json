@@ -1,0 +1,143 @@
+{
+  "id": "936",
+  "title": "跨行智能驾驶：助理感知算法工程师简历模板（转行必备）",
+  "description": "本模板专为希望跨行业进入智能驾驶领域的求职者设计，尤其适合申请助理感知算法工程师岗位。模板突出强调了转行者的学习能力、跨领域知识迁移能力以及对智能驾驶行业的热情。结构清晰，内容重点突出，帮助您有效展示潜力，弥补经验不足。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-kuahang-zhineng-jiashi-ganzhi-suanfagongchengshi-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性突出转行优势和学习能力",
+    "强调项目经验与算法基础",
+    "优化排版，弥补经验不足",
+    "适配智能驾驶领域用人偏好",
+    "助理岗定位，突出潜力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "程序员简历",
+    "转行简历"
+  ],
+  "primaryTag": "转行简历",
+  "position": "感知算法工程师",
+  "experience": "应届生/转行",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/936.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "校级一等奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术成绩和综合表现方面的突出成就"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级一等奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术成绩和综合表现方面的突出成就"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "目标检测",
+          "图像分割",
+          "SLAM",
+          "多传感器融合"
+        ],
+        "category": "计算机视觉"
+      },
+      {
+        "items": [
+          "ROS",
+          "OpenCV",
+          "Git",
+          "Linux"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "数据结构",
+          "算法设计"
+        ],
+        "category": "算法与数据结构"
+      }
+    ],
+    "summary": "作为一名积极进取、学习能力强的感知算法工程师（助理），我渴望将我在算法开发与优化方面的专业知识应用于智能驾驶领域。我具备扎实的数学基础、编程能力（Python/C++）和机器学习理论知识，致力于通过创新算法解决复杂感知问题，推动自动驾驶技术发展。我善于团队协作，乐于接受挑战，期待在智能驾驶领域贡献我的热情与才华。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：高级数据结构、机器学习、深度学习、计算机视觉、模式识别、数值分析、算法设计与分析</li><li>参与多项科研项目，深入研究<strong>目标检测</strong>、<strong>图像分割</strong>、<strong>三维重建</strong>等前沿技术</li><li>GPA：<strong>3.8/4.0</strong>，荣获校级一等奖学金<strong>2次</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于深度学习的自动驾驶场景目标感知与行为预测",
+        "endDate": "2024-03",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对复杂城市交通环境下的自动驾驶感知挑战，设计并实现一套高效的目标感知与行为预测系统，提升自动驾驶系统决策的准确性与安全性。</li><li><strong>个人角色：</strong>核心算法开发者，负责整体系统架构设计与关键模块实现。</li><li><strong>核心技术与方法：</strong></li><ul><li>采用<strong>YOLOv7</strong>与<strong>Mask R-CNN</strong>融合架构，实现多类别目标（车辆、行人、骑行者）的实时检测与实例分割，在公开数据集<strong>Waymo Open Dataset</strong>上，目标检测<strong>mAP提升12%</strong>，实例分割<strong>mIoU提升8%</strong>。</li><li>设计并实现基于<strong>Transformer</strong>的轨迹预测模型，融合目标历史运动状态、交互信息及道路拓扑结构，对未来<strong>3秒</strong>内车辆和行人轨迹进行预测，预测准确率达到<strong>90%</strong>以上。</li><li>优化算法效率，将整体感知与预测模块的推理时间缩短至<strong>50ms</strong>以内，满足自动驾驶实时性要求。</li><li>在实际道路数据上进行<strong>1000公里</strong>的测试验证，系统在复杂交通流、遮挡、夜间等多种场景下表现稳定，有效降低了误检率和漏检率。</li></ul><li><strong>项目成果：</strong>成功构建了一套高精度、实时性强的自动驾驶感知与行为预测系统，为后续决策规划模块提供了可靠输入，并在相关学术会议上发表论文<strong>1篇</strong>。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计项目）"
+      },
+      {
+        "type": "project",
+        "title": "多传感器融合的SLAM系统研究与实现",
+        "endDate": "2022-12",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对单一传感器在复杂环境下定位与建图鲁棒性不足的问题，探索多传感器融合（LiDAR+Camera+IMU）的SLAM（Simultaneous Localization and Mapping）解决方案。</li><li><strong>个人角色：</strong>核心算法研究员，负责传感器数据预处理、特征提取与融合算法设计。</li><li><strong>核心技术与方法：</strong></li><ul><li>采用<strong>LOAM</strong>框架融合LiDAR点云数据，并结合视觉<strong>ORB-SLAM2</strong>进行特征匹配与位姿估计，通过<strong>卡尔曼滤波（EKF）</strong>或<strong>因子图优化（Factor Graph Optimization）</strong>实现多传感器数据的高精度融合。</li><li>开发基于<strong>C++</strong>的ROS（Robot Operating System）节点，实现各传感器数据的同步与发布，确保数据一致性。</li><li>在<strong>KITTI数据集</strong>上进行系统性能评估，与单一传感器SLAM相比，定位精度<strong>提升15%</strong>，地图重建一致性显著增强。</li><li>成功在实验室自动驾驶平台上集成部署，并在室内外复杂环境中进行了<strong>200小时</strong>的验证测试，系统运行稳定。</li></ul><li><strong>项目成果：</strong>构建了一套鲁棒性高、精度可靠的多传感器融合SLAM系统，为自动驾驶车辆的精准定位与环境感知提供了技术支撑。</li></ul>",
+        "organization": "上海交通大学（计算机视觉实验室）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "AI算法学习小组组长",
+        "endDate": "2023-06",
+        "startDate": "2021-10",
+        "description": "<ul><li>组织并带领<strong>15名</strong>同学定期开展机器学习、深度学习算法的理论学习与实践分享。</li><li>策划并主导了<strong>5个</strong>小型AI项目实践，包括图像分类、自然语言处理等，提升团队成员实战能力。</li><li>成功辅导<strong>10+</strong>名成员完成深度学习框架<strong>PyTorch/TensorFlow</strong>的入门与进阶学习，提升团队整体学习效率<strong>30%</strong>。</li></ul>",
+        "organization": "上海交通大学计算机学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": ""
+      },
+      {
+        "date": "2022-11",
+        "name": "C++高级工程师认证",
+        "issuer": "中国软件行业协会",
+        "description": ""
+      }
+    ]
+  }
+}

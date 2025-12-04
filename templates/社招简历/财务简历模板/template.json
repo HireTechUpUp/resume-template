@@ -1,0 +1,134 @@
+{
+  "id": "3476",
+  "title": "财务简历模板",
+  "description": "本财务简历模板采用独特的时间线设计风格，清晰展示您的职业成长路径，尤其适合非名校背景、拥有1-3年工作经验的财务专业人士。模板布局简洁大方，重点突出财务技能与项目经验，助您在众多求职者中脱颖而出，赢得心仪的财务岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-90-showcase-%E8%B4%A2%E5%8A%A1%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF-preview.jpg",
+  "category": "财务会计",
+  "features": [
+    "时间线设计：直观展现职业发展轨迹",
+    "财务专业化版块：突出核心技能与证书",
+    "简洁布局：非名校背景也能专业呈现",
+    "项目经验强化：清晰罗列财务项目成果",
+    "易于编辑：快速适配个性化求职需求"
+  ],
+  "tags": [
+    "金融行业",
+    "1-3年经验",
+    "财务会计",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "财务会计",
+  "experience": "1-3年",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3476.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-09",
+        "title": "校级优秀学生",
+        "issuer": "上海财经大学",
+        "description": "因学业成绩优异和积极参与校园活动而获得此荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@upresume.com",
+      "phone": "+86 138-8888-8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "金蝶K3",
+          "用友U8",
+          "SAP FI/CO"
+        ],
+        "category": "财务软件"
+      },
+      {
+        "items": [
+          "Excel高级函数",
+          "Power BI",
+          "财务模型搭建"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "成本控制",
+          "预算管理",
+          "资金管理"
+        ],
+        "category": "财务管理"
+      },
+      {
+        "items": [
+          "会计核算",
+          "财务报表编制",
+          "税务申报"
+        ],
+        "category": "会计实务"
+      },
+      {
+        "items": [
+          "初级会计师",
+          "CPA部分科目",
+          "内部控制"
+        ],
+        "category": "专业资格"
+      }
+    ],
+    "summary": "拥有3年财务管理与分析经验，熟悉财务报表分析、成本控制和资金管理。擅长利用财务数据为业务决策提供支持，具备扎实的会计基础和税法知识。熟练运用各类财务软件，具备优秀的沟通协调能力和团队合作精神，致力于通过精细化财务管理提升企业运营效率与盈利能力。",
+    "education": [
+      {
+        "major": "会计学",
+        "degree": "学士",
+        "school": "上海财经大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：财务会计、管理会计、成本会计、审计学、税法、财务管理等核心课程。</li><li>在校期间积极参与专业实践活动，获得<strong>校级优秀学生</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "财务专员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责公司日常<strong>会计核算</strong>工作，确保凭证录入、账簿登记及报表编制的准确性与及时性，处理<strong>每月近2000笔</strong>业务。</li><li>深入参与<strong>月度、季度、年度财务报表</strong>的编制与分析，为管理层提供决策支持，识别并优化<strong>3个</strong>主要成本中心。</li><li>协助进行<strong>预算编制与执行监控</strong>，通过精细化管理，在<strong>2023年</strong>成功帮助部门将费用控制在预算内，节约成本<strong>10%</strong>。</li><li>负责<strong>税务申报</strong>与管理，熟悉增值税、企业所得税等申报流程，确保公司税务合规，在<strong>2022年</strong>成功处理<strong>2次</strong>税务检查，无任何违规记录。</li><li>对接银行、税务及外部审计机构，完成各项财务资料的提交与沟通，建立并维护良好的合作关系。</li><li>熟练运用<strong>金蝶K3</strong>财务软件，优化财务流程，将部分重复性工作自动化，提升<strong>15%</strong>的工作效率。</li></ul>",
+        "organization": "上海某科技有限公司"
+      },
+      {
+        "type": "project",
+        "title": "成本控制优化项目",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：在公司业务快速发展期，面临成本结构复杂、费用支出增长过快的问题，旨在通过精细化管理提升利润空间。</li><li>个人职责：作为核心成员，负责收集各部门费用数据，进行<strong>成本结构分析</strong>，识别高成本环节。</li><li>关键行动：<br/>- 建立了<strong>成本核算模型</strong>，对生产、销售、管理等环节的费用进行精细化分类和追踪。<br/>- 提出了<strong>5项</strong>成本节约建议，包括优化采购流程、控制差旅费用、提升能源利用效率等。<br/>- 协助制定并推行<strong>费用报销新制度</strong>，严格控制非必要支出。</li><li>项目成果：通过实施成本控制措施，在<strong>6个月内</strong>成功将运营成本降低了<strong>7%</strong>，为公司节省开支<strong>约50万元</strong>，显著提升了公司的盈利能力。</li></ul>",
+        "organization": "上海某科技有限公司"
+      },
+      {
+        "type": "organization",
+        "title": "财务部志愿者",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>协助基金会财务部门进行日常账目整理、凭证录入等基础工作，熟悉非营利组织的财务运作模式。</li><li>参与<strong>慈善项目资金流向跟踪</strong>，确保资金使用的透明性和合规性，协助完成<strong>20余项</strong>捐赠款项的登记与核对。</li><li>通过志愿服务，培养了严谨细致的工作态度和对财务工作的热情。</li></ul>",
+        "organization": "上海市慈善基金会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-11",
+        "name": "会计专业技术资格证书 (初级)",
+        "issuer": "财政部",
+        "description": "获得国家认可的会计从业资格。"
+      },
+      {
+        "date": "2023-08",
+        "name": "CPA (中国注册会计师) 部分科目",
+        "issuer": "中国注册会计师协会",
+        "description": "已通过《会计》、《经济法》科目考试。"
+      }
+    ]
+  }
+}

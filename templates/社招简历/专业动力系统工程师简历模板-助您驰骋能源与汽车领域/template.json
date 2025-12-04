@@ -1,0 +1,152 @@
+{
+  "id": "3317",
+  "title": "专业动力系统工程师简历模板：助您驰骋能源与汽车领域",
+  "description": "本动力系统工程师简历模板专为求职于能源、汽车、航空航天等领域的动力系统工程师设计。模板结构清晰，重点突出项目经验、技术专长和解决问题的能力，旨在帮助您全面展示在发动机、传动系统、新能源动力等方面的研发、测试与优化经验，助您在竞争激烈的市场中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-dongli-xitong-gongchengshi-zhuan-ye-jianli-muban-preview.jpg",
+  "category": "专业技能类",
+  "features": [
+    "突出项目经验与成果",
+    "强化技术能力与工具掌握",
+    "适配多类型动力系统职位",
+    "专业排版，易于阅读",
+    "可定制化模块，灵活适应不同背景"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "动力系统工程师",
+  "experience": "未指定",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3317.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业和综合素质方面的突出表现"
+      },
+      {
+        "date": "2017-10",
+        "title": "研究生国家奖学金",
+        "issuer": "教育部",
+        "description": "国家级最高荣誉，奖励学业成绩和科研能力突出的研究生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 1234",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "混合动力系统",
+          "纯电动动力总成",
+          "电驱动系统",
+          "电池管理系统（BMS）",
+          "热管理系统"
+        ],
+        "category": "动力系统开发"
+      },
+      {
+        "items": [
+          "MATLAB/Simulink",
+          "AMESim",
+          "CANoe",
+          "INCA",
+          "HiL/MiL/SiL"
+        ],
+        "category": "仿真与测试"
+      },
+      {
+        "items": [
+          "能量管理策略",
+          "动态规划",
+          "模型预测控制（MPC）",
+          "标定优化"
+        ],
+        "category": "控制策略"
+      },
+      {
+        "items": [
+          "C/C++",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ISO 26262",
+          "IATF 16949",
+          "高压安全设计"
+        ],
+        "category": "标准与安全"
+      }
+    ],
+    "summary": "资深动力系统工程师，在新能源汽车动力总成开发领域拥有<strong>5年</strong>以上丰富经验。精通混合动力系统集成、电池管理系统（BMS）和电驱动系统设计与优化。具备卓越的问题解决能力和创新思维，成功主导并交付多个关键项目，为公司带来显著的性能提升和成本节约。期待将专业知识和实践经验应用于更具挑战性的动力系统研发工作。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>动力总成控制</strong>、<strong>新能源汽车技术</strong>、<strong>电池系统设计</strong>、<strong>电机与驱动</strong>、<strong>车辆动力学</strong>。</li><li>参与导师的<strong>混合动力系统能量管理策略研究</strong>项目，负责仿真模型搭建与优化，通过实验数据验证，将燃油经济性提升<strong>7%</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“研究生国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "车辆工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>主修课程：<strong>发动机原理</strong>、<strong>汽车构造</strong>、<strong>汽车电子控制技术</strong>、<strong>机械设计基础</strong>。</li><li>担任班级学习委员，协助组织多场学术交流活动。</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，设计并制作小型电动车模型。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级动力系统工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导下一代<strong>高性能纯电动汽车动力总成</strong>的系统集成与优化工作，负责<strong>电驱动系统</strong>、<strong>电池系统</strong>、<strong>热管理系统</strong>的协同开发与性能标定，成功使整车续航里程提升<strong>10%</strong>，百公里加速时间缩短<strong>0.3秒</strong>。</li><li>负责<strong>电池管理系统（BMS）</strong>的软件算法开发与验证，优化电池充放电策略和健康状态评估，将电池寿命延长<strong>15%</strong>，并有效提升充电效率<strong>8%</strong>。</li><li>应用<strong>MATLAB/Simulink</strong>和<strong>AMESim</strong>进行动力系统建模与仿真，通过<strong>MiL/SiL/HiL</strong>测试验证，将系统开发周期缩短<strong>20%</strong>，识别并解决<strong>30+</strong>项潜在系统兼容性问题。</li><li>参与新车型<strong>NVH性能优化</strong>，通过结构优化和控制策略调整，降低动力总成噪声<strong>2dB</strong>，提升用户驾驶体验。</li><li>撰写并维护相关技术文档和测试报告，协助团队通过<strong>IATF 16949</strong>质量体系认证。</li></ul>",
+        "organization": "蔚来汽车"
+      },
+      {
+        "type": "work",
+        "title": "动力系统开发工程师",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>PHEV（插电式混合动力汽车）</strong>动力系统开发项目，负责发动机与电机的匹配标定，优化能量回收策略，实现WLTC工况下燃油消耗降低<strong>12%</strong>。</li><li>负责<strong>高压线束布局</strong>和<strong>高压安全设计</strong>，确保系统满足国家及行业安全标准，通过<strong>500+</strong>项高压安全测试，无一故障发生。</li><li>使用<strong>CANoe</strong>和<strong>INCA</strong>等工具进行DVP&R测试和数据采集，分析并解决<strong>20+</strong>项系统级故障，提升系统稳定性。</li><li>协助完成动力系统相关零部件的供应商技术评估与选型，参与技术谈判，为公司节约采购成本约<strong>5%</strong>。</li><li>积极参与团队内部技术分享，协助新员工快速融入项目。</li></ul>",
+        "organization": "吉利汽车研究院"
+      },
+      {
+        "type": "project",
+        "title": "新能源汽车能量管理策略优化项目",
+        "endDate": "2017-12",
+        "startDate": "2016-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对混合动力汽车在复杂工况下的能量利用效率低下问题，旨在开发更高效的能量管理策略。</li><li><strong>个人角色：</strong>核心算法开发与仿真验证工程师。</li><li><strong>项目价值：</strong>提升混合动力汽车的燃油经济性和排放性能。</li><li><strong>项目执行：</strong>基于<strong>动态规划</strong>和<strong>模型预测控制（MPC）</strong>理论，在<strong>MATLAB/Simulink</strong>环境下构建整车能量流模型，开发并优化了自适应能量管理策略。</li><li><strong>项目成果：</strong>通过<strong>NEDC</strong>和<strong>WLTC</strong>循环工况仿真验证，相比传统策略，燃油经济性提升<strong>7%</strong>，排放降低<strong>5%</strong>，并发表相关学术论文一篇。</li></ul>",
+        "organization": "清华大学（硕士期间）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "高级工程师职称",
+        "issuer": "人力资源和社会保障部",
+        "description": "国家认可的高级专业技术资格"
+      },
+      {
+        "date": "2022-05",
+        "name": "ISO 26262 功能安全工程师认证",
+        "issuer": "TÜV SÜD",
+        "description": "汽车功能安全标准专业认证"
+      }
+    ]
+  }
+}

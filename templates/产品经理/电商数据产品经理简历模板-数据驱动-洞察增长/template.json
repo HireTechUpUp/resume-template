@@ -1,0 +1,161 @@
+{
+  "id": "660",
+  "title": "电商数据产品经理简历模板：数据驱动，洞察增长",
+  "description": "此模板专为电商行业数据产品经理量身定制，突出数据分析、产品规划和业务增长能力。版面简洁专业，重点展示数据洞察、产品策略制定、用户行为分析及AB测试等核心技能，助力求职者在激烈的电商市场中脱颖而出，获得心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-dianshang-shuju-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "产品类",
+  "features": [
+    "突出数据分析与产品管理双重能力",
+    "优化项目经验展示，强调数据成果与业务影响",
+    "专业版面设计，提升简历可读性与专业度",
+    "预留数据可视化、AB测试等关键技能展示区域",
+    "适用电商平台、互联网公司等数据产品岗位"
+  ],
+  "tags": [
+    "产品经理",
+    "产品经理简历",
+    "数据分析师",
+    "数据分析师",
+    "电商行业"
+  ],
+  "primaryTag": "产品经理",
+  "position": "电商数据产品经理",
+  "experience": "不限",
+  "industry": "电商行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/660.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀员工",
+        "issuer": "某头部电商平台",
+        "description": "表彰在数据产品创新和业务增长方面的突出贡献。"
+      },
+      {
+        "date": "2022-06",
+        "title": "数据创新奖",
+        "issuer": "某头部电商平台",
+        "description": "表彰在用户画像平台建设中的创新实践和显著成果。"
+      },
+      {
+        "date": "2017-09",
+        "title": "一等奖学金",
+        "issuer": "北京大学",
+        "description": "表彰在学业成绩和科研表现上的卓越成就。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "PRD撰写",
+          "MVP迭代",
+          "用户体验设计"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python(Pandas, NumPy)",
+          "Excel",
+          "A/B测试",
+          "数据可视化",
+          "数据建模"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Hadoop",
+          "Spark",
+          "Hive",
+          "ClickHouse",
+          "数仓建设",
+          "实时计算"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "用户增长",
+          "商品推荐",
+          "营销归因",
+          "交易链路",
+          "用户画像",
+          "数据中台"
+        ],
+        "category": "电商业务"
+      },
+      {
+        "items": [
+          "Scrum",
+          "敏捷开发",
+          "Jira",
+          "Confluence",
+          "跨部门协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深电商数据产品经理，具备<strong>5年</strong>以上互联网产品设计与数据分析经验。擅长通过数据驱动实现产品创新和业务增长，精通用户行为分析、AB测试和数据可视化。曾主导多个大型电商数据产品从0到1的搭建，有效提升用户体验和运营效率，为业务决策提供强有力的数据支持。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修数据结构、算法分析、数据库原理、机器学习等核心课程。</li><li>参与多项<strong>校级科研项目</strong>，独立负责数据采集与分析模块。</li><li>荣获<strong>校级优秀毕业生</strong>称号及<strong>一等奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级数据产品经理",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心电商业务线的数据产品规划、设计与落地，涵盖用户行为分析、商品推荐、营销归因等领域，支持<strong>亿级用户</strong>数据处理。</li><li>主导搭建<strong>用户全生命周期数据平台</strong>，整合多源数据，实现用户画像、行为路径、价值分层等可视化展现，平台上线后，运营团队的数据分析效率提升了<strong>30%</strong>。</li><li>设计并推动<strong>智能推荐系统</strong>的优化迭代，通过A/B测试验证，使商品点击率提升了<strong>15%</strong>，转化率提升了<strong>8%</strong>。</li><li>负责<strong>营销活动效果评估体系</strong>建设，通过数据埋点、归因模型设计，为市场部门提供精准的ROI分析，指导营销预算优化，年度营销费用节省<strong>1000万元</strong>。</li><li>协同数据团队、研发团队，推动数据产品技术架构升级，引入<strong>大数据实时计算</strong>能力，数据响应速度提升<strong>50%</strong>。</li><li>定期进行用户访谈与竞品分析，挖掘业务痛点与数据需求，产出高质量产品需求文档（PRD）和原型图，确保产品符合市场需求和用户体验。</li></ul>",
+        "organization": "某头部电商平台"
+      },
+      {
+        "type": "work",
+        "title": "数据产品经理",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与电商数据中台的建设，负责数据指标体系的梳理与定义，涵盖交易、流量、用户、商品四大核心模块，共定义<strong>200+核心指标</strong>。</li><li>负责<strong>数据报表和分析工具</strong>的设计与开发，支持日常运营数据监控和专题分析，为业务团队提供自助式数据查询能力，覆盖<strong>50+业务场景</strong>。</li><li>与业务方紧密沟通，深入理解业务需求，将业务问题转化为数据产品解决方案，成功支持<strong>30+线上大促活动</strong>的数据支撑。</li><li>独立完成<strong>用户行为漏斗分析产品</strong>设计，帮助运营团队发现并优化用户转化路径中的瓶颈，使特定营销活动转化率提升<strong>5%</strong>。</li><li>参与数据质量管理，协助建立数据治理规范，提升数据准确性至<strong>99%</strong>以上。</li></ul>",
+        "organization": "某互联网公司（电商业务部）"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的商品智能分类系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对电商平台商品品类繁多、人工分类效率低下的痛点，设计并开发一套<strong>基于机器学习的商品智能分类系统</strong>。</li><li>利用<strong>Python</strong>爬取<strong>10万+商品数据</strong>，进行数据清洗、特征工程，构建商品文本和图像特征。</li><li>采用<strong>ResNet</strong>和<strong>BERT</strong>模型进行多模态融合分类，通过交叉验证和超参数调优，模型分类准确率达到<strong>92%</strong>。</li><li>开发<strong>Web界面</strong>，实现商品信息输入、实时分类结果展示及错误纠正功能，提升了分类效率和准确性。</li><li>项目成果可有效降低人工分类成本<strong>20%</strong>，并提高商品上架效率。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "掌握产品开发与管理的全流程知识体系。"
+      },
+      {
+        "date": "2019-08",
+        "name": "大数据分析师认证",
+        "issuer": "中国大数据技术与应用联盟",
+        "description": "具备大数据采集、存储、处理、分析与应用能力。"
+      }
+    ]
+  }
+}

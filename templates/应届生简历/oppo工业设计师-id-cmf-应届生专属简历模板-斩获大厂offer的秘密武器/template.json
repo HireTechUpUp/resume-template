@@ -1,0 +1,152 @@
+{
+  "id": "2949",
+  "title": "OPPO工业设计师(ID/CMF)应届生专属简历模板：斩获大厂Offer的秘密武器",
+  "description": "本模板专为OPPO工业设计师（ID/CMF方向）应届生量身定制，深度结合大厂招聘偏好，突出作品集、项目经验与专业技能，助你精准匹配岗位要求，从众多简历中脱颖而出，成功斩获OPPO Offer！",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-oppo-gongye-shejishi-yingsheng-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "针对性突出工业设计作品集与项目经验",
+    "强化CMF（色彩、材料、表面处理）专业能力展示",
+    "排版简洁大气，符合大厂审美标准",
+    "预设OPPO文化与价值观融入点，提升匹配度",
+    "提供应届生简历优化建议，助力成功面试"
+  ],
+  "tags": [
+    "应届生简历",
+    "UI/UX设计师",
+    "设计师简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "UI/UX设计师",
+  "experience": "应届生",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2949.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "校级奖学金",
+        "issuer": "浙江大学",
+        "description": "连续两年获得校级奖学金，表彰学业优秀及综合表现突出。"
+      },
+      {
+        "date": "2021-06",
+        "title": "省级优秀毕业设计",
+        "issuer": "湖南省教育厅",
+        "description": "模块化智能穿戴设备设计项目荣获省级优秀毕业设计。"
+      },
+      {
+        "date": "2022-12",
+        "title": "校级工业设计大赛二等奖",
+        "issuer": "浙江大学",
+        "description": "凭借便携式空气净化器设计，团队获得校级工业设计大赛二等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "中国 杭州"
+    },
+    "skills": [
+      {
+        "items": [
+          "Rhino",
+          "Keyshot",
+          "C4D",
+          "SolidWorks",
+          "SketchUp"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "InDesign"
+        ],
+        "category": "图像处理与排版"
+      },
+      {
+        "items": [
+          "CMF设计",
+          "人机工程学",
+          "设计心理学",
+          "用户体验设计"
+        ],
+        "category": "设计理论"
+      },
+      {
+        "items": [
+          "产品概念设计",
+          "三维建模",
+          "渲染表现",
+          "原型制作",
+          "结构理解"
+        ],
+        "category": "设计能力"
+      }
+    ],
+    "summary": "作为一名对工业设计充满热情的应届毕业生，我具备扎实的ID/CMF设计理论基础与实践经验。熟练运用Rhino、Keyshot、C4D等设计软件，擅长将创新理念转化为可落地的设计方案。在多项设计项目中展现出卓越的美学感知、结构理解和材料应用能力，致力于通过设计提升产品价值和用户体验。期待在OPPO的工业设计团队中贡献我的创意与专业技能。",
+    "education": [
+      {
+        "major": "工业设计",
+        "degree": "硕士",
+        "school": "浙江大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：产品系统设计、人机工程学、设计心理学、CMF设计、数字建模与渲染</li><li>硕士毕业设计：智能家居交互设计研究，专注于提升用户体验和产品智能化水平，获<strong>优秀毕业设计</strong></li><li>平均学分绩点：<strong>3.8/4.0</strong>，连续两年获得<strong>校级奖学金</strong></li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "学士",
+        "school": "湖南大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程：产品造型设计、设计方法学、材料与工艺、视觉传达设计</li><li>毕业设计：模块化智能穿戴设备设计，探索个性化定制与可持续发展，获<strong>省级优秀毕业设计</strong></li><li>积极参与各类设计竞赛与工作坊，拓展设计视野与实践能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能家居控制中心概念设计",
+        "endDate": "2023-07",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责一款面向未来智能家庭的<strong>控制中心概念设计</strong>，旨在整合多设备互联，优化用户交互体验。</li><li>深入进行<strong>用户调研</strong>与<strong>场景分析</strong>，识别现有智能家居痛点，提出创新解决方案。</li><li>主导从概念草图、三维建模（Rhino）到高精度渲染（Keyshot）的全流程设计，并制作了<strong>交互原型</strong>。</li><li>设计方案在期末展示中获得<strong>最高评分</strong>，被评价为具有高度前瞻性和市场潜力。</li></ul>",
+        "organization": "浙江大学（课程项目）"
+      },
+      {
+        "type": "project",
+        "title": "模块化智能穿戴设备设计",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>独立完成一款<strong>模块化智能穿戴设备</strong>的ID/CMF设计，核心理念为通过不同功能模块的组合满足用户个性化需求。</li><li>在设计过程中，重点考虑了<strong>材料的可持续性</strong>和<strong>生产工艺的可行性</strong>，探索新型环保材料的应用。</li><li>运用<strong>C4D</strong>进行产品渲染和动画展示，生动呈现产品的功能与美学。</li><li>该项目荣获<strong>省级优秀毕业设计</strong>，并受邀在校级设计展览中展出，吸引了超过<strong>200人次</strong>参观。</li></ul>",
+        "organization": "湖南大学（毕业设计）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "校级工业设计大赛",
+        "endDate": "2022-12",
+        "startDate": "2022-10",
+        "description": "<ul><li>参与校级工业设计大赛，团队合作设计一款<strong>便携式空气净化器</strong>。</li><li>主要负责产品的<strong>外观造型设计</strong>和<strong>CMF方案</strong>，确保产品在功能性和美观性上的平衡。</li><li>通过对市面产品的深入分析，提出了创新的<strong>交互方式</strong>和<strong>色彩搭配</strong>，提升产品竞争力。</li><li>作品最终获得<strong>二等奖</strong>，并获得评委老师的高度认可。</li></ul>",
+        "organization": "浙江大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-06",
+        "name": "国家计算机等级考试二级",
+        "issuer": "教育部考试中心",
+        "description": null
+      },
+      {
+        "date": "2020-03",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": null
+      }
+    ]
+  }
+}

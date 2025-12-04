@@ -1,0 +1,173 @@
+{
+  "id": "2202",
+  "title": "985热门-网络安全工程师求职简历模板",
+  "description": "本模板专为985高校网络安全工程师求职者设计，突出技术实力与项目经验。版面简洁专业，重点强调网络攻防、安全漏洞分析、渗透测试等核心技能，并提供丰富的项目案例展示空间。适用于应届毕业生及1-3年经验的网络安全工程师，助您在激烈的竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-985-wangluo-anquan-gongchengshi-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出985高校背景优势",
+    "强化网络安全专业技能展示",
+    "提供项目经验详细描述模块",
+    "简洁专业的设计风格",
+    "适应校招及早期职业发展"
+  ],
+  "tags": [
+    "计算机类",
+    "程序员简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "网络安全工程师",
+  "experience": "校招简历",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2202.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "研究生优秀奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术研究和综合表现方面的突出成就，排名专业前10%。"
+      },
+      {
+        "date": "2023-08",
+        "title": "全国大学生信息安全竞赛-创新实践能力赛 二等奖",
+        "issuer": "教育部高等学校信息安全专业教学指导委员会",
+        "description": "团队协作完成信息安全创新实践项目，在全国范围内获得优异成绩。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华中科技大学",
+        "description": "表彰在校期间学习成绩优异、综合素质突出、社会实践积极的优秀毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C/C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Web渗透测试",
+          "漏洞挖掘",
+          "应急响应",
+          "安全审计",
+          "逆向工程",
+          "二进制安全"
+        ],
+        "category": "安全技术"
+      },
+      {
+        "items": [
+          "Burp Suite",
+          "Metasploit",
+          "Nmap",
+          "Wireshark",
+          "IDA Pro",
+          "Ghidra",
+          "AWVS",
+          "Nessus"
+        ],
+        "category": "安全工具"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows Server",
+          "TCP/IP协议",
+          "网络架构"
+        ],
+        "category": "操作系统与网络"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "XGBoost",
+          "TensorFlow"
+        ],
+        "category": "数据分析与机器学习"
+      }
+    ],
+    "summary": "作为一名充满激情的网络安全工程师，我致力于通过前沿技术保护数字资产和系统安全。在网络安全领域，我具备扎实的理论基础和丰富的实践经验，尤其擅长Web渗透测试、安全审计、应急响应和安全防护体系的构建。我渴望将专业知识应用于实战，为企业构建坚不可摧的安全防线，推动业务在安全的环境中稳健发展。",
+    "education": [
+      {
+        "major": "网络空间安全",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>密码学、网络安全协议、操作系统安全、Web安全、二进制安全、数据结构与算法、机器学习</strong></li><li>研究方向：<strong>基于机器学习的恶意流量检测</strong>，深入研究了多种分类算法在网络异常检测中的应用，并在实验中取得了<strong>95%</strong>以上的检测精度。</li><li>荣获<strong>优秀研究生奖学金</strong>（2022-2023学年），排名专业前<strong>10%</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>计算机网络、操作系统、数据结构、算法设计与分析、数据库系统</strong></li><li>参与<strong>“智能交通系统信息安全”</strong>大学生创新项目，负责系统漏洞扫描与加固，发现并修复了<strong>3</strong>个高危漏洞。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "网络安全工程师（实习）",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与公司内部<strong>Web应用安全测试</strong>，利用<strong>Burp Suite、AWVS、Nessus</strong>等工具，发现并报告了<strong>20+</strong>个高中危漏洞，包括<strong>SQL注入、XSS、文件上传漏洞</strong>等。</li><li>协助进行<strong>渗透测试</strong>及<strong>红蓝对抗演练</strong>，模拟真实攻击场景，对内部系统进行安全评估，并输出详细安全报告，提出<strong>10+</strong>项加固建议。</li><li>参与<strong>安全事件应急响应</strong>，协助分析<strong>日志、流量数据</strong>，定位攻击源，并协助团队在<strong>2小时内</strong>完成紧急处置，有效降低了业务风险。</li><li>负责<strong>安全基线配置审计</strong>，对服务器、数据库等关键资产进行安全配置检查，确保符合内部安全规范，提升系统整体安全水位<strong>15%</strong>。</li><li>撰写并维护<strong>安全测试规范文档</strong>，提升团队测试效率<strong>8%</strong>。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的恶意流量检测系统",
+        "endDate": "2024-05",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统基于规则的检测方法对新型恶意流量识别能力不足的问题，提出并设计了基于机器学习的智能检测系统。</li><li><strong>个人角色：</strong>核心开发者，负责<strong>数据预处理、特征工程、模型选择与优化</strong>。</li><li><strong>技术栈：</strong>Python、Scikit-learn、Pandas、NumPy、Suricata、Zeek。</li><li><strong>项目成果：</strong><ul><li>构建了包含<strong>50余万条</strong>网络流量数据的分类数据集，并标注了<strong>5</strong>种主流恶意流量类型。</li><li>对比了<strong>SVM、随机森林、XGBoost</strong>等多种机器学习算法，最终选定<strong>XGBoost</strong>作为核心模型，并在测试集上实现了<strong>97%</strong>的检测准确率和<strong>96%</strong>的F1分数。</li><li>系统能够实时分析网络流量，识别潜在的DDoS、僵尸网络、勒索软件等攻击，将误报率降低了<strong>30%</strong>。</li><li>相关研究成果已提交至<strong>IEEE Transactions on Information Forensics and Security</strong>。</li></ul></li></ul>",
+        "organization": "上海交通大学（硕士毕业设计）"
+      },
+      {
+        "type": "project",
+        "title": "Web应用安全漏洞扫描工具（自研）",
+        "endDate": "2022-06",
+        "startDate": "2022-01",
+        "description": "<ul><li><strong>项目背景：</strong>为提升个人Web安全实践能力，并解决小型项目快速安全评估需求，独立开发了一款轻量级Web漏洞扫描工具。</li><li><strong>个人角色：</strong>独立设计与开发。</li><li><strong>技术栈：</strong>Python、Requests、BeautifulSoup。</li><li><strong>项目成果：</strong><ul><li>实现了对<strong>SQL注入、XSS、弱口令</strong>等常见Web漏洞的自动化检测功能。</li><li>通过多线程技术，将平均扫描时间缩短了<strong>25%</strong>。</li><li>采用模块化设计，方便后续扩展更多漏洞检测模块，已成功检测出<strong>3</strong>个开源Web应用程序的已知漏洞。</li><li>项目代码托管于GitHub，并获得了<strong>50+</strong>星。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "网络安全协会骨干成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>组织并参与<strong>Capture The Flag (CTF)</strong>竞赛，多次在校级和省级比赛中获得前<strong>三名</strong>，提升了团队的实战攻防能力。</li><li>负责<strong>定期分享网络安全前沿技术</strong>，内容涵盖最新漏洞分析、安全工具使用等，累计举办<strong>10+</strong>场技术沙龙，惠及<strong>200余名</strong>同学。</li><li>协助协会维护内部网络环境安全，通过部署<strong>入侵检测系统（IDS）</strong>，成功拦截了<strong>5</strong>次恶意扫描尝试。</li></ul>",
+        "organization": "上海交通大学网络安全协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "CISP (注册信息安全专业人员)",
+        "issuer": "中国信息安全测评中心",
+        "description": "国家级信息安全专业资质认证，证明具备从事信息安全领域工作的能力。"
+      },
+      {
+        "date": "2020-07",
+        "name": "CCNA (思科认证网络工程师)",
+        "issuer": "Cisco",
+        "description": "证明在网络基础知识、路由与交换、网络安全等方面具备扎实能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "2289",
+  "title": "985热门-律师助理简历模板（红圈所/精品所）",
+  "description": "本模板专为985高校法学毕业生及有志于进入红圈所、精品所的律师助理设计。模板结构严谨，突出专业素养和实践经验，排版简洁大气，符合法律行业专业性要求。助力你在众多候选人中脱颖而出，获得顶尖律所青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-985-remen-lvshi-zhuli-hongquansuo-jingpinsuo-preview.jpg",
+  "category": "热门",
+  "features": [
+    "专为法律行业优化，突出专业技能和案例经验",
+    "排版简洁严谨，符合红圈所/精品所审美",
+    "强调教育背景和实习经历，助力应届生求职",
+    "支持个性化内容定制，体现个人优势"
+  ],
+  "tags": [
+    "应届生简历",
+    "咨询行业",
+    "法学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "律师助理",
+  "experience": "应届生",
+  "industry": "咨询行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2289.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "国家统一法律职业资格证书（A类）",
+        "issuer": "中华人民共和国司法部",
+        "description": "通过国家统一法律职业资格考试，取得A类法律职业资格。"
+      },
+      {
+        "date": "2023-09",
+        "title": "优秀研究生奖学金",
+        "issuer": "复旦大学",
+        "description": "基于学业成绩和综合表现，连续两年获得此项荣誉。"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "中国政法大学",
+        "description": "本科期间连续三年获得，表彰在学业和综合表现上的突出成就。"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀毕业论文",
+        "issuer": "中国政法大学",
+        "description": "毕业论文《数字经济下个人信息保护的法律规制研究》获得优秀评价。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "法律检索",
+          "法律文书撰写",
+          "合同审阅",
+          "尽职调查",
+          "合规审查"
+        ],
+        "category": "法律专业技能"
+      },
+      {
+        "items": [
+          "威科先行",
+          "北大法宝",
+          "LexisNexis",
+          "Westlaw"
+        ],
+        "category": "法律数据库"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word, Excel, PowerPoint)",
+          "WPS Office",
+          "Outlook"
+        ],
+        "category": "办公软件"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英文（熟练）"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "逻辑分析",
+          "沟通协作",
+          "时间管理",
+          "细致严谨"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "法学硕士研究生，具备扎实的法学理论基础与严谨的法律逻辑思维。在红圈所实习期间，深度参与多项复杂诉讼与非诉项目，积累了丰富的法律研究、文书撰写及案件协调经验。熟练运用法律数据库，擅长信息搜集与分析，致力于成为一名专业且高效的律师助理，为团队提供强有力的支持。",
+    "education": [
+      {
+        "major": "民商法",
+        "degree": "法学硕士",
+        "school": "复旦大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：民法总论、合同法、物权法、公司法、证券法、知识产权法、国际经济法、诉讼法学等。</li><li>荣获<strong>“优秀研究生奖学金”</strong>，连续两年（2022-2023，2023-2024）。</li><li>参与<strong>“公司治理与股权激励”</strong>课题研究，撰写<strong>1.5万字</strong>研究报告。</li><li>通过国家统一法律职业资格考试（A类）。</li></ul>"
+      },
+      {
+        "major": "法学",
+        "degree": "法学学士",
+        "school": "中国政法大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：宪法学、刑法学、民法学、行政法学、经济法学、国际法学等。</li><li>连续三年获得<strong>“校级优秀学生奖学金”</strong>。</li><li>担任模拟法庭辩论队主力队员，多次在校级比赛中获奖，其中<strong>一次荣获最佳辩手</strong>。</li><li>毕业论文荣获<strong>“优秀毕业论文”</strong>称号，主题为<strong>“数字经济下个人信息保护的法律规制研究”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "律师助理实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与<strong>3个</strong>大型民商事诉讼案件和<strong>2个</strong>非诉并购项目，协助律师进行法律检索、证据整理与分析，完成法律意见书、起诉状、答辩状等法律文书初稿<strong>10余份</strong>。</li><li>协助团队进行尽职调查，审阅并整理合同、公司章程等法律文件<strong>超过200份</strong>，确保资料的准确性与完整性。</li><li>负责案件流程管理与档案归档，确保案件材料的及时更新与安全存储，将文件检索效率提升<strong>15%</strong>。</li><li>参与<strong>1次</strong>客户访谈与<strong>2次</strong>庭审旁听，了解案件实际进展，并撰写会议纪要与庭审记录，记录准确率达<strong>98%</strong>以上。</li><li>对<strong>“新公司法”</strong>修订内容进行专题研究，整理关键条款及影响分析报告，为团队内部培训提供资料支持。</li></ul>",
+        "organization": "君合律师事务所（上海分所）"
+      },
+      {
+        "type": "internship",
+        "title": "法务实习生",
+        "endDate": "2023-10",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助法务团队处理日常法律事务，包括合同审核、法律咨询回复等，累计审核各类商业合同<strong>50余份</strong>，识别并提示潜在法律风险<strong>10余项</strong>。</li><li>参与公司内部合规体系建设，协助更新公司法律法规库，并对新出台的<strong>“个人信息保护法”</strong>进行解读，提供合规建议。</li><li>协助收集整理与知识产权相关的证据材料，为<strong>2起</strong>知识产权侵权案件提供支持。</li><li>独立完成<strong>1份</strong>关于<strong>“互联网金融平台消费者权益保护”</strong>的法律研究报告，获得法务部门高度认可。</li></ul>",
+        "organization": "蚂蚁集团"
+      },
+      {
+        "type": "organization",
+        "title": "学术部部长",
+        "endDate": "2024-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>策划并成功组织<strong>5场</strong>大型学术讲座及<strong>3场</strong>模拟法庭比赛，平均每场活动吸引<strong>超过100名</strong>师生参与。</li><li>负责学术资源整合与共享，建立了法学院内部<strong>“法律文献共享平台”</strong>，提升了同学们的学习效率。</li><li>协调校内外资源，邀请<strong>3位</strong>知名法学专家进行主题分享，拓展了同学们的学术视野。</li><li>带领团队成员<strong>8人</strong>，有效提升了团队协作能力与活动执行力。</li></ul>",
+        "organization": "复旦大学法学院研究生会"
+      }
+    ],
+    "certificates": []
+  }
+}

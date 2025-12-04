@@ -1,0 +1,161 @@
+{
+  "id": "1404",
+  "title": "内容/产品岗精英简历模板：助您洞察用户，驱动业务增长",
+  "description": "本模板专为内容/产品岗求职者设计，突出用户洞察、产品规划、内容运营及数据分析能力。结构清晰，重点突出，助您快速吸引HR目光，展现您在产品生命周期管理和用户增长方面的卓越才能。适用于互联网、AIGC等快速发展行业。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-neirong-chanpin-gang-jingying-jianli-muban-preview.jpg",
+  "category": "产品/运营类",
+  "features": [
+    "专业模块，突出用户研究与需求分析能力",
+    "数据驱动，强调内容/产品数据洞察与优化成果",
+    "项目经验，详细展现从0到1的产品或内容孵化过程",
+    "技能专长，凸显市场分析、竞品分析、运营策略等核心技能",
+    "排版简洁，提升简历阅读效率与专业度"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "运营专员",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "内容/产品岗",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1404.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予学业成绩优异、综合素质突出的优秀学生，专业排名前<strong>5%</strong>。"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在校期间学业优秀、积极参与社会实践并取得突出成就的毕业生。"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛二等奖",
+        "issuer": "共青团中央、中国科协、教育部等",
+        "description": "参与“<strong>人工智能在新闻传播中的应用研究</strong>”项目，负责文献综述与数据分析部分。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "原型设计(Axure/Figma)",
+          "竞品分析",
+          "PRD撰写",
+          "数据分析"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "内容策划",
+          "文案撰写",
+          "热点追踪",
+          "社区运营",
+          "用户增长"
+        ],
+        "category": "内容运营"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "SPSS",
+          "用户行为分析",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨团队协作",
+          "Scrum",
+          "任务拆解",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英文（熟练）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "深耕内容与产品领域，具备扎实的用户洞察、数据分析及项目管理能力。擅长从0到1搭建内容体系，优化产品体验，驱动用户增长与业务价值。通过跨职能协作，成功实现多项产品迭代和内容创新，致力于打造用户喜爱且具有市场竞争力的产品。",
+    "education": [
+      {
+        "major": "新闻与传播学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>传播学理论</strong>、<strong>新媒体运营</strong>、<strong>用户研究方法</strong>、<strong>数据新闻</strong>、<strong>产品设计与创新</strong>等，奠定扎实理论基础。</li><li>参与多项科研项目，如“<strong>短视频内容生态与用户行为研究</strong>”，负责问卷设计、数据收集及报告撰写，熟练掌握<strong>SPSS</strong>等统计软件。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>，学习成绩<strong>专业前5%</strong>。</li></ul>"
+      },
+      {
+        "major": "中国语言文学",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习文学理论、语言学、新闻采编等专业知识，培养了出色的<strong>文字表达</strong>和<strong>逻辑思维</strong>能力。</li><li>担任校报编辑部记者，发表多篇深度报道，累计阅读量超过<strong>10万+</strong>。</li><li>通过<strong>国家计算机二级</strong>考试，熟悉办公软件应用。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "内容运营实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>抖音短视频平台</strong>的热点内容挖掘与运营，负责<strong>热点话题策划</strong>、<strong>内容审核</strong>与<strong>推荐机制优化</strong>，有效提升内容分发效率。</li><li>独立负责<strong>UGC内容激励活动</strong>的策划与执行，通过数据分析优化活动规则，促使活动参与用户数增长<strong>20%</strong>，优质内容产出提升<strong>15%</strong>。</li><li>协助团队进行<strong>用户行为数据分析</strong>，识别内容消费趋势，撰写<strong>数据分析报告3份</strong>，为产品迭代提供决策支持。</li><li>与产品、研发团队紧密协作，优化内容发布工具和数据后台，提升运营效率<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "产品助理实习生",
+        "endDate": "2022-12",
+        "startDate": "2022-07",
+        "description": "<ul><li>参与<strong>微信读书App</strong>的用户增长与体验优化项目，负责<strong>竞品分析</strong>、<strong>用户调研</strong>（访谈<strong>50+</strong>用户），输出<strong>用户需求文档（PRD）3份</strong>。</li><li>协助产品经理进行<strong>功能设计</strong>和<strong>原型绘制</strong>（使用<strong>Axure/Figma</strong>），参与新版本迭代的全链路测试，确保产品质量。</li><li>追踪并分析产品上线后的数据表现，如<strong>DAU、用户留存率</strong>等核心指标，发现问题并提出优化建议，推动新功能的用户转化率提升<strong>8%</strong>。</li><li>协调设计、开发团队沟通需求，确保项目按时交付，参与<strong>2个</strong>核心功能模块的上线。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "organization",
+        "title": "市场部部长",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各项活动的<strong>宣传策划与执行</strong>，组建并带领<strong>10人</strong>团队，成功举办<strong>5场</strong>大型校园活动。</li><li>主导“<strong>新生嘉年华</strong>”活动宣传，设计线上线下宣传物料，活动参与人数突破<strong>5000人</strong>，创历史新高。</li><li>拓展并维护<strong>10+</strong>校内外合作资源，为活动争取赞助总额超过<strong>5万元</strong>，有效提升学生会品牌影响力。</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "国家计算机二级（C语言）",
+        "issuer": "教育部考试中心",
+        "description": "掌握C语言编程基础，具备基本的计算机操作和程序设计能力。"
+      },
+      {
+        "date": "2018-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "具备扎实的英语听、说、读、写能力，分数<strong>580分</strong>。"
+      }
+    ]
+  }
+}

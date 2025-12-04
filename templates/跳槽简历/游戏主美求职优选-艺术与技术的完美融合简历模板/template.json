@@ -1,0 +1,143 @@
+{
+  "id": "1068",
+  "title": "游戏主美求职优选：艺术与技术的完美融合简历模板",
+  "description": "本模板专为资深游戏主美量身定制，突出您在艺术指导、团队管理和项目落地方面的卓越能力。版面设计兼顾视觉冲击力与信息层级，旨在全面展现您的美术功底、项目经验和领导才能，助您在竞争激烈的游戏行业中脱颖而出，赢得理想主美职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-youxi-zhumei-qiuzhi-youxuan-yishu-yu-jishu-wanmei-ronghe-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出作品集链接与关键项目成果",
+    "强调艺术风格指导与团队管理经验",
+    "优化美术技术栈与工具熟练度展示",
+    "预留个人宣言区域，彰显艺术理念"
+  ],
+  "tags": [
+    "设计师简历",
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "游戏主美",
+  "experience": "5年以上",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1068.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀项目负责人",
+        "issuer": "幻世互动网络科技有限公司",
+        "description": "表彰在《星河战纪》项目中作为主美的杰出贡献，成功带领团队实现产品上线和商业化成功。"
+      },
+      {
+        "date": "2017-03",
+        "title": "年度最佳美术设计奖",
+        "issuer": "光影互娱有限公司",
+        "description": "在《剑侠情缘手游》项目中，因其卓越的角色原画设计和对整体美术风格的贡献而获得此奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Photoshop",
+          "Painter",
+          "ZBrush",
+          "Substance Painter",
+          "Maya",
+          "3ds Max",
+          "Blender"
+        ],
+        "category": "美术设计软件"
+      },
+      {
+        "items": [
+          "美术团队管理",
+          "项目管理",
+          "流程优化",
+          "风格把控",
+          "资源管理"
+        ],
+        "category": "美术管理与流程"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "PBR渲染",
+          "Shader开发",
+          "性能优化"
+        ],
+        "category": "游戏引擎与技术"
+      },
+      {
+        "items": [
+          "角色设计",
+          "场景概念",
+          "UI/UX设计",
+          "动画分镜",
+          "材质绘制"
+        ],
+        "category": "美术专业技能"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "团队协作",
+          "需求理解",
+          "问题解决",
+          "美术指导"
+        ],
+        "category": "沟通与协作"
+      }
+    ],
+    "summary": "资深游戏美术主美，拥有超过8年游戏行业美术设计与团队管理经验，精通多种美术风格与制作流程，擅长从0到1搭建美术团队并指导项目成功上线。在角色、场景、UI设计及美术资源优化方面成果显著，致力于通过卓越的视觉表现力提升游戏品质和用户体验。对游戏美术前沿技术和行业趋势有深刻理解，具备出色的跨部门沟通和问题解决能力。",
+    "education": [
+      {
+        "major": "动画与数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2014-06",
+        "startDate": "2010-09",
+        "description": "<ul><li>主修数字绘画、三维建模、动画原理、游戏艺术设计等课程，打下坚实的美术理论与实践基础。</li><li>参与多个校级数字媒体艺术项目，负责角色设计与场景搭建，获得优秀项目奖。</li><li>毕业设计《古风奇谭》获得学院优秀毕业作品，并在校内艺术展展出。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "游戏主美",
+        "endDate": "2024-05",
+        "startDate": "2018-09",
+        "description": "<ul><li>负责公司核心手游产品《星河战纪》的美术风格确立与视觉表现，带领<strong>15人</strong>美术团队，从概念设计到最终上线全程把控，确保美术质量与项目进度。</li><li>主导制定美术规范和流程，引入PBR渲染技术，使游戏画面表现力提升<strong>25%</strong>，获得玩家一致好评。</li><li>优化美术资产制作流程，通过资源复用和LOD策略，使游戏包体大小减少<strong>18%</strong>，加载速度提升<strong>12%</strong>。</li><li>成功孵化并上线<strong>2款</strong>中重度RPG手游，其中《星河战纪》在上线首月获得App Store推荐，并实现月流水破<strong>5000万</strong>的业绩。</li><li>负责美术团队的招聘、培训与绩效管理，培养出<strong>3名</strong>资深美术组长，团队凝聚力与效率显著提升。</li><li>与策划、程序团队紧密协作，解决美术实现中的技术难题，确保游戏表现与玩法完美结合。</li></ul>",
+        "organization": "幻世互动网络科技有限公司"
+      },
+      {
+        "type": "work",
+        "title": "高级游戏原画师",
+        "endDate": "2018-08",
+        "startDate": "2014-07",
+        "description": "<ul><li>参与多款手游和页游项目的角色、场景、UI原画设计与制作，覆盖写实、Q版等多种风格。</li><li>负责《剑侠情缘手游》核心角色的概念设计与精修，其中<strong>3个</strong>角色被评为最受欢迎角色。</li><li>协助主美进行美术风格探索和设计，为项目提供创新性的视觉解决方案。</li><li>独立完成<strong>50+</strong>游戏宣传图和CG分镜绘制，有效提升产品市场吸引力，助力市场推广活动转化率提升<strong>10%</strong>。</li><li>积极参与团队内部美术经验分享与技术交流，帮助新入职的初级原画师快速成长。</li></ul>",
+        "organization": "光影互娱有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-06",
+        "name": "游戏美术高级研修班",
+        "issuer": "腾讯游戏学院",
+        "description": "深入学习次世代游戏美术制作流程、PBR材质表现、ZBrush高模雕刻与拓扑、Substance Painter材质绘制等前沿技术。"
+      },
+      {
+        "date": "2015-11",
+        "name": "Adobe Certified Expert - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明在Adobe Photoshop软件应用方面达到专家级水平。"
+      }
+    ]
+  }
+}

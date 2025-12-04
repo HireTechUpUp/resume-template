@@ -1,0 +1,134 @@
+{
+  "id": "391",
+  "title": "专业会计助理简历模板：快速提升求职竞争力",
+  "description": "本会计助理简历模板专为财务领域求职者设计，突出会计专业技能、财务软件应用能力和细致严谨的工作态度。模板排版清晰，重点突出，帮助您有效展示教育背景、实习经验和核心能力，助力快速获得面试机会。适用于应届毕业生、初级会计人员及希望转行会计助理的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-kuaiji-zhuli-jianli-muban-tisheng-jingzhengli-preview.jpg",
+  "category": "财务类",
+  "features": [
+    "突出财务专业技能与软件应用",
+    "清晰的教育背景与实习经验展示",
+    "强调细致严谨的工作态度",
+    "针对会计助理职位优化内容结构",
+    "支持个性化内容定制"
+  ],
+  "tags": [
+    "应届生简历",
+    "金融行业",
+    "制造业",
+    "财务会计",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "会计助理",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/391.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "优秀学生奖学金",
+        "issuer": "上海财经大学",
+        "description": "奖励学业成绩优异，综合表现突出的学生。"
+      },
+      {
+        "date": "2021-09",
+        "title": "三好学生",
+        "issuer": "上海财经大学",
+        "description": "表彰在思想、学习、身体方面全面发展的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 135-1234-5678",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "金蝶K3",
+          "用友U8",
+          "SAP FICO"
+        ],
+        "category": "财务软件"
+      },
+      {
+        "items": [
+          "Microsoft Excel (高级)",
+          "PowerPoint",
+          "Word",
+          "财务建模"
+        ],
+        "category": "数据分析与办公"
+      },
+      {
+        "items": [
+          "财务会计",
+          "成本管理",
+          "税务处理",
+          "内部控制"
+        ],
+        "category": "会计专业知识"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (CET-6)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名积极主动、细致严谨的会计助理，我精通财务软件操作，具备扎实的会计基础知识和数据分析能力。在实习期间，我协助处理日常账务、报表编制工作，并优化了数据录入流程，展现出卓越的学习能力和解决问题的潜力。我渴望将专业知识应用于实际，在贵公司贡献价值，实现个人职业发展。",
+    "education": [
+      {
+        "major": "会计学",
+        "degree": "学士",
+        "school": "上海财经大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：财务会计、成本会计、管理会计、审计学、税法、经济法、财务管理等核心课程。</li><li>在校期间积极参与各类财务竞赛和学术研讨，深入学习会计理论与实务。</li><li>获得<strong>“优秀学生奖学金”</strong>，并多次被评为<strong>“三好学生”</strong>，综合成绩排名专业前<strong>10%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "会计助理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助会计师完成日常<strong>凭证审核与录入</strong>工作，确保数据准确无误，处理量提升<strong>15%</strong>。</li><li>参与月度、季度<strong>财务报表</strong>（资产负债表、利润表）的初步编制，核对数据并与<strong>上期数据进行对比分析</strong>。</li><li>负责<strong>银行对账单</strong>的核对与调整，及时发现并解决差异，提高对账效率<strong>20%</strong>。</li><li>协助整理和归档财务凭证、账簿及报表，确保资料完整性和可追溯性。</li><li>熟练运用<strong>金蝶</strong>、<strong>用友</strong>等财务软件进行日常操作，并协助维护财务系统数据。</li><li>参与部门内部财务流程优化讨论，提出<strong>3项</strong>关于票据管理和费用报销的改进建议，其中<strong>1项</strong>被采纳。</li></ul>",
+        "organization": "普华永道（中国）"
+      },
+      {
+        "type": "project",
+        "title": "企业财务分析模拟项目",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>基于某上市公司公开财务数据，运用<strong>Excel</strong>和<strong>财务模型</strong>进行<strong>盈利能力、偿债能力、营运能力</strong>等多维度分析。</li><li>独立完成财务报告撰写，提出<strong>3条</strong>针对性的财务建议，获得课程<strong>A等级</strong>评价。</li><li>通过此项目，加深了对财务报表分析的理解，提升了数据分析与报告撰写能力。</li></ul>",
+        "organization": "上海财经大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "财务部干事",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各项活动的<strong>预算编制与费用报销</strong>审核，确保资金使用合规透明。</li><li>定期对学生会财务收支进行汇总，编制<strong>财务简报</strong>，协助部长进行财务管理。</li><li>成功组织<strong>2次</strong>财务知识普及讲座，提升了学生会成员的财务管理意识。</li></ul>",
+        "organization": "学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "会计从业资格证",
+        "issuer": "财政部",
+        "description": "证明具备从事会计工作的基本能力和专业知识。"
+      },
+      {
+        "date": "2022-06",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "取得<strong>550分</strong>，具备良好的英语阅读、写作和听力能力。"
+      }
+    ]
+  }
+}

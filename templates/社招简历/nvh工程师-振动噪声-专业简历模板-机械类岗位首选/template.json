@@ -1,0 +1,168 @@
+{
+  "id": "2712",
+  "title": "NVH工程师（振动噪声）专业简历模板 - 机械类岗位首选",
+  "description": "本模板专为NVH工程师（振动噪声）量身定制，深度契合机械类岗位招聘需求。模板布局专业、内容结构清晰，突出您在振动噪声分析、测试、优化等方面的核心技能与项目经验。适用于汽车、航空航天、重工等制造业领域的NVH工程师求职者，助您在众多简历中脱颖而出，直击HR关注点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-nvh-gongchengshi-zhendong-zaosheng-jianli-muban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "突出振动噪声核心技能与项目经验",
+    "专业机械类岗位术语优化",
+    "清晰的项目成果展示模块",
+    "适应不同经验级别求职者"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "NVH工程师",
+  "experience": "未指定",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2712.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "清华大学优秀硕士毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业和科研方面取得的突出成就"
+      },
+      {
+        "date": "2022-09",
+        "title": "清华大学一等奖学金",
+        "issuer": "清华大学",
+        "description": "基于学业成绩和综合表现评定"
+      },
+      {
+        "date": "2020-09",
+        "title": "上海交通大学优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生工作中的领导力和贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ANSYS Workbench",
+          "ABAQUS",
+          "LMS Test.Lab",
+          "HyperMesh",
+          "MSC.Adams"
+        ],
+        "category": "NVH仿真与测试"
+      },
+      {
+        "items": [
+          "模态分析",
+          "谐响应分析",
+          "瞬态动力学",
+          "传递路径分析",
+          "声学类比"
+        ],
+        "category": "振动噪声分析"
+      },
+      {
+        "items": [
+          "MATLAB",
+          "Python",
+          "OriginLab",
+          "数据可视化"
+        ],
+        "category": "编程与数据处理"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "机械原理",
+          "材料力学"
+        ],
+        "category": "机械设计与制造"
+      },
+      {
+        "items": [
+          "团队协作",
+          "问题解决",
+          "报告撰写",
+          "跨部门沟通"
+        ],
+        "category": "项目管理与沟通"
+      }
+    ],
+    "summary": "资深NVH工程师，在振动噪声控制领域拥有深厚理论基础和丰富实践经验。精通多款仿真分析软件，擅长问题诊断、解决方案设计与验证，成功应用于多个汽车及机械设备项目，有效提升产品性能与用户体验。致力于通过创新技术解决复杂NVH挑战，为企业创造卓越价值。",
+    "education": [
+      {
+        "major": "机械工程（振动、噪声与冲击）",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：振动理论、噪声控制工程、有限元分析、模态分析、信号处理、固体力学、传热学、流体力学。</li><li>研究方向：复杂结构振动噪声产生机理与传递路径分析、主动/被动噪声控制技术。</li><li>获得<strong>“优秀硕士毕业生”</strong>称号，并荣获<strong>一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "机械工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：理论力学、材料力学、机械设计、机械原理、控制工程基础。</li><li>参与<strong>“大学生创新实践项目”</strong>，负责小型机械臂的结构优化与振动抑制研究。</li><li>获得<strong>“优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "NVH工程实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与新车型<strong>NVH性能开发与优化</strong>，协助工程师进行<strong>整车噪声源识别</strong>与<strong>传递路径分析</strong>。</li><li>使用LMS Test.Lab、ANSYS等软件进行<strong>模态分析</strong>与<strong>振动测试数据处理</strong>，识别并定位<strong>3个</strong>主要振动噪声源。</li><li>协助完成<strong>隔音降噪材料</strong>的选型与测试，有效降低车内怠速噪声<strong>3dB(A)</strong>，提升用户驾驶舒适度。</li><li>参与<strong>NVH测试台架</strong>的搭建与校准，确保测试数据的准确性与可靠性。</li><li>优化测试流程，将单次测试准备时间缩短了<strong>15%</strong>。</li></ul>",
+        "organization": "上汽通用汽车有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于有限元方法的齿轮箱振动噪声分析与优化",
+        "endDate": "2024-06",
+        "startDate": "2023-09",
+        "description": "<ul><li>负责<strong>齿轮箱系统的多体动力学建模</strong>与<strong>振动噪声仿真分析</strong>。</li><li>利用<strong>ANSYS Workbench</strong>和<strong>ABAQUS</strong>进行<strong>模态分析</strong>、<strong>谐响应分析</strong>和<strong>瞬态动力学分析</strong>，准确预测齿轮啮合引起的振动响应。</li><li>通过优化齿轮修形参数和箱体结构，成功将特定频率下的振动幅值降低了<strong>20%</strong>，噪声辐射降低了<strong>5dB(A)</strong>。</li><li>实验验证结果与仿真预测高度吻合，为齿轮箱的低噪声设计提供了<strong>理论依据和实践指导</strong>。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      },
+      {
+        "type": "project",
+        "title": "风力发电机叶片气动噪声抑制研究",
+        "endDate": "2023-02",
+        "startDate": "2022-03",
+        "description": "<ul><li>参与风力发电机叶片<strong>气动噪声源识别与数值模拟</strong>，研究不同叶片几何参数对噪声特性的影响。</li><li>运用<strong>Lattice Boltzmann方法</strong>进行流场仿真，结合<strong>声学类比理论</strong>预测叶片噪声辐射。</li><li>提出并验证了<strong>2种</strong>新型叶片锯齿边缘设计，有效降低叶片旋转噪声<strong>4-7dB(A)</strong>，提升了风电场的环境友好性。</li><li>项目成果发表于<strong>EI检索期刊</strong>，为风力发电机的低噪声设计提供了创新思路。</li></ul>",
+        "organization": "清华大学（科研项目）"
+      },
+      {
+        "type": "organization",
+        "title": "机械工程学院学生会学术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>组织策划并成功举办<strong>5场</strong>学术讲座和<strong>2次</strong>科技竞赛，累计吸引<strong>500余名</strong>学生参与。</li><li>负责协调校内外资源，邀请<strong>3位</strong>知名行业专家进行分享，拓宽学生学术视野。</li><li>提升部门活动组织效率<strong>20%</strong>，增强了学生会的凝聚力与影响力。</li></ul>",
+        "organization": "清华大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "国家计算机等级考试三级（数据库技术）",
+        "issuer": "教育部考试中心",
+        "description": "具备数据库应用系统开发和维护能力"
+      },
+      {
+        "date": "2019-06",
+        "name": "大学英语六级",
+        "issuer": "教育部考试中心",
+        "description": "具备熟练的英语阅读、听力、写作能力"
+      }
+    ]
+  }
+}

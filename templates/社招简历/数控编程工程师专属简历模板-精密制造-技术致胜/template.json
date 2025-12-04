@@ -1,0 +1,144 @@
+{
+  "id": "361",
+  "title": "数控编程工程师专属简历模板：精密制造，技术致胜",
+  "description": "此简历模板专为数控编程工程师精心设计，突出其在精密机械加工、CAD/CAM软件应用、G代码/M代码编程、设备调试与维护等方面的专业技能和项目经验。模板结构清晰，重点突出，有助于求职者快速展示其技术实力和解决问题的能力，适用于寻求制造业、机械工程领域相关职位的数控编程专业人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-shukong-biancheng-gongchengshi-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出专业技能，强化编程与操作经验",
+    "优化项目经验展示，体现解决问题能力",
+    "简洁明了的布局，提升可读性",
+    "适应不同经验水平的数控编程人才",
+    "强调安全意识与质量控制"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "1-3年经验",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "数控编程",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/361.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司年度优秀员工",
+        "issuer": "上海精密机械制造有限公司",
+        "description": "表彰在数控编程和工艺优化方面做出的突出贡献"
+      },
+      {
+        "date": "2019-05",
+        "title": "上海市大学生机械创新设计大赛二等奖",
+        "issuer": "上海市教育委员会",
+        "description": "团队合作完成的“智能分拣机器人”项目获得殊荣"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@upresume.com",
+      "phone": "+86 138-xxxx-xxxx",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "UG/NX",
+          "Mastercam",
+          "Powermill",
+          "HyperMill"
+        ],
+        "category": "数控编程软件"
+      },
+      {
+        "items": [
+          "多轴铣削",
+          "车削",
+          "车铣复合",
+          "G代码/M代码"
+        ],
+        "category": "数控机床操作与调试"
+      },
+      {
+        "items": [
+          "切削参数优化",
+          "刀具选型",
+          "夹具设计",
+          "公差分析"
+        ],
+        "category": "工艺优化与分析"
+      },
+      {
+        "items": [
+          "ISO 9001",
+          "质量管理体系",
+          "工业安全规范"
+        ],
+        "category": "专业标准与规范"
+      },
+      {
+        "items": [
+          "CAD/CAM",
+          "CIM",
+          "工业自动化"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深数控编程工程师，拥有X年工业制造领域经验，精通多轴数控机床操作与编程，熟练运用UG/NX、Mastercam等主流CAM软件。专注于复杂零件的精密加工工艺优化，通过精细化编程与创新策略，有效提升生产效率达<strong>15%</strong>，降低废品率<strong>10%</strong>。致力于利用先进制造技术推动生产力发展。",
+    "education": [
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修机械原理、机械设计、材料力学、工程材料、数控技术等核心课程。</li><li>在校期间积极参与各类机械设计与制造竞赛，获得<strong>“机械创新设计大赛”</strong>二等奖。</li><li>掌握扎实的机械理论基础和数控加工原理，为后续职业发展奠定坚实基础。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "数控编程工程师",
+        "endDate": "2024-07",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责航空航天、汽车零部件等复杂精密零件的<strong>数控加工工艺设计与编程</strong>工作，熟练运用<strong>UG/NX</strong>、<strong>Mastercam</strong>进行多轴（三轴、五轴）铣削、车削、车铣复合编程。</li><li>主导优化<strong>某新型发动机叶片</strong>的五轴加工路径，通过参数化编程与刀具路径优化，将单件加工时间缩短<strong>15%</strong>，同时保证表面粗糙度达到Ra <strong>0.8</strong>微米，年节约成本约<strong>50万元</strong>。</li><li>独立解决多项复杂工件的<strong>夹具设计与装夹方案</strong>难题，确保加工精度和效率，将首次加工合格率提升<strong>8%</strong>。</li><li>参与新产品试制阶段的工艺验证与改进，针对加工过程中出现的尺寸偏差、形位公差不符等问题，提出并实施改进方案，使产品良品率从<strong>92%</strong>提升至<strong>98%</strong>。</li><li>负责<strong>G代码调试</strong>与机床操作指导，确保程序在实际加工中的稳定性和高效性，减少<strong>10%</strong>的机床空转时间。</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      },
+      {
+        "type": "project",
+        "title": "高精度模具型腔五轴加工工艺研究项目",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>为提升复杂模具型腔的加工精度与效率，公司启动了高精度五轴加工工艺研究项目。</li><li><strong>个人角色：</strong>核心数控编程工程师，负责五轴加工路径的策略选择、刀具库优化与后处理开发。</li><li><strong>项目执行：</strong><ul><li>深入研究<strong>五轴联动加工原理</strong>与误差补偿技术，针对自由曲面型腔，采用多段插补与分层精加工策略。</li><li>利用<strong>UG/NX CAM</strong>模块进行仿真验证，通过切削力分析与残余应力预测，优化刀具轨迹，减少<strong>20%</strong>的刀具磨损。</li><li>开发并优化定制化的<strong>后置处理器</strong>，确保编程数据与机床控制系统的高度兼容性，减少<strong>30%</strong>的调试时间。</li></ul></li><li><strong>项目成果：</strong>成功实现高精度模具型腔的一次性加工成型，表面粗糙度达到Ra <strong>0.4</strong>微米，加工周期缩短<strong>25%</strong>，为公司产品线拓展提供了关键技术支持。</li></ul>",
+        "organization": "公司内部研发项目"
+      },
+      {
+        "type": "project",
+        "title": "自动化生产线刀具管理与优化系统开发",
+        "endDate": "2022-02",
+        "startDate": "2021-08",
+        "description": "<ul><li><strong>项目背景：</strong>针对自动化生产线刀具磨损快、更换频繁导致停机时间长的问题，旨在开发一套智能刀具管理系统。</li><li><strong>个人角色：</strong>数控编程与工艺优化负责人，负责刀具寿命预测模型的数据采集与算法验证。</li><li><strong>项目执行：</strong><ul><li>与数据分析团队协作，采集并分析数控机床的切削参数、刀具磨损数据，建立基于机器学习的<strong>刀具寿命预测模型</strong>。</li><li>根据预测结果，优化刀具更换策略，从固定周期更换转变为按需更换，减少不必要的停机。</li><li>设计并实施了<strong>刀具磨损补偿</strong>的数控程序段，在刀具磨损达到阈值时自动调整加工路径，确保加工精度。</li></ul></li><li><strong>项目成果：</strong>成功将自动化生产线的刀具更换频率降低<strong>18%</strong>，平均停机时间减少<strong>10%</strong>，显著提升了设备稼动率和整体生产效率。</li></ul>",
+        "organization": "公司内部创新项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-09",
+        "name": "国家职业资格证书-数控程序员（高级）",
+        "issuer": "人力资源和社会保障部",
+        "description": "证明具备高级数控编程和操作能力"
+      },
+      {
+        "date": "2020-11",
+        "name": "UG/NX CAM高级应用工程师认证",
+        "issuer": "西门子工业软件",
+        "description": "熟练掌握UG/NX软件的高级CAM功能及应用"
+      }
+    ]
+  }
+}

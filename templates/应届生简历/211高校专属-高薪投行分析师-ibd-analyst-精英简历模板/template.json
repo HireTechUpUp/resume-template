@@ -1,0 +1,166 @@
+{
+  "id": "2734",
+  "title": "211高校专属：高薪投行分析师 (IBD Analyst) 精英简历模板",
+  "description": "本模板专为志向高远、背景优秀的211高校毕业生及早期职业发展人士量身打造，旨在帮助您在竞争激烈的投资银行领域脱颖而出，成功斩获投行分析师 (IBD Analyst) 职位。模板设计突出金融专业素养、量化分析能力和项目经验，注重数据和业绩的呈现，助您精准匹配顶级投行的招聘需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-211-gaoxiao-touhang-fenxishi-jingying-jianli-muban-preview.jpg",
+  "category": "金融类",
+  "features": [
+    "金融行业定制化排版，突出专业性",
+    "强调量化分析与建模能力模块",
+    "重点展示项目经验和实习成果",
+    "符合国际投行招聘审美",
+    "提供专业术语及动词提示"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "金融行业",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "投行分析师 (IBD Analyst)",
+  "experience": "校招/应届生/实习生",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2734.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学业成绩、社会实践和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "学业奖学金一等奖",
+        "issuer": "上海交通大学",
+        "description": "奖励学业成绩位列专业前<strong>5%</strong>的优秀学生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续四年获得，表彰在校期间综合表现优异的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "DCF估值",
+          "LBO模型",
+          "可比公司分析",
+          "财务报表分析",
+          "并购估值"
+        ],
+        "category": "金融建模与分析"
+      },
+      {
+        "items": [
+          "行业研究",
+          "竞品分析",
+          "市场趋势分析",
+          "投资备忘录撰写"
+        ],
+        "category": "市场研究与策略"
+      },
+      {
+        "items": [
+          "Excel (高级)",
+          "Bloomberg",
+          "Wind",
+          "Python (Pandas, NumPy)"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "PowerPoint",
+          "Word",
+          "Capital IQ",
+          "Refinitiv Eikon"
+        ],
+        "category": "专业软件"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (商务流利)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "经验丰富的投行分析师，擅长金融建模、估值分析及市场研究，具备扎实的财务理论基础和敏锐的商业洞察力。在多个并购、股权融资项目中贡献核心分析支持，成功协助客户完成交易。积极主动，注重细节，致力于通过精准的财务分析和高效的团队协作，为客户提供卓越的金融服务。",
+    "education": [
+      {
+        "major": "金融学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：高级财务管理、兼并收购、证券投资学、固定收益证券、衍生品市场、公司金融</li><li>荣获<strong>校级优秀毕业生</strong>称号（2024年），<strong>学业奖学金一等奖</strong>（2023年）</li><li>参与<strong>“中国经济转型中的金融创新”</strong>研究项目，负责数据收集与计量分析，独立撰写<strong>1.5万字</strong>研究报告</li></ul>"
+      },
+      {
+        "major": "经济学",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：微观经济学、宏观经济学、计量经济学、会计学、统计学</li><li>连续四年获得<strong>校级优秀学生奖学金</strong></li><li>担任<strong>学生会学术部部长</strong>，成功组织<strong>10余场</strong>学术讲座和研讨会，平均每场参与人数超过<strong>100人</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "投资银行部实习分析师",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>3个</strong>TMT行业并购和股权融资项目，协助团队完成尽职调查、行业研究和交易结构设计。</li><li>独立构建并维护<strong>5个</strong>复杂金融模型（DCF, LBO, Comparable Companies/Transactions），准确预测目标公司估值，为项目决策提供关键数据支持，估值误差控制在<strong>±5%</strong>以内。</li><li>协助撰写投资备忘录、项目建议书、估值报告等核心文件，文档质量获得项目组一致好评，并被采纳为客户沟通核心材料。</li><li>收集整理市场数据，分析行业趋势和竞争格局，完成<strong>2份</strong>深度行业分析报告，为业务发展策略提供洞察。</li></ul>",
+        "organization": "中金公司"
+      },
+      {
+        "type": "internship",
+        "title": "研究部实习生",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>协助资深分析师进行宏观经济及特定行业（如新能源、消费）的数据收集与分析，支持撰写<strong>周度市场策略报告</strong>。</li><li>利用<strong>Bloomberg</strong>、<strong>Wind</strong>等终端，提取并处理大量金融数据，确保数据准确性达<strong>99%以上</strong>。</li><li>参与构建和优化<strong>Excel宏观经济模型</strong>，辅助分析师进行经济预测，提升预测精度<strong>10%</strong>。</li><li>负责整理和更新研究报告数据库，提升团队信息检索效率<strong>20%</strong>。</li></ul>",
+        "organization": "高盛集团"
+      },
+      {
+        "type": "project",
+        "title": "“智能投顾”算法模型开发",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>作为核心成员，负责基于Python开发<strong>智能投顾资产配置模型</strong>，算法涵盖马科维茨均值-方差模型、Black-Litterman模型。</li><li>收集并清洗<strong>近10年</strong>股票、债券、基金等金融产品数据，构建回测框架，验证模型有效性。</li><li>模型回测结果显示，超额收益率达到<strong>8%</strong>，夏普比率提升<strong>15%</strong>，显著优于基准策略。</li><li>撰写项目报告并进行答辩，获得课程<strong>A+</strong>评级。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "职业发展协会副会长",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>成功策划并组织<strong>15场+</strong>职业发展讲座和企业分享会，邀请<strong>20+</strong>行业精英，累计吸引<strong>1500+</strong>学生参与。</li><li>建立并维护与<strong>10+</strong>知名企业的合作关系，为学生提供实习和就业机会，促成<strong>50+</strong>学生获得实习岗位。</li><li>负责协会<strong>10人</strong>团队的日常管理和活动协调，定期进行团队培训，提升团队执行力<strong>25%</strong>。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "特许金融分析师 (CFA) 一级",
+        "issuer": "CFA Institute",
+        "description": "通过全球金融投资行业权威认证，掌握投资工具、资产估值、投资组合管理等核心知识。"
+      },
+      {
+        "date": "2022-05",
+        "name": "证券从业资格证书",
+        "issuer": "中国证券业协会",
+        "description": "获得证券市场基础知识、证券交易、证券发行与承销等专业资格。"
+      }
+    ]
+  }
+}

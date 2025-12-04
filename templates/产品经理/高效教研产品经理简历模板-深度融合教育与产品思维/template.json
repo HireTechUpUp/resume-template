@@ -1,0 +1,156 @@
+{
+  "id": "2168",
+  "title": "高效教研产品经理简历模板：深度融合教育与产品思维",
+  "description": "本教研产品经理简历模板专为深耕教育领域，同时具备卓越产品规划与执行能力的专业人士设计。模板突出教育产品研发、课程体系设计、用户需求分析及项目管理经验，助力您在教育科技、在线教育等行业中脱颖而出。结构清晰，内容专业，助您精准传达核心竞争力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-jiaoyan-chanpin-jingli-gaoxiao-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出教育产品研发与教研经验",
+    "强调用户研究与需求分析能力",
+    "展示项目管理与跨部门协作成果",
+    "优化教育行业术语表达",
+    "适应在线教育、教育科技等细分领域"
+  ],
+  "tags": [
+    "产品经理",
+    "教育行业",
+    "产品经理简历"
+  ],
+  "primaryTag": "产品经理",
+  "position": "教研产品经理",
+  "experience": "不限",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2168.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "北京师范大学",
+        "description": "授予在校期间表现突出、学业成绩优异的毕业生。"
+      },
+      {
+        "date": "2017-09",
+        "title": "校级奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得校级奖学金，表彰学业优秀和综合表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "产品路线图",
+          "数据驱动"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "教学系统设计",
+          "学习科学",
+          "教育测量",
+          "AI教育应用",
+          "内容管理系统"
+        ],
+        "category": "教育技术"
+      },
+      {
+        "items": [
+          "SQL",
+          "Google Analytics",
+          "A/B测试",
+          "用户行为分析",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "跨部门协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "XMind",
+          "Visio"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "资深教研产品经理，专注于教育科技领域的产品创新与用户体验优化。精通K12及成人教育产品设计与全生命周期管理，擅长将教育学理论与前沿技术相结合，通过数据驱动实现产品价值最大化。具备优秀的跨部门协作和项目管理能力，致力于打造高效、智能、用户满意的教研产品。",
+    "education": [
+      {
+        "major": "教育技术学",
+        "degree": "硕士",
+        "school": "北京师范大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：教育技术原理、教学系统设计、学习科学、教育测量与评价、数据分析与可视化。</li><li>参与多项教育信息化课题研究，熟悉国内外教育技术发展趋势。</li><li>发表学术论文<strong>1篇</strong>，参与国家级科研项目<strong>1项</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、数据库原理、软件工程。</li><li>连续<strong>三年</strong>获得校级奖学金，积极参与各类编程竞赛。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级教研产品经理",
+        "endDate": "2024-05",
+        "startDate": "2023-01",
+        "description": "<ul><li>负责K12在线教育平台教研产品线规划与设计，主导<strong>AI智能批改</strong>和<strong>自适应学习路径</strong>功能迭代。</li><li>通过用户调研、竞品分析及数据洞察，优化课程内容生产与审核流程，将教研效率提升<strong>20%</strong>。</li><li>协同技术、教研团队，完成<strong>3个</strong>核心教研工具的产品落地，赋能教师高效备课与个性化教学，用户满意度提升<strong>15%</strong>。</li><li>引入<strong>A/B测试</strong>机制，对新功能进行科学验证，使核心功能用户留存率提升<strong>10%</strong>。</li></ul>",
+        "organization": "学而思网校"
+      },
+      {
+        "type": "work",
+        "title": "教研产品经理",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责成人英语学习平台<strong>核心课程内容模块</strong>的产品设计与功能优化，包括词汇学习、语法精讲、听力口语练习等。</li><li>深入分析用户学习行为数据，发现并解决学习痛点，推动产品改版，用户学习时长平均增加<strong>15分钟/天</strong>。</li><li>参与构建和完善教研内容管理系统（CMS），提高内容更新与发布效率<strong>25%</strong>。</li><li>组织并推动跨部门协作，确保产品需求准确传达，成功上线<strong>5个</strong>大型功能模块。</li></ul>",
+        "organization": "新东方在线"
+      },
+      {
+        "type": "project",
+        "title": "智能学习路径推荐系统",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>背景：针对传统教育模式中学习路径单一、个性化不足的问题，设计并开发一套基于用户学习数据和知识图谱的智能学习路径推荐系统。</li><li>个人角色：核心产品设计与原型开发。</li><li>项目执行：收集并分析用户学习行为数据，构建知识点关联图谱；设计基于机器学习算法的推荐模型，实现个性化内容推荐；完成系统原型开发与用户测试。</li><li>项目成果：系统可根据用户学习进度和掌握情况，动态调整学习内容和难度，提升学习效率约<strong>20%</strong>；获得<strong>“创新教育应用”</strong>竞赛二等奖。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "产品经理国际资格认证(NPDP)",
+        "issuer": "产品开发与管理协会(PDMA)",
+        "description": "证明在产品创新、开发和管理方面的专业能力。"
+      },
+      {
+        "date": "2021-05",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "项目管理协会(PMI)",
+        "description": "证明在项目启动、规划、执行、监控和收尾方面的专业知识和技能。"
+      }
+    ]
+  }
+}

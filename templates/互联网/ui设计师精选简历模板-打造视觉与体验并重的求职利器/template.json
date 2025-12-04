@@ -1,0 +1,156 @@
+{
+  "id": "376",
+  "title": "UI设计师精选简历模板：打造视觉与体验并重的求职利器",
+  "description": "此UI设计师简历模板专为追求视觉美感与用户体验的UI设计师量身定制。模板布局清晰，排版专业，能够有效突出设计师的作品集链接、项目经验、设计技能和设计理念。色彩搭配考究，细节处理精致，旨在帮助UI设计师在众多求职者中脱颖而出，迅速抓住HR的眼球，展现其专业素养和创意才能。适用于各类互联网、科技、设计公司UI设计师职位的求职。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-ui-shejishi-jingxuan-jianli-muban-dazao-shijue-yu-tiyan-bingzhong-de-qiuzhi-liqi-preview.jpg",
+  "category": "设计师",
+  "features": [
+    "专业视觉排版，突出设计美感",
+    "预留作品集展示模块，直观呈现设计实力",
+    "技能与工具清晰罗列，彰显专业度",
+    "项目经验模块化，便于HR快速了解成就",
+    "响应式设计，适配不同设备预览"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "UI设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/376.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励学业成绩和综合表现优异的学生"
+      },
+      {
+        "date": "2018-09",
+        "title": "校级优秀学生",
+        "issuer": "浙江大学",
+        "description": "表彰在学术、实践和社会活动中表现突出的学生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.design@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe XD",
+          "Zeplin",
+          "Principle"
+        ],
+        "category": "UI设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "竞品分析",
+          "信息架构",
+          "交互设计",
+          "视觉设计"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "设计系统",
+          "可用性测试",
+          "A/B测试",
+          "人机交互",
+          "设计心理学"
+        ],
+        "category": "设计理论"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "原型制作",
+          "动效设计",
+          "Axure"
+        ],
+        "category": "辅助技能"
+      }
+    ],
+    "summary": "作为一名富有创造力和同理心的UI设计师，我专注于通过用户研究和迭代设计，将复杂概念转化为直观、美观的用户界面。我精通Figma、Sketch、Adobe XD等设计工具，具备扎实的视觉设计、交互设计和用户体验知识。我渴望在快节奏、以用户为中心的环境中，运用我的设计技能和解决问题的能力，为产品带来卓越的用户体验和商业价值，提升产品指标如用户满意度、转化率等。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>核心课程：人机交互、视觉传达、服务设计、用户体验研究、前端设计技术。</li><li>在校期间积极参与多个跨学科项目，将设计理论与实践相结合，<strong>主导</strong>并完成了<strong>3个</strong>以上真实产品设计项目。</li></ul>"
+      },
+      {
+        "major": "数字媒体技术",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程：计算机图形学、多媒体技术、Web前端开发、产品设计基础、心理学。</li><li>获得<strong>国家奖学金</strong>，并多次荣获<strong>校级优秀学生</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级UI设计师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>深入参与公司核心电商平台的设计与优化，负责从概念到落地的全链路UI设计工作，包括用户研究、原型设计、视觉规范制定和组件库维护。</li><li>主导「个性化推荐」模块的UI/UX迭代，通过A/B测试验证，使用户点击率提升<strong>12%</strong>，转化率增加<strong>8%</strong>。</li><li>与产品经理、研发团队紧密协作，确保设计方案的可行性与高质量落地，推动项目按期交付率达到<strong>95%</strong>以上。</li><li>负责设计系统（Design System）的构建与维护，提升团队设计效率<strong>20%</strong>，确保产品在多端（Web/App）视觉风格统一性。</li><li>定期进行用户访谈与可用性测试，收集用户反馈并转化为可执行的设计改进方案，用户满意度评分提升<strong>0.5分</strong>。</li></ul>",
+        "organization": "某知名互联网公司 (电商平台)"
+      },
+      {
+        "type": "internship",
+        "title": "UI设计实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与短视频产品新功能的用户界面设计，包括草图、线框图、高保真原型和交互动效。</li><li>协助设计师进行竞品分析和用户研究，整理用户画像和行为路径，为设计决策提供数据支持。</li><li>负责界面切图与标注，与前端开发工程师紧密协作，确保设计稿的还原度达到<strong>98%</strong>。</li><li>参与设计规范文档的编写和更新，为团队提供了清晰的设计指引，减少了沟通成本。</li><li>在指导下完成<strong>2个</strong>核心功能模块的UI设计优化，获得了团队的积极反馈。</li></ul>",
+        "organization": "字节跳动 (短视频产品线)"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制App设计",
+        "endDate": "2023-01",
+        "startDate": "2022-10",
+        "description": "<ul><li>项目背景：设计一款直观易用的智能家居控制App，解决现有产品操作复杂、界面不友好的痛点。</li><li>个人角色：<strong>独立完成</strong>市场调研、用户访谈、信息架构、交互设计、视觉设计及原型制作。</li><li>关键技术与方法：运用Figma进行高保真原型设计，遵循Material Design规范，注重动效反馈。</li><li>项目成果：设计出简洁高效的控制流程，用户测试反馈操作便捷度提升<strong>30%</strong>；界面美观度获得<strong>90%</strong>以上测试用户的认可。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "设计协会核心成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>组织并参与了多次设计分享会和工作坊，提升了协会成员的设计实践能力。</li><li>负责协会宣传材料的设计，包括海报、社交媒体图文等，活动参与度平均提升<strong>25%</strong>。</li><li>协助策划并执行了校内设计竞赛，累计吸引<strong>100余名</strong>学生参与。</li></ul>",
+        "organization": "上海交通大学设计协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "Adobe Certified Expert (ACE) - UI/UX Design",
+        "issuer": "Adobe",
+        "description": "认证在Adobe系列软件（如XD、Photoshop、Illustrator）在UI/UX设计领域的专业能力"
+      },
+      {
+        "date": "2021-08",
+        "name": "用户体验设计专业证书",
+        "issuer": "Coursera (加州大学圣迭戈分校)",
+        "description": "系统学习用户体验设计理论与实践，涵盖用户研究、原型、测试等"
+      }
+    ]
+  }
+}

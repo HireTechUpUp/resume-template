@@ -1,0 +1,152 @@
+{
+  "id": "822",
+  "title": "精美运营设计师简历模板：打造视觉与策略兼备的职场新形象",
+  "description": "本模板专为运营设计师量身定制，融合了视觉美感与运营策略的表达。版面设计简洁大气，突出作品集链接和项目成果，帮助运营设计师清晰展示其在用户增长、品牌推广、活动策划等方面的设计贡献和业务理解。适用于希望通过简历突出设计能力与运营思维结合的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-yunying-shejishi-jianli-muban-shijue-celue-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出设计作品集和项目成果",
+    "结合运营数据和策略表达",
+    "视觉美观，兼具专业性",
+    "易于编辑和内容填充",
+    "适配多种运营设计岗位需求"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "运营设计师",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/822.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在用户增长项目中的突出贡献和创新设计能力。"
+      },
+      {
+        "date": "2020-06",
+        "title": "腾讯设计之星",
+        "issuer": "腾讯公司",
+        "description": "因在微信支付运营活动设计中表现卓越，获得公司级设计奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe After Effects",
+          "C4D"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "用户体验设计",
+          "交互设计",
+          "品牌视觉设计",
+          "运营设计",
+          "数据驱动设计"
+        ],
+        "category": "设计理论与方法"
+      },
+      {
+        "items": [
+          "用户增长策略",
+          "A/B测试",
+          "营销活动策划",
+          "品牌推广",
+          "数据分析"
+        ],
+        "category": "营销与增长"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "项目管理",
+          "需求沟通",
+          "团队领导",
+          "敏捷开发"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "D3.js",
+          "ECharts"
+        ],
+        "category": "前端技术 (辅助)"
+      }
+    ],
+    "summary": "资深运营设计师，在用户体验设计和市场营销领域拥有<strong>5年</strong>以上经验。擅长通过数据分析驱动设计策略，将品牌理念转化为富有吸引力的视觉内容，实现用户增长和业务目标。精通各类设计工具，具备跨部门协作和项目管理能力，致力于打造卓越的用户体验和商业价值。",
+    "education": [
+      {
+        "major": "视觉传达设计",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2019-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修<strong>品牌设计</strong>、<strong>广告设计</strong>、<strong>交互设计</strong>等核心课程，奠定了扎实的设计理论基础和实践能力。</li><li>参与多项校内外设计项目，多次获得<strong>校级设计奖项</strong>，培养了独立思考和团队协作能力。</li><li>毕业设计《城市记忆——非物质文化遗产数字化传播》获得<strong>优秀毕业设计</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "运营设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责抖音、今日头条等核心产品的<strong>运营活动设计</strong>、<strong>品牌视觉规范</strong>落地与<strong>用户增长策略</strong>的视觉化呈现。</li><li>主导设计并优化了<strong>10+</strong>个大型线上营销活动视觉，平均提升活动点击率<strong>15%</strong>，转化率<strong>8%</strong>。</li><li>深度参与用户增长项目，通过<strong>A/B测试</strong>优化广告素材和落地页设计，使新用户获取成本降低<strong>12%</strong>，用户留存率提升<strong>5%</strong>。</li><li>建立了跨部门设计协作流程，与产品、市场、研发团队紧密配合，确保设计方案高效落地，并成功支撑<strong>3</strong>个千万级DAU产品线的设计需求。</li><li>定期进行<strong>用户行为数据分析</strong>和<strong>竞品分析</strong>，输出设计洞察报告，为产品迭代和运营策略提供视觉支持。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "视觉设计师",
+        "endDate": "2021-07",
+        "startDate": "2019-08",
+        "description": "<ul><li>负责微信支付、QQ音乐等产品的<strong>日常运营素材设计</strong>、<strong>专题页面设计</strong>及<strong>品牌推广物料制作</strong>。</li><li>独立完成<strong>50+</strong>个线上推广活动的主视觉设计，其中<strong>3</strong>个活动获得千万级曝光量，有效提升品牌知名度。</li><li>参与微信表情包商店的视觉升级，通过设计创新，促使表情包下载量环比增长<strong>20%</strong>。</li><li>熟悉<strong>C4D</strong>、<strong>AE</strong>等三维及动效软件，为产品运营活动提供<strong>动态视觉支持</strong>，提升用户互动体验。</li><li>与市场团队紧密合作，根据营销目标产出高质量视觉内容，确保设计方案符合品牌调性和市场趋势。</li></ul>",
+        "organization": "腾讯公司"
+      },
+      {
+        "type": "project",
+        "title": "“城市脉搏”数据可视化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>基于公开城市交通大数据，探索如何通过视觉设计更直观地呈现城市运行规律。</li><li><strong>个人角色：</strong>独立完成项目策划、数据分析、视觉设计与前端开发。</li><li><strong>项目价值：</strong>设计了一套包含<strong>交互式图表</strong>和<strong>动态地图</strong>的数据可视化系统，成功将复杂数据转化为易于理解的视觉信息。</li><li>运用<strong>Figma</strong>进行UI/UX设计，使用<strong>D3.js</strong>和<strong>ECharts</strong>进行数据图表开发，实现数据的实时更新与动态展示。</li><li>项目上线后，获得<strong>2000+</strong>次访问量，用户平均停留时间提升<strong>30%</strong>，证明了设计在信息传达上的有效性。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-09",
+        "name": "Adobe认证平面设计师",
+        "issuer": "Adobe",
+        "description": "证明在Photoshop、Illustrator、InDesign等软件应用的专业能力。"
+      },
+      {
+        "date": "2022-03",
+        "name": "Google UX设计专业证书",
+        "issuer": "Coursera",
+        "description": "学习了用户研究、线框图、原型设计、可用性测试等UX设计核心流程。"
+      }
+    ]
+  }
+}

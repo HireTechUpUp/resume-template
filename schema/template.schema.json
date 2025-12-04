@@ -1,0 +1,135 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Resume Template Schema",
+  "description": "简历模板数据结构",
+  "type": "object",
+  "required": ["id", "title", "description", "previewImage", "category"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "模板唯一标识"
+    },
+    "title": {
+      "type": "string",
+      "description": "模板标题"
+    },
+    "description": {
+      "type": "string",
+      "description": "模板描述"
+    },
+    "previewImage": {
+      "type": "string",
+      "description": "预览图相对路径"
+    },
+    "category": {
+      "type": "string",
+      "description": "模板风格分类",
+      "enum": ["社招", "校招", "实习生", "通用", "跨领域求职", "管理类", "技术类", "热门"]
+    },
+    "features": {
+      "type": "array",
+      "description": "模板亮点",
+      "items": { "type": "string" }
+    },
+    "tags": {
+      "type": "array",
+      "description": "标签列表",
+      "items": { "type": "string" }
+    },
+    "position": {
+      "type": "string",
+      "description": "适用岗位"
+    },
+    "experience": {
+      "type": "string",
+      "description": "经验要求"
+    },
+    "industry": {
+      "type": "string",
+      "description": "适用行业"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "description": "原始来源链接"
+    },
+    "sampleResumeData": {
+      "type": "object",
+      "description": "示例简历数据",
+      "properties": {
+        "basics": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "phone": { "type": "string" },
+            "email": { "type": "string" },
+            "location": { "type": "string" }
+          }
+        },
+        "summary": { "type": "string" },
+        "experiences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": { "type": "string", "enum": ["work", "internship", "project", "organization"] },
+              "title": { "type": "string" },
+              "organization": { "type": "string" },
+              "startDate": { "type": "string" },
+              "endDate": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          }
+        },
+        "education": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "school": { "type": "string" },
+              "degree": { "type": "string" },
+              "major": { "type": "string" },
+              "startDate": { "type": "string" },
+              "endDate": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          }
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "category": { "type": "string" },
+              "items": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        },
+        "certificates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "issuer": { "type": "string" },
+              "date": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          }
+        },
+        "awards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "issuer": { "type": "string" },
+              "date": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,164 @@
+{
+  "id": "810",
+  "title": "专业眼动实验分析师简历模板：精准洞察用户行为，助力产品优化",
+  "description": "此简历模板专为眼动实验分析师量身定制，突出数据分析能力、实验设计经验以及对用户行为的深刻洞察。版面简洁专业，重点展示项目成果和技术专长，帮助求职者在科技、互联网、用户体验研究等领域脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-yan-dong-shi-yan-fen-xi-shi-jian-li-mo-ban-preview.jpg",
+  "category": "数据分析类",
+  "features": [
+    "突出数据分析与可视化能力",
+    "强化实验设计与执行经验",
+    "强调用户行为洞察与产品优化贡献",
+    "专业排版，易于阅读和信息捕捉",
+    "适配科技、互联网、用户体验研究等行业"
+  ],
+  "tags": [
+    "数据分析师",
+    "数据分析师",
+    "跳槽简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "眼动实验分析师",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/810.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业成绩和综合素质方面取得的突出成就"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在校期间表现优异，综合素质全面发展的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Tobii Pro Lab",
+          "SR Research Eyelink",
+          "眼动数据采集",
+          "眼动数据分析",
+          "AOI分析",
+          "热力图"
+        ],
+        "category": "眼动追踪技术"
+      },
+      {
+        "items": [
+          "Python (Pandas, NumPy, Matplotlib, SciPy)",
+          "R",
+          "SPSS",
+          "数据清洗",
+          "统计建模",
+          "数据报告"
+        ],
+        "category": "数据分析与可视化"
+      },
+      {
+        "items": [
+          "用户访谈",
+          "问卷设计",
+          "可用性测试",
+          "A/B测试",
+          "人种志研究",
+          "认知走查"
+        ],
+        "category": "用户研究方法"
+      },
+      {
+        "items": [
+          "认知心理学",
+          "实验心理学",
+          "人机交互设计",
+          "用户体验(UX)",
+          "交互设计(IxD)",
+          "可用性工程"
+        ],
+        "category": "心理学与人机交互"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Microsoft Office Suite",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "作为一名经验丰富的眼动实验分析师，我精通眼动追踪技术与数据分析，擅长从复杂行为数据中提取用户洞察，并将其转化为产品优化建议。我在心理学、人机交互及数据科学领域拥有扎实背景，致力于通过科学方法提升用户体验和产品效能。期待将我的专业知识和实践经验应用于创新性的用户研究项目。",
+    "education": [
+      {
+        "major": "应用心理学 (人机交互方向)",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>认知心理学</strong>、<strong>人机交互设计</strong>、<strong>实验心理学</strong>、<strong>统计学与数据分析</strong>、<strong>用户体验研究方法</strong>、<strong>眼动追踪技术与应用</strong>。</li><li>毕业论文：《基于眼动数据的在线学习平台用户注意力机制研究》，深入分析用户在不同学习模式下的<strong>眼动行为模式</strong>，并提出优化建议。</li><li>获得<strong>优秀毕业生</strong>称号。</li></ul>"
+      },
+      {
+        "major": "心理学",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>普通心理学</strong>、<strong>发展心理学</strong>、<strong>社会心理学</strong>、<strong>实验设计与分析</strong>、<strong>生理心理学</strong>。</li><li>参与多个心理学实验室项目，熟练掌握<strong>实验设计</strong>、<strong>数据收集</strong>与初步分析。</li><li>获得<strong>国家奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "用户研究实习生 (眼动方向)",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>抖音</strong>核心产品的功能优化与用户体验研究，聚焦于短视频推荐算法的视觉注意力机制。</li><li>独立设计并执行<strong>3</strong>项眼动实验，收集超过<strong>300</strong>名用户的眼动数据，分析用户在不同视频内容和界面布局下的<strong>视觉路径</strong>、<strong>注视时长</strong>、<strong>瞳孔变化</strong>等关键指标。</li><li>利用<strong>Tobii Pro Lab</strong>和<strong>Python</strong>（<strong>NumPy</strong>、<strong>Pandas</strong>、<strong>Matplotlib</strong>）对海量眼动数据进行清洗、处理和可视化，识别用户行为模式及痛点。</li><li>撰写<strong>5</strong>份详细的眼动数据分析报告，为产品团队提供了<strong>12</strong>条优化建议，其中<strong>3</strong>条被采纳并成功上线，有效提升了用户对推荐内容的点击率<strong>2.5%</strong>。</li><li>协助团队搭建<strong>眼动实验室</strong>，优化实验流程，使数据采集效率提升了<strong>15%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能驾驶座舱交互系统眼动评估",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，负责对某汽车厂商<strong>智能驾驶座舱交互系统</strong>进行用户体验评估，重点关注驾驶员的<strong>视觉负荷</strong>与<strong>注意力分配</strong>。</li><li>设计并实施<strong>模拟驾驶环境下的眼动实验</strong>，招募<strong>20</strong>名被试，收集驾驶员在操作不同功能（如导航、娱乐、空调）时的眼动数据。</li><li>运用<strong>眼动热力图</strong>、<strong>注视点序列图</strong>、<strong>兴趣区域（AOI）分析</strong>等方法，量化分析驾驶员对不同信息元素的关注度，识别潜在的<strong>视觉干扰源</strong>。</li><li>根据眼动数据分析结果，提出<strong>10</strong>余条界面布局和功能交互优化建议，有效降低了驾驶员的<strong>视觉搜索时间10%</strong>，提升了操作安全性与便捷性。</li><li>项目成果获得企业高度认可，并应用于下一代座舱交互系统的迭代设计。</li></ul>",
+        "organization": "校企合作项目"
+      },
+      {
+        "type": "organization",
+        "title": "心理学院学生会学术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责策划并组织<strong>8</strong>场心理学前沿讲座和<strong>3</strong>次学术沙龙，邀请知名学者进行分享，平均每场活动吸引超过<strong>100</strong>名师生参与。</li><li>管理学术部<strong>5</strong>名成员，协调各项活动资源，确保活动顺利进行，提升了学院的学术氛围。</li><li>协助组织学院科研项目申报与成果展示，增强了学生对科研的兴趣与参与度。</li></ul>",
+        "organization": "北京大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "用户体验设计师认证 (CUXD)",
+        "issuer": "国际用户体验协会 (UXPA)",
+        "description": "掌握用户体验设计与研究的核心理论与实践方法"
+      },
+      {
+        "date": "2022-08",
+        "name": "Python数据分析师认证",
+        "issuer": "Professional Certification Body",
+        "description": "熟练掌握Python在数据处理、分析和可视化方面的应用"
+      }
+    ]
+  }
+}

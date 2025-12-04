@@ -1,0 +1,136 @@
+{
+  "id": "2294",
+  "title": "985热门-供应链管培生校招简历模板",
+  "description": "本模板专为985高校应届生或实习生设计，旨在突出供应链管培生所需的分析、协调和解决问题的能力。设计简洁大方，结构清晰，重点突出项目经验和实习经历，助力求职者在竞争激烈的校招中脱颖而出，获得心仪的管培生职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-985-gongyinglian-guanpeisheng-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对性优化，突出管培生潜质",
+    "项目经验模块，强化实战能力",
+    "教育背景突出985院校优势",
+    "简洁专业设计，符合企业审美",
+    "行动导向描述，量化成就"
+  ],
+  "tags": [
+    "应届生简历",
+    "制造业",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "供应链管培生",
+  "experience": "应届生",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2294.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "校级一等奖学金",
+        "issuer": "华东理工大学",
+        "description": "基于学业成绩和综合表现，连续三年获得此荣誉。"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "华东理工大学",
+        "description": "因在学术、实践及社会活动中的突出表现而获此殊荣。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "库存优化",
+          "物流管理",
+          "采购管理",
+          "需求预测",
+          "供应商管理"
+        ],
+        "category": "供应链管理"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "Tableau",
+          "Power BI"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "SAP ERP",
+          "WMS",
+          "Oracle SCM",
+          "Arena仿真"
+        ],
+        "category": "系统操作"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (流利)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名供应链管理专业的优秀毕业生，我深入学习了供应链规划、物流优化、采购管理及风险控制。具备卓越的数据分析能力和跨文化沟通技巧，曾在国际化企业实习，主导并优化了多项供应链流程，实现了显著的成本节约和效率提升。我渴望加入创新型企业，通过实践与学习，成长为一名专业的供应链管培生，为企业供应链的智能化与全球化贡献力量。",
+    "education": [
+      {
+        "major": "供应链管理",
+        "degree": "管理学学士",
+        "school": "华东理工大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：供应链战略与规划、物流与配送管理、采购与库存管理、运营管理、大数据与供应链分析、国际贸易实务。</li><li>荣誉奖项：连续三年获得校级<strong>一等奖学金</strong>（排名前<strong>5%</strong>），荣获“优秀毕业生”称号。</li><li>毕业设计：基于<strong>机器学习</strong>的供应链需求预测模型优化研究，模型预测准确率提升<strong>12%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "供应链实习生",
+        "endDate": "2024-01",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>联合利华</strong>华东区域供应链运营，协助团队进行日常订单管理与库存优化，确保产品及时交付。</li><li>负责收集与分析供应链数据，包括库存周转率、采购成本、物流效率等，通过数据报告支持管理层决策。</li><li>协助制定并实施供应商绩效评估体系，参与新供应商的引入与资质审核，优化<strong>2个</strong>关键原材料供应商合作流程。</li><li>参与<strong>WMS系统</strong>（仓库管理系统）的升级项目，协助测试与数据迁移，提升仓库作业效率<strong>15%</strong>，减少人工错误<strong>20%</strong>。</li><li>通过优化运输路线，实现物流成本节约<strong>8%</strong>，并缩短平均运输时间<strong>1天</strong>。</li></ul>",
+        "organization": "联合利华（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能仓储系统设计与仿真项目",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心成员，负责设计一套基于<strong>AGV（自动导引车）</strong>和<strong>RFID技术</strong>的智能仓储系统，旨在提升仓库自动化水平。</li><li>使用<strong>Arena仿真软件</strong>对系统运行效率进行建模与仿真分析，优化货位布局和拣选路径，模拟结果显示出库效率提升<strong>25%</strong>。</li><li>撰写项目报告并进行答辩，获得项目组<strong>“优秀创新奖”</strong>。</li><li>通过该项目，深入理解了智能物流技术在供应链中的应用潜力，并掌握了仿真建模与优化方法。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "organization",
+        "title": "副部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>组织策划并执行了<strong>30余场</strong>校园活动，包括迎新晚会、文化节等，累计服务学生超过<strong>10000人次</strong>。</li><li>负责部门的日常管理与协调工作，带领团队成员完成各项任务，培养了良好的组织协调能力和团队协作精神。</li><li>成功引入<strong>2家</strong>外部赞助商，为学生会活动筹集资金<strong>5万元</strong>，保障了活动的顺利开展。</li></ul>",
+        "organization": "华东理工大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语六级 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      },
+      {
+        "date": "2023-03",
+        "name": "Microsoft Office Specialist (MOS)",
+        "issuer": "Microsoft",
+        "description": "熟练掌握Excel、PowerPoint、Word等办公软件"
+      }
+    ]
+  }
+}

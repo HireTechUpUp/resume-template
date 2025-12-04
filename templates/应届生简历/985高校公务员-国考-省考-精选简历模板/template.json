@@ -1,0 +1,157 @@
+{
+  "id": "2280",
+  "title": "985高校公务员（国考/省考）精选简历模板",
+  "description": "本模板专为985高校毕业生设计，旨在帮助您在竞争激烈的公务员（国考/省考）招录中脱颖而出。模板结构严谨、内容重点突出，强调政治素养、专业能力和社会实践经验，助您高效展示个人优势，顺利通过筛选。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-985-gaoxiao-gongwuyuan-guokao-shengkao-jingxuan-jianli-muban-preview.jpg",
+  "category": "公务员/事业单位",
+  "features": [
+    "突出985高校背景优势",
+    "针对公务员招录特点优化排版",
+    "强调政治面貌与社会实践",
+    "预留笔试/面试成绩展示区",
+    "适配国考/省考通用要求"
+  ],
+  "tags": [
+    "应届生简历",
+    "1-3年经验",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "公务员（国考/省考）",
+  "experience": "应届生/1-3年经验",
+  "industry": "政府/公共事业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2280.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2025-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国人民大学",
+        "description": "表彰在学业、科研、社会实践等多方面表现突出的毕业生。"
+      },
+      {
+        "date": "2024-09",
+        "title": "学业一等奖学金",
+        "issuer": "中国人民大学",
+        "description": "连续两年获得，表彰卓越的学业成绩与综合素质。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀学生干部",
+        "issuer": "北京大学",
+        "description": "表彰在学生组织中表现突出、贡献显著的学生干部。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "政策解读",
+          "数据收集",
+          "研究报告撰写",
+          "宏观经济分析"
+        ],
+        "category": "政策分析与研究"
+      },
+      {
+        "items": [
+          "公文写作",
+          "会议组织",
+          "档案管理",
+          "流程优化"
+        ],
+        "category": "行政管理与协调"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Excel",
+          "问卷设计",
+          "统计分析"
+        ],
+        "category": "数据分析与工具"
+      },
+      {
+        "items": [
+          "团队合作",
+          "口头表达",
+          "书面沟通",
+          "跨部门协调"
+        ],
+        "category": "沟通与协作"
+      },
+      {
+        "items": [
+          "中文（精通）",
+          "英文（熟练）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名具有卓越学习能力和高度责任感的应届毕业生，我具备扎实的政治理论基础和政策理解能力。在校期间，积极参与社会实践和志愿服务，培养了严谨细致的工作作风和高效的沟通协作能力。渴望将所学知识和实践经验应用于公共服务领域，为国家和社会贡献力量，实现个人价值与社会价值的统一。",
+    "education": [
+      {
+        "major": "公共管理",
+        "degree": "硕士",
+        "school": "中国人民大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>公共政策分析</strong>、<strong>行政管理学</strong>、<strong>政府经济学</strong>、<strong>组织行为学</strong>、<strong>社会调查与统计</strong>、<strong>公共财政与预算</strong>。</li><li>参与多项<strong>社会科学研究项目</strong>，掌握<strong>定性与定量分析方法</strong>，具备独立研究能力。</li><li>荣获<strong>校级优秀毕业生</strong>称号，连续两年获得<strong>学业一等奖学金</strong>。</li><li>积极参与<strong>校内外志愿服务活动</strong>，累计服务时长超过<strong>100小时</strong>，培养了服务意识和责任感。</li></ul>"
+      },
+      {
+        "major": "政治学与行政学",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>政治学原理</strong>、<strong>比较政治制度</strong>、<strong>行政法学</strong>、<strong>公共关系学</strong>、<strong>中国政府与政治</strong>。</li><li>担任班级<strong>学习委员</strong>，组织多次学术交流活动，提升团队协作和组织协调能力。</li><li>完成毕业论文《<strong>基层治理创新中的公众参与模式研究</strong>》，获得优秀论文评级。</li><li>积极参与<strong>校辩论队</strong>，培养了严谨的逻辑思维和出色的语言表达能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "政策研究助理",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与<strong>国家级政策研究项目</strong>，协助收集、整理并分析相关数据和文献资料，为政策制定提供<strong>数据支撑</strong>。</li><li>撰写<strong>政策研究报告</strong>及<strong>调研总结</strong><strong>5篇</strong>，其中<strong>2篇</strong>获得司局领导批阅并采纳部分建议。</li><li>协助组织<strong>专家研讨会</strong>及<strong>政策宣讲会</strong><strong>3场</strong>，负责会议记录、材料准备及会务协调工作，确保会议高效顺利进行。</li><li>参与<strong>基层政策执行情况调研</strong>，走访<strong>10余个</strong>市县级单位，撰写调研报告，获得实习单位高度认可。</li></ul>",
+        "organization": "国家发展和改革委员会"
+      },
+      {
+        "type": "organization",
+        "title": "核心骨干成员",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>在学生会<strong>宣传部</strong>任职，负责<strong>校级活动宣传策划</strong>及<strong>文案撰写</strong>，累计发布微信公众号推文<strong>20余篇</strong>，平均阅读量提升<strong>15%</strong>。</li><li>独立策划并执行<strong>“新生引航”系列活动</strong>，吸引超过<strong>800名</strong>新生参与，活动满意度达<strong>90%</strong>以上。</li><li>组织并协调<strong>校级大型晚会</strong><strong>2场</strong>，负责嘉宾邀请、场地布置、流程管理等，确保活动顺利进行。</li><li>培养了<strong>高效沟通</strong>、<strong>团队协作</strong>和<strong>紧急应变</strong>能力，获得“<strong>优秀学生干部</strong>”称号。</li></ul>",
+        "organization": "北京大学学生会"
+      },
+      {
+        "type": "project",
+        "title": "“智慧社区”基层治理模式创新研究项目",
+        "endDate": "2024-02",
+        "startDate": "2023-09",
+        "description": "<ul><li>作为项目核心成员，负责<strong>问卷设计</strong>、<strong>数据采集</strong>及<strong>统计分析</strong>工作，累计回收有效问卷<strong>500余份</strong>。</li><li>运用<strong>SPSS</strong>等统计软件对数据进行深入分析，撰写<strong>研究报告</strong>并提出<strong>3项</strong>可行的社区治理优化建议。</li><li>研究成果获得<strong>校级科研项目优秀结项</strong>，并在<strong>校内学术论坛</strong>上进行汇报，获得师生一致好评。</li><li>通过项目实践，提升了<strong>独立研究能力</strong>、<strong>数据分析能力</strong>及<strong>问题解决能力</strong>。</li></ul>",
+        "organization": "中国人民大学（校级科研项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "大学英语六级证书（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "分数：<strong>580分</strong>"
+      },
+      {
+        "date": "2021-03",
+        "name": "国家计算机二级证书（Office高级应用）",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握<strong>Word</strong>、<strong>Excel</strong>、<strong>PowerPoint</strong>等办公软件的高级功能。"
+      }
+    ]
+  }
+}

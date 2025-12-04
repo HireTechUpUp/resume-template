@@ -1,0 +1,140 @@
+{
+  "id": "467",
+  "title": "AIGC创作者专属：未来内容生产力简历模板",
+  "description": "本模板专为AIGC创作者量身定制，突出展示您的AI工具应用能力、创意产出成果及项目经验。简洁现代的设计风格，帮助您在众多求职者中脱颖而出，彰显未来内容生产者的独特价值。适用于希望在AI、新媒体、广告传媒等行业发展的AIGC创作者、提示词工程师及相关内容生成职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-aigc-chuangzuozhe-weilainr-shengchanli-jianli-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI工具应用能力模块",
+    "可展示创意作品集链接",
+    "强化项目成果与数据量化",
+    "适应未来内容生产岗位需求",
+    "简洁现代设计，适配数字内容行业"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "新媒体",
+    "广告传媒"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC创作者",
+  "experience": "不限",
+  "industry": "AI人工智能, AIGC内容创作",
+  "sourceUrl": "https://upcv.tech/jianlimoban/467.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业论文",
+        "issuer": "北京大学",
+        "description": "硕士毕业设计《基于Diffusion模型的文本到图像生成系统研究与应用》"
+      },
+      {
+        "date": "2023-03",
+        "title": "AIGC短视频内容创作挑战赛二等奖",
+        "issuer": "中国传媒大学 & 腾讯云",
+        "description": "利用AIGC工具独立完成科幻题材短视频作品"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "ChatGPT",
+          "Midjourney",
+          "Stable Diffusion",
+          "DALL-E 2",
+          "RunwayML",
+          "Sora"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "提示词工程",
+          "文案撰写",
+          "视觉设计",
+          "视频剪辑",
+          "故事板制作"
+        ],
+        "category": "内容创作"
+      },
+      {
+        "items": [
+          "用户行为分析",
+          "内容效果评估",
+          "数据驱动优化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨团队协作",
+          "工作流优化",
+          "敏捷开发"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Premiere Pro",
+          "Figma"
+        ],
+        "category": "设计软件"
+      }
+    ],
+    "summary": "作为一名AIGC创作者，我专注于利用人工智能技术赋能内容生产，具备从创意发想到成果落地的全链路实战经验。擅长运用各类AI工具进行文本、图像、视频及音频内容的生成与优化，尤其在提升内容生产效率和创新性方面表现卓越。我致力于探索AIGC的前沿应用，以创新思维和精湛技艺，为未来内容生产力贡献力量，助力企业实现内容营销与传播的突破。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修<strong>数字媒体艺术</strong>、<strong>人机交互设计</strong>、<strong>创意编程</strong>等课程，深入理解AIGC技术在艺术与设计领域的应用。</li><li>参与多个跨学科项目，探索AI在内容创作中的边界与潜能，如<strong>AI生成艺术作品</strong>、<strong>智能设计系统</strong>等。</li><li>硕士毕业设计《<strong>基于Diffusion模型的文本到图像生成系统研究与应用</strong>》，获得<strong>优秀毕业论文</strong>奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "AIGC内容设计师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与公司<strong>短视频广告创意AIGC生产项目</strong>，负责利用内部AI工具和第三方平台（如<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>）生成广告素材，日均生产创意文案<strong>50+</strong>条，图像素材<strong>100+</strong>张。</li><li>协助优化AIGC工作流，通过引入<strong>提示词工程（Prompt Engineering）</strong>最佳实践，将内容生成效率提升<strong>25%</strong>，并确保内容符合品牌调性。</li><li>对AI生成内容进行<strong>精修与迭代</strong>，分析用户反馈数据，指导AI模型优化方向，使广告点击率提升<strong>8%</strong>，转化率提升<strong>5%</strong>。</li><li>负责<strong>AIGC案例库</strong>的搭建与维护，整理并分类成功案例，为团队提供可复用的高价值素材和创意灵感。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "AIGC短视频内容创作挑战赛",
+        "endDate": "2023-03",
+        "startDate": "2023-01",
+        "description": "<ul><li>担任核心创作者，利用<strong>AI文案生成工具</strong>（如<strong>ChatGPT</strong>）、<strong>AI图像生成工具</strong>（如<strong>DALL-E 2</strong>）和<strong>AI视频编辑工具</strong>（如<strong>RunwayML</strong>），独立完成一部<strong>3分钟</strong>的科幻题材短视频。</li><li>负责从剧本构思、视觉风格设计到后期剪辑的全流程AIGC应用，在<strong>3天内</strong>高效完成视频初稿，相比传统制作模式效率提升<strong>80%</strong>。</li><li>作品最终获得挑战赛<strong>二等奖</strong>，并被评价为“在AIGC赋能内容创作方面具有<strong>前瞻性</strong>和<strong>高完成度</strong>”。</li><li>通过此项目，熟练掌握<strong>多模态AIGC工具</strong>的整合应用，并在<strong>有限资源</strong>下实现<strong>高质量</strong>内容产出。</li></ul>",
+        "organization": "中国传媒大学 & 腾讯云"
+      },
+      {
+        "type": "organization",
+        "title": "数字媒体艺术协会 主席",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>策划并组织<strong>10余场</strong>AIGC技术分享会和工作坊，邀请行业专家和校内教授，普及AIGC前沿知识，吸引<strong>200+</strong>名学生参与。</li><li>发起并指导学生团队完成<strong>5个</strong>校级数字艺术项目，其中<strong>2个项目</strong>获得校级创新奖项，提升了协会在校内的影响力。</li><li>负责协会日常运营和团队管理，带领团队成员<strong>20+</strong>人，成功举办<strong>多项活动</strong>，为会员搭建交流学习平台。</li></ul>",
+        "organization": "北京大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "AI内容创作专业认证",
+        "issuer": "OpenAI",
+        "description": "认证掌握ChatGPT、DALL-E等高级AI工具及提示词工程技术"
+      }
+    ]
+  }
+}

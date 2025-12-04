@@ -1,0 +1,155 @@
+{
+  "id": "1181",
+  "title": "制胜游戏竞技：专业系统策划简历模板，助你打造顶尖游戏体验",
+  "description": "此模板专为游戏竞技系统策划量身定制，突出你在游戏机制设计、数值平衡、赛事体系构建及用户体验优化方面的专业能力。结构清晰、重点突出，帮助你有效展示项目经验和创新思维，是进军电竞或游戏行业的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-35-showcase-youxi-jingji-xitong-cehua-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出游戏系统设计能力",
+    "强化竞技赛事策划经验",
+    "展示数据分析与平衡能力",
+    "优化项目成果与创新思维呈现",
+    "适配电竞及大型游戏公司招聘需求"
+  ],
+  "tags": [
+    "产品经理",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏竞技系统策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1181.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》系统迭代及新模式设计中的突出贡献"
+      },
+      {
+        "date": "2020-12",
+        "title": "网易游戏“卓越贡献奖”",
+        "issuer": "网易游戏",
+        "description": "奖励在《逆水寒》PVP系统中的创新设计和成功上线"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "竞技系统",
+          "数值平衡",
+          "成长体系",
+          "经济系统",
+          "赛事系统"
+        ],
+        "category": "游戏系统设计"
+      },
+      {
+        "items": [
+          "Excel",
+          "Visio",
+          "XMind",
+          "Axure RP",
+          "Unity3D"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "数据可视化",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "版本控制"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "MOBA",
+          "RTS",
+          "MMORPG",
+          "卡牌游戏"
+        ],
+        "category": "游戏类型"
+      }
+    ],
+    "summary": "资深游戏系统策划，具备<strong>5年</strong>以上游戏行业经验，专注于竞技系统、数值平衡和玩家体验设计。精通RTS、MOBA等多种竞技游戏类型，擅长从<strong>宏观架构</strong>到<strong>细节数值</strong>的全面把控。曾主导或核心参与多款千万级DAU项目，通过创新系统设计有效提升用户活跃度和留存率，致力于打造<strong>公平、深度、富有挑战性</strong>的竞技游戏体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、游戏设计原理、人工智能、计算机图形学。</li><li>参与<strong>《基于强化学习的游戏AI设计》</strong>科研项目，探索AI在竞技游戏中的策略生成与优化。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏系统策划",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与头部竞技手游<strong>《王者荣耀》</strong>的系统迭代与新模式设计，重点负责<strong>英雄平衡性调整</strong>、<strong>排位赛机制优化</strong>以及<strong>赛事系统</strong>的规划与落地。</li><li>主导设计并上线了<strong>“巅峰挑战赛”</strong>新竞技模式，通过引入<strong>跨服匹配和积分赛制</strong>，使该模式的日活跃用户（DAU）在上线<strong>3个月内</strong>增长<strong>20%</strong>，有效提升了高阶玩家的竞技体验和活跃度。</li><li>负责<strong>符文/铭文系统</strong>的数值平衡与迭代，通过数据分析和用户反馈，优化了<strong>30+</strong>套主流符文搭配，使玩家的<strong>付费转化率提升5%</strong>，同时保证了竞技公平性。</li><li>与电竞团队紧密合作，为多场职业赛事提供专业系统支持，确保比赛的观赏性和公平性。</li><li>撰写并维护<strong>200+</strong>份详细系统设计文档，确保团队对系统逻辑和数值的理解一致性。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏系统策划",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与MMORPG项目<strong>《逆水寒》</strong>的PVP竞技系统设计，包括<strong>论武、帮会联赛</strong>等核心玩法。</li><li>负责<strong>技能系统</strong>和<strong>装备系统</strong>的数值搭建与平衡性维护，确保不同职业和装备搭配的竞技公平性。</li><li>独立设计并实现了<strong>“武林风云录”</strong>PVP副本的<strong>AI行为树</strong>和<strong>Boss技能机制</strong>，提升了玩家挑战的策略性和趣味性，副本平均通关时长增加<strong>15%</strong>。</li><li>协同程序、美术团队，确保系统设计方案的有效落地，并持续进行版本迭代优化。</li><li>通过<strong>A/B测试</strong>和<strong>用户行为数据分析</strong>，识别并解决了<strong>10+</strong>个核心系统中的平衡性问题，提升了玩家满意度。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "MOBA游戏英雄平衡性分析工具开发",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对MOBA游戏英雄平衡性问题，独立开发了一套基于<strong>Python</strong>的数据分析工具，能够自动抓取游戏日志并进行<strong>胜率、出场率、ban率</strong>等多维度分析。</li><li>利用<strong>机器学习算法</strong>（如随机森林、XGBoost）预测新英雄上线后的潜在平衡性问题，预测准确率达到<strong>85%</strong>。</li><li>该工具在内部测试中成功识别了<strong>5个</strong>潜在的OP英雄和<strong>3个</strong>弱势英雄，为后续的数值调整提供了科学依据。</li><li>通过可视化界面，使策划团队能够直观地查看数据趋势，提升了平衡性调整的决策效率<strong>30%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "游戏设计分享会主讲人",
+        "endDate": "2022-03",
+        "startDate": "2022-03",
+        "description": "<ul><li>受邀在GDG游戏开发者社区分享<strong>《竞技游戏数值平衡的艺术》</strong>主题演讲，吸引了<strong>100+</strong>名行业内外人士参与。</li><li>深入剖析了竞技游戏平衡性设计的挑战与解决方案，结合实际案例分享了<strong>数值模型搭建、数据驱动调整</strong>等实践经验。</li><li>通过互动问答环节，解答了多位参会者在游戏系统设计方面的疑问，获得了广泛好评。</li></ul>",
+        "organization": "GDG 游戏开发者社区"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "高级游戏策划师认证",
+        "issuer": "中国游戏工委",
+        "description": "通过理论与实践考核，获得高级游戏策划师资格"
+      },
+      {
+        "date": "2019-03",
+        "name": "数据分析与可视化专业证书",
+        "issuer": "Coursera",
+        "description": "掌握Python、SQL、Tableau等工具进行数据分析与报告呈现"
+      }
+    ]
+  }
+}

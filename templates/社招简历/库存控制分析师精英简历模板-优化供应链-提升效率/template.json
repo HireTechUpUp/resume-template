@@ -1,0 +1,145 @@
+{
+  "id": "630",
+  "title": "库存控制分析师精英简历模板：优化供应链，提升效率",
+  "description": "本库存控制分析师简历模板专为寻求优化库存管理、提升供应链效率的专业人士设计。模板突出量化成果，强调数据分析、预测建模和流程改进能力，助力您在物流、零售或制造业中脱颖而出。适用于有1-5年经验，希望通过精简高效的简历展示其库存优化和成本节约专长的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-kucun-kongzhi-fenxishi-jingying-jianli-muban-preview.jpg",
+  "category": "运营管理类",
+  "features": [
+    "数据驱动型成果展示区",
+    "突出量化成就的专业排版",
+    "强调库存管理软件和工具技能",
+    "优化供应链和成本节约亮点"
+  ],
+  "tags": [
+    "制造业",
+    "数据分析师",
+    "1-3年经验",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "库存控制分析师",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/630.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀员工奖",
+        "issuer": "某大型消费品集团",
+        "description": "表彰在库存优化项目中表现突出，为公司节约大量成本。"
+      },
+      {
+        "date": "2022-06",
+        "title": "创新项目奖",
+        "issuer": "某大型消费品集团",
+        "description": "奖励在库存预警系统开发中的创新贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "库存控制",
+          "需求预测",
+          "采购计划",
+          "供应链优化",
+          "物流管理"
+        ],
+        "category": "供应链管理"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Excel建模",
+          "数据可视化",
+          "统计分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "SAP ERP (MM模块)",
+          "Oracle EBS",
+          "WMS系统"
+        ],
+        "category": "ERP系统"
+      },
+      {
+        "items": [
+          "项目规划",
+          "跨部门协作",
+          "流程优化",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Power BI",
+          "Tableau",
+          "数据报告"
+        ],
+        "category": "商业智能"
+      }
+    ],
+    "summary": "资深库存控制分析师，拥有<strong>5年</strong>以上供应链管理和库存优化经验，擅长运用数据分析提升库存周转率、降低滞销风险。精通<strong>SAP ERP</strong>、<strong>Excel数据建模</strong>及<strong>Python数据分析</strong>，成功主导多个库存优化项目，实现成本节约和效率提升。致力于通过精准的库存策略，为企业创造更大价值。",
+    "education": [
+      {
+        "major": "物流工程与管理",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：供应链管理、生产计划与控制、运筹学、数据分析与决策</li><li>毕业论文：《基于机器学习的库存预测模型研究》</li><li>荣获<strong>优秀毕业生</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级库存控制分析师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责集团<strong>5000+ SKU</strong>的库存健康度分析与优化，通过制定和实施动态库存策略，使整体库存周转率提升<strong>15%</strong>，年度滞销损失降低<strong>10%</strong>。</li><li>主导开发并实施<strong>库存预警系统</strong>，整合销售数据、市场趋势和供应链波动，将缺货率从<strong>5%</strong>降至<strong>1.5%</strong>，提升客户满意度。</li><li>运用<strong>Python</strong>和<strong>SQL</strong>对历史数据进行深度挖掘，构建需求预测模型，预测准确率提升至<strong>90%</strong>以上，为采购计划提供数据支撑。</li><li>协调采购、销售、生产部门，优化跨部门协作流程，缩短订单交付周期<strong>8%</strong>。</li><li>定期进行库存成本分析，识别高成本库存点，提出优化建议，为公司节约运营成本<strong>每年超过100万元</strong>。</li></ul>",
+        "organization": "某大型消费品集团"
+      },
+      {
+        "type": "work",
+        "title": "库存分析师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>3000+</strong>商品SKU的库存日常管理和库存周转分析，确保库存水平满足销售需求，同时最小化持有成本。</li><li>协助制定季度和年度采购计划，通过分析销售数据和季节性趋势，优化采购量，使库存满足率达到<strong>98%</strong>。</li><li>参与实施<strong>SAP ERP</strong>系统库存模块，负责数据迁移、系统测试及用户培训，确保系统平稳上线。</li><li>定期生成库存报告，监控关键库存指标（如库存周转天数、呆滞库存比例），并提出改进措施，有效减少了<strong>20%</strong>的冗余库存。</li><li>与仓库团队紧密合作，优化库存盘点流程，将盘点误差率降低<strong>50%</strong>。</li></ul>",
+        "organization": "某知名零售企业"
+      },
+      {
+        "type": "project",
+        "title": "智能库存预测与优化系统开发",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统库存管理中预测不准确、库存积压或缺货等问题，旨在开发一套基于数据驱动的智能预测与优化系统。</li><li><strong>个人角色：</strong>项目负责人，负责需求分析、模型设计、数据处理与算法实现。</li><li><strong>技术栈：</strong>使用<strong>Python</strong> (Pandas, NumPy, Scikit-learn, TensorFlow) 进行数据处理和模型训练，利用<strong>SQL</strong>进行数据存储和查询。</li><li><strong>核心贡献：</strong><ul><li>构建了多变量时间序列预测模型（如ARIMA, Prophet, LSTM），结合历史销售、促销活动、天气等外部因素，预测准确率达到<strong>92%</strong>。</li><li>设计并实现了动态安全库存计算模块，根据预测波动和供应链不确定性，自动调整安全库存水平。</li><li>开发了库存优化算法，考虑存储成本、缺货成本和采购成本，实现<strong>整体库存成本降低15%</strong>。</li></ul></li><li><strong>项目价值：</strong>该系统能够为企业提供更精准的库存决策支持，有效降低库存风险和运营成本。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "APICS CPIM (Certified in Production and Inventory Management)",
+        "issuer": "APICS",
+        "description": "国际公认的生产和库存管理专业认证。"
+      },
+      {
+        "date": "2019-08",
+        "name": "SQL数据分析师认证",
+        "issuer": "IBM",
+        "description": "证明在SQL数据查询和分析方面的专业能力。"
+      }
+    ]
+  }
+}

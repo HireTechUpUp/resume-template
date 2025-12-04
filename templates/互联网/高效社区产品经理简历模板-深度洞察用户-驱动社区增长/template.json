@@ -1,0 +1,140 @@
+{
+  "id": "789",
+  "title": "高效社区产品经理简历模板：深度洞察用户，驱动社区增长",
+  "description": "本模板专为社区产品经理精心设计，突出候选人在用户洞察、社区运营、产品规划及跨团队协作方面的核心能力。版面简洁专业，重点突出项目经验和数据成果，助力您在众多求职者中脱颖而出，获得心仪的社区产品经理职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-gaoxiao-shequ-chanpinjingli-jianli-muban-preview.jpg",
+  "category": "职业模板",
+  "features": [
+    "突出社区运营和用户增长成果",
+    "强调数据分析与用户洞察能力",
+    "优化项目经验展示，体现产品全生命周期管理",
+    "简洁专业版面，提升阅读体验",
+    "适配各类社区产品经理岗位"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "社区产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/789.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀产品经理",
+        "issuer": "字节跳动",
+        "description": "因在社区用户增长和内容治理方面的突出贡献而获得此奖项。"
+      },
+      {
+        "date": "2020-03",
+        "title": "腾讯创新产品奖",
+        "issuer": "腾讯",
+        "description": "参与设计的社交产品新功能获得公司内部创新产品奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "原型设计",
+          "PRD撰写",
+          "产品路线图"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "用户增长",
+          "内容治理",
+          "激励体系",
+          "社群管理",
+          "用户行为分析"
+        ],
+        "category": "社区运营"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "Tableau",
+          "A/B测试",
+          "数据埋点"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Agile",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "Sketch",
+          "Mixpanel",
+          "Google Analytics"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深社区产品经理，专注于用户增长、社区运营与产品策略。具备<strong>5年</strong>以上互联网产品经验，成功主导并上线多款社交及内容社区产品。擅长从用户需求出发，结合数据分析与市场趋势，制定并落地产品方案，有效提升用户活跃度与社区粘性。对<strong>社区生态建设</strong>、<strong>用户激励体系</strong>和<strong>内容治理</strong>有深刻理解，致力于打造<strong>高质量社区产品</strong>。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、数据库系统、软件工程、人机交互、<strong>机器学习</strong></li><li>参与<strong>智能推荐系统</strong>研究项目，负责<strong>数据预处理</strong>与<strong>模型训练</strong>，提升推荐准确率<strong>10%</strong></li><li>获得<strong>校级优秀毕业生</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级社区产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的社区模块优化，负责<strong>用户增长</strong>、<strong>社区生态建设</strong>及<strong>内容治理</strong>。</li><li>主导设计并上线<strong>用户激励体系</strong>（如积分、勋章、等级），通过<strong>A/B测试</strong>验证，促使核心用户活跃度提升<strong>15%</strong>，内容创作量增长<strong>10%</strong>。</li><li>负责<strong>社区UGC内容审核</strong>及<strong>反作弊机制</strong>优化，引入<strong>AI辅助审核</strong>，将违规内容识别率提升<strong>20%</strong>，同时降低人工审核成本<strong>15%</strong>。</li><li>通过<strong>用户调研</strong>、<strong>数据分析</strong>及竞品研究，迭代社区互动功能（如评论、点赞、分享），使单次会话时长增加<strong>8%</strong>，用户留存率提高<strong>5%</strong>。</li><li>跨部门协调研发、运营、设计团队，确保产品迭代按时高质量完成，管理<strong>3-5人</strong>的产品团队。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "社区产品经理",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责腾讯某社交产品的<strong>社区功能规划与设计</strong>，包括用户互动、群组管理、内容发布等模块。</li><li>独立完成<strong>需求分析</strong>、<strong>原型设计</strong>、<strong>PRD撰写</strong>，并推动项目落地。</li><li>参与<strong>用户增长策略</strong>制定，通过优化新用户引导流程，提升<strong>新用户首日留存率3%</strong>。</li><li>协同运营团队，策划并执行多场社区线上活动，总参与用户超过<strong>10万</strong>，有效提升社区氛围。</li><li>定期分析<strong>用户行为数据</strong>，输出<strong>产品优化报告</strong>，为产品迭代提供数据支持。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "产品经理国际资格认证(NPDP)",
+        "issuer": "产品开发与管理协会"
+      },
+      {
+        "date": "2022-05",
+        "name": "Scrum Master认证(CSM)",
+        "issuer": "Scrum Alliance"
+      }
+    ]
+  }
+}

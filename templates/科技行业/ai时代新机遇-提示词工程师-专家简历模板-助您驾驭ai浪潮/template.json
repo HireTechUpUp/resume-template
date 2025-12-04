@@ -1,0 +1,140 @@
+{
+  "id": "888",
+  "title": "AI时代新机遇：提示词工程师/专家简历模板，助您驾驭AI浪潮",
+  "description": "本简历模板专为追求AI前沿岗位的提示词工程师和提示词专家设计。模板布局清晰，突出AI相关技能和项目经验，强调在AIGC内容创作、模型调优和创新应用方面的能力。适用于希望在AI人工智能、AIGC内容创作等行业中脱颖而出，展现其独特Prompt Engineering能力的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-tishici-gongchengshi-zhuanjia-jianli-muban-preview.jpg",
+  "category": "AI/AIGC",
+  "features": [
+    "突出Prompt Engineering核心技能",
+    "优化AI项目经验展示结构",
+    "强调AIGC内容创作与优化能力",
+    "简洁专业，适配AI科技公司风格",
+    "快速迭代，适应AI行业发展"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "提示词工程师",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "提示词工程师/提示词专家",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/888.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2022-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "连续两年获得，奖励学习成绩位于专业前<strong>5%</strong>的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Prompt Engineering",
+          "Few-shot Learning",
+          "Chain-of-Thought Prompting",
+          "RAG (Retrieval Augmented Generation)"
+        ],
+        "category": "提示词工程"
+      },
+      {
+        "items": [
+          "LLMs (Large Language Models)",
+          "GPT系列",
+          "Transformer架构",
+          "自然语言处理 (NLP)"
+        ],
+        "category": "人工智能与机器学习"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "Jupyter Notebook"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "数据清洗",
+          "数据可视化",
+          "A/B测试",
+          "SQL"
+        ],
+        "category": "数据分析与处理"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Jira",
+          "Confluence",
+          "跨团队沟通"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深提示词工程师，专注于通过<strong>优化AI模型交互</strong>提升业务效率与用户体验。精通<strong>自然语言处理（NLP）</strong>、<strong>机器学习</strong>及各类AI大模型（如GPT系列、Bard、LLaMA）的提示词工程。具备<strong>数据分析</strong>、<strong>问题解决</strong>和<strong>跨团队协作</strong>能力，成功推动多个项目实现<strong>显著的性能提升</strong>与<strong>成本节约</strong>。致力于将先进的AI技术转化为可落地的解决方案，助力企业实现智能化转型。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2023-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>人工智能</strong>、<strong>自然语言处理</strong>、<strong>机器学习</strong>、深度学习、数据结构与算法、软件工程等。</li><li>参与“<strong>基于Transformer的文本生成模型优化</strong>”项目，负责模型预训练数据清洗、超参数调优，提升模型生成文本的流畅度和相关性达<strong>15%</strong>。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级提示词工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-08",
+        "description": "<ul><li>深度参与<strong>字节跳动</strong>亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导<strong>AI驱动的用户行为分析</strong>与<strong>个性化内容推荐</strong>提示词策略开发。</li><li>负责设计、测试并迭代<strong>大语言模型（LLM）</strong>的复杂提示词，以优化AI助手、内容生成和智能客服等功能，将AI回复的<strong>准确率提升了20%</strong>，用户满意度提升<strong>15%</strong>。</li><li>构建并维护<strong>提示词库</strong>和<strong>评估体系</strong>，通过A/B测试和用户反馈机制，持续优化提示词效果，成功将特定业务场景的<strong>用户转化率提升了约10%</strong>。</li><li>与产品经理、研发工程师紧密协作，将提示词工程融入产品开发全生命周期，实现<strong>AI功能迭代周期缩短30%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统提示词优化项目",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>针对某电商平台智能客服系统<strong>回复准确率低</strong>、<strong>用户满意度下降</strong>的问题，主导开展提示词优化项目。</li><li>通过<strong>分析大量用户对话数据</strong>，识别常见问题模式和用户意图，设计并实现<strong>多轮对话提示词策略</strong>和<strong>意图识别提示词</strong>。</li><li>引入<strong>Few-shot Learning</strong>和<strong>Chain-of-Thought Prompting</strong>技术，提升模型在复杂查询下的理解能力和回答质量。</li><li>项目上线后，智能客服系统的<strong>问题解决率提升了25%</strong>，用户等待时间<strong>缩短了10%</strong>，显著提升了用户体验。</li></ul>",
+        "organization": "独立项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会科技创新部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责组织和策划校内<strong>科技创新竞赛</strong>及<strong>AI技术讲座</strong>，成功举办<strong>5场</strong>大型活动，累计吸引超过<strong>1000名</strong>学生参与。</li><li>管理并指导<strong>3个</strong>学生科技项目团队，提供技术咨询和资源支持，其中<strong>1个项目</strong>获得国家级大学生创新创业项目资助。</li><li>协调校内外资源，与多家科技企业建立合作关系，为学生提供<strong>实习和交流机会</strong>。</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "自然语言处理工程师认证",
+        "issuer": "中国人工智能学会",
+        "description": "证明在NLP领域具备专业知识和实践技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "2135",
+  "title": "IC验证工程师简历模板：专业、高效、助力您斩获offer",
+  "description": "本IC验证工程师简历模板专为半导体及集成电路行业求职者设计，突出您的验证技能、项目经验和专业知识。模板结构清晰，内容重点突出，帮助您在众多简历中脱颖而出，提高面试邀约率。适用于具有Verilog、SystemVerilog、UVM、VCS、Cadence等相关技能的IC验证工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-ic-yanzheng-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出UVM验证方法学经验",
+    "强化芯片验证流程与工具掌握",
+    "强调项目实战经验与成果",
+    "专业技能模块清晰展示",
+    "排版简洁，信息一目了然"
+  ],
+  "tags": [
+    "电子信息类",
+    "程序员简历",
+    "3-5年经验",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "IC验证工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2135.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "优秀研究生奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩和科研表现获得此奖项。"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业论文奖",
+        "issuer": "上海交通大学",
+        "description": "硕士毕业论文《基于UVM的低功耗AI加速器验证方法研究》获得优秀评价。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 188 8888 8888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "UVM",
+          "SV-OVM",
+          "Coverage-Driven Verification",
+          "Assertion Based Verification"
+        ],
+        "category": "验证方法学"
+      },
+      {
+        "items": [
+          "SystemVerilog",
+          "Verilog",
+          "Perl",
+          "Python",
+          "C/C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "VCS",
+          "QuestaSim",
+          "Verdi",
+          "SpyGlass",
+          "Cadence Xcelium"
+        ],
+        "category": "EDA工具"
+      },
+      {
+        "items": [
+          "Shell Script",
+          "Make",
+          "Git",
+          "Vim"
+        ],
+        "category": "脚本与工具"
+      },
+      {
+        "items": [
+          "Verilog",
+          "SystemVerilog"
+        ],
+        "category": "硬件描述语言"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows"
+        ],
+        "category": "操作系统"
+      }
+    ],
+    "summary": "作为一名IC验证工程师，我专注于数字IC设计验证领域，具备扎实的电路基础和验证方法学知识。精通SystemVerilog、UVM、Perl/Python等，熟悉各类验证工具链。具备从验证环境搭建到功能覆盖率收敛的完整项目经验，致力于通过高效的验证策略确保芯片质量和性能，期待在新的平台持续挑战技术难题，贡献价值。",
+    "education": [
+      {
+        "major": "集成电路工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数字IC设计</strong>、<strong>模拟IC设计</strong>、<strong>半导体物理与器件</strong>、<strong>数字信号处理</strong>、<strong>嵌入式系统</strong>、<strong>高级VLSI验证技术</strong>等。</li><li>在校期间积极参与实验室项目，深入学习<strong>SystemVerilog</strong>、<strong>UVM</strong>验证方法学，并实践于多个数字逻辑模块的验证。</li><li>荣获<strong>优秀研究生奖学金</strong>，积极参与学术交流，发表相关领域论文<strong>1篇</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "USB OTG控制器UVM验证平台搭建与验证",
+        "endDate": "2023-11",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>负责构建一个完整的<strong>USB OTG控制器</strong>的UVM验证平台，目标是实现<strong>100%</strong>的功能覆盖率和代码覆盖率，确保控制器在各种场景下的稳定性和兼容性。</li><li><strong>核心职责：</strong><br/>• 负责基于<strong>UVM方法学</strong>，从零搭建<strong>验证环境</strong>，包括Agent、Sequencer、Driver、Monitor、Scoreboard等关键组件。<br/>• 开发了<strong>多种激励序列</strong>，涵盖USB OTG的多种工作模式（主机模式、设备模式、OTG协商等），并设计了<strong>异常场景测试用例</strong>。<br/>• 编写了<strong>功能覆盖率模型</strong>和<strong>断言（Assertion）</strong>，实时监控设计行为，识别潜在缺陷，最终使功能覆盖率达到<strong>98%</strong>。<br/>• 使用<strong>Verdi</strong>和<strong>VCS</strong>进行波形调试和仿真分析，定位并协助设计团队修复了<strong>超过20个</strong>功能性Bug，显著提升了设计的稳定性。<br/>• 撰写了详细的<strong>验证报告</strong>和<strong>测试用例文档</strong>，为后续模块集成和系统验证提供了可靠依据。</li><li><strong>项目成果：</strong>成功验证了USB OTG控制器的各项功能，发现并解决了多个复杂场景下的协议合规性问题，为后续芯片流片提供了高质量的验证保障。</li></ul>",
+        "organization": "上海交通大学实验室项目"
+      },
+      {
+        "type": "project",
+        "title": "RISC-V处理器核心功能验证",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>作为课程设计核心任务，负责对一个简化的<strong>RISC-V处理器核心</strong>（包含取指、译码、执行、访存、写回阶段）进行功能验证。</li><li><strong>核心职责：</strong><br/>• 独立设计并实现了基于<strong>SystemVerilog</strong>的<strong>指令生成器</strong>，能够随机生成RISC-V指令集中的多种指令，并支持定向测试。<br/>• 构建了<strong>Reference Model</strong>，用于与DUT（Design Under Test）的输出进行比对，确保指令执行的正确性。<br/>• 利用<strong>断言（Assertion）</strong>对处理器内部的关键信号和状态进行实时检查，例如流水线冲突、寄存器更新等。<br/>• 编写了<strong>测试计划</strong>，覆盖了RISC-V指令集的核心指令、异常处理和中断机制，并实现了<strong>85%</strong>的指令覆盖率。<br/>• 使用<strong>QuestaSim</strong>进行仿真，并利用<strong>Debug工具</strong>快速定位并分析了<strong>10+个</strong>功能性错误，提升了处理器的稳定性。</li><li><strong>项目成果：</strong>通过全面的验证，确保了RISC-V处理器核心在指令执行、中断处理等方面的正确性，为后续的性能优化和扩展奠定了基础。</li></ul>",
+        "organization": "上海交通大学课程设计项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "数字IC设计与验证技术培训",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>参与由Xilinx赞助的数字IC设计与验证暑期培训营，深入学习<strong>FPGA设计流程</strong>、<strong>HLS（高层次综合）技术</strong>和<strong>SystemVerilog高级验证技巧</strong>。</li><li>完成了基于<strong>Zynq SoC</strong>的图像处理加速器设计与验证项目，掌握了软硬件协同设计与调试方法。</li><li>通过培训，熟练运用<strong>Vivado</strong>、<strong>Vitis</strong>等开发工具，并获得了<strong>结业证书</strong>。</li></ul>",
+        "organization": "Xilinx大学计划合作项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "全国计算机等级考试三级（网络技术）",
+        "issuer": "教育部考试中心",
+        "description": "具备扎实的计算机网络基础知识和应用能力。"
+      },
+      {
+        "date": "2019-06",
+        "name": "英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语阅读和听力能力。"
+      }
+    ]
+  }
+}

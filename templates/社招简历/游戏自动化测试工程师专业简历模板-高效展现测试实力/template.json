@@ -1,0 +1,163 @@
+{
+  "id": "1209",
+  "title": "游戏自动化测试工程师专业简历模板：高效展现测试实力",
+  "description": "本模板专为游戏自动化测试工程师量身定制，突出展示测试框架搭建、自动化脚本编写、性能测试与缺陷管理等核心能力。结构清晰，重点突出，帮助您在众多求职者中脱颖而出，直击游戏公司招聘需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-youxi-zidonghua-ceshi-gongchengshi-zhuan-ye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出自动化测试技能与项目经验",
+    "强化游戏行业测试痛点解决方案",
+    "清晰展示测试工具与平台熟练度",
+    "优化项目经验呈现，量化成果"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏自动化测试工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1209.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "腾讯游戏优秀实习生奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在实习期间对项目自动化测试的突出贡献和技术创新。"
+      },
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业成绩和科研实践方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Selenium",
+          "Appium",
+          "Pytest",
+          "TestNG",
+          "Robot Framework"
+        ],
+        "category": "自动化测试框架"
+      },
+      {
+        "items": [
+          "JMeter",
+          "LoadRunner",
+          "PerfDog",
+          "Android Profiler"
+        ],
+        "category": "性能测试工具"
+      },
+      {
+        "items": [
+          "Jenkins",
+          "Git",
+          "Docker",
+          "GitLab CI"
+        ],
+        "category": "CI/CD与版本控制"
+      },
+      {
+        "items": [
+          "黑盒测试",
+          "白盒测试",
+          "性能测试",
+          "兼容性测试",
+          "探索性测试",
+          "缺陷管理"
+        ],
+        "category": "测试方法与理论"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      }
+    ],
+    "summary": "资深游戏自动化测试工程师，拥有丰富的测试策略制定、测试框架搭建和缺陷定位经验。精通Python、Java等编程语言，熟练运用Selenium、Appium等自动化测试工具，致力于通过高效的自动化测试流程，提升游戏产品质量和开发效率。具备卓越的问题解决能力和团队协作精神，期待在挑战性环境中持续成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修软件测试、数据结构、算法分析、操作系统、计算机网络等核心课程。</li><li>在校期间积极参与科研项目，深入研究自动化测试理论与实践，并多次获得奖学金。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "电子科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习软件工程全生命周期管理，奠定扎实的编程基础和软件测试理论知识。</li><li>荣获“优秀毕业生”称号，并在多个编程竞赛中取得优异成绩。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏自动化测试工程师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责核心自研手游项目《王者荣耀》的自动化测试体系建设与维护，覆盖功能、性能、兼容性等多个维度，将测试用例自动化率提升至<strong>85%</strong>。</li><li>主导设计并实现基于<strong>Python</strong>和<strong>Selenium/Appium</strong>的游戏UI自动化测试框架，支持多平台（<strong>iOS/Android</strong>）及多分辨率兼容性测试，有效减少人工回归测试时间<strong>40%</strong>。</li><li>与开发团队紧密协作，在<strong>CI/CD</strong>流程中集成自动化测试，实现每日构建自动化测试，发现并定位关键缺陷<strong>150+</strong>个，有效提升版本迭代质量和效率。</li><li>优化游戏性能测试流程，引入<strong>JMeter</strong>和自研工具进行压力测试和服务器稳定性测试，成功识别并解决了多个高并发场景下的性能瓶颈问题，确保游戏在高负载下的稳定运行。</li><li>指导初级测试工程师，分享自动化测试最佳实践，推动团队整体技术水平提升。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的智能游戏测试平台",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>针对传统游戏测试中重复性高、效率低的问题，主导开发了一款基于<strong>机器学习</strong>的智能游戏测试平台。</li><li>利用<strong>图像识别</strong>和<strong>自然语言处理</strong>技术，实现自动化UI元素识别和游戏日志分析，能自动生成测试报告并预警潜在缺陷，将测试效率提升<strong>30%</strong>。</li><li>设计并实现了可扩展的测试用例生成模块，通过对历史缺陷数据的学习，智能推荐高风险区域的测试用例，缺陷发现率提升<strong>10%</strong>。</li><li>采用<strong>Docker</strong>容器化部署，确保测试环境的一致性和可复用性，降低环境配置成本。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "游戏测试开发实习生",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>参与《永劫无间》端游项目的自动化测试脚本开发与维护工作，使用<strong>Python</strong>编写测试脚本，完成<strong>200+</strong>功能模块的自动化覆盖。</li><li>协助搭建游戏性能监控系统，利用<strong>Grafana</strong>和<strong>Prometheus</strong>实现实时数据可视化，协助定位并解决<strong>5+</strong>个影响用户体验的性能问题。</li><li>熟悉游戏开发流程和测试流程，参与版本迭代中的功能测试、回归测试、兼容性测试，累计提交有效缺陷<strong>80+</strong>个。</li><li>积极参与团队技术分享，学习并应用了<strong>Git</strong>版本控制、<strong>Jenkins CI</strong>等工具，提升个人开发与协作效率。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "软件测试工程师（中级）",
+        "issuer": "中国软件测评中心",
+        "description": "证明具备扎实的软件测试理论知识和实践能力。"
+      },
+      {
+        "date": "2021-08",
+        "name": "Python高级编程认证",
+        "issuer": "Python Software Foundation",
+        "description": "证明精通Python语言，具备开发复杂应用的能力。"
+      }
+    ]
+  }
+}

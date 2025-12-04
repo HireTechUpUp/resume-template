@@ -1,0 +1,138 @@
+{
+  "id": "1521",
+  "title": "专业影像技师简历模板：精准呈现X光、CT、MRI操作技能",
+  "description": "此模板专为影像技师设计，强调操作X光、CT、MRI等先进影像设备的专业技能。布局清晰，突出工作经验与设备操作熟练度，适用于寻求医疗机构影像科职位的专业人士。模板注重技能细节展示，帮助求职者快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-yingxiang-jishi-zhuanye-jianli-muban-xguang-ct-mri-preview.jpg",
+  "category": "医疗健康",
+  "features": [
+    "突出显示X光、CT、MRI等影像设备操作经验",
+    "专业医疗行业术语优化，提升简历专业性",
+    "清晰的技能与经验模块，方便HR快速筛选",
+    "适配各类医疗机构影像科职位需求",
+    "简洁现代设计，确保信息有效传达"
+  ],
+  "tags": [
+    "技术开发",
+    "医疗行业",
+    "医学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "影像技师",
+  "experience": "不限",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1521.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-03",
+        "title": "优秀实习生",
+        "issuer": "首都医科大学附属北京朝阳医院",
+        "description": "在实习期间表现出色，积极主动，学习能力强，获得带教老师和科室一致好评。"
+      },
+      {
+        "date": "2018-09",
+        "title": "国家励志奖学金",
+        "issuer": "中国医科大学",
+        "description": "因学业成绩优异，综合表现突出，获得国家级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "X光机",
+          "CT扫描仪",
+          "MRI扫描仪",
+          "DR设备",
+          "PACS系统"
+        ],
+        "category": "影像设备操作"
+      },
+      {
+        "items": [
+          "常规摄片",
+          "CT血管成像(CTA)",
+          "MR水成像(MRCP)",
+          "DSA",
+          "三维重建"
+        ],
+        "category": "影像技术"
+      },
+      {
+        "items": [
+          "图像质量评估",
+          "辐射防护",
+          "设备维护",
+          "故障排查"
+        ],
+        "category": "质量控制"
+      },
+      {
+        "items": [
+          "人体解剖学",
+          "病理学",
+          "影像诊断学",
+          "医学物理"
+        ],
+        "category": "专业知识"
+      },
+      {
+        "items": [
+          "Microsoft Office",
+          "图像处理软件",
+          "医院信息系统(HIS)"
+        ],
+        "category": "软件应用"
+      }
+    ],
+    "summary": "作为一名经验丰富的影像技师，精通X光、CT、MRI等各类医学影像设备的独立操作与日常维护。在复杂病例影像采集、图像优化及质量控制方面拥有扎实技能与丰富实践经验。致力于通过精准的影像技术为临床诊断提供高质量支持，并能有效应对高强度工作压力，具备出色的团队协作与沟通能力。",
+    "education": [
+      {
+        "major": "医学影像学",
+        "degree": "本科",
+        "school": "中国医科大学",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修医学影像诊断学、影像物理与设备学、人体解剖学、病理学等核心课程。</li><li>系统学习了X线、CT、MRI、超声等现代医学影像技术的基本原理与临床应用。</li><li>积极参与临床实践教学，完成<strong>300小时以上</strong>的影像科实习轮转，熟练掌握各类检查流程。</li><li>毕业论文《基于深度学习的脑部CT图像病灶识别研究》获得<strong>优秀论文</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "影像技师",
+        "endDate": "2024-05",
+        "startDate": "2020-08",
+        "description": "<ul><li>独立操作<strong>X光、CT、MRI</strong>等大型医学影像设备，每日完成<strong>50-70例</strong>患者的影像检查，确保图像质量和患者安全。</li><li>熟练掌握各类特殊检查技术，如CT血管造影（CTA）、MR水成像（MRCP）等，成功处理<strong>200余例</strong>复杂病例的影像采集。</li><li>负责影像设备的日常维护、校准与故障初步排查，确保设备正常运行时间<strong>超过99%</strong>，有效降低停机率。</li><li>严格执行患者检查前的沟通与准备工作，耐心解答患者疑问，将患者检查配合度提升<strong>15%</strong>，减少因体动导致的重复扫描。</li><li>参与科室影像质量控制与优化项目，通过调整扫描参数和后处理技术，使图像信噪比提高<strong>10%</strong>，提升诊断准确性。</li><li>协助带教新入职技师，分享操作经验与安全规范，提升团队整体专业水平。</li></ul>",
+        "organization": "北京协和医院"
+      },
+      {
+        "type": "internship",
+        "title": "影像科实习生",
+        "endDate": "2020-03",
+        "startDate": "2019-03",
+        "description": "<ul><li>在带教老师指导下，学习并辅助完成X光、CT、MRI等影像检查操作，熟悉工作流程和设备使用。</li><li>参与<strong>100余例</strong>常见病、多发病的影像采集与初步图像处理，积累实践经验。</li><li>协助患者摆位、信息登记和检查后的引导，确保检查流程顺畅高效。</li><li>学习影像数据归档与管理，掌握PACS系统基本操作。</li><li>定期参加科室病例讨论和学术讲座，拓宽医学影像知识面。</li></ul>",
+        "organization": "首都医科大学附属北京朝阳医院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-09",
+        "name": "放射医学技师资格证书",
+        "issuer": "国家卫生健康委员会",
+        "description": "具备从事放射医学影像技师工作的专业资质。"
+      },
+      {
+        "date": "2018-12",
+        "name": "国家英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语听说读写能力。"
+      }
+    ]
+  }
+}

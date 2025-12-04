@@ -1,0 +1,156 @@
+{
+  "id": "2751",
+  "title": "211高校专属：光学工程师求职简历模板（热门高薪）",
+  "description": "本模板专为211高校毕业或有相关背景的光学工程师量身定制。模板设计简洁专业，突出光学领域核心技能与项目经验，帮助求职者高效展现专业优势，提升在热门高薪职位中的竞争力。适合希望进入光电、半导体、精密仪器等行业的光学专业人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-guangxue-gongchengshi-211-gaoxiao-muban-preview.jpg",
+  "category": "专业定制",
+  "features": [
+    "突出项目经验与技术成果",
+    "强化专业技能与工具掌握",
+    "适配热门高薪职位需求",
+    "专为211高校背景优化",
+    "简洁专业，易于阅读"
+  ],
+  "tags": [
+    "制造业",
+    "工学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "光学工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2751.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予学业成绩优异、综合素质突出的研究生"
+      },
+      {
+        "date": "2022-09",
+        "title": "优秀研究生",
+        "issuer": "北京理工大学",
+        "description": "授予学业表现突出、科研能力强的研究生"
+      },
+      {
+        "date": "2020-10",
+        "title": "校级三好学生",
+        "issuer": "北京理工大学",
+        "description": "授予学业成绩优异、综合表现突出的本科生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Zemax OpticStudio",
+          "Code V",
+          "LightTools"
+        ],
+        "category": "光学设计软件"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD"
+        ],
+        "category": "机械设计软件"
+      },
+      {
+        "items": [
+          "MATLAB",
+          "Python (NumPy, SciPy)",
+          "LabVIEW"
+        ],
+        "category": "编程与仿真"
+      },
+      {
+        "items": [
+          "物理光学",
+          "应用光学",
+          "几何光学",
+          "现代光学设计",
+          "光电检测技术"
+        ],
+        "category": "光学理论"
+      },
+      {
+        "items": [
+          "光学系统搭建",
+          "MTF测试",
+          "干涉测量",
+          "光谱分析"
+        ],
+        "category": "实验与测试"
+      }
+    ],
+    "summary": "光学工程硕士，具备扎实的物理光学、现代光学设计、光电检测技术理论基础。精通Zemax、Code V等光学设计软件，熟悉SolidWorks、AutoCAD等机械设计工具。在光学系统设计、仿真、测试及优化方面拥有<strong>3年</strong>项目经验，擅长解决复杂光学问题，致力于将前沿光学技术应用于实际产品开发，以实现卓越的性能指标和用户体验。",
+    "education": [
+      {
+        "major": "光学工程",
+        "degree": "硕士",
+        "school": "北京理工大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：物理光学、应用光学、现代光学设计、光电检测技术、激光原理与技术、信息光学、薄膜光学。</li><li>研究方向：复杂光学系统设计与像质评价、衍射光学元件应用、光谱成像技术。</li><li>获得<strong>国家奖学金</strong>、<strong>优秀研究生</strong>等荣誉。</li><li>硕士论文：基于自由曲面的高性能光学系统设计与实现，创新性地提出了<strong>非球面</strong>与<strong>自由曲面</strong>结合优化方法，将系统<strong>像差降低30%</strong>。</li></ul>"
+      },
+      {
+        "major": "光电信息科学与工程",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：工程光学、光电子技术、信号与系统、电路原理。</li><li>获得<strong>校级三好学生</strong>、<strong>优秀毕业生</strong>等荣誉。</li><li>参与“<strong>大学生创新创业项目</strong>”，负责光学部分的方案设计与验证。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "高分辨率红外热成像光学系统设计",
+        "endDate": "2024-03",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对无人机载高分辨率红外热成像需求，设计一款宽视场、长焦距、紧凑型光学系统，需满足特定像质要求。</li><li><strong>个人角色：</strong>项目负责人，独立完成光学系统方案设计、仿真与优化、公差分析及图纸输出。</li><li><strong>核心贡献：</strong><ul><li>基于Zemax软件，采用非球面与衍射光学元件（DOE）结合设计，有效校正色差与畸变。</li><li>通过多重结构配置实现<strong>双视场切换</strong>，焦距分别为<strong>50mm</strong>和<strong>150mm</strong>。</li><li>系统MTF在奈奎斯特频率处达到<strong>0.3以上</strong>，畸变控制在<strong>0.5%以内</strong>，满足高分辨率成像需求。</li><li>成功将系统总长缩短<strong>20%</strong>，重量减轻<strong>15%</strong>，满足无人机载平台对尺寸和重量的严格限制。</li></ul></li><li><strong>成果：</strong>设计方案通过专家评审，并为后续工程样机开发提供了关键技术支撑。</li></ul>",
+        "organization": "北京理工大学（硕士毕业设计）"
+      },
+      {
+        "type": "project",
+        "title": "基于机器视觉的缺陷检测系统开发",
+        "endDate": "2023-08",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对工业生产线中产品表面微小缺陷的自动化检测需求，开发一套结合光学成像与图像处理的机器视觉系统。</li><li><strong>个人角色：</strong>光学成像模块负责人，负责光源选型、成像镜头设计、相机选型及系统集成。</li><li><strong>核心贡献：</strong><ul><li>根据缺陷特征，选型并定制<strong>高均匀度LED阵列光源</strong>，实现缺陷高对比度成像。</li><li>设计并优化<strong>远心光学镜头</strong>，消除视差，确保测量精度。</li><li>集成高速工业相机，图像采集速率达到<strong>100帧/秒</strong>。</li><li>系统缺陷检测准确率达到<strong>98%</strong>，漏检率低于<strong>0.5%</strong>，显著提升了生产效率和产品质量。</li></ul></li><li><strong>成果：</strong>该系统成功应用于某电子元件生产线，将检测效率提升<strong>5倍</strong>，降低了<strong>人工成本30%</strong>。</li></ul>",
+        "organization": "北京理工大学（科研项目）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "“光电之星”科普讲师",
+        "endDate": "2022-06",
+        "startDate": "2021-10",
+        "description": "<ul><li>参与学院组织的科普活动，为中小学生普及光学知识，激发他们对科学的兴趣。</li><li>设计并演示了<strong>3个</strong>生动有趣的光学实验，如“光的折射与全反射”、“偏振光的神奇世界”。</li><li>累计为<strong>200余名</strong>学生进行科普讲解，获得师生一致好评。</li></ul>",
+        "organization": "北京理工大学光电学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩：550分"
+      },
+      {
+        "date": "2023-01",
+        "name": "Zemax光学设计工程师认证",
+        "issuer": "Zemax, LLC",
+        "description": "证明具备熟练运用Zemax进行光学设计与分析的能力"
+      }
+    ]
+  }
+}

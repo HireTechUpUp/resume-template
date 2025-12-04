@@ -1,0 +1,145 @@
+{
+  "id": "2641",
+  "title": "航空航天工程师专业简历模板：机械类岗位求职优选",
+  "description": "本模板专为航空航天领域及各类机械类岗位设计，突出工程师的专业技能、项目经验和创新能力。简洁的布局与清晰的模块划分，帮助求职者高效展示技术实力和解决复杂问题的能力，助力您在竞争激烈的机械制造和航空航天行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-hangkong-hangtian-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "专业技能模块突出展示",
+    "项目经验详细描述空间",
+    "学术背景与研究成果强调",
+    "适应机械类多岗位通用性",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "工学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "航空航天工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2641.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "中国航空学会优秀青年论文奖",
+        "issuer": "中国航空学会",
+        "description": "表彰在航空航天领域取得突出研究成果的青年学者"
+      },
+      {
+        "date": "2020-10",
+        "title": "校级研究生一等奖学金",
+        "issuer": "北京航空航天大学",
+        "description": "基于学业成绩和科研表现的综合评定"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "有限元分析 (FEA)",
+          "疲劳与损伤容限",
+          "结构优化",
+          "复合材料结构"
+        ],
+        "category": "结构设计与分析"
+      },
+      {
+        "items": [
+          "CATIA",
+          "Nastran/Patran",
+          "Abaqus",
+          "Ansys Fluent"
+        ],
+        "category": "仿真软件"
+      },
+      {
+        "items": [
+          "金属材料",
+          "复合材料",
+          "材料力学性能",
+          "热防护材料"
+        ],
+        "category": "材料科学"
+      },
+      {
+        "items": [
+          "项目协调",
+          "技术文档编写",
+          "试验数据分析",
+          "规范制定"
+        ],
+        "category": "工程管理"
+      }
+    ],
+    "summary": "作为一名经验丰富的航空航天工程师，我专注于飞行器结构设计、材料应用及系统集成优化。凭借扎实的力学基础和卓越的分析解决能力，我成功参与多项关键型号研发项目，在提升结构可靠性与减重方面取得显著成效。我致力于通过创新技术和严谨的工程实践，推动航空航天领域的进步，并期待在挑战性环境中持续贡献价值。",
+    "education": [
+      {
+        "major": "航空宇航科学与技术",
+        "degree": "硕士",
+        "school": "北京航空航天大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：飞行器结构设计、空气动力学、复合材料力学、有限元分析、航空发动机原理</li><li>硕士论文：《基于XXX的飞行器结构疲劳寿命预测与优化》</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>两次校级一等奖学金</strong></li></ul>"
+      },
+      {
+        "major": "飞行器设计与工程",
+        "degree": "学士",
+        "school": "西北工业大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：理论力学、材料力学、弹性力学、航空结构强度、飞行器总体设计</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，完成小型无人机气动布局设计与仿真，获得<strong>校级三等奖</strong></li><li>荣获<strong>“优秀学生干部”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "结构工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责新型飞行器<strong>主承力结构</strong>（如机翼、机身框段）的详细设计与优化，熟练运用<strong>CATIA</strong>、<strong>Nastran/Patran</strong>进行建模与有限元分析，确保结构强度、刚度及稳定性满足设计要求。</li><li>主导多项关键部件的<strong>疲劳与损伤容限分析</strong>，通过引入新材料与优化连接方式，成功将某型号关键结构件的疲劳寿命提升<strong>20%</strong>，有效降低了全寿命周期维护成本。</li><li>参与<strong>复合材料结构</strong>的研发与应用，针对某无人机项目，设计并验证了碳纤维复合材料机翼，实现结构减重<strong>15%</strong>，同时保持同等载荷承载能力。</li><li>协助完成多轮样机<strong>静力试验和振动试验</strong>，分析试验数据并与仿真结果进行比对，提出结构改进方案<strong>5项</strong>，其中<strong>3项</strong>已成功应用于后续批产型号。</li><li>参与编写结构设计规范与技术标准，为团队提供了<strong>标准化工作流程</strong>，提升了设计效率<strong>10%</strong>。</li></ul>",
+        "organization": "中国航空工业集团公司（AVIC）某研究所"
+      },
+      {
+        "type": "project",
+        "title": "高超声速飞行器结构热防护系统设计",
+        "endDate": "2020-12",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对高超声速飞行器再入大气层时面临的极端气动热环境，设计高效可靠的热防护系统。</li><li><strong>个人职责：</strong>负责热防护材料选型、结构布局设计及热力耦合分析。</li><li><strong>关键技术与方法：</strong>运用<strong>Ansys Fluent</strong>和<strong>Abaqus</strong>进行多物理场耦合仿真，模拟材料在高温下的热应力分布和变形。</li><li><strong>项目成果：</strong>成功设计出一种新型多层隔热结构，在模拟极端加热条件下，内壁温度降低<strong>30%</strong>，结构热应力峰值降低<strong>25%</strong>，验证了其在复杂热环境下的可靠性和有效性，为后续型号研制提供了重要参考数据。</li></ul>",
+        "organization": "国家重点实验室"
+      },
+      {
+        "type": "project",
+        "title": "小型无人机机体结构轻量化设计",
+        "endDate": "2018-02",
+        "startDate": "2017-03",
+        "description": "<ul><li><strong>项目背景：</strong>为提升小型无人机续航和载荷能力，优化机体结构实现轻量化。</li><li><strong>个人职责：</strong>主要负责机翼和尾翼的拓扑优化及尺寸优化。</li><li><strong>关键技术与方法：</strong>利用<strong>HyperMesh</strong>进行前处理，结合<strong>OptiStruct</strong>进行结构拓扑优化和尺寸优化，并进行跌落冲击分析。</li><li><strong>项目成果：</strong>通过优化设计，实现了无人机机体结构<strong>12%</strong>的减重，同时满足刚度和强度要求，成功制作出验证样机，并在载荷测试中表现优异。</li></ul>",
+        "organization": "校级创新实践项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "高级工程师职称证书",
+        "issuer": "人力资源和社会保障部",
+        "description": ""
+      },
+      {
+        "date": "2018-12",
+        "name": "CATIA V5 认证专家",
+        "issuer": "Dassault Systèmes",
+        "description": ""
+      }
+    ]
+  }
+}

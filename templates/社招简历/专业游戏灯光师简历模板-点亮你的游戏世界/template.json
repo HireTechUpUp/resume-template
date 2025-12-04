@@ -1,0 +1,171 @@
+{
+  "id": "1094",
+  "title": "专业游戏灯光师简历模板：点亮你的游戏世界",
+  "description": "这份游戏灯光师简历模板专为在游戏行业寻求职业发展的专业人士设计。模板布局清晰，突出灯光设计作品集和项目经验，强调艺术与技术的结合能力。适用于初级、中级及资深游戏灯光师，帮助您在众多求职者中脱颖而出，展示您对游戏视觉效果的独特洞察和实现能力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-youxi-dengguangshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出作品集链接与项目经验",
+    "强调技术能力与艺术审美结合",
+    "针对游戏行业招聘需求优化",
+    "简洁专业的设计风格",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏灯光师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1094.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《XX次世代MMORPG》项目灯光设计与性能优化方面的杰出贡献。"
+      },
+      {
+        "date": "2020-08",
+        "title": "网易游戏技术创新奖",
+        "issuer": "网易游戏",
+        "description": "授予在《永恒之光》项目中，通过灯光技术创新解决渲染性能瓶颈的突出成就。"
+      },
+      {
+        "date": "2019-06",
+        "title": "中国传媒大学优秀毕业设计奖",
+        "issuer": "中国传媒大学",
+        "description": "因毕业设计《光影叙事：交互式游戏场景的灯光设计》的创新性与实用性而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unreal Engine (UE4/UE5)",
+          "Unity (HDRP/URP)",
+          "Lumen",
+          "Nanite"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "PBR流程",
+          "实时渲染",
+          "烘焙灯光",
+          "体积光/雾",
+          "后期处理"
+        ],
+        "category": "灯光技术"
+      },
+      {
+        "items": [
+          "光影叙事",
+          "色彩理论",
+          "氛围营造",
+          "视觉优化",
+          "电影摄影"
+        ],
+        "category": "美术与设计"
+      },
+      {
+        "items": [
+          "渲染管线",
+          "Shader开发",
+          "性能分析",
+          "图形调试"
+        ],
+        "category": "图形学基础"
+      },
+      {
+        "items": [
+          "Maya",
+          "3ds Max",
+          "Substance Painter",
+          "Photoshop",
+          "DaVinci Resolve"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "资深游戏灯光师，拥有超过<strong>5年</strong>的AAA级游戏项目灯光设计与优化经验。精通PBR流程、实时渲染技术和主流游戏引擎（Unreal Engine、Unity）。擅长通过光影叙事和氛围营造，提升游戏视觉表现力与沉浸感。致力于将艺术创意与技术实现完美结合，为玩家带来极致的视觉体验。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修数字影像艺术、3D动画与游戏设计、虚拟现实技术</li><li>毕业设计项目《光影叙事：交互式游戏场景的灯光设计》获得优秀毕业设计奖</li><li>核心课程：游戏引擎应用、高级渲染技术、电影摄影与灯光</li></ul>"
+      },
+      {
+        "major": "电影摄影与制作",
+        "degree": "本科",
+        "school": "北京电影学院",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习电影摄影、灯光原理、色彩理论及视觉叙事</li><li>获得国家奖学金，连续<strong>3年</strong>被评为“优秀学生”</li><li>参与多部学生短片制作，担任灯光师，积累实践经验</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级灯光师",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责多款<strong>AAA级大型多人在线游戏（MMORPG）</strong>的灯光设计与制作，主导引擎内灯光方案的制定与实现，包括场景、角色、特效灯光。</li><li>与美术、技术团队紧密协作，确保灯光效果符合艺术风格和性能要求，优化场景渲染效率，使帧率提升<strong>15%</strong>以上。</li><li>使用<strong>Unreal Engine 5</strong>的Lumen和Nanite技术，创新性地实现动态全局光照和高细节几何体渲染，显著提升游戏画质。</li><li>参与制定灯光标准与PBR材质规范，指导初级灯光师，提升团队整体工作效率<strong>20%</strong>。</li><li>独立完成<strong>3个</strong>大型DLC场景的灯光设计，其中<strong>“幻光之境”</strong>DLC上线后，玩家满意度调查中视觉表现评分提升<strong>0.8分</strong>（满分5分）。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "灯光师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>MMOARPG《永恒之光》</strong>的灯光制作，负责关卡和角色灯光的初期搭建与迭代优化。</li><li>熟练运用<strong>Unity HDRP</strong>和内置渲染管线，进行烘焙灯光、实时灯光和体积雾等复杂效果的调试。</li><li>独立解决<strong>10+</strong>个灯光渲染bug和性能瓶颈问题，提升游戏在不同平台上的视觉一致性与流畅度。</li><li>与关卡设计师协作，通过灯光突出关键区域和叙事元素，提升玩家探索体验。</li><li>通过灯光优化，成功将特定场景的加载时间缩短了<strong>10%</strong>，提升用户体验。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "次世代科幻射击游戏《星际边境》灯光设计",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>负责整个游戏DEMO的灯光艺术风格定义与实现，旨在创造一个既符合未来感又充满废土气息的视觉世界。</li><li>在<strong>Unreal Engine 5</strong>中，利用Lumen和Nanite技术，搭建了复杂的室内外场景灯光，包括动态昼夜循环和环境体积光照。</li><li>设计并实现了<strong>5种</strong>不同环境氛围的灯光预设（如：晴朗、阴雨、黄昏、夜晚、室内基地），通过蓝图系统实现动态切换。</li><li>优化灯光性能，确保在主流显卡上能稳定运行在<strong>60FPS</strong>以上，渲染效率提升<strong>25%</strong>。</li><li>项目Demo获得行业内专业人士高度评价，被誉为“光影叙事的典范”。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "VR教育应用《虚拟解剖实验室》灯光与渲染优化",
+        "endDate": "2022-08",
+        "startDate": "2022-03",
+        "description": "<ul><li>针对VR应用在性能和沉浸感方面的特殊要求，对项目中的灯光进行全面优化和重新设计。</li><li>在<strong>Unity HDRP</strong>中，采用混合式灯光烘焙与实时灯光结合的策略，显著降低渲染开销，同时保持高精度视觉效果。</li><li>通过调整灯光色彩、强度和阴影细节，提升解剖模型的真实感和层次感，用户反馈视觉舒适度提升<strong>30%</strong>。</li><li>优化了VR设备的显示输出，减少了眩光和摩尔纹，将渲染延迟降低了<strong>5ms</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "Unreal Engine 5高级灯光与渲染认证",
+        "issuer": "Epic Games",
+        "description": "证明在Unreal Engine 5高级灯光技术（Lumen, Nanite, Path Tracing）方面的专业能力。"
+      },
+      {
+        "date": "2021-09",
+        "name": "Unity HDRP渲染管线专业认证",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity高清晰度渲染管线（HDRP）灯光与优化方面的专业知识。"
+      }
+    ]
+  }
+}

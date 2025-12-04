@@ -1,0 +1,138 @@
+{
+  "id": "1447",
+  "title": "专业康复治疗师简历模板：助您重塑职业生涯，高效求职！",
+  "description": "这份康复治疗师简历模板专为物理治疗师（PT）和作业治疗师（OT）量身定制，旨在帮助您全面展示专业技能、临床经验和对患者康复的贡献。模板结构清晰，重点突出，助您快速吸引招聘官的目光，成功获得心仪的康复治疗岗位。无论您是经验丰富的资深治疗师，还是充满潜力的应届毕业生，本模板都能助您脱颖而出，实现职业发展目标。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-kangfu-zhiliaoshi-jianli-muban-zhu-nin-chongsu-zhiye-shengya-gaoxiao-qiuzhi-preview.jpg",
+  "category": "医疗健康类",
+  "features": [
+    "针对康复治疗专业量身定制的技能与经验模块",
+    "突出临床实践和患者康复案例的展示区域",
+    "包含物理治疗师（PT）和作业治疗师（OT）关键职责描述",
+    "简洁专业的排版，提升简历可读性",
+    "支持个性化内容定制，灵活适应不同求职需求"
+  ],
+  "tags": [
+    "AIGC创作者",
+    "医疗行业",
+    "医学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "康复治疗师",
+  "experience": "不限",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1447.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学医学院",
+        "description": "表彰在学业成绩、科研创新和综合素质方面的突出表现"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学医学院",
+        "description": "因硕士期间学业成绩优异而获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "物理治疗 (PT)",
+          "作业治疗 (OT)",
+          "运动疗法",
+          "物理因子治疗",
+          "ADL训练"
+        ],
+        "category": "核心康复技能"
+      },
+      {
+        "items": [
+          "Fugl-Meyer评定",
+          "Barthel指数",
+          "MMT",
+          "ROM",
+          "Berg平衡量表"
+        ],
+        "category": "康复评估"
+      },
+      {
+        "items": [
+          "神经康复",
+          "骨科康复",
+          "老年康复",
+          "心肺康复"
+        ],
+        "category": "专业领域"
+      },
+      {
+        "items": [
+          "医患沟通",
+          "多学科协作",
+          "团队管理",
+          "健康教育"
+        ],
+        "category": "沟通与协作"
+      }
+    ],
+    "summary": "资深康复治疗师，在物理治疗和作业治疗领域拥有超过5年的临床经验。精通神经康复、骨科康复及老年康复，擅长运用循证医学方法制定个性化康复方案。致力于通过专业技能帮助患者最大程度恢复功能、提高生活质量。具备卓越的沟通能力和团队协作精神，持续学习最新康复技术。",
+    "education": [
+      {
+        "major": "康复医学与理疗学",
+        "degree": "硕士",
+        "school": "上海交通大学医学院",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：神经康复学、骨科康复学、作业治疗学、康复评定学、运动疗法、物理因子治疗</li><li>参与多项科研项目，重点研究<strong>脑卒中后运动功能障碍的康复策略</strong>，发表核心期刊论文<strong>1篇</strong></li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等学业奖学金</strong></li></ul>"
+      },
+      {
+        "major": "康复治疗学",
+        "degree": "本科",
+        "school": "复旦大学上海医学院",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习物理治疗、作业治疗、言语治疗等康复核心知识与技能</li><li>实习期间，在上海华山医院康复医学科完成<strong>1000小时</strong>临床实习，独立完成<strong>50+</strong>患者的康复评估与治疗计划制定</li><li>担任班级学习委员，组织多次学术交流活动，提升团队协作能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "康复治疗师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责神经康复病区（脑卒中、脊髓损伤、帕金森病等）及骨科康复病区（关节置换、骨折术后、运动损伤等）的临床康复治疗工作，日均接诊患者<strong>8-10名</strong>。</li><li>根据患者病情和康复目标，独立制定并实施个性化的物理治疗（PT）和作业治疗（OT）方案，包括运动疗法、物理因子治疗、ADL训练、认知功能训练等。</li><li>熟练运用<strong>Fugl-Meyer评定、Brunnstrom分级、Barthel指数</strong>等多种国内外标准化评估工具，为<strong>200+</strong>患者提供精准康复评定。</li><li>通过专业介入，帮助<strong>90%以上</strong>脑卒中患者在出院时Barthel指数平均提升<strong>15分</strong>，显著改善生活自理能力。</li><li>参与科室科研项目，协助收集整理临床数据，为<strong>2项</strong>康复新技术临床试验提供支持，提升科室科研实力。</li></ul>",
+        "organization": "上海华山医院康复医学科"
+      },
+      {
+        "type": "internship",
+        "title": "物理治疗实习生",
+        "endDate": "2018-01",
+        "startDate": "2017-07",
+        "description": "<ul><li>在物理治疗师指导下，协助完成<strong>150+</strong>患者的康复评估与治疗，涵盖骨科、神经、心肺等多个康复领域。</li><li>参与<strong>50+</strong>例肌骨超声引导下精准注射治疗观摩与学习，熟悉超声在康复诊断中的应用。</li><li>协助开展<strong>20+</strong>例小组康复训练课程，提高患者参与度和依从性。</li><li>熟练掌握常用物理治疗设备（如：高中低频治疗仪、冲击波治疗仪）的操作与维护。</li></ul>",
+        "organization": "四川大学华西医院康复医学中心"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-09",
+        "name": "康复治疗师专业技术资格证书",
+        "issuer": "中国卫生人才网",
+        "description": "国家卫健委颁发的执业资格证书"
+      },
+      {
+        "date": "2017-12",
+        "name": "国家英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "英语综合应用能力达到较高水平"
+      }
+    ]
+  }
+}

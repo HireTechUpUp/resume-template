@@ -1,0 +1,155 @@
+{
+  "id": "905",
+  "title": "AI赋能艺术家简历模板：创意与技术融合，展现未来艺术人才风采",
+  "description": "此模板专为AI赋能艺术家设计，完美融合艺术创意与前沿AI技术能力。模板结构清晰，突出AIGC项目经验、跨学科协作能力和创新作品集。旨在帮助艺术家展现其在AI时代下的独特价值和无限潜力，适用于寻求在数字艺术、游戏设计、元宇宙内容创作等领域发展的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-ai-funeng-yishujia-jianli-muban-preview.jpg",
+  "category": "艺术设计",
+  "features": [
+    "突出AIGC项目与作品集",
+    "强调跨学科与创新能力",
+    "技术与艺术背景完美融合",
+    "适配未来艺术行业发展趋势",
+    "专业且富有创意的版面设计"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AI赋能艺术家",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/905.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "中央美术学院",
+        "description": "基于学术成绩、实践能力和综合表现的认可"
+      },
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学术和社会实践中表现突出的优秀学生"
+      },
+      {
+        "date": "2021-05",
+        "title": "“年度最佳创意奖”",
+        "issuer": "中国美术学院",
+        "description": "装置艺术作品《数字回响》获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "DALL-E 2",
+          "RunwayML",
+          "Photoshop AI"
+        ],
+        "category": "AI艺术工具"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "OpenCV",
+          "Generative AI"
+        ],
+        "category": "编程与开发"
+      },
+      {
+        "items": [
+          "Unity 3D",
+          "Unreal Engine",
+          "C4D",
+          "Blender",
+          "交互设计"
+        ],
+        "category": "三维与交互"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "After Effects",
+          "视觉传达",
+          "概念设计"
+        ],
+        "category": "设计与创意"
+      }
+    ],
+    "summary": "作为一名深度融合艺术与技术的AI赋能艺术家，我专注于利用前沿AI工具进行视觉创作与概念表达。擅长将抽象艺术理念转化为具象的数字艺术作品，并在多个项目中验证了AI在艺术创作中的巨大潜力。我致力于探索��机协作的边界，产出兼具创新性、美学价值和情感深度的艺术作品，期待在AI艺术领域持续突破与贡献。",
+    "education": [
+      {
+        "major": "实验艺术",
+        "degree": "硕士",
+        "school": "中央美术学院",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修实验艺术理论与实践，深入研究数字媒体艺术、交互艺术及AI在艺术创作中的应用。<strong>核心课程</strong>包括：<strong>《AI艺术创作与实践》</strong>、<strong>《数字媒体艺术理论》</strong>、<strong>《交互设计原理》</strong>。</li><li>积极参与艺术项目与工作坊，探索跨学科创作的可能性，培养了批判性思维与创新实践能力。</li><li>毕业论文：《生成对抗网络（GAN）在艺术创作中的美学与伦理探讨》，获得<strong>优秀论文奖</strong>。</li></ul>"
+      },
+      {
+        "major": "新媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习新媒体艺术基础理论与实践，涵盖<strong>影像艺术</strong>、<strong>声音艺术</strong>、<strong>装置艺术</strong>等。</li><li>掌握C4D、Unity、Unreal Engine等工具，为AI艺术创作打下坚实基础。</li><li>参与多个校级艺术展览，其中装置艺术作品<strong>《数字回响》</strong>获得<strong>“年度最佳创意奖”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "AI驱动的交互式数字壁画项目",
+        "endDate": "2024-02",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong>探索AI在公共艺术领域的应用，旨在通过交互式数字壁画增强观众沉浸感与参与度。</li><li><strong>个人角色：</strong>项目主导艺术家与技术负责人。</li><li><strong>项目价值：</strong>将传统壁画艺术与现代AI技术融合，创造全新的艺术体验。</li><li><strong>项目执行：</strong><ul><li>利用<strong>Stable Diffusion</strong>和<strong>Midjourney</strong>生成大量艺术元素，并进行风格迁移与融合，设计了超过<strong>200</strong>张高分辨率图像素材。</li><li>开发基于<strong>OpenCV</strong>和<strong>PoseNet</strong>的实时肢体识别系统，将观众的动作转化为壁画的动态变化，实现了<strong>95%</strong>的动作识别准确率。</li><li>整合<strong>Unity 3D</strong>引擎，构建交互场景，并优化渲染性能，确保流畅的用户体验，平均帧率达到<strong>60FPS</strong>。</li><li>项目在某艺术节展出，吸引了超过<strong>10,000</strong>名观众体验，媒体报道量提升<strong>30%</strong>。</li></ul></li><li><strong>项目成果：</strong>成功将AI生成艺术与实时交互技术结合，创造出具有高度参与性和视觉冲击力的数字艺术作品，提升了大众对AI艺术的认知与兴趣。</li></ul>",
+        "organization": "独立艺术家项目"
+      },
+      {
+        "type": "project",
+        "title": "AI诗歌与视觉生成器",
+        "endDate": "2022-10",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>探索AI在文本与图像跨模态生成中的潜力，旨在实现诗歌与视觉艺术的同步创作。</li><li><strong>个人角色：</strong>核心开发者与艺术概念设计师。</li><li><strong>项目价值：</strong>验证AI在多模态艺术创作中的创新能力，为未来AI叙事艺术奠定基础。</li><li><strong>项目执行：</strong><ul><li>采用<strong>GPT-3</strong>模型进行诗歌生成，并通过微调使其风格更具艺术性，生成诗歌的文学性评分提升了<strong>25%</strong>。</li><li>利用<strong>DALL-E 2</strong>和<strong>VQGAN+CLIP</strong>模型，根据生成的诗歌内容自动匹配和生成视觉图像，实现了<strong>80%</strong>的语义匹配度。</li><li>设计用户界面，允许用户输入关键词影响诗歌和图像的生成方向，用户满意度达到<strong>90%</strong>。</li><li>项目成果在GitHub开源，获得了超过<strong>500</strong>个星标和<strong>50</strong>个分支。</li></ul></li><li><strong>项目成果：</strong>成功构建了一个可以根据文本内容生成艺术图像的系统，展现了AI在跨模态艺术创作中的巨大潜力，并为后续研究提供了宝贵经验。</li></ul>",
+        "organization": "个人研究项目"
+      },
+      {
+        "type": "organization",
+        "title": "中央美术学院 数字艺术协会 会长",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>策划并组织了<strong>10余场</strong>关于AI艺术、新媒体艺术的讲座与工作坊，邀请行业专家分享，吸引了超过<strong>500名</strong>学生参与。</li><li>管理协会日常运营，成功招募并培训了<strong>30名</strong>新成员，扩大了协会影响力。</li><li>组织<strong>“未来艺术展”</strong>，汇集学生AI艺术作品，为学生提供了展示平台，展览访问量达到<strong>2000+</strong>。</li><li>建立了与校外艺术机构的合作关系，为协会争取了<strong>2项</strong>外部项目资金支持，总计<strong>5万元</strong>。</li></ul>",
+        "organization": "中央美术学院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "Adobe Certified Professional (Visual Design)",
+        "issuer": "Adobe",
+        "description": "认证掌握Adobe Photoshop, Illustrator, InDesign等设计工具"
+      },
+      {
+        "date": "2022-01",
+        "name": "Python数据分析与AI应用证书",
+        "issuer": "Coursera",
+        "description": "完成Python编程、数据处理、机器学习基础等课程"
+      }
+    ]
+  }
+}

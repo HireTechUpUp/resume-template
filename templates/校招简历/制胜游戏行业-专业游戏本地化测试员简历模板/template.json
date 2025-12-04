@@ -1,0 +1,173 @@
+{
+  "id": "1208",
+  "title": "制胜游戏行业：专业游戏本地化测试员简历模板",
+  "description": "本模板专为游戏本地化测试员设计，突出语言能力、文化理解和游戏测试经验。版面简洁、信息重点突出，帮助求职者快速展示核心竞争力，获得游戏行业公司的青睐。适用于有志于在全球游戏市场发展的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-youxi-bendihua-ceshiyuan-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出多语言和跨文化沟通能力",
+    "强化游戏测试流程和bug报告经验",
+    "优化项目参与和成就展示",
+    "简洁专业的设计风格，契合游戏行业",
+    "提供针对性的技能和工具列表"
+  ],
+  "tags": [
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏本地化测试员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1208.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学术和社会实践中的卓越表现。"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在校期间表现突出、综合素质优秀的毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "中文（母语）",
+          "英文（流利）",
+          "日文（流利）"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "本地化测试",
+          "功能测试",
+          "兼容性测试",
+          "性能测试"
+        ],
+        "category": "游戏测试"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Trados Studio",
+          "MemoQ",
+          "Bugzilla",
+          "Office Suite"
+        ],
+        "category": "工具与软件"
+      },
+      {
+        "items": [
+          "游戏本地化",
+          "跨文化沟通",
+          "翻译理论",
+          "LQA评估",
+          "术语管理"
+        ],
+        "category": "专业知识"
+      },
+      {
+        "items": [
+          "Windows",
+          "macOS",
+          "iOS",
+          "Android",
+          "PlayStation",
+          "Xbox",
+          "Nintendo Switch"
+        ],
+        "category": "操作系统与平台"
+      }
+    ],
+    "summary": "资深游戏本地化测试专家，拥有多年的游戏行业经验，精通多语言游戏测试流程与标准。具备卓越的语言能力（中文、英文、日文），熟悉各类游戏平台与测试工具。致力于通过严谨的测试流程和细致的��陷报告，确保游戏内容的文化适应性和语言准确性，提升玩家沉浸感和产品质量。善于跨文化沟通与团队协作，致力于为全球玩家提供无瑕疵的本地化游戏体验。",
+    "education": [
+      {
+        "major": "翻译学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修翻译理论与实践、本地化与国际化、跨文化交际等课程，深入理解语言、文化与技术结合的应用。</li><li>参与多项本地化翻译项目，包括游戏文本、软件界面等，掌握CAT工具（如Trados）和TM/TB管理。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "英语",
+        "degree": "学士",
+        "school": "武汉大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习英语语言、文学、翻译等核心课程，打下坚实语言基础。</li><li>积极参与英语角、辩论赛等活动，提升口语表达和跨文化沟通能力。</li><li>获得<strong>“校级优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏本地化测试员",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责公司多款全球发行游戏（包括MMORPG、手游、PC大作）的本地化质量保证，覆盖中文、英文、日文版本，确保文本、语音、UI在文化和语言上的准确性与一致性。</li><li>主导制定并优化本地化测试计划与测试用例，将测试覆盖率提升<strong>15%</strong>，有效减少了上线后的本地化相关缺陷。</li><li>与翻译团队、开发团队、项目管理团队紧密协作，识别并解决<strong>100+</strong>个跨语言和文化差异导致的Bug，确保游戏内容符合目标市场预期。</li><li>引入并推广自动化本地化测试工具，将重复性测试任务的效率提升<strong>20%</strong>，缩短了测试周期。</li><li>定期进行竞品分析，撰写本地化质量报告，为产品后续迭代提供<strong>30+</strong>条优化建议。</li></ul>",
+        "organization": "某知名游戏公司"
+      },
+      {
+        "type": "internship",
+        "title": "游戏本地化测试实习生",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与多平台游戏的本地化测试工作，包括PC、主机和移动端，主要负责英文到中文的文本和UI一致性检查。</li><li>协助创建和维护Bug报告，使用Jira等缺陷管理工具，准确记录并跟踪<strong>50+</strong>项本地化缺陷，并协助验证修复。</li><li>学习并应用本地化风格指南和术语表，确保翻译质量符合品牌标准。</li><li>参与游戏内文本的校对和润色，提升中文本地化质量，获得团队一致好评。</li></ul>",
+        "organization": "某国际游戏发行公司"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《星际探险》本地化项目",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立负责一款独立PC游戏《星际探险》的英文到中文、日文的本地化翻译与测试工作。</li><li>利用Trados Studio进行文本翻译与管理，确保术语一致性和上下文连贯性。</li><li>设计并执行全面的本地化测试用例，覆盖UI显示、文本溢出、字体兼容、文化敏感性等多个维度，发现并修复<strong>20+</strong>个本地化Bug。</li><li>最终交付高质量的本地化版本，获得游戏开发者的高度认可。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "国际交流协会翻译部部长",
+        "endDate": "2022-08",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责组织和管理协会的翻译团队，协调各项国际交流活动的口译和笔译工作。</li><li>成功组织<strong>10+</strong>场国际文化交流活动，为来访国际学者和学生提供高质量的语言支持。</li><li>培训新成员，提升团队翻译技能和跨文化沟通能力，团队整体翻译效率提升<strong>25%</strong>。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "CATTI二级笔译证书",
+        "issuer": "中国外文局",
+        "description": "国家级翻译专业资格认证，证明具备专业的笔译能力。"
+      },
+      {
+        "date": "2021-08",
+        "name": "TOEFL iBT 110分",
+        "issuer": "ETS",
+        "description": "证明高级英语语言能力，听说读写全面优秀。"
+      },
+      {
+        "date": "2020-07",
+        "name": "JLPT N1",
+        "issuer": "日本国际交流基金会",
+        "description": "证明高级日语语言能力。"
+      }
+    ]
+  }
+}

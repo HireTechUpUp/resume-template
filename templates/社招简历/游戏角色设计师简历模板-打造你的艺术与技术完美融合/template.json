@@ -1,0 +1,143 @@
+{
+  "id": "1071",
+  "title": "游戏角色设计师简历模板：打造你的艺术与技术完美融合",
+  "description": "本游戏角色设计师简历模板专为有志于在游戏行业施展才华的设计师量身定制。模板突出展示了设计师在角色概念、建模、贴图、绑定、动画等方面的专业技能与艺术表现力。适用于应届毕业生、初中级以及资深游戏角色设计师，帮助你清晰呈现项目经验、作品集链接和团队协作能力，助你成功应聘心仪的游戏公司职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-18-showcase-youxi-jiaose-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出作品集展示，强化视觉冲击力",
+    "专业技能模块，细致分类设计工具与软件",
+    "项目经验条目化，清晰呈现职责与成果",
+    "适配游戏行业审美，兼具艺术感与专业度",
+    "灵活调整版面，满足不同经验层级需求"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏角色设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1071.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在角色设计与项目贡献方面的突出表现，尤其是在营收和用户满意度方面的显著成果。"
+      },
+      {
+        "date": "2021-08",
+        "title": "网易游戏“创新之星”奖",
+        "issuer": "网易游戏",
+        "description": "认可在角色模型制作效率提升和高质量输出方面的卓越贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "中国美术学院“优秀毕业设计”奖",
+        "issuer": "中国美术学院",
+        "description": "表彰毕业设计《古都幻境》中在角色设计方面的创新性与艺术性。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ZBrush",
+          "Maya",
+          "3ds Max",
+          "Substance Painter",
+          "Marmoset Toolbag"
+        ],
+        "category": "三维软件"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity3D"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "角色概念设计",
+          "高低模制作",
+          "PBR材质绘制",
+          "拓扑与UV",
+          "骨骼绑定与蒙皮"
+        ],
+        "category": "美术技能"
+      },
+      {
+        "items": [
+          "美术风格把控",
+          "跨部门协作",
+          "流程优化",
+          "团队培训"
+        ],
+        "category": "设计与协作"
+      }
+    ],
+    "summary": "资深游戏角色设计师，拥有扎实的美术功底与对游戏艺术的深刻理解。精通角色概念设计、高低模制作、贴图绘制及引擎集成，熟练运用主流三维软件。擅长在多样化美术风格下，创作富有生命力与视觉冲击力的角色形象。致力于通过精湛的艺术表现力，为游戏产品带来卓越的视觉体验和商业价值。期待在富有挑战性的项目中，贡献创意与技术，实现个人成长与团队目标。",
+    "education": [
+      {
+        "major": "动画与数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程包括<strong>角色设计</strong>、<strong>场景设计</strong>、<strong>三维建模</strong>、<strong>动画原理</strong>、<strong>游戏艺术理论</strong>等，奠定扎实的美术基础和数字艺术技能。</li><li>在校期间积极参与各类艺术创作项目与竞赛，多次获得<strong>“优秀作品奖”</strong>和<strong>“学院奖学金”</strong>，培养了独立思考和团队协作能力。</li><li>毕业设计项目《古都幻境》担任<strong>核心角色设计师</strong>，项目最终获得<strong>90+</strong>高分评价，并在校内艺术展中展出。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏角色设计师",
+        "endDate": "2024-07",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责多款<strong>大型MMORPG</strong>和<strong>MOBA手游</strong>的核心角色概念设计与高精度模型制作，包括<strong>英雄角色</strong>、<strong>怪物</strong>及<strong>NPC</strong>，确保角色风格与游戏世界观高度统一。</li><li>主导<strong>《XXX荣耀》</strong>新英雄系列皮肤设计，从概念草图到最终模型制作全程把控，上线后该系列皮肤销售额<strong>突破1.5亿元</strong>，用户好评率达<strong>92%</strong>。</li><li>优化角色模型制作流程，引入<strong>PBR材质</strong>工作流，使角色渲染效果提升<strong>20%</strong>，同时将模型面数优化<strong>10-15%</strong>，提高引擎运行效率。</li><li>与<strong>技术美术</strong>、<strong>动画师</strong>紧密协作，解决角色在引擎中的表现问题，确保角色动画流畅自然，骨骼绑定与蒙皮效果达到<strong>业内顶尖水平</strong>。</li><li>参与团队内部<strong>美术规范制定</strong>和<strong>新人培训</strong>，提升团队整体设计水平与效率。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏角色设计师",
+        "endDate": "2022-08",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与<strong>《梦幻西游》手游版</strong>新角色及宠物设计，负责从<strong>草图</strong>到<strong>低模制作</strong>、<strong>UV拆分</strong>、<strong>贴图绘制</strong>的全流程工作，保证角色在移动平台上的视觉表现力。</li><li>独立完成<strong>10+个</strong>新角色和<strong>20+个</strong>宠物模型的制作与优化，平均每个角色制作周期缩短<strong>15%</strong>，同时保持高质量输出。</li><li>配合<strong>策划</strong>和<strong>原画师</strong>，深入理解角色背景故事与技能设定，将抽象概念转化为具象且富有张力的三维形象。</li><li>负责角色模型在<strong>Unity3D</strong>引擎中的导入、材质设置和LOD优化，确保游戏在不同设备上的稳定运行和视觉效果。</li><li>积极参与项目组的<strong>美术周会</strong>和<strong>设计评审</strong>，提出建设性意见，促进团队协作与产出质量提升。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏项目：赛博朋克都市",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立负责一款<strong>赛博朋克风格</strong>独立游戏的全部核心角色设计与制作。</li><li>从概念设定出发，完成<strong>3个主角角色</strong>和<strong>5个NPC角色</strong>的<strong>高模雕刻</strong>、<strong>拓扑低模</strong>、<strong>UV展开</strong>、<strong>PBR材质绘制</strong>及<strong>骨骼绑定</strong>。</li><li>运用<strong>Substance Painter</strong>进行高精度材质绘制，确保角色表面细节与光影表现力符合赛博朋克美学，纹理细节精度达到<strong>4K</strong>。</li><li>模型面数控制在<strong>5万面以内</strong>，并在<strong>Unreal Engine 5</strong>中进行渲染测试与效果调优，确保角色在实时渲染下的表现。</li><li>项目作品在<strong>ArtStation</strong>发布后，获得<strong>500+赞</strong>和<strong>30+评论</strong>，展示了个人在<strong>风格化</strong>与<strong>写实风格</strong>之间切换的能力。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "ZBrush高级雕刻认证",
+        "issuer": "Pixologic官方认证",
+        "description": "证明在ZBrush软件高级雕刻技术方面的专业能力。"
+      },
+      {
+        "date": "2022-07",
+        "name": "Unreal Engine角色美术集成专家",
+        "issuer": "Epic Games",
+        "description": "证明在Unreal Engine中进行角色资产集成、材质调优与渲染的专业技能。"
+      }
+    ]
+  }
+}

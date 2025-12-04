@@ -1,0 +1,137 @@
+{
+  "id": "319",
+  "title": "应届生专属：助你斩获心仪Offer的极简简历模板",
+  "description": "本简历模板专为应届毕业生量身定制，采用极简主义设计风格，突出教育背景、实习经历和项目经验，帮助你清晰展现个人优势和发展潜力。无论是校招还是社招，都能助你脱颖而出，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-yingjiesheng-zhuanzhu-jijian-jianli-muban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "简洁明了的版面布局，突出核心信息",
+    "预留实习/项目经验区，方便填写实践成果",
+    "教育背景重点突出，展现学术优势",
+    "支持自定义颜色和字体，彰显个性",
+    "适配多种行业，通用性强"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/319.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-09",
+        "title": "清华大学优秀学生奖学金",
+        "issuer": "清华大学",
+        "description": "连续三年获得，表彰学业成绩和综合表现突出。"
+      },
+      {
+        "date": "2022-11",
+        "title": "全国大学生数学建模竞赛二等奖",
+        "issuer": "全国大学生数学建模竞赛组委会",
+        "description": "在团队合作中负责数据分析与模型优化，取得优异成绩。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "18888888888",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C++",
+          "Go"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "MyBatis",
+          "Redis",
+          "Kafka"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "IntelliJ IDEA",
+          "VS Code"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "macOS"
+        ],
+        "category": "操作系统"
+      }
+    ],
+    "summary": "作为一名充满活力的应届毕业生，UP简历 小U在校期间积极参与各类项目与社团活动，具备扎实的专业基础和出色的学习能力。熟练掌握多项专业技能，善于团队协作与沟通。渴望将所学知识应用于实践，并通过持续学习和努力，为公司创造价值，实现个人职业发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>等，成绩优异。</li><li>连续<strong>三年</strong>获得校级<strong>优秀学生奖学金</strong>。</li><li>积极参与学院组织的<strong>学术交流活动</strong>与<strong>技术分享会</strong>，拓宽专业视野。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发实习生",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>核心产品</strong>的用户增长项目，负责<strong>后端服务</strong>的开发与维护。</li><li>协助团队实现新功能模块的上线，优化现有代码结构，提升系统性能<strong>15%</strong>。</li><li>参与<strong>数据分析</strong>与<strong>用户行为追踪</strong>，为产品迭代提供数据支持。</li><li>熟练运用<strong>Java</strong>、<strong>Spring Boot</strong>进行开发，并使用<strong>MySQL</strong>进行数据管理。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并实现基于<strong>用户行为</strong>和<strong>商品特征</strong>的<strong>智能推荐系统</strong>。</li><li>采用<strong>协同过滤算法</strong>和<strong>LFM算法</strong>，提升推荐准确率达<strong>20%</strong>。</li><li>利用<strong>Python</strong>和<strong>TensorFlow</strong>构建模型，实现数据预处理、模型训练与评估。</li><li>项目成果在课程答辩中获得<strong>“优秀设计”</strong>评价。</li></ul>",
+        "organization": "课程设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>技术支持</strong>与<strong>平台维护</strong>工作，保障各类线上活动的顺利进行。</li><li>组织并指导<strong>5人</strong>技术团队完成<strong>学生会官方网站</strong>的开发与迭代。</li><li>成功举办<strong>3场</strong>技术分享会，吸引超过<strong>200名</strong>同学参与。</li><li>提升团队协作能力和项目管理能力，确保项目按时按质完成。</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试（NCRE）二级C++",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握C++语言编程能力，具备程序设计和算法实现基础。"
+      }
+    ]
+  }
+}

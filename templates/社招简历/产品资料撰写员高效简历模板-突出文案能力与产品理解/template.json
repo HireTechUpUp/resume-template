@@ -1,0 +1,138 @@
+{
+  "id": "850",
+  "title": "产品资料撰写员高效简历模板：突出文案能力与产品理解",
+  "description": "本模板专为产品资料撰写员精心设计，聚焦展示文案撰写、产品理解、信息架构和跨部门协作能力。版面简洁专业，重点突出项目经验与成果，助力求职者快速获得面试机会。适用于希望在科技、互联网或任何需要高质量产品文档的行业发展的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-chanpin-ziliao-zhuanxieren-gaoxiao-jianli-muban-preview.jpg",
+  "category": "职能类",
+  "features": [
+    "突出文案撰写与编辑能力",
+    "强化产品理解和技术背景展示",
+    "优化项目经验与成果呈现",
+    "简洁专业的设计风格",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "1-3年经验",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "产品资料撰写员",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/850.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研能力和社会实践等方面的突出表现。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于优异的学业成绩和综合表现获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "技术文档",
+          "用户手册",
+          "产品说明书",
+          "API文档",
+          "营销文案"
+        ],
+        "category": "文档撰写与编辑"
+      },
+      {
+        "items": [
+          "Confluence",
+          "Jira",
+          "GitBook",
+          "Markdown"
+        ],
+        "category": "内容管理工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨部门沟通",
+          "需求分析",
+          "用户反馈"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "软件工程",
+          "数据分析",
+          "产品设计",
+          "AI辅助写作"
+        ],
+        "category": "技术理解与应用"
+      }
+    ],
+    "summary": "资深产品资料撰写员，拥有丰富的技术文档、用户手册和产品营销材料撰写经验。擅长将复杂的技术概念转化为清晰、易懂的文案，提升用户理解和产品吸引力。精通多种写作风格，并具备优秀的跨部门沟通协作能力，致力于通过高质量内容驱动产品成功和用户满意度提升。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修软件工程、数据结构、人工智能等核心课程，奠定扎实技术基础。</li><li>参与多项科研项目，培养严谨的逻辑思维和问题解决能力。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品资料撰写员",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>核心产品线</strong>（日活跃用户超<strong>1亿</strong>）的用户手册、产品说明、API文档、FAQ等技术文档的撰写、编辑与维护，确保内容的准确性、易读性和一致性。</li><li>与产品经理、研发工程师、市场团队紧密协作，深度参与产品设计与迭代流程，将复杂的技术功能转化为用户友好的产品描述，<strong>提升用户理解效率25%</strong>。</li><li>主导构建并优化产品知识库与帮助中心，通过结构化内容和智能检索优化，<strong>减少用户客服咨询量15%</strong>。</li><li>负责产品发布前的营销文案、宣传材料撰写，包括产品亮点、案例研究、用户故事等，<strong>支持新产品上线市场转化率提升10%</strong>。</li><li>引入并推广<strong>内容管理系统（CMS）</strong>，标准化文档撰写流程，<strong>缩短文档发布周期20%</strong>。</li><li>定期进行用户反馈收集与分析，持续优化内容质量和呈现方式，<strong>用户满意度评分达到4.8/5.0</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能文档生成系统研究与开发",
+        "endDate": "2020-10",
+        "startDate": "2020-03",
+        "description": "<ul><li>针对传统文档撰写效率低下的痛点，主导设计并开发了一款基于<strong>自然语言处理（NLP）</strong>的智能文档生成系统原型。</li><li>系统能够根据输入的关键词和产品特征，自动生成初步的产品描述和功能介绍，<strong>提升文档草稿生成效率约30%</strong>。</li><li>采用<strong>Python</strong>语言，结合<strong>TextRank</strong>算法和<strong>BERT</strong>模型进行关键信息提取和内容生成。</li><li>通过用户测试与反馈，系统在准确性和流畅性方面均达到预期效果，验证了AI辅助文档撰写的潜力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "校报编辑部核心成员",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责校报科技版块的选题策划、采访撰稿和内容编辑工作，每月发布<strong>2-3篇</strong>原创稿件。</li><li>通过深入浅出的文字，报道校园科技动态、科研成果，<strong>提升版块阅读量15%</strong>。</li><li>锻炼了扎实的文字功底、新闻敏感性和跨领域信息整合能力。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "国家英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "总分580分"
+      },
+      {
+        "date": "2020-05",
+        "name": "软件设计师（中级）",
+        "issuer": "人力资源和社会保障部",
+        "description": "国家计算机技术与软件专业技术资格（水平）考试"
+      }
+    ]
+  }
+}

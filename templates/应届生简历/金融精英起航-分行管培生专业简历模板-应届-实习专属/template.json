@@ -1,0 +1,135 @@
+{
+  "id": "2570",
+  "title": "金融精英起航：分行管培生专业简历模板（应届/实习专属）",
+  "description": "本模板专为有志于金融行业分行管培生职位的应届毕业生及实习生精心设计。突出金融专业素养、实践经验和领导潜力，通过模块化布局，清晰展示学术背景、实习经历、项目成果和软技能，助您在众多求职者中脱颖而出，获得银行青睐。适用于国有银行、股份制银行、外资银行等各类金融机构的分行管培生项目。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-fenhang-guanpeisheng-jinrong-jingying-jianli-muban-preview.jpg",
+  "category": "金融类",
+  "features": [
+    "银行校招HR优选排版，信息一目了然",
+    "量化成就模块，突出实习与项目经验",
+    "金融专业技能与证书展示区，彰显专业度",
+    "管培生特质（领导力、沟通）高亮显示",
+    "简洁专业设计，符合金融行业严谨风格"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "金融行业",
+    "经济学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "分行管培生",
+  "experience": "应届生/实习生",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2570.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-09",
+        "title": "校级优秀学生奖学金（连续三年）",
+        "issuer": "复旦大学",
+        "description": "基于学业成绩、综合表现及社会实践的全面评估。"
+      },
+      {
+        "date": "2024-06",
+        "title": "优秀毕业论文",
+        "issuer": "复旦大学",
+        "description": "毕业论文《中国银行业数字化转型中的风险与机遇研究》获得优秀评价。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "风险管理",
+          "信贷分析",
+          "市场研究",
+          "数据建模"
+        ],
+        "category": "金融专业技能"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "Python (Pandas, NumPy, Scikit-learn)",
+          "Tableau"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英语（熟练）"
+        ],
+        "category": "语言能力"
+      },
+      {
+        "items": [
+          "沟通协调",
+          "团队协作",
+          "问题解决",
+          "快速学习"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名充满活力的金融学应届毕业生，UP简历 小U在校期间积极投身各类金融实践与项目，具备扎实的经济学理论基础和敏锐的市场洞察力。擅长数据分析、风险评估与客户沟通，致力于通过创新的金融服务方案，助力银行实现业务增长与客户价值提升。渴望加入分行管理培训生项目，在充满挑战与机遇的环境中快速成长，为银行业务发展贡献力量。",
+    "education": [
+      {
+        "major": "金融学",
+        "degree": "金融学学士",
+        "school": "复旦大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>金融市场与机构</strong>、<strong>公司金融</strong>、<strong>投资学</strong>、<strong>风险管理</strong>、<strong>计量经济学</strong>、<strong>商业银行经营管理</strong>等。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名专业前<strong>5%</strong>。</li><li>积极参与金融类社团活动，担任<strong>金融协会实践部部长</strong>，组织多场金融讲座与模拟投资比赛。</li><li>毕业论文：《<strong>中国银行业数字化转型中的风险与机遇研究</strong>》，获得优秀毕业论文称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "风险管理部实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助风险管理团队进行<strong>信用风险评估</strong>，参与撰写<strong>10+</strong>份企业信用报告，为<strong>5000万+</strong>贷款审批提供数据支持。</li><li>负责收集和整理银行内部数据，利用<strong>Excel</strong>和<strong>SQL</strong>对<strong>50000+</strong>条客户交易数据进行清洗与初步分析，识别潜在风险点。</li><li>参与<strong>巴塞尔协议III</strong>相关政策的解读与内部培训资料整理，加深对银行风险合规要求的理解。</li><li>协助部门完成季度风险报告的编制，确保报告的准确性和及时性，提升报告效率<strong>15%</strong>。</li><li>通过参与日常工作，深入了解商业银行的风险管理体系和操作流程，提升了<strong>数据处理</strong>和<strong>报告撰写</strong>能力。</li></ul>",
+        "organization": "中国银行上海分行"
+      },
+      {
+        "type": "project",
+        "title": "商业银行信贷风险预测模型构建",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：为提升商业银行信贷审批效率与风险控制能力，构建基于机器学习的信贷风险预测模型。</li><li>个人角色：核心数据分析师与模型构建者，负责数据收集、特征工程、模型选择与评估。</li><li>项目执行：</li><ul><li>从公开数据集获取<strong>10万+</strong>条客户信贷数据，进行<strong>数据清洗</strong>、<strong>缺失值处理</strong>和<strong>异常值检测</strong>。</li><li>利用<strong>Python</strong>（Pandas, Scikit-learn）进行<strong>特征工程</strong>，提取关键风险指标，如负债收入比、历史逾期次数等。</li><li>尝试并比较了<strong>逻辑回归</strong>、<strong>随机森林</strong>、<strong>XGBoost</strong>等多种机器学习模型，最终选择<strong>XGBoost</strong>作为最优模型。</li><li>通过交叉验证和网格搜索优化模型参数，使模型在测试集上的<strong>AUC值达到0.88</strong>，相较传统评分卡模型提升<strong>10%</strong>。</li></ul><li>项目成果：成功构建并验证了一个高效准确的信贷风险预测模型，为银行信贷决策提供了量化支持。</li></ul>",
+        "organization": "复旦大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "实践部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>策划并组织了<strong>5场+</strong>大型金融职业发展讲座与校友分享会，邀请行业专家和优秀校友，累计吸引<strong>800+人次</strong>参与。</li><li>主导设计并成功举办了“<strong>模拟投资大赛</strong>”，吸引<strong>100+支</strong>队伍参与，提升了同学们的实践操作能力和风险意识。</li><li>负责与多家金融机构建立合作关系，为协会成员争取了<strong>10+个</strong>实习机会，拓宽了同学们的职业发展路径。</li><li>管理部门团队<strong>8人</strong>，协调各项活动顺利进行，确保活动质量和效果，提升了团队协作和组织管理能力。</li></ul>",
+        "organization": "复旦大学金融协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      },
+      {
+        "date": "2023-05",
+        "name": "证券从业资格证",
+        "issuer": "中国证券业协会",
+        "description": "通过证券市场基本法律法规、金融市场基础知识两门科目。"
+      }
+    ]
+  }
+}

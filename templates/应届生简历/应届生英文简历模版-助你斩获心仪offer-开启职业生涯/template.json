@@ -1,0 +1,153 @@
+{
+  "id": "333",
+  "title": "应届生英文简历模版：助你斩获心仪Offer，开启职业生涯",
+  "description": "本模板专为应届毕业生量身定制的英文简历模板。采用国际化设计风格，突出个人潜力与成长性，强调教育背景、实习经历和项目经验。清晰的结构和专业的语言，帮助你在众多求职者中脱颖而出，给面试官留下深刻印象，是申请外企、出国深造或高起点岗位的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-ying-jie-sheng-ying-wen-jian-li-mo-ban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "国际化英文表达，符合海外招聘标准",
+    "突出学术成就与项目经验，弥补工作经验不足",
+    "简洁专业设计，提升简历可读性",
+    "预设常用技能与获奖模块，方便快速填写",
+    "针对性排版，强化个人亮点"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "技术开发",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/333.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-09 - 2022-12",
+        "title": "Dean's List",
+        "issuer": "University of California, Berkeley",
+        "description": "Recognized for outstanding academic achievement in four consecutive semesters."
+      },
+      {
+        "date": "2022-11",
+        "title": "First Place, Annual Hackathon",
+        "issuer": "University Computer Science Department",
+        "description": "Awarded for developing an innovative real-time language translation application within 24 hours."
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+1 (555) 123-4567",
+      "location": "San Francisco, CA"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "Programming Languages"
+      },
+      {
+        "items": [
+          "React",
+          "Node.js",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "Web Technologies"
+      },
+      {
+        "items": [
+          "SQL",
+          "MongoDB",
+          "PostgreSQL"
+        ],
+        "category": "Databases"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "AWS",
+          "Jira"
+        ],
+        "category": "Tools & Platforms"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "macOS"
+        ],
+        "category": "Operating Systems"
+      },
+      {
+        "items": [
+          "Problem Solving",
+          "Teamwork",
+          "Communication",
+          "Adaptability"
+        ],
+        "category": "Soft Skills"
+      }
+    ],
+    "summary": "Motivated and adaptable recent graduate with a strong foundation in [Your Major] and a passion for [Your Career Interest]. Eager to apply academic knowledge and practical skills gained from [Internship/Project Experience] to contribute effectively to a dynamic team. Proven ability to quickly learn new technologies, collaborate cross-functionally, and deliver measurable results. Seeking an entry-level position to kickstart a rewarding career in [Target Industry/Role].",
+    "education": [
+      {
+        "major": "Computer Science",
+        "degree": "Bachelor of Science",
+        "school": "University of California, Berkeley",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>Graduated with honors, achieving a GPA of <strong>3.8/4.0</strong>.</li><li>Relevant Coursework: Data Structures and Algorithms, Operating Systems, Database Management Systems, Machine Learning, Web Development.</li><li>Awarded Dean's List for <strong>4</strong> consecutive semesters for academic excellence.</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "Software Engineering Intern",
+        "endDate": "2023-08",
+        "startDate": "2023-06",
+        "description": "<ul><li>Developed and optimized a new feature for the company's flagship mobile application using <strong>Python</strong> and <strong>React Native</strong>, improving user engagement by <strong>15%</strong>.</li><li>Collaborated with a team of <strong>5</strong> engineers to debug and resolve critical system bugs, reducing reported issues by <strong>25%</strong>.</li><li>Participated in daily stand-ups and sprint planning meetings, contributing to agile development cycles and ensuring timely delivery of features.</li><li>Conducted unit and integration testing, achieving code coverage of over <strong>90%</strong> for assigned modules.</li></ul>",
+        "organization": "Tech Innovations Inc."
+      },
+      {
+        "type": "project",
+        "title": "Smart Home Automation System",
+        "endDate": "2023-05",
+        "startDate": "2023-01",
+        "description": "<ul><li>Designed and implemented a full-stack smart home automation system using <strong>Arduino</strong>, <strong>Raspberry Pi</strong>, and a <strong>Node.js</strong> backend.</li><li>Developed a user-friendly mobile interface with <strong>React Native</strong> for remote control and monitoring of devices.</li><li>Integrated various sensors (temperature, light, motion) and actuators, achieving an average response time of less than <strong>200ms</strong>.</li><li>Presented the project to a panel of professors and industry professionals, receiving commendation for its innovative design and robust functionality.</li></ul>",
+        "organization": "University Course Project"
+      },
+      {
+        "type": "organization",
+        "title": "Treasurer",
+        "endDate": "2024-05",
+        "startDate": "2022-09",
+        "description": "<ul><li>Managed the club's annual budget of over <strong>$5,000</strong>, ensuring transparent financial operations and adherence to university policies.</li><li>Organized and promoted <strong>10+</strong> workshops and coding competitions, increasing student participation by <strong>30%</strong>.</li><li>Secured sponsorships from <strong>3</strong> local tech companies, raising an additional <strong>$1,500</strong> for club activities.</li></ul>",
+        "organization": "Computer Science Club"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-09",
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "description": "Validated foundational cloud computing knowledge across AWS services."
+      },
+      {
+        "date": "2023-03",
+        "name": "Google Project Management Certificate",
+        "issuer": "Coursera",
+        "description": "Completed a comprehensive program covering agile methodologies, project planning, and execution."
+      }
+    ]
+  }
+}

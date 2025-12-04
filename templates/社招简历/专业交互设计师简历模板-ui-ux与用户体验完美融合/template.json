@@ -1,0 +1,165 @@
+{
+  "id": "2336",
+  "title": "专业交互设计师简历模板：UI/UX与用户体验完美融合",
+  "description": "此模板专为交互设计师（UI/UX设计师）精心打造，突出用户体验设计、界面设计和产品思维能力。排版简洁大气，结构逻辑清晰，旨在帮助设计师有效展示项目经验、设计作品集和专业技能，助力求职者在互联网、科技等行业中脱颖而出。特别适用于有志于从事UI、UX设计岗位的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-jiaohu-shejishi-jianli-muban-ui-ux-tihuan-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出UI/UX设计核心能力",
+    "优化作品集展示区域",
+    "强调用户体验和产品思维",
+    "简洁专业的设计风格",
+    "易于个性化定制"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "交互设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2336.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-11",
+        "title": "全国大学生交互设计大赛一等奖",
+        "issuer": "中国工业设计协会",
+        "description": "凭借创新性智能穿戴设备交互设计方案荣获全国一等奖。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研能力和综合素质方面的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@up.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Adobe XD",
+          "Principle",
+          "Photoshop",
+          "Illustrator"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "竞品分析",
+          "用户画像",
+          "信息架构",
+          "流程图",
+          "线框图",
+          "原型设计",
+          "可用性测试",
+          "A/B测试",
+          "设计系统"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "人机交互",
+          "认知心理学",
+          "设计心理学",
+          "情感化设计",
+          "可访问性设计"
+        ],
+        "category": "UI/UX理论"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "Mixpanel",
+          "用户行为分析",
+          "数据驱动设计"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "前端基础知识"
+        ],
+        "category": "编程与技术"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "跨部门协作",
+          "需求管理"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深交互设计师，具备扎实的UI/UX理论基础与丰富的实践经验。精通用户研究、原型设计、可用性测试及设计规范制定，擅长将复杂业务逻辑转化为直观易用的产品界面。在互联网产品设计领域深耕X年，主导并参与多个从0到1及迭代优化项目，致力于通过数据驱动和用户洞察提升产品用户体验和商业价值。熟悉前端技术，具备跨职能团队协作能力。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修交互设计、人机交互、用户体验研究、视觉传达等课程。</li><li>参与多项校级科研项目，深入研究智能产品与用户情感交互。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级交互设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，通过用户行为数据分析及A/B测试，优化注册登录流程和新手引导，使新用户转化率提升<strong>15%</strong>，日活跃用户次日留存率提升<strong>8%</strong>。</li><li>负责<strong><stong>“飞书”</stong></strong>企业协作工具的模块化设计与迭代，针对复杂工作流进行解构与重组，设计并推广<strong><stong>“组件库V2.0”</stong></strong>，提升设计效率<strong>30%</strong>，并确保产品设计风格和交互体验的高度一致性。</li><li>主导<stong>“抖音电商”</stong>直播带货场景的创新交互研究与原型设计，通过用户访谈及可用性测试，发现并解决了用户在购物决策路径中的痛点，优化购物车与结算流程，促使人均订单转化率提高<strong>12%</strong>，GMV增长<strong>XX%</strong>。</li><li>与产品经理、研发工程师紧密协作，从需求分析到上线全流程跟进，确保设计方案的落地质量与效率；积极参与设计评审与跨部门沟通，有效推动项目进展。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统设计",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>基于物联网技术，设计一款集成了多设备控制、场景联动、语音交互的智能家居APP。</li><li><strong>个人角色：</strong>独立负责产品定义、用户研究、交互设计与原型开发。</li><li><strong>项目执行：</strong><ul><li>通过用户画像分析和场景故事板，明确核心功能与用户需求。</li><li>设计了直观的设备管理界面和一键式场景切换功能，并考虑了语音指令的便捷性。</li><li>使用Figma完成高保真原型设计，并进行了小范围的可用性测试，收集用户反馈迭代优化。</li></ul></li><li><strong>项目成果：</strong>成功构建了一套流畅、高效的智能家居控制体验，用户测试满意度达到<strong>90%</strong>，验证了设计方案的可行性与用户友好性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "交互设计实习生",
+        "endDate": "2020-01",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<stong>“微信读书”</stong>的社区功能改版项目，协助进行用户调研与竞品分析，撰写调研报告，为设计决策提供数据支持。</li><li>负责用户路径分析和信息架构优化，绘制流程图与线框图，协助设计师完成低保真原型设计。</li><li>参与可用性测试的组织与执行，记录用户反馈，协助分析测试结果，并提出改进建议。</li><li>熟悉设计规范的制定和维护，协助更新设计组件库，确保设计资源的一致性与高效性。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "用户体验设计师（UXD）认证",
+        "issuer": "UXPA中国",
+        "description": ""
+      },
+      {
+        "date": "2023-08",
+        "name": "产品经���（PMP）认证",
+        "issuer": "PMI",
+        "description": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "1158",
+  "title": "【游戏技术策划】专业简历模板：助你斩获理想Offer",
+  "description": "本模板专为游戏技术策划职位设计，突出候选人在游戏系统设计、数值平衡、技术实现与团队协作方面的能力。采用简洁现代的布局，信息层级清晰，方便HR快速抓取重点。适用于有一定游戏开发或策划经验的专业人士，旨在帮助你全面展示技术洞察力与项目落地能力，提升面试通过率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-youxi-jishu-cehua-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术策划核心技能：系统设计、数值、逻辑",
+    "项目经验模块优化：强调个人贡献与技术应用",
+    "简洁专业设计：符合游戏行业审美，易读性强",
+    "适应不同经验层级：可灵活调整内容深度",
+    "强化解决问题和创新能力展示"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏技术策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1158.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《星辰纪元》项目中的突出贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰学业成绩优异及在校期间的突出表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Cocos2d-x"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "C#",
+          "Python",
+          "Lua",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "系统设计",
+          "数值平衡",
+          "关卡设计",
+          "经济系统",
+          "AI设计"
+        ],
+        "category": "游戏设计"
+      },
+      {
+        "items": [
+          "SQL",
+          "Excel",
+          "A/B测试",
+          "数据驱动决策"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Scrum",
+          "敏捷开发"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Perforce"
+        ],
+        "category": "版本控制"
+      }
+    ],
+    "summary": "资深游戏技术策划，在游戏系统设计、数值平衡与架构搭建方面拥有深厚经验。精通游戏引擎技术与脚本语言，擅长将创意转化为可落地的技术方案，通过数据驱动优化游戏体验。具备出色的团队协作能力和项目管理能力，致力于打造兼具技术深度与玩家乐趣的创新游戏产品。",
+    "education": [
+      {
+        "major": "软件工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修软件工程、数据结构与算法、计算机图形学、游戏设计原理等课程，为游戏开发奠定坚实理论基础。</li><li>参与多项校内游戏项目开发，深入理解游戏开发流程与团队协作机制。</li><li>荣获<strong>优秀毕业生</strong>称号及<strong>校级一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习计算机科学基础知识，包括操作系统、计算机网络、数据库原理等。</li><li>积极参与ACM程序设计竞赛，培养扎实的编程能力与问题解决能力。</li><li>担任班级学习委员，组织多次技术分享会，提升团队协作与沟通能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级技术策划",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导大型MMORPG《星辰纪元》的战斗系统设计与数值平衡，通过<strong>A/B测试</strong>及<strong>玩家行为数据分析</strong>，将核心玩法留存率提升了<strong>15%</strong>，玩家满意度提升了<strong>10%</strong>。</li><li>负责基于<strong>Unity</strong>引擎的技能编辑器开发与优化，将策划配置效率提升了<strong>30%</strong>，大幅缩短技能迭代周期。</li><li>参与设计并实现多套游戏经济系统与付费模型，通过精细化运营，使游戏季度收入增长<strong>20%</strong>，累计流水突破<strong>X亿元</strong>。</li><li>协同程序团队攻克性能瓶颈，优化游戏客户端加载速度，平均加载时间缩短<strong>25%</strong>。</li><li>撰写详细设计文档与技术规范，确保策划需求与技术实现的高效对接，减少开发过程中的返工率达<strong>18%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《混沌边缘》——Roguelike动作游戏",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现了Roguelike核心玩法机制，包括随机地图生成、技能组合系统和怪物AI。</li><li>使用<strong>Unity</strong>和<strong>C#</strong>进行开发，从零搭建游戏框架，并实现一套可扩展的事件驱动系统。</li><li>负责游戏数值平衡与难度曲线设计，通过多次内部测试与迭代，确保玩家体验的流畅性和挑战性。</li><li>项目Demo在B站获得<strong>10万+</strong>播放量，收到<strong>200+</strong>条玩家反馈，为后续优化提供宝贵数据。</li></ul>",
+        "organization": "个人独立项目"
+      },
+      {
+        "type": "project",
+        "title": "AI NPC行为树系统研发",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>设计并实现了一套基于行为树的<strong>通用AI NPC系统</strong>，提升NPC决策逻辑的灵活性和可配置性。</li><li>采用模块化设计，支持快速迭代和多种复杂行为模式的组合，相较于传统有限状态机，开发效率提升<strong>40%</strong>。</li><li>通过实验验证，该系统在复杂游戏场景下，NPC行为的真实度和合理性提升<strong>25%</strong>。</li><li>撰写相关论文并发表于<strong>CCF C类会议</strong>。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级游戏设计师认证",
+        "issuer": "中国游戏开发者大会",
+        "description": "通过专业考试，获得高级游戏设计师资格"
+      },
+      {
+        "date": "2021-08",
+        "name": "Unity Certified Programmer",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity开发方面的专业能力"
+      }
+    ]
+  }
+}

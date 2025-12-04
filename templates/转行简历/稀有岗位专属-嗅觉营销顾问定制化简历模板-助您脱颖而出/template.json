@@ -1,0 +1,145 @@
+{
+  "id": "3074",
+  "title": "【稀有岗位专属】嗅觉营销顾问定制化简历模板：助您脱颖而出",
+  "description": "专为嗅觉营销顾问这一稀有且新兴岗位量身打造的简历模板。本模板突出展现候选人在感官营销领域的专业洞察力、项目经验和创新思维，帮助求职者在小众市场中精准定位，有效传递其独特价值，轻松获得面试机会。设计简洁专业，内容结构清晰，确保您的专业能力一目了然，是进入嗅觉营销领域的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-xiujue-yingxiao-guwen-lengmen-gangwei-dingzhi-muban-preview.jpg",
+  "category": "小众特色",
+  "features": [
+    "稀有岗位精准匹配，提升求职效率",
+    "突出感官营销项目经验与成果",
+    "专业设计，彰显创新与独特品味",
+    "内容模块可灵活调整，适应个性化需求",
+    "易于编辑与导出，快速应用"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "提示词工程师",
+    "制造业",
+    "转行简历",
+    "科技行业"
+  ],
+  "primaryTag": "转行简历",
+  "position": "嗅觉营销顾问 (Scent Marketing Consultant)",
+  "experience": "不限",
+  "industry": "市场营销, 品牌管理, 零售, 酒店管理",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3074.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研创新及社会实践方面表现突出的毕业生。"
+      },
+      {
+        "date": "2022-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予学业成绩优异、综合素质突出、科研能力强的本科生和研究生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "嗅觉识别系统设计",
+          "感官营销策略",
+          "品牌体验管理",
+          "香氛知识"
+        ],
+        "category": "嗅觉营销与品牌"
+      },
+      {
+        "items": [
+          "消费者行为洞察",
+          "市场调研",
+          "数据分析",
+          "SPSS"
+        ],
+        "category": "市场研究与分析"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "客户关系管理",
+          "解决方案设计",
+          "PPT演示"
+        ],
+        "category": "项目管理与沟通"
+      },
+      {
+        "items": [
+          "Microsoft Office Suite",
+          "Python (数据处理)",
+          "Tableau",
+          "CRM系统"
+        ],
+        "category": "软件与工具"
+      }
+    ],
+    "summary": "作为一名嗅觉营销领域的创新者，UP简历 小U在品牌感官体验设计和实施方面拥有深厚专长。精通市场分析、消费者行为洞察及跨感官整合策略，致力于通过独特的嗅觉识别系统提升品牌形象和用户体验。凭借卓越的沟通协调能力和项目管理经验，成功为客户打造沉浸式品牌环境，驱动销售增长和客户忠诚度提升。渴望将对嗅觉艺术与商业策略的理解应用于创新实践，助力品牌在竞争激烈的市场中脱颖而出。",
+    "education": [
+      {
+        "major": "市场营销与品牌管理",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修市场研究、消费者行为学、品牌战略、感官营销等课程，深入理解品牌构建与传播</li><li>参与多项市场调研项目，熟练运用SPSS、Python进行数据分析，撰写专业分析报告</li><li>毕业论文：《嗅觉营销对消费者购买决策影响机制研究》，获得<strong>优秀论文</strong>称号</li></ul>"
+      },
+      {
+        "major": "心理学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程包括认知心理学、社会心理学、实验心理学、统计学等，为消费者行为分析奠定坚实基础</li><li>参与“情绪与气味感知”研究项目，收集并分析<strong>200+</strong>份问卷数据，探索嗅觉对情绪和记忆的影响</li><li>获得<strong>校级优秀学生</strong>奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级嗅觉营销顾问",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责为高端酒店、零售品牌及商业空间提供定制化<strong>嗅觉营销</strong>解决方案，从概念到落地全流程管理</li><li>主导<strong>3个</strong>大型品牌嗅觉识别系统（Scent Identity）项目，通过深度访谈和市场调研，成功提炼品牌核心价值并转化为独特香型，提升品牌辨识度<strong>20%</strong></li><li>实施效果评估体系，通过客户满意度调查和销售数据分析，量化嗅觉营销对消费者停留时间、购买意愿及品牌情感联结的影响，平均为客户带来<strong>10%-15%</strong>的销售额增长</li><li>撰写并发布<strong>5篇</strong>行业分析报告，提升公司在嗅觉营销领域的专业影响力</li><li>培训并指导初级顾问，提升团队整体服务水平</li></ul>",
+        "organization": "创新香氛科技（上海）有限公司"
+      },
+      {
+        "type": "internship",
+        "title": "市场研究实习生",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>参与多个快速消费品（FMCG）市场调研项目，协助进行问卷设计、数据收集与整理，共计处理<strong>5000+</strong>条消费者反馈数据</li><li>运用SPSS和Excel进行数据清洗、统计分析，为资深研究员提供初步分析报告，分析准确率达到<strong>95%</strong>以上</li><li>协助组织<strong>3场</strong>消费者焦点小组访谈，记录并整理访谈内容，为品牌策略调整提供第一手资料</li><li>深入了解市场研究方法论和流程，提升数据敏感度和逻辑分析能力</li></ul>",
+        "organization": "尼尔森（中国）市场研究有限公司"
+      },
+      {
+        "type": "project",
+        "title": "“沉浸式零售空间嗅觉体验”研究项目",
+        "endDate": "2022-11",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为项目负责人，设计并执行一项关于<strong>嗅觉营销</strong>在零售空间中应用的实证研究，旨在探究特定香型对消费者情绪和购买行为的影响</li><li>招募并管理<strong>100名</strong>志愿者参与实验，通过问卷调查、生理指标监测等多种方法收集数据</li><li>运用ANOVA、回归分析等统计方法对数据进行深入分析，发现特定香型能显著提升消费者在店内停留时间<strong>15%</strong>，并对产品好感度有<strong>正向影响</strong></li><li>撰写研究报告，并在校内学术研讨会进行汇报，获得导师高度评价</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "市场营销师职业资格证书（高级）",
+        "issuer": "中国市场学会",
+        "description": "全面掌握市场营销理论与实践，具备高级市场策划、分析与管理能力。"
+      },
+      {
+        "date": "2022-05",
+        "name": "消费者行为分析师认证 (CBAP)",
+        "issuer": "国际商业分析协会 (IIBA)",
+        "description": "专注于消费者行为模式、决策过程和心理驱动因素的专业认证。"
+      }
+    ]
+  }
+}

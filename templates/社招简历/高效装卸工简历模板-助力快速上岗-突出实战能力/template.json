@@ -1,0 +1,120 @@
+{
+  "id": "3259",
+  "title": "高效装卸工简历模板：助力快速上岗，突出实战能力",
+  "description": "本装卸工简历模板专为寻求高效就业的装卸行业从业者设计。模板聚焦于突出申请人的实际操作能力、工作效率、安全意识和团队协作精神。简洁明了的布局，能让招聘者快速捕捉核心优势，提升面试机会。适用于各类物流、仓储、制造等需要装卸工的行业。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-zhuangxiegong-jianli-muban-gaoxiao-shanggang-preview.jpg",
+  "category": "基础模板",
+  "features": [
+    "突出实战经验与技能",
+    "强调工作效率与安全意识",
+    "简洁排版，信息一目了然",
+    "可快速编辑与下载",
+    "适配各类装卸岗位"
+  ],
+  "tags": [
+    "传统手艺类",
+    "制造业",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "装卸工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3259.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "货物搬运",
+          "码垛堆放",
+          "安全操作",
+          "货物清点"
+        ],
+        "category": "装卸技能"
+      },
+      {
+        "items": [
+          "叉车",
+          "电动搬运车",
+          "手动液压车"
+        ],
+        "category": "设备操作"
+      },
+      {
+        "items": [
+          "库位规划",
+          "库存盘点",
+          "货物分拣"
+        ],
+        "category": "仓储管理"
+      },
+      {
+        "items": [
+          "安全生产规范",
+          "应急处理",
+          "货损控制"
+        ],
+        "category": "安全与规范"
+      }
+    ],
+    "summary": "资深装卸工，具备丰富的物流仓储操作经验，熟悉各类货物搬运、堆垛与安全操作规程。擅长高效完成货物装卸任务，确保作业流程顺畅，有效降低货损率。身体素质佳，责任心强，注重团队协作与作业安全，致力于为物流效率提升贡献力量。",
+    "education": [
+      {
+        "major": "物流管理",
+        "degree": "职业高中",
+        "school": "上海市职业技术学校",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习物流仓储、运输管理、供应链基础知识，为实际操作奠定理论基础。</li><li>掌握仓储设备操作、货物分类与包装、库存管理等实用技能。</li><li>积极参与校内实践课程，如模拟仓库管理、叉车基础操作等，提升动手能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "装卸工",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责日常货物（包括零担、整车货物）的装卸、搬运、码垛工作，日均处理货物量超过<strong>50吨</strong>，确保货物安全完整。</li><li>严格遵守公司装卸作业流程及安全规范，近<strong>4年</strong>工作期间保持<strong>0起</strong>重大安全事故和货损事故记录。</li><li>熟练操作各类叉车、电动搬运车等装卸设备，有效提升装卸效率<strong>15%</strong>，缩短车辆周转时间。</li><li>对货物进行分类、清点、核对，确保装卸准确无误，减少错发、漏发情况<strong>10%</strong>。</li><li>协助仓库管理员进行货物堆放规划，优化库容利用率，提高仓库作业效率<strong>8%</strong>。</li><li>定期对装卸设备进行日常检查与维护，确保设备正常运行，延长设备使用寿命。</li></ul>",
+        "organization": "上海速运物流有限公司"
+      },
+      {
+        "type": "work",
+        "title": "仓库助理",
+        "endDate": "2020-02",
+        "startDate": "2018-07",
+        "description": "<ul><li>协助进行货物入库、出库的清点与核对工作，确保账实相符，降低库存差异率<strong>5%</strong>。</li><li>参与货物分拣、打包及贴标作业，日均处理包裹<strong>300件</strong>以上，提高发货准确率。</li><li>负责仓库日常环境清洁与货物整理，维护整洁有序的仓储环境。</li><li>学习并熟悉各类货物的特性和存储要求，为后续装卸工作打下基础。</li><li>协助进行定期库存盘点，保证库存数据准确性。</li></ul>",
+        "organization": "上海通达仓储中心"
+      },
+      {
+        "type": "extracurricular",
+        "title": "社区志愿者",
+        "endDate": "2022-12",
+        "startDate": "2022-01",
+        "description": "<ul><li>积极参与社区组织的物资搬运、分发活动，协助居民搬运重物，服务时长累计超过<strong>50小时</strong>。</li><li>展现出良好的体能和团队协作精神，获得社区居民一致好评。</li></ul>",
+        "organization": "上海市浦东新区社区服务中心"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-10",
+        "name": "叉车操作证",
+        "issuer": "特种设备安全监督管理部门",
+        "description": "国家认可的叉车操作资格证书，熟练掌握叉车安全操作规程"
+      },
+      {
+        "date": "2020-03",
+        "name": "安全生产知识培训合格证",
+        "issuer": "上海市安全生产监督管理局",
+        "description": "掌握安全生产法律法规及应急处理知识"
+      }
+    ]
+  }
+}

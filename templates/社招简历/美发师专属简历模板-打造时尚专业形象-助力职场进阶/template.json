@@ -1,0 +1,123 @@
+{
+  "id": "3468",
+  "title": "美发师专属简历模板：打造时尚专业形象，助力职场进阶！",
+  "description": "这款美发师专属简历模板专为追求时尚与专业的你设计。模板布局清晰，突出个人形象照、核心技能、作品集链接和客户服务经验，助你全方位展示专业能力和独特风格。无论是资深美发师寻求职业突破，还是新手美发师初入职场，都能通过此模板有效提升简历吸引力，快速获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-meifashi-zhuanshu-jianli-muban-zhuli-zhichang-jin-jie-preview.jpg",
+  "category": "个性化服务类",
+  "features": [
+    "突出个人形象与作品集展示区",
+    "专业技能模块，清晰呈现剪、染、烫、护等核心技能",
+    "客户服务与沟通能力强调，体现软实力",
+    "简洁时尚设计，符合美发行业审美",
+    "可定制化排版，适应不同经验美发师需求"
+  ],
+  "tags": [
+    "个性化服务类",
+    "转行简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "美发师",
+  "experience": "不限",
+  "industry": "个性化服务类",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3468.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "时尚造型设计大赛优秀奖",
+        "issuer": "上海市美发美容行业协会",
+        "description": "在专业美发赛事中，以独特的创意和精湛的技艺获得认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "发型设计",
+          "精剪",
+          "染发",
+          "烫发",
+          "护发"
+        ],
+        "category": "美发技能"
+      },
+      {
+        "items": [
+          "潮流造型",
+          "经典造型",
+          "日式烫发",
+          "韩式烫发"
+        ],
+        "category": "造型技术"
+      },
+      {
+        "items": [
+          "色彩搭配",
+          "潮色染发",
+          "巴黎画染",
+          "多维染发"
+        ],
+        "category": "色彩管理"
+      },
+      {
+        "items": [
+          "需求沟通",
+          "形象咨询",
+          "客户维护",
+          "产品推荐"
+        ],
+        "category": "客户服务"
+      }
+    ],
+    "summary": "资深美发师，拥有丰富的发型设计与染烫经验，精通各类潮流发型和经典造型。擅长根据客户脸型、气质和需求，提供个性化美发方案，注重细节与客户体验。在提升客户满意度和门店业绩方面表现卓越，追求时尚前沿，致力于为客户打造完美形象。期待在充满活力的美发沙龙施展才华。",
+    "education": [
+      {
+        "major": "美发与形象设计",
+        "degree": "职业技能证书",
+        "school": "上海市美发美容职业技术学校",
+        "endDate": "2020-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>系统学习了基础剪发、染发、烫发、护发、洗护等专业技能</li><li>掌握了发型设计原理、色彩搭配、头皮护理知识</li><li>多次参与校内外技能竞赛，获得“优秀学员”称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级美发师",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责为客户提供专业的<strong>发型设计</strong>、<strong>剪发</strong>、<strong>染发</strong>、<strong>烫发</strong>、<strong>护发</strong>等全方位美发服务，月均服务客户超过<strong>150</strong>人次。</li><li>根据客户的脸型、气质、职业及个性需求，提供个性化发型建议，并成功设计出令客户满意的造型，客户满意度持续保持在<strong>95%</strong>以上。</li><li>熟练运用各类染烫技术，如<strong>日式烫发</strong>、<strong>韩式烫发</strong>、<strong>巴黎画染</strong>、<strong>潮色染发</strong>等，成功完成高难度染烫造型<strong>100+</strong>例。</li><li>积极参与沙龙的营销活动策划与执行，通过提升服务品质和客户转介绍，个人业绩连续<strong>6</strong>个月超额完成目标，平均超额<strong>15%</strong>。</li><li>负责新入职助理美发师的<strong>技能培训与指导</strong>，协助其快速提升专业能力，带教的<strong>2</strong>名助理在<strong>3</strong>个月内独立上岗。</li></ul>",
+        "organization": "时尚造型沙龙"
+      },
+      {
+        "type": "work",
+        "title": "美发师",
+        "endDate": "2022-02",
+        "startDate": "2020-08",
+        "description": "<ul><li>为客户提供日常剪发、洗护、基础染烫服务，积累了扎实的实践经验。</li><li>协助高级美发师完成复杂的造型设计和染烫操作，学习并掌握了多种美发技巧。</li><li>负责美发工具的清洁与消毒，确保工作环境的卫生与安全。</li><li>积极与客户沟通，了解其需求并提供专业的发型维护建议，有效提升客户复购率<strong>10%</strong>。</li><li>参与店内新品推广，成功推荐护发产品，使产品销售额提升<strong>8%</strong>。</li></ul>",
+        "organization": "潮流美发工作室"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "国家高级美发师职业资格证书",
+        "issuer": "人力资源和社会保障部",
+        "description": "国家认可的专业美发技能高等级认证。"
+      },
+      {
+        "date": "2021-03",
+        "name": "色彩搭配师认证",
+        "issuer": "国际形象设计协会",
+        "description": "专注于发色与肤色、时尚潮流的搭配理论与实践。"
+      }
+    ]
+  }
+}

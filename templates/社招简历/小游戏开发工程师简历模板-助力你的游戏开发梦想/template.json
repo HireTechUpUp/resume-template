@@ -1,0 +1,170 @@
+{
+  "id": "1141",
+  "title": "小游戏开发工程师简历模板：助力你的游戏开发梦想",
+  "description": "本模板专为小游戏开发工程师量身定制，突出展示游戏开发技能、项目经验和创新能力。简洁专业的版面设计，帮助你快速吸引招聘官的目光，尤其适合对H5小游戏、微信小游戏、小程序游戏开发有经验的求职者。模板结构清晰，可重点突出你的编程语言能力、游戏引擎使用经验（如Cocos Creator, LayaAir等）以及实际项目成果，助你获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-xiaoyouxi-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出游戏开发项目经验",
+    "强化编程语言与引擎技能展示",
+    "简洁专业的设计风格",
+    "支持个人作品集链接展示",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "小游戏开发工程师",
+  "experience": "未指定",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1141.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在校期间表现优异、综合素质突出的毕业生。"
+      },
+      {
+        "date": "2021-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术成绩和科研方面取得突出成就的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 1234",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Cocos Creator",
+          "LayaAir",
+          "Egret",
+          "Unity（基础）"
+        ],
+        "category": "游戏引擎与框架"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Lua",
+          "C++（基础）"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "WebGL",
+          "Canvas",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Git",
+          "VS Code",
+          "微信开发者工具",
+          "字节跳动开发者工具"
+        ],
+        "category": "开发工具与平台"
+      },
+      {
+        "items": [
+          "渲染优化",
+          "内存管理",
+          "网络通信",
+          "模块化设计"
+        ],
+        "category": "性能优化与架构"
+      },
+      {
+        "items": [
+          "数据结构与算法",
+          "计算机图形学",
+          "游戏设计",
+          "团队协作"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深小游戏开发工程师，在游戏开发领域拥有丰富的实战经验，精通前端技术栈和游戏引擎，擅长高性能、高互动性小游戏的��发与优化。致力于通过创新技术和卓越用户体验，推动产品实现商业价值和用户增长。具备卓越的问题解决能力和团队协作精神。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构与算法</strong>、<strong>计算机图形学</strong>、<strong>游戏编程</strong>、<strong>人工智能</strong>等，奠定了扎实的计算机科学基础。</li><li>参与多项科研项目，如“基于<strong>深度学习</strong>的<strong>游戏AI</strong>设计”，锻炼了独立研究和解决复杂问题的能力。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>，体现了优秀的学术表现和学习能力。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "浙江大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习了<strong>软件工程</strong>理论与实践，包括<strong>软件设计模式</strong>、<strong>数据库系统</strong>、<strong>操作系统</strong>等核心课程。</li><li>在校期间积极参与各类编程竞赛，获得<strong>“程序设计大赛二等奖”</strong>，提升了编程实战能力。</li><li>担任班级学习委员，组织多次学习交流活动，展现了良好的组织协调能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级小游戏开发工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的<strong>小游戏平台</strong>研发与维护，负责多款<strong>爆款小游戏</strong>的<strong>核心模块</strong>开发与性能优化，确保游戏流畅运行和用户体验。</li><li>主导开发了基于<strong>微信小游戏</strong>和<strong>字节跳动小游戏平台</strong>的<strong>高性能渲染引擎</strong>，通过<strong>Shader优化</strong>和<strong>合批技术</strong>，将首屏加载时间缩短<strong>25%</strong>，游戏帧率提升<strong>30%</strong>，显著提升用户留存率。</li><li>负责<strong>游戏SDK接入</strong>和<strong>广告变现模块</strong>的开发与调试，协助团队实现广告收入月均增长<strong>15%</strong>，为公司带来显著商业价值。</li><li>优化游戏<strong>网络通信协议</strong>和<strong>数据同步机制</strong>，降低网络延迟<strong>20%</strong>，减少用户掉线率，提升用户满意度。</li><li>与策划、美术、测试团队紧密协作，共同完成从需求分析到上线发布的全生命周期管理，成功上线<strong>3款</strong>千万级用户小游戏，其中<strong>1款</strong>进入平台热门榜前<strong>5</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "小游戏开发工程师",
+        "endDate": "2022-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与腾讯休闲游戏部门<strong>小游戏项目</strong>的开发与维护，负责游戏核心玩法逻辑和UI交互的实现，熟练运用<strong>JavaScript</strong>和<strong>TypeScript</strong>进行高效编码。</li><li>独立负责<strong>游戏关卡编辑器</strong>的开发，极大地提升了策划团队的关卡设计效率，缩短了<strong>20%</strong>的迭代周期。</li><li>对游戏资源加载和内存管理进行优化，将游戏包体大小减少<strong>10%</strong>，降低用户下载门槛，提升首次启动速度。</li><li>积极参与技术分享和代码评审，与团队共同攻克技术难题，提升团队整体开发水平。</li><li>协助团队完成<strong>1款</strong>自研小游戏的上线，并持续进行版本迭代和功能更新，该游戏在上线<strong>3个月</strong>内累计用户突破<strong>500万</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "基于WebGL的3D小游戏引擎原型",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>为了探索<strong>Web端3D游戏</strong>的性能极限，并为未来小游戏开发提供更强大的技术支持，自主研发了一款轻量级<strong>3D游戏引擎原型</strong>。</li><li><strong>个人角色：</strong>独立完成项目设计、架构、开发与优化。</li><li><strong>技术亮点：</strong>采用<strong>WebGL</strong>和<strong>TypeScript</strong>进行开发，实现了<strong>PBR材质渲染</strong>、<strong>骨骼动画</strong>、<strong>物理碰撞检测</strong>等核心功能。</li><li><strong>成果：</strong>引擎原型在主流浏览器上的运行帧率稳定在<strong>60FPS</strong>，资源加载速度比传统方案提升<strong>40%</strong>，为后续开发复杂3D小游戏提供了坚实基础，并成功跑通<strong>2个</strong>DEMO场景。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "微信小游戏《跳一跳》高仿版开发",
+        "endDate": "2018-12",
+        "startDate": "2018-09",
+        "description": "<ul><li><strong>项目背景：</strong>作为<strong>游戏编程</strong>课程的期末大作业，旨在通过实践掌握<strong>小游戏开发</strong>的全流程。</li><li><strong>个人角色：</strong>核心开发者，负责游戏核心逻辑、物理引擎模拟和用户交互界面的实现。</li><li><strong>技术亮点：</strong>使用<strong>Cocos Creator</strong>引擎进行开发，实现了方块跳跃的<strong>物理模拟</strong>、<strong>连击判定</strong>和<strong>分数计算</strong>等功能。</li><li><strong>成果：</strong>成功复刻了《跳一跳》的核心玩法，游戏流畅度高，获得课程最高评分，并在班级内部测试中达到平均游戏时长<strong>5分钟</strong>以上，用户反馈良好。</li></ul>",
+        "organization": "课程设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级软件工程师认证",
+        "issuer": "中国软件行业协会",
+        "description": "证明在软件工程领域具备高级专业知识和实践能力。"
+      },
+      {
+        "date": "2021-08",
+        "name": "微信小游戏开发工程师认证",
+        "issuer": "腾讯课堂",
+        "description": "通过微信官方学习平台考核，证明具备微信小游戏开发能力。"
+      }
+    ]
+  }
+}

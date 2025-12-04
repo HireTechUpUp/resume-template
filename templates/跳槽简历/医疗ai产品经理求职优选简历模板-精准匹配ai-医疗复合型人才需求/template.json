@@ -1,0 +1,150 @@
+{
+  "id": "1497",
+  "title": "医疗AI产品经理求职优选简历模板：精准匹配AI+医疗复合型人才需求",
+  "description": "本简历模板专为医疗AI产品经理量身定制，深度结合人工智能与医疗健康两大前沿领域，突出候选人在AI技术、医疗行业知识、产品规划与项目管理方面的复合能力。模板设计注重信息层级分明，强调数据驱动和成果导向，帮助求职者清晰展示在医疗AI产品从概念到落地的全生命周期中的核心贡献，是您斩获医疗AI产品经理职位的得力助手。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-yiliao-ai-chanpin-jingli-youxuan-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI技术与医疗行业知识融合展示",
+    "突出产品规划与项目管理能力",
+    "强调数据驱动和成果导向",
+    "适应复合型人才招聘需求",
+    "排版专业，信息清晰"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "医疗行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "医疗AI产品经理",
+  "experience": "未指定",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1497.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀员工奖",
+        "issuer": "平安健康医疗科技",
+        "description": "表彰在智能辅助诊断系统项目中作出的突出贡献。"
+      },
+      {
+        "date": "2019-06",
+        "title": "创新项目奖",
+        "issuer": "华为医疗健康事业部",
+        "description": "表彰在智慧医院信息平台建设中的创新实践。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "产品路线图",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "医学影像AI",
+          "自然语言处理(NLP)",
+          "机器学习",
+          "深度学习",
+          "医疗知识图谱"
+        ],
+        "category": "医疗AI技术"
+      },
+      {
+        "items": [
+          "医疗信息化",
+          "HIS/LIS/PACS",
+          "电子病历",
+          "医疗大数据",
+          "临床路径"
+        ],
+        "category": "行业知识"
+      },
+      {
+        "items": [
+          "Axure",
+          "Jira",
+          "Confluence",
+          "SQL",
+          "用户访谈"
+        ],
+        "category": "工具与方法"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "项目交付",
+          "风险管理",
+          "团队领导"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深医疗AI产品经理，具备8年以上医疗信息化和人工智能��品全生命周期管理经验。擅长将复杂医疗需求转化为创新AI产品解决方案，主导并成功交付多个大型医疗AI项目，包括智能辅助诊断、电子病历优化等，实现用户满意度与业务效率的双重提升。精通敏捷开发与跨部门协作，致力于通过AI技术赋能医疗健康领域。",
+    "education": [
+      {
+        "major": "生物医学工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-07",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修医学影像处理、生物信号分析、机器学习等课程，为医疗AI产品开发奠定坚实理论基础。</li><li>参与国家级科研项目“基于深度学习的疾病早期诊断系统开发”，负责数据预处理与模型优化，发表<strong>SCI论文1篇</strong>。</li><li>获得<strong>国家奖学金</strong>及<strong>优秀毕业生</strong>称号。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2013-07",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习数据结构、算法、操作系统、数据库等计算机核心课程。</li><li>在校期间多次参与编程竞赛，获得<strong>省级二等奖</strong>。</li><li>积极参与学生社团活动，担任学生会科技部部长，组织多场技术分享会。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责<strong>智能辅助诊断系统（CADS）</strong>的产品规划与实现，通过集成<strong>AI图像识别</strong>和<strong>自然语言处理</strong>技术，提升医生诊断效率和准确性。在<strong>12个月内</strong>，将诊断效率提升<strong>25%</strong>，误诊率降低<strong>10%</strong>。</li><li>主导<strong>电子病历智能优化项目</strong>，通过<strong>NLP技术</strong>实现病历结构化、语义理解和质控，覆盖全国<strong>200+家</strong>医院，累计处理病历数据超过<strong>1亿份</strong>，为医生诊疗决策提供有力支持。</li><li>构建并优化<strong>医疗知识图谱</strong>，整合多源异构医疗数据，支持智能问诊和专科疾病辅助决策，将知识检索效率提升<strong>30%</strong>。</li><li>协同研发、运营、市场团队，推动产品迭代与市场推广，实现产品线年收入增长<strong>15%</strong>，用户满意度达<strong>90%</strong>。</li><li>深度参与市场调研和竞品分析，撰写<strong>50余份</strong>高质量产品需求文档（PRD）和用户故事，确保产品符合市场需求和用户期望。</li></ul>",
+        "organization": "平安健康医疗科技"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2020-02",
+        "startDate": "2016-08",
+        "description": "<ul><li>负责<strong>智慧医院信息平台</strong>的产品模块规划与功能设计，专注于<strong>HIS/LIS/PACS系统</strong>与AI技术的集成，提升医院运营效率。</li><li>参与<strong>医疗大数据平台</strong>建设，定义数据标准和接口规范，实现多源数据的汇聚、清洗与分析，为后续AI应用提供数据基础。</li><li>协调跨部门资源，推动<strong>远程医疗解决方案</strong>落地，成功支持<strong>10+家</strong>基层医院实现远程会诊功能，提升医疗资源可及性。</li><li>收集用户反馈并进行产品优化，迭代<strong>3个</strong>主要版本，用户活跃度提升<strong>18%</strong>。</li><li>撰写产品原型和交互设计，与UI/UE团队紧密合作，确保用户体验。</li></ul>",
+        "organization": "华为医疗健康事业部"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-05",
+        "name": "PMP (项目管理专业人士)",
+        "issuer": "PMI",
+        "description": "掌握项目管理核心知识体系。"
+      },
+      {
+        "date": "2017-11",
+        "name": "Scrum产品负责人认证 (CSPO)",
+        "issuer": "Scrum Alliance",
+        "description": "精通敏捷开发和产品待办事项管理。"
+      }
+    ]
+  }
+}

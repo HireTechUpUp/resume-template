@@ -1,0 +1,161 @@
+{
+  "id": "305",
+  "title": "应届生求职优选：简洁专业毕业简历模板",
+  "description": "这款毕业简历模板专为即将毕业或刚毕业的大学生设计，版面简洁大方，结构清晰，旨在突出教育背景、实习经历和项目经验，帮助应届生快速吸引招聘官的注意。模板注重内容呈现，让您的学术成就和实践能力一目了然，是迈入职场的良好开端。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-yingjiesheng-qiuzhi-youxuan-jianjie-zhuanye-biye-jianli-muban-preview.jpg",
+  "category": "通用",
+  "features": [
+    "专为应届生优化设计，突出教育背景",
+    "简洁专业排版，提升简历可读性",
+    "预留实习/项目经验模块，方便填写",
+    "支持自定义颜色和字体，彰显个性",
+    "兼容多行业求职，通用性强"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "计算机类",
+    "经济学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/305.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩和综合素质方面的突出表现"
+      },
+      {
+        "date": "2022-11",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛三等奖",
+        "issuer": "共青团中央、中国科协、教育部等",
+        "description": "参赛项目为“基于深度学习的智能推荐系统”，在全国范围内获得认可"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Go",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Gin",
+          "Django",
+          "RESTful API",
+          "微服务架构"
+        ],
+        "category": "后端开发"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB",
+          "TensorFlow",
+          "PyTorch",
+          "Pandas",
+          "NumPy"
+        ],
+        "category": "数据与机器学习"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "VS Code",
+          "Jira"
+        ],
+        "category": "开发工具与平台"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "团队协作",
+          "沟通协调"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "作为一名充满活力的应届毕业生，我具备扎实的计算机科学基础和卓越的学习能力。在校期间，我积极参与多项软件开发与数据分析项目，熟练掌握多种编程语言与工具。我善于团队协作，具备出色的问题解决能力和创新思维。期待能将所学知识与实践经验应用于贵公司，为团队带来价值并实现个人职业发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>等</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名位于专业前<strong>10%</strong></li><li>参与“大学生创新创业训练计划”项目，负责<strong>智能推荐算法</strong>的设计与实现</li><li>积极参与学院组织的各类学术讲座与技术研讨会，拓宽专业视野</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发工程师实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与公司核心<strong>社交产品</strong>的后端服务开发与优化，负责模块的<strong>需求分析</strong>、<strong>设计</strong>、<strong>编码</strong>与<strong>测试</strong></li><li>使用<strong>Python</strong>和<strong>Go</strong>语言，基于<strong>微服务架构</strong>开发新功能，提升系统响应速度<strong>15%</strong>，并确保高并发场景下的稳定性</li><li>协助团队进行<strong>数据库性能调优</strong>，优化SQL查询语句，使核心接口响应时间缩短<strong>20%</strong></li><li>参与<strong>API接口设计</strong>与联调，与前端团队紧密协作，确保功能按期高质量上线</li><li>通过代码审查和单元测试，有效减少线上故障<strong>10%</strong>，提升代码质量与可维护性</li></ul>",
+        "organization": "腾讯科技 (上海) 有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的智能推荐系统",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立设计并开发了一款基于<strong>循环神经网络 (RNN)</strong> 和<strong>注意力机制</strong>的智能推荐系统原型</li><li>负责<strong>数据收集</strong>、<strong>预处理</strong>、<strong>模型训练</strong>与<strong>评估</strong>，使用<strong>TensorFlow</strong>框架实现算法</li><li>在公开数据集上进行测试，相比传统协同过滤算法，推荐准确率提升了<strong>18%</strong>，用户点击率提高了<strong>12%</strong></li><li>搭建了<strong>RESTful API接口</strong>，支持实时推荐服务，并编写了详细的技术文档</li><li>项目代码已开源至<strong>GitHub</strong>，获得了<strong>50+</strong>星标和<strong>10+</strong>次Fork，展示了良好的代码规范与工程实践能力</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>官方网站</strong>的日常维护与功能迭代，提升用户访问体验<strong>25%</strong></li><li>组织并策划了<strong>5场</strong>大型技术分享会和编程竞赛，吸引了超过<strong>300名</strong>学生参与，提高了全校的编程氛围</li><li>管理技术部<strong>10名</strong>成员，负责团队任务分配、进度跟踪与技术指导，确保各项技术支持工作顺利完成</li><li>成功开发并上线<strong>学生会内部管理系统</strong>，提升了<strong>30%</strong>的内部工作效率</li></ul>",
+        "organization": "校学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "全国计算机等级考试三级 (数据库技术)",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握数据库系统原理与设计、SQL语言应用及数据库安全管理"
+      },
+      {
+        "date": "2021-12",
+        "name": "CET-6 (大学英语六级)",
+        "issuer": "教育部考试中心",
+        "description": "具备优秀的英语听说读写能力"
+      }
+    ]
+  }
+}

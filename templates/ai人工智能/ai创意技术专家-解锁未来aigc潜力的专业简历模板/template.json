@@ -1,0 +1,160 @@
+{
+  "id": "908",
+  "title": "AI创意技术专家：解锁未来AIGC潜力的专业简历模板",
+  "description": "本模板专为AI创意技术专家、AIGC创作者及相关领域专业人士设计。突出AI技术能力、创新思维和项目成果，助力您在人工智能与内容创作融合的新兴领域中脱颖而出。模板结构清晰，视觉专业，强调技术与艺术的结合，是展示您前沿技能和独特创意的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-7-showcase-ai-chuangyi-jishu-zhuanjia-jianli-muban-preview.jpg",
+  "category": "AI/AIGC",
+  "features": [
+    "突出AI技术与创意融合能力",
+    "强化项目成果和案例展示",
+    "优化AIGC相关技能描述区域",
+    "专业且富有科技感的设计风格",
+    "易于定制，兼容多种AI相关职位"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "提示词工程师",
+    "AI助手开发"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AI创意技术专家",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/908.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动“年度技术创新奖”",
+        "issuer": "字节跳动",
+        "description": "表彰在AI创意工具和AIGC领域的技术突破与产品贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "清华大学“优秀毕业生”",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研能力及综合素质方面的杰出表现。"
+      },
+      {
+        "date": "2017-09",
+        "title": "全国大学生数学建模竞赛一等奖",
+        "issuer": "全国大学生数学建模竞赛组委会",
+        "description": "在团队合作中展现出优秀的建模和解决问题能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "OpenCV",
+          "NLP",
+          "CV",
+          "AIGC"
+        ],
+        "category": "AI/机器学习"
+      },
+      {
+        "items": [
+          "AWS",
+          "Docker",
+          "Git",
+          "Jira"
+        ],
+        "category": "云平台与工具"
+      },
+      {
+        "items": [
+          "产品设计",
+          "需求分析",
+          "跨团队协作",
+          "项目管理"
+        ],
+        "category": "产品与协作"
+      }
+    ],
+    "summary": "资深AI创意技术专家，精通人工智能、机器学习、视觉识别等前沿技术，具备深厚的创意与技术融合能力。擅长将复杂技术转化为引人入胜的视觉体验和互动产品，在产品创新、效率提升及用户体验优化方面拥有显著成果。追求卓越，致力于通过AI赋能创意产业，驱动业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、机器学习、计算机视觉、自然语言处理等核心课程。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等学业奖学金</strong>。</li><li>参与多项国家级科研项目，在<strong>核心期刊</strong>发表论文<strong>2篇</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件工程理论与实践，打下坚实编程基础。</li><li>在校期间积极参与各类编程竞赛，多次获奖。</li><li>担任班级学习委员，协助组织多场学术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AI创意技术专家",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导负责短视频平台<strong>AI特效</strong>及<strong>创意工具</strong>的研发与落地，成功上线<strong>10+款</strong>爆款滤镜和道具，显著提升用户互动率<strong>15%</strong>。</li><li>优化<strong>AI生成内容（AIGC）</strong>算法，将图像生成效率提升<strong>30%</strong>，同时降低计算资源消耗<strong>20%</strong>，支持日均<strong>百万级</strong>内容生成。</li><li>运用<strong>机器学习</strong>和<strong>计算机视觉</strong>技术，构建用户行为预测模型，为产品迭代提供数据支持，促使新功能采纳率提升<strong>8%</strong>。</li><li>与产品、设计团队紧密协作，将前沿AI技术转化为用户友好的产品功能，提升用户满意度<strong>10%</strong>，并获得<strong>3项</strong>技术专利。</li><li>指导并培养初级AI工程师，组建高效研发团队，提升团队整体技术实力和项目交付效率。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能图像风格迁移系统",
+        "endDate": "2023-05",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并开发基于<strong>深度学习</strong>的智能图像风格迁移系统，采用<strong>GAN（生成对抗网络）</strong>架构实现图像艺术风格的自动化转换。</li><li>通过优化网络结构和损失函数，将图像生成速度提升<strong>25%</strong>，同时保持高质量的视觉效果。</li><li>实现多种预设艺术风格，并支持用户自定义风格上传，系统兼容性强。</li><li>项目在GitHub上获得<strong>500+星</strong>，被评为<strong>趋势项目</strong>，展示了在AIGC领域的独立研发能力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "算法工程师实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>自然语言处理（NLP）</strong>项目，协助构建智能问答系统，提升问答准确率<strong>5%</strong>。</li><li>负责数据预处理和特征工程，处理<strong>百万级</strong>语料数据，为模型训练提供高质量输入。</li><li>学习并实践<strong>PyTorch</strong>深度学习框架，实现多种神经网络模型。</li><li>撰写技术文档和实验报告，分享研究成果，获得导师高度评价。</li></ul>",
+        "organization": "腾讯AI Lab"
+      },
+      {
+        "type": "organization",
+        "title": "校学生会技术部部长",
+        "endDate": "2020-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>负责学生会各类活动的<strong>技术支持与系统开发</strong>，成功上线<strong>3个</strong>校园活动报名系统，累计服务学生<strong>10000+人次</strong>。</li><li>组织并指导技术部成员学习前沿技术，提升团队协作能力。</li><li>策划并实施<strong>“校园编程挑战赛”</strong>，吸引<strong>200+名</strong>同学参与，提升校园技术氛围。</li></ul>",
+        "organization": "清华大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "高级人工智能工程师认证",
+        "issuer": "中国人工智能学会",
+        "description": "通过严格考试和项目评估，证明在人工智能领域的专业知识和实践能力。"
+      },
+      {
+        "date": "2017-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计和开发的能力。"
+      }
+    ]
+  }
+}

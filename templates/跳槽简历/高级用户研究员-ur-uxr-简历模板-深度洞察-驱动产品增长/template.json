@@ -1,0 +1,166 @@
+{
+  "id": "799",
+  "title": "高级用户研究员 (UR/UXR) 简历模板：深度洞察，驱动产品增长",
+  "description": "此模板专为高级用户研究员 (UR/UXR) 设计，强调用户洞察能力、研究方法论及数据分析技能。版面简洁专业，突出项目经验和研究成果，助力您在激烈的竞争中脱颖而出，驱动产品创新与增长。适用于寻求职业发展、跳槽或在互联网、科技、设计等行业的用户研究精英。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-gaoji-yonghu-yanjiuyuan-ur-uxr-jianli-muban-preview.jpg",
+  "category": "职业发展",
+  "features": [
+    "突出用户研究方法和工具应用能力",
+    "强调数据驱动的洞察和决策能力",
+    "优化项目成果和影响力展示",
+    "简洁专业的设计，提升阅读体验",
+    "可定制化模块，适应不同研究方向"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "数据分析师",
+    "3-5年经验",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "高级用户研究员",
+  "experience": "3-5年",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/799.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在用户研究领域对公司业务增长的突出贡献。"
+      },
+      {
+        "date": "2020-12",
+        "title": "腾讯产品贡献奖",
+        "issuer": "腾讯",
+        "description": "表彰在微信支付适老化设计项目中的关键作用，显著提升用户体验。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "定性研究",
+          "定量研究",
+          "用户访谈",
+          "可用性测试",
+          "问卷设计与分析",
+          "眼动研究",
+          "民族志研究",
+          "日志分析"
+        ],
+        "category": "用户研究方法"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Python (Pandas, NumPy)",
+          "R",
+          "Excel",
+          "Tableau",
+          "SQL"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Miro",
+          "用户旅程图",
+          "线框图"
+        ],
+        "category": "设计与原型"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Scrum",
+          "敏捷开发",
+          "跨团队协作",
+          "沟通协调"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "心理学",
+          "社会学",
+          "统计学",
+          "人机交互",
+          "产品生命周期管理",
+          "商业分析"
+        ],
+        "category": "领域知识"
+      }
+    ],
+    "summary": "资深用户研究专家，拥有<strong>5年</strong>以上互联网产品用户体验研究经验，精通定性与定量研究方法，擅长从用户行为与需求中挖掘产品增长点，驱动产品创新与优化。主导多项亿级用户量级产品的用户研究项目，通过深入洞察用户，有效提升产品满意度和核心业务指标。致力于将用户声音转化为可执行的产品策略，赋能业务增长。",
+    "education": [
+      {
+        "major": "心理学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修实验心理学、社会心理学、认知心理学、统计学等课程，为用户研究奠定坚实理论基础。</li><li>参与多项科研项目，掌握心理学实验设计、数据收集与分析方法。</li><li>硕士毕业论文聚焦<strong>移动应用用户行为模式研究</strong>，发表核心期刊论文<strong>1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习数据结构、算法、操作系统、数据库等计算机核心课程，具备扎实的IT技术背景。</li><li>参与<strong>智能推荐系统</strong>课程项目，负责用户行为数据分析与模型设计。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级用户研究员",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>抖音电商</strong>、<strong>巨量引擎</strong>等核心商业化产品的用户研究工作，通过用户洞察驱动产品创新和体验优化。</li><li>主导并执行<strong>10+</strong>项大型用户研究项目，包括用户画像构建、可用性测试、用户访谈、问卷调研、眼动研究等，覆盖产品全生命周期。</li><li>通过深度访谈和行为数据分析，发现抖音电商用户在直播购物路径中的痛点，提出优化建议，使直播间转化率提升<strong>8%</strong>，用户复购率提高<strong>5%</strong>。</li><li>建立并优化用户研究方法论体系，引入<strong>A/B测试</strong>和<strong>灰度发布</strong>结合的验证机制，确保研究结果的有效性和可落地性。</li><li>与产品、设计、运营团队紧密协作，将用户洞察转化为具体产品需求，推动产品迭代<strong>50+</strong>项，提升用户满意度<strong>10%</strong>。</li><li>负责团队内部用户研究知识分享与培训，提升团队整体研究能力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "用户研究员",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>微信支付</strong>、<strong>QQ音乐</strong>等亿级用户产品的用户研究，支持产品功能优化与新业务探索。</li><li>独立完成<strong>8+</strong>项用户研究项目，包括竞品分析、用户痛点挖掘、新功能概念验证等，累计产出研究报告<strong>20+</strong>份。</li><li>针对微信支付在老年用户群体中的使用障碍进行专项研究，提出<strong>适老化设计</strong>建议，被产品团队采纳并上线，极大提升了老年用户支付成功率。</li><li>利用<strong>问卷星、SPSS、Tableau</strong>等工具进行数据收集、清洗与分析，为产品决策提供数据支持。</li><li>协助搭建用户研究样本库，优化用户招募流程，将招募效率提升<strong>20%</strong>。</li><li>参与团队内部研究方法分享与案例复盘，提升个人及团队研究能力。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统用户体验优化",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对市面上智能家居APP操作复杂、用户学习成本高的问题，旨在设计一套更直观、易用的控制系统界面。</li><li><strong>个人角色：</strong>主导用户研究与原型设计。</li><li><strong>项目执行：</strong><ul><li>通过<strong>情境访谈</strong>和<strong>可用性测试</strong>，识别用户在使用现有智能家居系统中的痛点及潜在需求。</li><li>绘制用户旅程图和用户画像，明确核心用户群体及关键场景。</li><li>基于研究发现，提出界面优化方案，设计低保真原型并进行多轮<strong>A/B测试</strong>验证。</li><li>撰写详细研究报告，包含用户需求、设计原则和具体优化建议。</li></ul></li><li><strong>项目成果：</strong>原型测试结果显示，优化后的系统操作效率提升<strong>30%</strong>，用户首次使用成功率提升<strong>25%</strong>，用户满意度评分提高<strong>1.5分</strong>（满分5分）。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-03",
+        "name": "用户体验设计专业证书",
+        "issuer": "Coursera（密歇根大学）",
+        "description": "涵盖用户研究、原型设计、可用性测试等核心UXD知识。"
+      },
+      {
+        "date": "2017-06",
+        "name": "数据分析师（高级）",
+        "issuer": "中国统计学会",
+        "description": "掌握高级统计分析方法与工具，应用于用户行为数据分析。"
+      }
+    ]
+  }
+}

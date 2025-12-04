@@ -1,0 +1,148 @@
+{
+  "id": "880",
+  "title": "AIGC视觉设计师：未来设计力量的专属简历模板",
+  "description": "本模板专为AIGC视觉设计师量身定制，融合前沿AI技术与设计美学，突出您的创新能力、AIGC工具运用经验和项目成果。清晰的模块划分、专业的色彩搭配和现代感设计，助您在众多求职者中脱颖而出，彰显您在AI时代的设计领导力与独特视野。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-aigc-shijue-shejishi-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC项目经验和工具熟练度",
+    "视觉化展示设计作品与AI生成成果",
+    "适配最新设计趋势与行业标准",
+    "强调创新思维与解决问题能力",
+    "简历内容模块化，可灵活定制"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "UI/UX设计师",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AIGC视觉设计师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/880.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动年度创新奖",
+        "issuer": "字节跳动",
+        "description": "表彰在AIGC设计工作流创新与效率提升方面的突出贡献。"
+      },
+      {
+        "date": "2022-05",
+        "title": "金鼠标数字营销大赛-最佳视觉设计奖",
+        "issuer": "金鼠标组委会",
+        "description": "凭借为腾讯互娱某游戏项目设计的数字营销视觉方案获得，该方案帮助项目实现了<strong>15%</strong>的用户增长。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "ControlNet",
+          "LoRA",
+          "RunwayML"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Figma",
+          "After Effects",
+          "C4D"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "视觉传达",
+          "品牌设计",
+          "用户体验设计",
+          "数字媒体艺术"
+        ],
+        "category": "设计理论"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "跨部门协作",
+          "设计规范"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "市场洞察",
+          "品牌策略",
+          "数据分析",
+          "用户增长"
+        ],
+        "category": "营销与策略"
+      }
+    ],
+    "summary": "资深AIGC视觉设计师，拥有X年AIGC及视觉设计经验，专注于利用前沿AI技术赋能设计创作。精通Stable Diffusion、Midjourney等主流AI绘画工具，擅长将创意理念转化为高质量的视觉内容。具备深厚的艺术功底与商业洞察力，致力于探索AIGC在品牌、营销、产品设计中的创新应用，驱动视觉表现力与效率的双重提升。",
+    "education": [
+      {
+        "major": "设计艺术学",
+        "degree": "硕士",
+        "school": "中国美术学院",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修设计艺术理论、视觉传达设计、数字媒体艺术等课程，深入研究AIGC在艺术创作中的应用。</li><li>参与“数字敦煌”国家级科研项目，负责视觉元素设计及AI辅助生成，项目成果被<strong>人民日报</strong>报道，提升项目知名度<strong>15%</strong>。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "视觉传达设计",
+        "degree": "本科",
+        "school": "中央美术学院",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习平面设计、广告设计、品牌形象设计等核心课程。</li><li>课程设计作品《城市记忆》获得<strong>校级优秀奖</strong>，并被收录于学院年鉴。</li><li>担任学生会宣传部部长，组织策划<strong>10余场</strong>校园文化活动，提升活动影响力<strong>20%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AIGC视觉设计师",
+        "endDate": "2024-07",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责<strong>抖音电商</strong>、<strong>巨量引擎</strong>等核心业务线的AIGC视觉内容创作与应用，通过AI赋能提升设计效率与创意表现力。</li><li>主导开发AIGC设计工作流，使设计周期缩短<strong>30%</strong>，提升内容产出效率<strong>50%</strong>，支持<strong>100+</strong>营销活动视觉需求。</li><li>利用<strong>Stable Diffusion</strong>、<strong>Midjourney</strong>等工具，结合ControlNet、LoRA等技术，生成高质量广告素材，点击率（CTR）平均提升<strong>15%</strong>，转化率提升<strong>8%</strong>。</li><li>深度参与自研AIGC设计工具的产品迭代与功能测试，提供专业反馈，优化用户体验，促成工具版本升级<strong>3次</strong>。</li><li>成功将AIGC技术引入品牌视觉规范，为新产品线提供<strong>5套</strong>AI生成视觉方案，其中<strong>2套</strong>被采纳并应用于市场推广，助力品牌形象年轻化。</li><li>负责团队内部AIGC设计培训，赋能<strong>15名</strong>设计师掌握AI绘图技能，提升团队整体AIGC应用能力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "高级视觉设计师",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责<strong>王者荣耀</strong>、<strong>和平精英</strong>等头部手游的运营活动、品牌营销视觉设计，确保设计符合产品调性与市场趋势。</li><li>主导设计并落地<strong>20余项</strong>大型游戏内活动视觉主题，其中<strong>5项</strong>活动营收创历史新高，总营收增长超过<strong>20%</strong>。</li><li>通过创新视觉表现形式，提升用户参与度，某主题活动页面PV（页面浏览量）提升<strong>25%</strong>，用户停留时长增加<strong>10%</strong>。</li><li>与市场、产品团队紧密协作，将设计理念转化为商业价值，成功支撑<strong>3款</strong>新游戏上线前的品牌视觉体系构建。</li><li>负责外部供应商设计质量把控，确保输出内容符合品牌标准，优化合作流程，提升交付效率<strong>15%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Adobe认证专家 (ACE)",
+        "issuer": "Adobe",
+        "description": "涵盖Photoshop, Illustrator, InDesign等核心设计软件的专业认证。"
+      },
+      {
+        "date": "2023-08",
+        "name": "AIGC高级设计师认证",
+        "issuer": "中国人工智能学会",
+        "description": "证明在AIGC领域具备领先的理论知识与实践应用能力。"
+      }
+    ]
+  }
+}

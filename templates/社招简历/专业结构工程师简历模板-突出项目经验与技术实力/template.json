@@ -1,0 +1,169 @@
+{
+  "id": "401",
+  "title": "专业结构工程师简历模板：突出项目经验与技术实力",
+  "description": "这份结构工程师简历模板专为土木工程、建筑设计、施工等领域的结构工程师量身定制。模板设计简洁专业，重点突出项目经验、技术专长和解决复杂结构问题的能力。适用于希望展现其在结构分析、设计优化、施工管理等方面突出贡献的工程师。无论是初级工程师还是资深专家，都能通过此模板有效提升简历的专业度和吸引力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-jiegou-gongchengshi-jianli-muban-xiangmu-jishu-preview.jpg",
+  "category": "建筑工程类",
+  "features": [
+    "项目经验重点突出，量化成果",
+    "专业技能列表清晰，一目了然",
+    "排版简洁大气，符合工程师严谨风格",
+    "适应不同经验级别，可灵活调整",
+    "强调解决问题能力和创新思维"
+  ],
+  "tags": [
+    "土木类",
+    "制造业",
+    "工学类",
+    "1-3年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "结构工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/401.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "校级优秀毕业生",
+        "issuer": "同济大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面表现突出的毕业生。"
+      },
+      {
+        "date": "2018-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰学业成绩和综合素质特别优秀的本科生及研究生。"
+      },
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "中建八局设计研究院",
+        "description": "表彰在年度工作中表现卓越，对公司业绩有突出贡献的员工。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "PKPM",
+          "YJK",
+          "SAP2000",
+          "ETABS",
+          "Midas Civil"
+        ],
+        "category": "结构设计软件"
+      },
+      {
+        "items": [
+          "ABAQUS",
+          "ANSYS",
+          "结构非线性分析",
+          "动力响应分析"
+        ],
+        "category": "有限元分析"
+      },
+      {
+        "items": [
+          "中国建筑规范",
+          "抗震设计规范",
+          "钢结构设计规范",
+          "混凝土结构设计规范"
+        ],
+        "category": "设计规范与标准"
+      },
+      {
+        "items": [
+          "Revit Structure",
+          "AutoCAD",
+          "Tekla Structures"
+        ],
+        "category": "BIM与CAD"
+      },
+      {
+        "items": [
+          "结构计算",
+          "方案优化",
+          "施工图深化",
+          "技术交底",
+          "项目管理"
+        ],
+        "category": "专业技能"
+      }
+    ],
+    "summary": "资深结构工程师，在民用建筑和工业结构设计领域拥有<strong>5年</strong>以上丰富经验。精通结构计算、有限元分析，熟练运用各类设计软件。擅长复杂结构方案优化和施工图深化，致力于提供安全、经济、高效的结构解决方案，已成功交付<strong>20余项</strong>大中型项目，累计节省成本超<strong>15%</strong>。具备卓越的团队协作和项目管理能力，期待在<strong>结构工程师</strong>岗位上持续贡献价值。",
+    "education": [
+      {
+        "major": "结构工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：结构力学、弹性力学、有限元分析、高层建筑结构、钢结构设计、混凝土结构设计</li><li>硕士毕业论文：<strong>《超高层建筑在风荷载作用下的动力响应分析》</strong>，深入研究了复杂风场对结构性能的影响机制，并提出优化设计建议。</li><li>在校期间积极参与科研项目，协助导师完成<strong>2项</strong>国家自然科学基金项目，负责数据采集与模型构建。</li></ul>"
+      },
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "同济大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>专业排名位列前<strong>10%</strong>，连续四年获得校级奖学金。</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，负责<strong>“新型装配式混凝土结构连接节点性能研究”</strong>，设计并验证了<strong>3种</strong>新型节点，有效提升了装配效率<strong>20%</strong>。</li><li>担任班级学习委员，组织多次专业技能竞赛和交流活动，提升同学整体学习氛围。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级结构工程师",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>作为核心成员，负责<strong>大型商业综合体</strong>（总建筑面积<strong>20万平方米</strong>）和<strong>超高层办公楼</strong>（高度<strong>280米</strong>）等复杂项目的结构设计与施工图深化。</li><li>主导结构方案比选与优化，采用先进的有限元分析技术，在确保结构安全的前提下，成功将钢材用量降低了<strong>8%</strong>，混凝土用量降低了<strong>5%</strong>，为项目节约成本超<strong>1000万元</strong>。</li><li>独立完成<strong>多高层结构</strong>、<strong>大跨度结构</strong>的荷载计算、结构分析、构件配筋及施工图绘制，确保设计符合国家规范和行业标准。</li><li>负责施工阶段的技术支持与问题解决，累计处理现场技术难题<strong>50余项</strong>，保障项目顺利推进，避免了<strong>3次</strong>潜在的施工延误。</li><li>指导<strong>2名</strong>初级工程师完成结构计算与图纸绘制工作，提升团队整体设计效率<strong>15%</strong>。</li></ul>",
+        "organization": "中建八局设计研究院"
+      },
+      {
+        "type": "work",
+        "title": "结构工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>民用住宅</strong>、<strong>公共建筑</strong>等项目的结构初步设计和施工图设计工作，熟悉各类结构体系（框架、剪力墙、框架-剪力墙等）。</li><li>熟练运用<strong>PKPM、YJK、SAP2000</strong>等结构设计软件进行模型建立、荷载分析和构件验算。</li><li>协助项目负责人完成结构计算书编制、施工图会签及技术交底，确保设计质量和进度。</li><li>在<strong>“上海国际会展中心扩建项目”</strong>中，负责部分展厅的钢结构节点设计与详图绘制，通过优化连接方式，提升了施工效率<strong>10%</strong>。</li><li>积极参与内外部技术交流，深入学习<strong>装配式建筑结构</strong>和<strong>BIM技术</strong>在结构设计中的应用，提升个人专业技能。</li></ul>",
+        "organization": "上海现代建筑设计集团"
+      },
+      {
+        "type": "project",
+        "title": "城市综合体项目结构优化研究",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对某大型城市综合体项目，旨在优化其复杂地下室结构及上部多功能空间转换层的结构设计，以提升经济性和安全性。</li><li><strong>个人角色：</strong>项目核心结构工程师，负责结构方案比选、计算分析及关键节点深化设计。</li><li><strong>项目执行：</strong><ul><li>采用<strong>参数化建模</strong>与<strong>遗传算法</strong>结合的方式，对地下室抗浮措施和转换层桁架形式进行多目标优化，探索最佳结构布局。</li><li>引入<strong>ABAQUS</strong>进行非线性有限元分析，模拟复杂荷载作用下的结构响应，精确评估裂缝控制和变形性能。</li><li>与建筑、设备等专业紧密协作，协调解决管线碰撞、净高限制等问题，确保结构与各专业间的合理协同。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功将地下室混凝土用量减少<strong>12%</strong>，转换层钢材用量降低<strong>7%</strong>，累计节省工程造价超过<strong>800万元</strong>。</li><li>优化后的结构方案，抗震性能提升<strong>15%</strong>，满足超限高层建筑结构抗震设防要求。</li><li>完成项目<strong>全套结构施工图</strong>及<strong>计算书</strong>，并通过专家评审，获得一致好评。</li></ul></li></ul>",
+        "organization": "中建八局设计研究院"
+      },
+      {
+        "type": "project",
+        "title": "装配式钢结构住宅体系研究与应用",
+        "endDate": "2019-03",
+        "startDate": "2017-09",
+        "description": "<ul><li><strong>项目背景：</strong>响应国家绿色建筑和装配式建筑发展战略，研究并开发一种高效、经济的装配式钢结构住宅体系。</li><li><strong>个人角色：</strong>主要研究员，负责结构体系方案设计、构件连接节点性能分析及试验验证。</li><li><strong>项目执行：</strong><ul><li>设计了<strong>3种</strong>新型梁柱连接节点和<strong>2种</strong>楼板连接方式，并通过理论分析和有限元模拟进行初步筛选。</li><li>在实验室环境下，搭建<strong>1:2</strong>比例的装配式钢结构框架模型，进行了<strong>20余次</strong>静力加载和低周往复荷载试验，获取关键试验数据。</li><li>基于试验结果，修正并完善了设计理论，编制了<strong>《装配式钢结构住宅体系设计指南》</strong>初稿。</li></ul></li><li><strong>项目成果：</strong><ul><li>验证了所提出连接节点的<strong>塑性耗能能力</strong>和<strong>抗震性能</strong>，满足设计规范要求。</li><li>研究成果为后续<strong>1个</strong>实际装配式住宅项目的试点应用提供了关键技术支持，预计可缩短施工周期<strong>25%</strong>。</li><li>在核心期刊发表<strong>1篇</strong>学术论文，被引用<strong>10余次</strong>。</li></ul></li></ul>",
+        "organization": "同济大学（硕士期间科研项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "国家注册结构工程师",
+        "issuer": "住房和城乡建设部",
+        "description": "通过国家注册结构工程师执业资格考试，具备独立从事结构设计工作的能力。"
+      },
+      {
+        "date": "2021-05",
+        "name": "BIM高级应用工程师",
+        "issuer": "中国建筑科学研究院",
+        "description": "掌握BIM软件高级应用，能够进行BIM模型搭建、协同设计及BIM项目管理。"
+      }
+    ]
+  }
+}

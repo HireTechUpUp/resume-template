@@ -1,0 +1,145 @@
+{
+  "id": "2740",
+  "title": "211高校精算师求职优选简历模板：金融行业高薪岗位敲门砖",
+  "description": "本模板专为211高校背景的精算师求职者量身定制，深度契合金融行业的招聘需求。模板设计注重数据呈现与逻辑清晰度，突出精算专业的核心竞争力，如风险评估、精算模型构建、数据分析能力等。旨在帮助求职者在众多简历中脱颖而出，直击金融、保险等高薪精算岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-211-gaoxiao-jingsuanshi-qiuzhi-youxuan-jianli-muban-preview.jpg",
+  "category": "金融类",
+  "features": [
+    "专业精算技能模块，突出数据分析与风险管理能力",
+    "量化成果展示区，直观体现项目贡献与价值",
+    "针对金融行业优化布局，符合招聘者阅读习惯",
+    "简洁专业设计，确保信息高效传达",
+    "支持个性化定制，灵活适应不同精算分支"
+  ],
+  "tags": [
+    "金融行业",
+    "经济学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "精算师",
+  "experience": "不限",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2740.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "中国平安人寿保险股份有限公司",
+        "description": "表彰在IFRS 17项目中的突出贡献"
+      },
+      {
+        "date": "2018-09",
+        "title": "国家励志奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间的优秀学业表现和综合素质"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Prophet",
+          "Moses",
+          "ResQ"
+        ],
+        "category": "精算软件"
+      },
+      {
+        "items": [
+          "Python",
+          "R",
+          "SQL",
+          "Excel VBA"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "产品定价",
+          "准备金评估",
+          "偿付能力管理",
+          "风险管理",
+          "IFRS 17"
+        ],
+        "category": "精算专业"
+      },
+      {
+        "items": [
+          "统计建模",
+          "蒙特卡洛模拟",
+          "回归分析",
+          "时间序列分析"
+        ],
+        "category": "数据分析与建模"
+      },
+      {
+        "items": [
+          "寿险",
+          "健康险",
+          "年金",
+          "再保险"
+        ],
+        "category": "保险业务"
+      }
+    ],
+    "summary": "资深精算师，在精算模型开发、风险评估与管理、产品定价和准备金评估方面拥有超过5年的丰富经验。熟练运用Python、R等工具进行数据分析和模型构建，精通寿险公司偿付能力管理和IFRS 17准则。致力于通过精算专业能力为公司创造价值，优化风险管理策略，并推动业务创新。具备出色的沟通协调能力和团队合作精神。",
+    "education": [
+      {
+        "major": "金融工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>概率论</strong>、<strong>数理统计</strong>、<strong>随机过程</strong>、<strong>金融数学</strong>、<strong>寿险精算学</strong>、<strong>非寿险精算学</strong>、<strong>风险管理</strong>、<strong>保险经济学</strong></li><li>参与金融工程实验室项目，完成基于<strong>蒙特卡洛模拟</strong>的期权定价模型研究</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>一等学业奖学金</strong>（连续两年）</li></ul>"
+      },
+      {
+        "major": "统计学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：<strong>微积分</strong>、<strong>线性代数</strong>、<strong>概率论与数理统计</strong>、<strong>多元统计分析</strong>、<strong>时间序列分析</strong></li><li>在校期间积极参与数学建模竞赛，获得省级<strong>二等奖</strong></li><li>担任班级学习委员，协助同学解决学习难题，提升班级整体学习氛围</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "精算师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责寿险产品定价模型开发与优化，成功推动<strong>3款</strong>创新型健康险产品上市，市场反馈良好，首年保费收入增长<strong>15%</strong>。</li><li>主导偿付能力评估，每月提交分析报告，确保公司偿付能力充足率始终高于监管要求<strong>200%</strong>。</li><li>参与IFRS 17准则实施项目，负责合同服务边际（CSM）计算与预测，确保系统平稳过渡，数据准确性提升<strong>95%</strong>。</li><li>对现有产品组合进行盈利能力分析，识别高风险产品并提出改进建议，帮助公司优化产品结构，年度利润提升<strong>8%</strong>。</li><li>利用<strong>Python</strong>和<strong>R</strong>语言开发自动化精算报告工具，将报告生成时间缩短<strong>40%</strong>，提升工作效率。</li></ul>",
+        "organization": "中国平安人寿保险股份有限公司"
+      },
+      {
+        "type": "work",
+        "title": "助理精算师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>协助精算师进行准备金评估与负债久期分析，每月完成<strong>50+</strong>份保单准备金测算，确保数据准确无误。</li><li>参与新产品开发前期市场调研与数据分析，收集竞品信息并撰写分析报告，为产品设计提供数据支持。</li><li>负责精算数据整理与清洗，处理超过<strong>100万</strong>条保单数据，确保数据质量满足模型输入要求。</li><li>协助完成年度精算报告的编制与审核，确保报告内容符合监管规定。</li><li>学习并熟悉保险业务流程及精算软件（如<strong>Prophet</strong>），提升精算实务操作能力。</li></ul>",
+        "organization": "中国人寿保险股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-08",
+        "name": "中国精算师协会准精算师资格",
+        "issuer": "中国精算师协会",
+        "description": "通过所有准精算师科目考试"
+      },
+      {
+        "date": "2017-11",
+        "name": "FRM (金融风险管理师)",
+        "issuer": "GARP",
+        "description": "通过金融风险管理师一级和二级考试"
+      }
+    ]
+  }
+}

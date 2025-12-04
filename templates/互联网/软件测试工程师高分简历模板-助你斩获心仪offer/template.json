@@ -1,0 +1,165 @@
+{
+  "id": "363",
+  "title": "软件测试工程师高分简历模板：助你斩获心仪Offer",
+  "description": "本软件测试工程师简历模板专为求职者设计，突出测试能力、项目经验与问题解决能力。清晰的结构和专业的排版，能有效吸引招聘官目光，提高面试成功率。适用于有一定经验的软件测试工程师，也适合希望通过简历展现专业素养的应届毕业生。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-ruanjian-ceshi-gongchengshi-gaofen-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出测试技能与工具掌握",
+    "强化项目经验与测试成果展示",
+    "优化排版，阅读体验极佳",
+    "强调问题发现与解决能力",
+    "支持个性化内容定制"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "1-3年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "软件测试工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/363.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业生",
+        "issuer": "北京邮电大学",
+        "description": "授予在学业成绩、科研能力和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2018-09",
+        "title": "校级奖学金",
+        "issuer": "北京邮电大学",
+        "description": "因学业成绩优异和积极参与科研活动所获奖励。"
+      },
+      {
+        "date": "2015-11",
+        "title": "ACM国际大学生程序设计竞赛区域赛铜奖",
+        "issuer": "ACM国际大学生程序设计竞赛组委会",
+        "description": "在团队合作中，通过算法设计与编程解决复杂问题，展现出卓越的编程能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "JMeter",
+          "Postman",
+          "Fiddler",
+          "Selenium",
+          "Appium",
+          "TestLink",
+          "Jira"
+        ],
+        "category": "测试工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "SQL",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "功能测试",
+          "接口测试",
+          "自动化测试",
+          "性能测试",
+          "兼容性测试",
+          "安全性测试"
+        ],
+        "category": "测试类型"
+      },
+      {
+        "items": [
+          "Pytest",
+          "Requests",
+          "Pandas",
+          "CI/CD",
+          "Git",
+          "Docker"
+        ],
+        "category": "框架与技术"
+      }
+    ],
+    "summary": "资深软件测试工程师，拥有<strong>5年</strong>以上软件测试全生命周期经验，精通功能测试、接口测试、自动化测试及性能测试。熟练运用<strong>Python</strong>进行测试脚本开发与框架搭建，具备<strong>CI/CD</strong>流程集成经验。致力于通过高效的测试策略和技术保障产品质量，提升用户体验，并为企业降本增效，实现业务目标。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京邮电大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：软件工程、数据结构、操作系统、计算机网络、算法设计与分析、数据库系统、软件测试技术等。</li><li>荣获<strong>优秀毕业生</strong>称号，并多次获得<strong>校级奖学金</strong>。</li><li>参与导师的科研项目，深入研究<strong>智能算法在软件测试中的应用</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京邮电大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：面向对象程序设计、软件测试与质量保证、编译原理、离散数学、信号与系统等。</li><li>积极参与各类编程竞赛，并在<strong>ACM国际大学生程序设计竞赛</strong>中获得<strong>区域赛铜奖</strong>。</li><li>担任班级学习委员，组织多次学习交流活动，提升班级整体学习氛围。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级软件测试工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>抖音核心业务线</strong>的功能测试、接口测试及自动化测试工作，确保产品质量与稳定性。</li><li>主导设计并实现了<strong>移动端UI自动化测试框架</strong>（基于Appium和Python），覆盖核心业务流程<strong>80%</strong>以上，将测试效率提升<strong>30%</strong>，缺陷漏测率降低<strong>15%</strong>。</li><li>参与构建<strong>CI/CD流程</strong>中的自动化测试环节，实现了每日自动化回归测试，平均<strong>缩短发布周期2天</strong>。</li><li>独立负责多个大型项目测试，包括<strong>直播电商</strong>、<strong>本地生活</strong>等，累计发现并跟踪缺陷<strong>500+</strong>，有效保障了项目按时高质量上线。</li><li>推动引入<strong>性能测试工具</strong>（JMeter），完成核心接口的负载和压力测试，提前发现系统瓶颈并优化，支撑了千万级并发用户。</li><li>参与团队内部<strong>测试技术分享</strong>与培训，提升团队整体测试能力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "软件测试工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>微信支付</strong>业务的功能测试和回归测试，确保线上支付流程的稳定性和安全性。</li><li>参与<strong>接口自动化测试脚本</strong>的编写和维护（使用Python+Requests），覆盖<strong>90%</strong>核心接口，显著提升测试效率。</li><li>协助搭建<strong>测试用例管理系统</strong>，规范测试用例编写和评审流程，提升测试覆盖率<strong>20%</strong>。</li><li>对线上问题进行<strong>快速定位与分析</strong>，协助开发人员排查问题，有效减少线上故障<strong>10%</strong>。</li><li>参与新员工的<strong>测试技能培训</strong>，指导其快速融入团队并掌握测试流程。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统自动化测试平台",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>背景：针对智能客服系统多轮对话复杂、意图识别多样等特点，传统手动测试效率低下。</li><li>角色：项目负责人及主要开发人员。</li><li>行动：设计并开发了一套基于<strong>Python+Selenium+Pytest</strong>的智能客服系统自动化测试平台。</li><li>结果：平台支持<strong>对话流程自动化测试</strong>、<strong>意图识别准确率验证</strong>及<strong>回归测试</strong>。上线后，测试效率提升<strong>40%</strong>，有效保障了客服系统迭代质量，并降低了<strong>15%</strong>的人力成本。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台性能测试与优化",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>背景：随着在线教育用户量激增，平台在高峰期出现卡顿、响应慢等性能问题。</li><li>角色：项目核心测试工程师。</li><li>行动：利用<strong>JMeter</strong>对平台核心功能（如课程播放、直播互动、作业提交）进行压力测试和负载测试，模拟<strong>5万并发用户</strong>场景，定位性能瓶颈。</li><li>结果：识别出数据库、Nginx配置等多处性能瓶颈，并提出<strong>20余项优化建议</strong>。经优化后，系统在高并发场景下的响应时间<strong>缩短25%</strong>，用户体验显著提升，高峰期用户投诉量<strong>下降30%</strong>。</li></ul>",
+        "organization": "公司项目（字节跳动）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "软件测试工程师（中级）",
+        "issuer": "中国软件评测中心",
+        "description": "证明具备扎实的软件测试理论知识和实践能力。"
+      },
+      {
+        "date": "2019-09",
+        "name": "ISTQB认证测试工程师",
+        "issuer": "ISTQB",
+        "description": "国际认可的软件测试专业资质认证。"
+      }
+    ]
+  }
+}

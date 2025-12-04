@@ -1,0 +1,162 @@
+{
+  "id": "2975",
+  "title": "京东技术产品经理应届生简历模板：快速斩获大厂Offer的秘密武器",
+  "description": "本模板专为志向京东等一线大厂的技术产品经理应届生量身定制。设计简洁专业，突出项目经验和技术能力，精准匹配大厂招聘需求。特别强化应届生在校期间的实践成果、产品思维及技术背景，帮助您在众多简历中脱颖而出，直击HR痛点，轻松斩获心仪Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-jingdong-jishu-chanpin-jingli-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "技术产品类",
+  "features": [
+    "针对京东等大厂招聘偏好进行优化设计",
+    "突出技术背景与产品思维的结合",
+    "强化项目经验和实践成果展示",
+    "简洁专业排版，提升简历阅读效率",
+    "内置STAR法则案例指导，助你写出高质量项目描述"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "产品经理",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2975.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在学业、科研和社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "学业一等奖学金",
+        "issuer": "北京大学",
+        "description": "连续两年获得，表彰在学业成绩和综合表现上名列前茅的学生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰品学兼优、家庭经济困难的优秀大学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "原型设计",
+          "PRD撰写",
+          "产品路线图",
+          "数据驱动"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python(Pandas, NumPy)",
+          "Tableau",
+          "Excel",
+          "A/B测试"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Axure RP",
+          "Figma",
+          "Sketch",
+          "XMind"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "Scrum",
+          "敏捷开发",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "作为一名充满激情和创新精神的应届技术产品经理，我具备扎实的产品理论知识和实践经验，熟悉产品生命周期管理。我擅长用户需求分析、原型设计和数据分析，并通过多个项目实践展现出卓越的问题解决和跨团队协作能力。我渴望将所学知识和技能应用于京东的技术产品经理岗位，为公司带来实际价值，并与团队共同成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：数据结构与算法、操作系统、计算机网络、软件工程、人工智能、产品管理与创新、用户体验设计、数据库原理。</li><li>荣获<strong>校级优秀毕业生</strong>称号（2024年）。</li><li>连续两年获得<strong>学业一等奖学金</strong>（2022-2023年）。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：面向对象编程、离散数学、算法设计与分析、软件测试、Web开发技术。</li><li>获得<strong>国家励志奖学金</strong>（2019年）。</li><li>参与多项<strong>创新创业项目</strong>，培养了扎实的工程基础和创新思维。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>抖音电商</strong>核心产品的用户增长优化项目，负责用户行为分析和痛点挖掘，通过<strong>A/B测试</strong>迭代优化产品功能，推动用户留存率提升<strong>3%</strong>。</li><li>独立负责“好物推荐”模块的<strong>需求分析、原型设计（Axure）和PRD撰写</strong>，协调研发、设计、运营团队，确保功能按时上线，上线后模块点击率提升<strong>15%</strong>。</li><li>参与竞品分析和市场调研，撰写<strong>5份</strong>市场分析报告，为产品策略调整提供数据支持。</li><li>协同团队进行数据埋点规划和数据监控，利用<strong>SQL</strong>和<strong>Tableau</strong>进行数据提取和可视化，定期输出数据分析报告，发现潜在增长点。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于AI的智能简历匹配系统",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>**项目背景：**针对传统简历筛选效率低下、人工匹配不准确的问题，设计并开发一套基于人工智能的简历与岗位智能匹配系统。</li><li>**个人角色：**项目负责人，负责需求分析、产品设计、核心算法设计与实现。</li><li>**项目执行：**<ul><li>完成用户需求调研，梳理用户画像和核心业务流程，输出详细<strong>产品需求文档（PRD）</strong>。</li><li>采用<strong>Python</strong>语言，结合自然语言处理（NLP）技术（如BERT模型）和机器学习算法，实现简历内容解析、关键词提取和岗位需求匹配功能。</li><li>设计并实现<strong>简历智能评分模块</strong>，通过多维度评估，为招聘者提供更精准的匹配结果，系统匹配精准度达到<strong>85%</strong>。</li><li>负责系统原型设计（使用<strong>Figma</strong>），并协调<strong>2名</strong>开发同学完成前端界面和后端API开发。</li></ul></li><li>**项目成果：**成功构建MVP版本，通过内部测试验证，系统在处理<strong>1000份</strong>简历时，筛选效率提升了<strong>40%</strong>，显著降低了人工筛选成本。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会宣传部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会各项活动的宣传策划与执行，带领<strong>5人</strong>团队完成<strong>20余场</strong>校园活动的宣传工作。</li><li>成功策划并执行“新生风采大赛”线上线下宣传，活动覆盖人数突破<strong>5000人</strong>，有效提升活动影响力。</li><li>负责学生会官方微信公众号运营，通过优化内容策略和排版，公众号关注人数增长<strong>20%</strong>，文章平均阅读量提升<strong>10%</strong>。</li></ul>",
+        "organization": "北京大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "产品经理（PMP）认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升产品管理专业能力。"
+      },
+      {
+        "date": "2022-11",
+        "name": "高级数据分析师认证",
+        "issuer": "中国统计学会",
+        "description": "熟练掌握数据分析工具与方法，具备独立进行数据分析和报告撰写能力。"
+      }
+    ]
+  }
+}

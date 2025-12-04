@@ -1,0 +1,161 @@
+{
+  "id": "2090",
+  "title": "专业交互设计师(UI)简历模板：提升用户体验，成就设计梦想",
+  "description": "此模板专为交互设计师（UI/UX设计师）精心打造，旨在突出设计师在用户体验、界面设计、产品逻辑和用户研究方面的专业能力。版面简洁大气，信息层次分明，有效帮助设计师展示作品集链接、设计流程和项目成果，助力快速获得面试机会。适用于希望在互联网、科技等行业发展的各级别交互设计师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-jiaohu-shejishi-ui-jianli-muban-preview.jpg",
+  "category": "设计师",
+  "features": [
+    "突出UI/UX设计核心能力",
+    "提供作品集展示区域",
+    "强调用户体验和产品思维",
+    "简洁专业的设计风格",
+    "适配多种经验级别"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "交互设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2090.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "浙江大学",
+        "description": "在硕士期间综合表现突出，荣获校级“优秀毕业生”称号。"
+      },
+      {
+        "date": "2017-10",
+        "title": "创新设计大赛二等奖",
+        "issuer": "江南大学",
+        "description": "在校级创新设计大赛中，凭借“未来城市交通系统”设计方案荣获二等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-8888-8888",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Principle",
+          "Adobe XD"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "需求分析",
+          "信息架构",
+          "原型设计",
+          "可用性测试"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "GrowingIO",
+          "SQL (基础)"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Scrum"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript (基础)"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "资深交互设计师，具备扎实的专业理论基础和丰富的实践经验，擅长用户研究、需求分析、原型设计与可用性测试，致力于通过以用户为中心的设计理念，提升产品用户体验和业务价值。在多个项目中成功主导设计流程，有效提升用户满意度和产品数据表现，期望在创新型团队中持续成长，贡献专业设计能力。",
+    "education": [
+      {
+        "major": "工业设计",
+        "degree": "硕士",
+        "school": "浙江大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修设计心理学、人机交互、服务设计、用户体验研究等课程，奠定扎实的理论基础。</li><li>参与多项校级科研项目，负责用户研究与界面原型设计。</li><li>荣获<strong>“优秀毕业设计”</strong>称号，毕业论文探讨<strong>“基于AI的个性化推荐系统交互设计研究”</strong>。</li></ul>"
+      },
+      {
+        "major": "工业设计",
+        "degree": "本科",
+        "school": "江南大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习产品设计、交互设计、视觉传达等专业知识，掌握设计工具与方法。</li><li>积极参与校园设计竞赛，获得<strong>“创新设计大赛二等奖”</strong>。</li><li>担任班级学习委员，组织多次专业技能分享会。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级交互设计师",
+        "endDate": "2024-07",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>字节跳动亿级日活</strong>核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导用户画像分析、行为路径追踪，提出并落地<strong>10+项</strong>交互优化方案。</li><li>负责<strong>推荐算法</strong>与<strong>内容消费场景</strong>的交互设计，通过A/B测试验证，使<strong>用户点击率提升8%</strong>，<strong>人均使用时长增加5%</strong>。</li><li>与产品经理、研发团队紧密协作，从需求分析到上线全流程跟进，确保设计方案的有效落地和高质量呈现。</li><li>推动设计规范组件化与标准化，建立<strong>可复用设计资产库</strong>，提升设计效率<strong>15%</strong>，并减少跨团队协作沟通成本。</li><li>定期进行竞品分析与行业趋势研究，为产品迭代提供前瞻性设计洞察和创新方向。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "交互设计师",
+        "endDate": "2023-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与<strong>微信小程序生态</strong>的创新项目，负责<strong>社交电商</strong>及<strong>生活服务类小程序</strong>的交互设计，完成<strong>30+个</strong>核心页面的用户流程梳理与原型设计。</li><li>主导用户访谈与可用性测试，收集用户反馈并迭代优化设计方案，显著提升用户满意度<strong>10%</strong>。</li><li>与视觉设计师协作，确保交互与视觉风格的统一性与品牌调性，共同交付高保真设计稿。</li><li>负责设计文档的撰写与维护，清晰传达设计理念与细节，确保开发团队高效理解并实现。</li><li>通过数据分析工具（如GA、GrowingIO）监控设计效果，根据数据反馈持续优化产品体验，<strong>核心功能转化率提升7%</strong>。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "智能家居控制系统交互设计",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>基于物联网技术的智能家居控制系统，目标是提供直观、便捷的用户操作体验。</li><li><strong>个人角色：</strong>独立完成用户研究、信息架构、交互流程设计及高保真原型制作。</li><li><strong>关键技术：</strong>运用Figma进行原型设计，Axure进行交互动效模拟。</li><li><strong>项目成果：</strong>设计了一套模块化、可定制的智能家居界面，通过<strong>可用性测试，用户任务完成时间缩短25%</strong>，<strong>操作错误率降低30%</strong>，提升了用户满意度。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台学习路径优化",
+        "endDate": "2019-12",
+        "startDate": "2019-10",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有在线教育平台学习路径不清晰、用户流失率高的问题。</li><li><strong>个人角色：</strong>团队核心成员，负责用户行为数据分析、学习路径重构及交互原型设计。</li><li><strong>关键技术：</strong>使用Sketch进行界面设计，InVision进行原型演示。</li><li><strong>项目成果：</strong>设计了全新的个性化学习路径推荐系统，并在模拟测试中，<strong>用户学习完成率提升约15%</strong>，<strong>学习积极性显著增强</strong>。</li></ul>",
+        "organization": "课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "用户体验设计师（CUXD）认证",
+        "issuer": "国际用户体验专业协会 (UXPA)",
+        "description": "获得国际认可的用户体验设计师专业认证，证明在用户研究、交互设计、可用性测试等方面的专业能力。"
+      },
+      {
+        "date": "2021-03",
+        "name": "产品经理高级认证",
+        "issuer": "中国产品经理联盟",
+        "description": "通过系统学习和实践考核，掌握产品从0到1的全生命周期管理知识，提升跨职能协作能力。"
+      }
+    ]
+  }
+}

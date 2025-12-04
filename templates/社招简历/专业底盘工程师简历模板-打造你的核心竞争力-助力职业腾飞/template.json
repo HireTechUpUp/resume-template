@@ -1,0 +1,175 @@
+{
+  "id": "3318",
+  "title": "专业底盘工程师简历模板：打造你的核心竞争力，助力职业腾飞",
+  "description": "此底盘工程师简历模板专为汽车、机械制造等行业的底盘研发、测试、集成工程师设计。模板结构清晰，重点突出项目经验、技术专长和解决问题的能力，旨在帮助求职者高效展示其在底盘系统设计、仿真分析、试验验证等方面的专业技能，从而在众多候选人中脱颖而出，获得心仪的职位。无论您是经验丰富的资深工程师，还是寻求职业发展的专业人士，本模板都能助您一臂之力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-dipan-gongchengshi-jianli-muban-hexin-jingzhengli-preview.jpg",
+  "category": "机械制造类",
+  "features": [
+    "突出项目经验与成果：重点展示底盘相关项目背景、职责与贡献。",
+    "强调技术专长：清晰罗列底盘设计、仿真、测试等关键技能与工具掌握情况。",
+    "量化成就：引导用户通过数据和具体案例量化工作成果，增加说服力。",
+    "专业排版与设计：简洁大方的设计，符合工程技术岗位的专业形象。",
+    "易于定制：灵活的模块化设计，方便用户根据个人情况快速调整和填充。"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "3-5年经验",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "底盘工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3318.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "蔚来汽车“技术创新奖”",
+        "issuer": "蔚来汽车",
+        "description": "表彰在电动汽车底盘系统轻量化与集成化设计项目中的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀硕士论文",
+        "issuer": "同济大学",
+        "description": "表彰硕士毕业设计《基于多体动力学模型的电动汽车悬架系统优化设计》的创新性与学术价值。"
+      },
+      {
+        "date": "2020-09",
+        "title": "同济大学一等奖学金",
+        "issuer": "同济大学",
+        "description": "连续两年获得，表彰在学业和科研方面的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "悬架系统设计",
+          "转向系统设计",
+          "制动系统设计",
+          "传动系统设计"
+        ],
+        "category": "底盘系统"
+      },
+      {
+        "items": [
+          "Adams Car",
+          "Matlab/Simulink",
+          "HyperWorks",
+          "ANSYS"
+        ],
+        "category": "仿真分析"
+      },
+      {
+        "items": [
+          "CATIA V5",
+          "SolidWorks",
+          "AutoCAD"
+        ],
+        "category": "工程软件"
+      },
+      {
+        "items": [
+          "实车测试",
+          "数据采集与分析",
+          "悬架标定",
+          "NVH分析"
+        ],
+        "category": "测试与标定"
+      },
+      {
+        "items": [
+          "Python",
+          "Excel",
+          "数据处理"
+        ],
+        "category": "编程与数据"
+      },
+      {
+        "items": [
+          "需求分析",
+          "供应商管理",
+          "跨部门协作",
+          "问题解决"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名经验丰富的底盘工程师，我专注于汽车底盘系统的设计、开发与优化。精通车辆动力学、悬架系统、转向系统以及制动系统的理论与实践，具备从概念设计到量产落地的全流程项目管理能力。我致力于通过创新技术和严谨的工程方法，提升车辆的操控性、乘坐舒适性和安全性，为用户带来卓越的驾驶体验。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：车辆动力学、汽车结构与设计、汽车电子控制技术、有限元分析、底盘系统设计。</li><li>硕士论文：基于多体动力学模型的电动汽车悬架系统优化设计。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "车辆工程",
+        "degree": "本科",
+        "school": "吉林大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：理论力学、材料力学、机械设计、汽车理论、汽车构造。</li><li>参与<strong>“智能网联汽车底盘技术研究”</strong>项目，负责车辆动力学仿真与数据分析。</li><li>获得<strong>“校级优秀学生”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "底盘工程师",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>ET7、ES6</strong>等核心车型底盘系统的设计与开发，包括悬架、转向、制动及传动系统的方案制定与部件选型。</li><li>主导<strong>多款车型空气悬架系统</strong>的性能标定与优化，通过<strong>100+次</strong>实车测试与仿真分析，将乘坐舒适性提升了<strong>15%</strong>，同时保持卓越的操控稳定性。</li><li>运用<strong>Adams Car、Matlab/Simulink</strong>进行多体动力学建模与仿真，验证底盘系统方案，将设计迭代周期缩短了<strong>20%</strong>。</li><li>与供应商紧密合作，推动关键底盘部件的开发与量产，成功导入<strong>3款</strong>新型轻量化制动卡钳，降低整车簧下质量<strong>5%</strong>。</li><li>参与<strong>智能电动汽车线控底盘系统</strong>的预研项目，负责线控制动与线控转向的集成测试与性能评估，确保系统功能安全与可靠性。</li><li>优化底盘NVH性能，通过声学测试与结构优化，将车内噪声降低了<strong>2dB(A)</strong>。</li></ul>",
+        "organization": "蔚来汽车"
+      },
+      {
+        "type": "project",
+        "title": "电动汽车底盘系统轻量化与集成化设计",
+        "endDate": "2023-12",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>为提升电动汽车续航里程并降低制造成本，需对底盘系统进行轻量化与高度集成化设计。</li><li><strong>个人角色：</strong>核心设计工程师，负责悬架、转向系统集成方案及轻量化材料应用。</li><li><strong>项目执行：</strong><ul><li>分析现有底盘系统结构，识别轻量化潜力点，提出<strong>铝合金控制臂、复合材料稳定杆</strong>等创新设计方案。</li><li>利用<strong>FEA（有限元分析）</strong>工具对新结构进行强度、刚度、疲劳分析，确保设计满足性能要求。</li><li>与电池包、电机等团队紧密协作，优化底盘布局，实现悬架系统与电池包的<strong>高度集成</strong>，有效降低了整车重心。</li><li>组织并参与<strong>多轮样车测试</strong>，验证轻量化与集成化方案对车辆操控性、舒适性的影响，并进行迭代优化。</li></ul></li><li><strong>项目成果：</strong><ul><li>成功实现底盘系统<strong>单车减重15kg</strong>，为整车续航里程提升贡献了<strong>2%</strong>。</li><li>提出的集成化设计方案在后续车型中得到应用，有效降低了生产装配复杂度和成本<strong>8%</strong>。</li><li>项目成果获得了公司内部<strong>“技术创新奖”</strong>。</li></ul></li></ul>",
+        "organization": "蔚来汽车内部项目"
+      },
+      {
+        "type": "internship",
+        "title": "底盘系统实习工程师",
+        "endDate": "2021-04",
+        "startDate": "2020-07",
+        "description": "<ul><li>协助工程师进行新车型底盘系统的<strong>概念设计与方案评估</strong>，参与<strong>几何参数设定</strong>与<strong>运动学分析</strong>。</li><li>负责收集与整理底盘系统测试数据，利用<strong>Excel、Python</strong>进行数据处理与初步分析，为设计优化提供数据支持。</li><li>参与<strong>悬架衬套特性测试</strong>与<strong>减振器性能测试</strong>，学习试验台架操作与数据解读。</li><li>协助进行底盘系统<strong>CAE仿真前处理</strong>，包括模型清理、网格划分等工作。</li><li>撰写技术报告与会议纪要，提升专业文档撰写能力。</li></ul>",
+        "organization": "吉利汽车研究院"
+      },
+      {
+        "type": "project",
+        "title": "基于多体动力学模型的电动汽车悬架系统优化设计",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对电动汽车电池包带来的额外质量和重心变化，优化悬架系统以提升性能。</li><li><strong>个人角色：</strong>项目负责人。</li><li><strong>项目执行：</strong><ul><li>建立了电动汽车整车和悬架系统的<strong>Adams Car多体动力学模型</strong>，模拟不同工况下的车辆动态响应。</li><li>设计了多种悬架结构参数组合，通过仿真对比分析，寻找最佳参数配置。</li><li>引入<strong>遗传算法</strong>和<strong>粒子群优化算法</strong>，对悬架刚度、阻尼、几何参数进行多目标优化，平衡操控性与舒适性。</li><li>进行了<strong>半实物仿真（Hardware-in-the-Loop, HIL）</strong>测试，验证优化结果的有效性。</li></ul></li><li><strong>项目成果：</strong><ul><li>优化后的悬架系统在仿真中展现出<strong>10%</strong>的乘坐舒适性提升和<strong>8%</strong>的侧倾角减小，显著改善了车辆性能。</li><li>该研究成果被收录于<strong>《汽车工程学报》</strong>，并获得<strong>“优秀硕士论文”</strong>奖。</li></ul></li></ul>",
+        "organization": "同济大学硕士毕业设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "汽车工程师专业技能证书",
+        "issuer": "中国汽车工程学会",
+        "description": "认证具备扎实的汽车工程专业知识和实践能力。"
+      },
+      {
+        "date": "2019-11",
+        "name": "CATIA V5 认证专家",
+        "issuer": "达索系统",
+        "description": "证明熟练掌握CATIA V5在汽车设计中的应用。"
+      }
+    ]
+  }
+}

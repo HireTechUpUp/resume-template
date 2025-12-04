@@ -1,0 +1,176 @@
+{
+  "id": "2185",
+  "title": "985名校背景-深度学习工程师精选简历模板",
+  "description": "本模板专为拥有985高校背景的深度学习工程师精心打造。设计简洁专业，突出项目经验和技术能力，助力您在AI人工智能、科技等高新行业中脱颖而出。模板强调量化成就和专业技能，适合寻求职业突破的资深工程师或具备扎实基础的应届生。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-985-shen-du-xue-xi-gong-cheng-shi-jing-xuan-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出985名校教育背景，强化竞争力",
+    "优化项目经验展示，量化成果",
+    "专业技能模块清晰，快速聚焦核心能力",
+    "适用于AI人工智能、科技等高新领域",
+    "简洁专业设计，符合工程师审美"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "计算机类",
+    "程序员简历"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "深度学习工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2185.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业、科研和综合素质方面的突出表现"
+      },
+      {
+        "date": "2023-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "连续三年获得，表彰学业成绩优异，排名专业前<strong>5%</strong>"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业和综合发展中的优秀表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "CNN",
+          "RNN",
+          "Transformer",
+          "GAN",
+          "强化学习"
+        ],
+        "category": "核心算法"
+      },
+      {
+        "items": [
+          "目标检测",
+          "图像分割",
+          "图像分类",
+          "OCR"
+        ],
+        "category": "计算机视觉"
+      },
+      {
+        "items": [
+          "文本分类",
+          "情感分析",
+          "序列标注",
+          "预训练模型"
+        ],
+        "category": "自然语言处理"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Jupyter",
+          "Linux",
+          "CUDA"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "985院校背景的深度学习工程师，具备扎实的机器学习、深度学习理论基础与丰富的实践经验。熟练掌握Python、TensorFlow、PyTorch等工具，在图像识别、自然语言处理等领域有多个项目落地经验。擅长模型优化与部署，致力于通过AI技术解决实际问题，追求卓越的技术创新和业务价值。期待在挑战性环境中持续学习与成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>深度学习</strong>、<strong>机器学习</strong>、<strong>计算机视觉</strong>、<strong>自然语言处理</strong>、高级算法设计、模式识别。</li><li>荣获<strong>校级优秀毕业生</strong>称号（2024年），连续三年获得<strong>一等学业奖学金</strong>。</li><li>积极参与<strong>AI创新实验室</strong>，作为核心成员参与多个前沿科研项目，发表<strong>SCI论文1篇</strong>，<strong>EI论文2篇</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "浙江大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、数据库原理、编译原理。</li><li>获得<strong>国家励志奖学金</strong>（2019年），<strong>校级三好学生</strong>（2020年）。</li><li>担任<strong>ACM协会骨干成员</strong>，组织并参与多项编程竞赛，提升团队协作与问题解决能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "深度学习算法工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>智能驾驶视觉感知</strong>项目，负责<strong>目标检测</strong>和<strong>语义分割模型</strong>的研发与优化。</li><li>基于<strong>YOLOv7</strong>和<strong>Mask R-CNN</strong>框架进行模型改进，引入<strong>注意力机制</strong>和<strong>知识蒸馏</strong>，使目标检测平均精度（mAP）提升<strong>3.5%</strong>，语义分割平均交并比（mIoU）提升<strong>2.8%</strong>。</li><li>负责<strong>数据增广策略</strong>设计与实现，扩充训练数据集<strong>20%</strong>，有效提升模型泛化能力。</li><li>撰写并维护<strong>模型训练与评估脚本</strong>，确保实验结果的可复现性与准确性，提交<strong>技术报告5份</strong>。</li></ul>",
+        "organization": "百度（北京）"
+      },
+      {
+        "type": "project",
+        "title": "多模态情感识别系统研发",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目背景：针对人脸表情、语音语调、文本内容进行融合分析，提升情感识别准确率。</li><li>个人角色：核心算法工程师，负责<strong>模型架构设计</strong>、<strong>特征融合</strong>与<strong>情感分类器</strong>的开发。</li><li>技术栈：<strong>Python</strong>, <strong>PyTorch</strong>, <strong>Transformer</strong>, <strong>CNN</strong>, <strong>RNN</strong>。</li><li>成果：设计并实现基于<strong>Transformer</strong>的多模态融合网络，在公开数据集<strong>MELD</strong>上，相较于基线模型，情感分类准确率提升<strong>4.2%</strong>，F1分数提升<strong>3.8%</strong>。</li><li>价值：该系统为智能客服、心理健康评估等应用场景提供了技术支撑，研究成果已提交至<strong>ACL会议</strong>。</li></ul>",
+        "organization": "清华大学AI创新实验室"
+      },
+      {
+        "type": "project",
+        "title": "医疗影像辅助诊断系统",
+        "endDate": "2022-08",
+        "startDate": "2022-03",
+        "description": "<ul><li>项目背景：利用深度学习技术辅助医生对<strong>肺部CT影像</strong>进行病灶区域识别与分类。</li><li>个人角色：算法核心成员，负责<strong>U-Net</strong>和<strong>ResNet</strong>等模型在医疗影像分割与分类任务上的应用与优化。</li><li>技术栈：<strong>TensorFlow</strong>, <strong>Keras</strong>, <strong>OpenCV</strong>。</li><li>成果：通过改进损失函数和数据预处理流程，使病灶区域<strong>分割精度达到92%</strong>，分类准确率达到<strong>95%</strong>，有效降低了医生阅片时间<strong>15%</strong>。</li><li>价值：该系统在<strong>临床预实验</strong>中表现优异，为后续的<strong>产品化落地</strong>奠定基础，提升了医疗诊断的效率与准确性。</li></ul>",
+        "organization": "国家重点实验室产学研项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责<strong>组织和策划</strong>多场技术讲座和编程竞赛，吸引超过<strong>500名</strong>学生参与。</li><li>管理并指导<strong>10人</strong>的技术团队，负责研究生会官方网站及活动的<strong>IT支持</strong>。</li><li>成功搭建并维护<strong>内部知识共享平台</strong>，提升团队协作效率<strong>20%</strong>。</li></ul>",
+        "organization": "清华大学研究生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "全国计算机等级考试三级（数据库技术）",
+        "issuer": "教育部考试中心",
+        "description": ""
+      },
+      {
+        "date": "2019-06",
+        "name": "英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "分数：<strong>580</strong>"
+      }
+    ]
+  }
+}

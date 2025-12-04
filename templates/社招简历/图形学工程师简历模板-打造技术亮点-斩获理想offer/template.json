@@ -1,0 +1,157 @@
+{
+  "id": "2068",
+  "title": "图形学工程师简历模板：打造技术亮点，斩获理想Offer",
+  "description": "本模板专为图形学工程师量身定制，突出图形图像处理、GPU编程、三维渲染等核心技术能力，结构清晰，排版专业。旨在帮助求职者快速展示项目经验和技术栈，提升简历吸引力，助力您在游戏、影视、XR等高科技领域脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-18-showcase-tuxue-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈与项目经验",
+    "专业排版，提升视觉效果",
+    "适用于游戏、影视、XR等领域",
+    "强调图形学核心技能",
+    "可快速编辑与定制"
+  ],
+  "tags": [
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "图形学工程师",
+  "experience": "未指定",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2068.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业、科研和社会实践中的卓越表现。"
+      },
+      {
+        "date": "2015-09",
+        "title": "校级奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得，表彰学业成绩优异。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "GLSL",
+          "HLSL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "OpenGL",
+          "DirectX 12",
+          "Vulkan",
+          "CUDA",
+          "OptiX"
+        ],
+        "category": "图形API"
+      },
+      {
+        "items": [
+          "PBR",
+          "实时光线追踪",
+          "延迟渲染",
+          "GI",
+          "Shadow Mapping"
+        ],
+        "category": "图形渲染"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity (熟悉)",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Visual Studio",
+          "CMake",
+          "Git",
+          "RenderDoc"
+        ],
+        "category": "工具链"
+      }
+    ],
+    "summary": "资深图形学工程师，在实时渲染、GPU优化和三维图形开发领域拥有深厚经验。精通C++、OpenGL、DirectX等技术栈，具备独立解决复杂图形算法问题和优化渲染管线的能力。致力于通过技术创新提升产品视觉表现与性能，寻求在高级图形渲染和游戏引擎开发领域的新挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>计算机图形学</strong>��高级渲染技术、GPU编程、算法设计与分析、<strong>数字图像处理</strong>。</li><li>参与多项科研项目，重点研究<strong>实时全局光照</strong>与<strong>物理渲染</strong>，发表学术论文<strong>1篇</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：数据结构、操作系统、计算机网络、<strong>面向对象程序设计</strong>。</li><li>连续<strong>三年</strong>获得<strong>校级奖学金</strong>。</li><li>参与<strong>ACM国际大学生程序设计竞赛</strong>，获得<strong>区域赛三等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级图形学工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心游戏引擎的<strong>渲染管线设计与优化</strong>，成功将某大型MMORPG游戏的平均帧率提升<strong>15%</strong>，同时降低了<strong>GPU内存占用20%</strong>。</li><li>主导开发基于<strong>PBR (物理渲染)</strong> 的材质系统，引入<strong>基于图像的光照(IBL)</strong> 技术，显著提升了游戏场景的真实感和视觉品质。</li><li>深度参与<strong>DX12/Vulkan</strong>图形API的集成与性能调优，实现了多线程渲染，使CPU瓶颈降低了<strong>25%</strong>。</li><li>设计并实现了<strong>高效的LOD系统</strong>和<strong>视锥体剔除算法</strong>，有效减少了不必要的渲染开销，提升了大规模场景的渲染效率。</li><li>指导<strong>2名</strong>初级工程师进行图形渲染模块的开发和调试，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯互动娱乐事业群 (IEG)"
+      },
+      {
+        "type": "project",
+        "title": "实时光线追踪渲染器开发",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现了一个基于<strong>NVIDIA OptiX/CUDA</strong>的实时光线追踪渲染器原型。</li><li>实现了包括<strong>Whitted-style光线追踪</strong>、<strong>路径追踪</strong>以及<strong>降噪滤镜</strong>等核心功能。</li><li>优化了场景数据结构（如<strong>BVH</strong>），实现了毫秒级的场景更新和实时交互，平均帧率达到<strong>60 FPS</strong>。</li><li>通过该项目深入理解了现代GPU架构与并行计算在图形学中的应用，为实际项目中的性能优化提供了宝贵经验。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于物理的渲染框架研究与实现",
+        "endDate": "2021-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>研究并实现了一套完整的<strong>基于物理的渲染 (PBR) 框架</strong>，涵盖了BRDF模型、IBL、后期处理等模块。</li><li>使用<strong>OpenGL 4.x</strong>和<strong>GLSL</strong>进行开发，实现了<strong>延迟渲染管线</strong>，有效管理复杂场景的光照计算。</li><li>通过对比实验，证明该框架在视觉真实感和性能方面均优于传统渲染方法，在特定场景下渲染质量提升<strong>30%</strong>。</li><li>撰写毕业论文《基于物理的实时渲染技术研究与应用》，获得<strong>优秀毕业论文</strong>。</li></ul>",
+        "organization": "清华大学 (硕士毕业设计)"
+      },
+      {
+        "type": "internship",
+        "title": "图形渲染实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与游戏引擎的<strong>特效系统</strong>开发与优化，协助实现粒子系统和后期特效，提升了<strong>10%</strong>的视觉表现力。</li><li>负责<strong>Shader</strong>编写与调试，协助美术团队解决渲染相关问题，优化了<strong>50+</strong>个材质球的性能。</li><li>熟悉了游戏开发流程和团队协作模式，为后续职业发展奠定了基础。</li></ul>",
+        "organization": "网易游戏雷火事业群"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-05",
+        "name": "高级C++程序设计",
+        "issuer": "Coursera",
+        "description": "涵盖C++高级特性、内存管理与性能优化。"
+      }
+    ]
+  }
+}

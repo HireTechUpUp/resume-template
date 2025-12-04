@@ -1,0 +1,137 @@
+{
+  "id": "3447",
+  "title": "专业礼仪简历模板：展现优雅气质与卓越服务能力",
+  "description": "此礼仪简历模板专为寻求礼仪、接待、高端服务等职位的专业人士设计。模板布局简洁大方，突出个人形象照与关键技能，强调优雅气质、沟通能力和客户服务经验。适用于酒店、会展、公关、品牌活动等需要展现专业礼仪素养的行业。帮助求职者快速吸引招聘方目光，展现其在形象、言谈举止和专业服务方面的优势。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-liyi-jianli-muban-youya-qizhi-zhuoyue-fuwu-preview.jpg",
+  "category": "职业通用",
+  "features": [
+    "突出形象照区域，强化个人专业形象",
+    "简洁优雅设计，符合礼仪行业审美",
+    "强调沟通、服务、应变等核心能力",
+    "预设活动/项目经验模块，方便展示实践成果",
+    "排版清晰，易于阅读，快速抓住重点"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "互联网",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "礼仪",
+  "experience": "不限",
+  "industry": "服务业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3447.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀志愿者",
+        "issuer": "上海礼仪学院",
+        "description": "表彰在校外大型活动中表现出色，服务时长和质量均达到优秀标准"
+      },
+      {
+        "date": "2022-11",
+        "title": "校级演讲比赛一等奖",
+        "issuer": "上海礼仪学院",
+        "description": "在全校范围内的演讲比赛中，凭借出色的口才和舞台表现力荣获一等奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13888888888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "商务礼仪",
+          "政务礼仪",
+          "社交礼仪",
+          "国际礼仪"
+        ],
+        "category": "专业礼仪"
+      },
+      {
+        "items": [
+          "仪态塑造",
+          "服饰搭配",
+          "化妆造型",
+          "体态训练"
+        ],
+        "category": "形象管理"
+      },
+      {
+        "items": [
+          "公众演讲",
+          "沟通协调",
+          "团队合作",
+          "应变能力"
+        ],
+        "category": "沟通协作"
+      },
+      {
+        "items": [
+          "嘉宾接待",
+          "会场引导",
+          "流程执行",
+          "现场管理"
+        ],
+        "category": "活动服务"
+      }
+    ],
+    "summary": "作为一名经验丰富的礼仪专业人士，我致力于通过卓越的形象、专业的服务和细致的沟通，为各类活动和场合增添光彩。我擅长处理复杂的人际关系，具备出色的协调和应变能力，能够有效提升品牌形象和客户满意度。我渴望在新的平台发挥所长，为团队贡献价值。",
+    "education": [
+      {
+        "major": "商务礼仪与形象管理",
+        "degree": "大专",
+        "school": "上海礼仪学院",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>系统学习了<strong>国际商务礼仪</strong>、<strong>形象塑造</strong>、<strong>沟通技巧</strong>、<strong>活动策划与执行</strong>等核心课程</li><li>积极参与学院组织的各类礼仪实践活动和志愿服务，累计服务时长超过<strong>200小时</strong></li><li>多次代表学院参加校外礼仪展示和接待任务，获得<strong>优秀志愿者</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "extracurricular",
+        "title": "大型国际会议接待礼仪",
+        "endDate": "2023-10",
+        "startDate": "2023-10",
+        "description": "<ul><li>作为核心成员，负责接待来自<strong>20多个国家</strong>的<strong>100余位</strong>重要嘉宾，确保会议流程顺畅和嘉宾体验满意度达到<strong>95%</strong>以上</li><li>高效处理现场突发状况<strong>3起</strong>，通过专业应变能力保障活动顺利进行，获得主办方高度评价</li><li>协助完成会场指引、资料分发、茶歇服务等工作，提升整体服务效率<strong>15%</strong></li></ul>",
+        "organization": "上海国际会展中心"
+      },
+      {
+        "type": "extracurricular",
+        "title": "高端品牌发布会礼仪",
+        "endDate": "2023-04",
+        "startDate": "2023-04",
+        "description": "<ul><li>参与品牌新品发布会的全程礼仪服务，负责引导嘉宾入场、媒体签到及互动，确保现场秩序井然，无任何差错</li><li>通过专业的形象和亲和的服务，有效提升品牌在来宾心中的<strong>高端形象认知度</strong>，获得品牌方书面感谢信</li><li>协助公关团队维护现场秩序，确保活动顺利进行，保障<strong>300余名</strong>来宾的良好体验</li></ul>",
+        "organization": "时尚生活品牌A"
+      },
+      {
+        "type": "extracurricular",
+        "title": "校级迎新晚会主持及礼仪指导",
+        "endDate": "2022-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>担任校级迎新晚会主持人，独立完成主持稿撰写及现场控场，获得师生一致好评，晚会满意度达<strong>90%</strong></li><li>负责对<strong>20名</strong>志愿者进行基础礼仪培训和指导，确保迎新流程的专业性和规范性</li><li>协调各部门，保障晚会流程顺畅，有效提升了新生对学校的<strong>归属感10%</strong></li></ul>",
+        "organization": "上海礼仪学院学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-08",
+        "name": "高级礼仪师证书",
+        "issuer": "中国礼仪文化协会",
+        "description": "通过国家职业资格认证，具备专业的礼仪知识和实践能力"
+      },
+      {
+        "date": "2022-06",
+        "name": "形象设计师（初级）证书",
+        "issuer": "国际形象管理协会",
+        "description": "掌握基础形象管理、色彩搭配、服饰礼仪等知识"
+      }
+    ]
+  }
+}

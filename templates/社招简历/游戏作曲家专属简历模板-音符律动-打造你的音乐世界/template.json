@@ -1,0 +1,146 @@
+{
+  "id": "1187",
+  "title": "🎵 游戏作曲家专属简历模板：音符律动，打造你的音乐世界",
+  "description": "本模板专为游戏作曲家量身定制，突出音乐创作能力、项目经验与音效设计特长。设计风格融合艺术感与专业性，强调作品集链接与试听展示，助你从众多求职者中脱颖而出，直击游戏公司招聘需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-youxi-zuoqujia-zhuanzhu-jianli-muban-preview.jpg",
+  "category": "艺术设计",
+  "features": [
+    "突出作品集与试听链接模块",
+    "强化音乐技能与软件熟练度展示",
+    "项目经验以游戏名称和贡献度为核心",
+    "简洁艺术风格，符合创意行业审美",
+    "适配游戏公司招聘偏好"
+  ],
+  "tags": [
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏作曲家",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1187.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "中国游戏音乐大赛最佳原创音乐奖",
+        "issuer": "中国音像与数字出版协会",
+        "description": "凭借为《无尽之境》创作的主题曲荣获该奖项，表彰其在游戏音乐创作领域的卓越贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "上海音乐学院优秀毕业生",
+        "issuer": "上海音乐学院",
+        "description": "在硕士期间学业成绩优异，综合表现突出，获得学院最高荣誉毕业生称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Cubase",
+          "Logic Pro",
+          "Ableton Live",
+          "Pro Tools"
+        ],
+        "category": "音乐制作软件"
+      },
+      {
+        "items": [
+          "Wwise",
+          "FMOD",
+          "Unity Audio",
+          "Unreal Audio"
+        ],
+        "category": "游戏音频引擎"
+      },
+      {
+        "items": [
+          "和声",
+          "配器",
+          "对位",
+          "作曲",
+          "管弦乐编曲",
+          "电子音乐制作"
+        ],
+        "category": "音乐理论与编曲"
+      },
+      {
+        "items": [
+          "Kontakt",
+          "Native Instruments",
+          "FabFilter",
+          "Waves"
+        ],
+        "category": "音源与效果器"
+      },
+      {
+        "items": [
+          "Jira",
+          "Asana",
+          "Agile",
+          "Scrum"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深游戏作曲家，拥有<strong>5年</strong>以上成功经验，擅长融合多种音乐风格，为游戏打造沉浸式音效体验。精通音乐创作、编曲、配器及音频后期制作，熟练运用<strong>Cubase</strong>、<strong>Logic Pro</strong>、<strong>Wwise</strong>等主流音频工具。具备卓越的团队协作能力和项目管理能力，致力于通过音乐提升游戏品质与玩家体验。",
+    "education": [
+      {
+        "major": "作曲与作曲技术理论",
+        "degree": "硕士",
+        "school": "上海音乐学院",
+        "endDate": "2020-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修电影、电视及游戏音乐创作，深入学习和声、配器、对位法等传统作曲理论。</li><li>完成多部原创音乐作品，涵盖交响、电子、民族等多种风格。</li><li>参与学院与游戏公司合作项目，为多款概念游戏制作配乐DEMO。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏作曲家",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>主导大型MMORPG《<strong>无尽之境</strong>》的<strong>原创音乐创作与制作</strong>，负责游戏主旋律、场景音乐、战斗音乐及过场动画配乐，创作超过<strong>100首</strong>高质量音乐作品，提升游戏沉浸感，获得玩家社区<strong>90%</strong>以上好评。</li><li>负责《<strong>星际征途</strong>》科幻策略游戏的<strong>音效设计与音频整合</strong>，运用<strong>Wwise</strong>和<strong>Unity</strong>引擎实现动态音乐系统，根据游戏进程和玩家行为实时调整音乐，使音效体验更加流畅自然，项目上线后玩家留存率提升<strong>8%</strong>。</li><li>管理并指导初级作曲师团队，引入新的作曲软件和技术（如<strong>Kontakt</strong>音源库），提高团队整体工作效率<strong>15%</strong>，确保音乐产出符合项目高质量标准。</li><li>与游戏制作人、音效总监及开发团队紧密协作，确保音乐风格与游戏整体艺术风格高度统一，成功应对多个版本迭代中的音乐调整需求。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "游戏作曲师",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与休闲竞技手游《<strong>欢乐对战</strong>》的<strong>音乐设计与制作</strong>，负责游戏UI音效、技能音效及部分背景音乐的创作与编排，为游戏注入活力，显著提升用户体验。</li><li>为独立游戏《<strong>迷失森林</strong>》创作<strong>全套原创配乐</strong>，包括环境音乐、角色主题曲和事件音效，通过音乐营造神秘、紧张的游戏氛围，该游戏在Steam平台获得“<strong>特别好评</strong>”评价。</li><li>熟练运用<strong>Cubase</strong>和<strong>Logic Pro</strong>进行多轨录音、混音和母带处理，确保音频输出达到专业广播级标准。</li><li>与音频工程师协作，优化游戏内音频资源，将音频文件大小平均压缩<strong>20%</strong>，同时保持音质不下降。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "科幻RTS游戏《时空裂隙》音乐与音效设计",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong> 为一款虚构的科幻即时战略（RTS）游戏创作完整的音乐与音效方案，旨在探索未来战争的宏大与紧张感。</li><li><strong>个人角色：</strong> 独立完成所有音乐创作、编曲、混音及部分音效设计与整合。</li><li><strong>项目成果：</strong><ul><li>创作了<strong>15首</strong>原创背景音乐，涵盖主菜单、基地建设、资源采集、遭遇战和史诗决战等不同场景，融合了电子、管弦乐和工业噪音元素。</li><li>设计了超过<strong>50种</strong>游戏内音效，包括单位移动、攻击、爆炸、UI交互等，并使用<strong>Wwise</strong>构建了动态音效系统。</li><li>通过该项目，深化了对互动音乐和声音设计的理解，并成功实践了从概念到成品的全流程音频制作，获得行业内专业人士高度认可。</li></ul></li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-05",
+        "name": "Steinberg Cubase 官方认证专家",
+        "issuer": "Steinberg",
+        "description": "通过官方认证考试，证明在Cubase软件操作和专业音乐制作方面的熟练掌握。"
+      },
+      {
+        "date": "2022-09",
+        "name": "Wwise 认证用户",
+        "issuer": "Audiokinetic",
+        "description": "获得Wwise交互式音频引擎的官方认证，掌握游戏音频集成与管理的核心技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "2273",
+  "title": "985高校结构工程师专属简历模板：助您脱颖而出",
+  "description": "本模板专为985高校结构工程师设计，突出专业技能与项目经验，结构清晰，排版专业。助力求职者在众多简历中脱颖而出，直达心仪岗位。特别适合应届生及1-3年经验的结构工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-985-jiegong-zhuanxiang-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出985高校背景优势",
+    "专业工程项目经验展示模块",
+    "核心技能与工具熟练度强调",
+    "简约专业设计，符合工程行业审美",
+    "易于编辑与个性化定制"
+  ],
+  "tags": [
+    "应届生简历",
+    "土木类",
+    "制造业",
+    "工学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "结构工程师",
+  "experience": "应届生",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2273.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "上海市优秀青年工程师",
+        "issuer": "上海市工程师学会",
+        "description": "表彰在结构工程领域取得突出成就和贡献的青年工程师"
+      },
+      {
+        "date": "2022-01",
+        "title": "中建八局设计研究院年度优秀员工",
+        "issuer": "中建八局设计研究院",
+        "description": "表彰在年度工作中表现突出、贡献卓越的员工"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ETABS",
+          "SAP2000",
+          "MIDAS/Gen",
+          "PKPM",
+          "广联达"
+        ],
+        "category": "结构设计软件"
+      },
+      {
+        "items": [
+          "有限元分析",
+          "抗震设计",
+          "抗风设计",
+          "高层结构",
+          "隔震技术"
+        ],
+        "category": "结构分析与理论"
+      },
+      {
+        "items": [
+          "钢结构",
+          "混凝土结构",
+          "预应力结构",
+          "大跨度空间结构"
+        ],
+        "category": "结构类型"
+      },
+      {
+        "items": [
+          "中国规范",
+          "AISC",
+          "ACI",
+          "Eurocode"
+        ],
+        "category": "设计规范与标准"
+      },
+      {
+        "items": [
+          "设计优化",
+          "成本控制",
+          "BIM应用",
+          "施工配合"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深结构工程师，拥有<strong>8年</strong>大型复杂结构设计与项目管理经验，精通<strong>钢结构、混凝土结构及新型材料</strong>应用。擅长运用<strong>有限元分析</strong>、BIM等先进技术优化设计，主导并交付多个<strong>亿级工程项目</strong>，在<strong>成本控制</strong>、施工效率和结构安全方面取得显著成效。致力于通过创新设计和精细化管理，为工程项目提供<strong>卓越的结构解决方案</strong>。",
+    "education": [
+      {
+        "major": "结构工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修结构力学、弹性力学、有限元分析、高层建筑结构设计、桥梁结构设计等核心课程。</li><li>参与导师的<strong>国家自然科学基金项目</strong>“大跨度空间结构非线性分析与优化”，负责数据采集与模型验证，发表SCI论文<strong>1篇</strong>。</li><li>获得<strong>校级优秀毕业生</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "同济大学",
+        "endDate": "2013-06",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习工程力学、土木工程材料、混凝土结构设计原理、钢结构设计原理等基础课程。</li><li>担任班级学习委员，组织多次专业技能竞赛和学术交流活动。</li><li>参与<strong>大学生创新实践项目</strong>“新型环保混凝土材料性能研究”，负责实验数据收集与分析。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级结构工程师",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责多个<strong>大型公共建筑及超高层项目</strong>的结构设计与优化，包括商业综合体、体育场馆、文化中心等，总建筑面积超过<strong>100万平方米</strong>。</li><li>主导结构方案论证、初步设计、施工图设计及施工配合，确保设计符合国家规范和项目需求。</li><li>运用<strong>ETABS、SAP2000、MIDAS/Gen</strong>等软件进行结构分析与校核，完成复杂结构体系的<strong>抗震、抗风、隔震设计</strong>，确保结构安全可靠。</li><li>通过结构优化，为项目节约结构材料成本平均达<strong>8%</strong>，并缩短施工周期<strong>10%</strong>。</li><li>参与<strong>BIM技术</strong>在结构设计中的应用推广，提升设计效率<strong>15%</strong>，减少设计变更<strong>20%</strong>。</li><li>负责对初级工程师进行技术指导和培训，提升团队整体设计水平。</li></ul>",
+        "organization": "中建八局设计研究院"
+      },
+      {
+        "type": "work",
+        "title": "结构工程师",
+        "endDate": "2019-06",
+        "startDate": "2016-07",
+        "description": "<ul><li>参与城市<strong>轨道交通、市政桥梁和隧道</strong>等基础设施项目的结构设计与计算。</li><li>协助完成项目前期勘察、结构方案比选、施工图绘制及技术交底。</li><li>熟悉<strong>PKPM、广联达</strong>等软件，进行钢筋混凝土结构、预应力混凝土结构和钢结构的正截面、斜截面承载力验算。</li><li>参与<strong>3个</strong>大型桥梁项目的结构健康监测数据分析与评估工作，为桥梁养护提供技术支持。</li><li>独立完成<strong>5项</strong>中小型市政工程的结构设计，均顺利通过审查并投入使用。</li></ul>",
+        "organization": "上海市政工程设计研究总院"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "国家注册结构工程师",
+        "issuer": "中华人民共和国住房和城乡建设部",
+        "description": "二级注册结构工程师资格证书"
+      },
+      {
+        "date": "2021-08",
+        "name": "高级BIM工程师",
+        "issuer": "中国建筑科学研究院",
+        "description": "BIM技术在结构设计与施工中的高级应用能力认证"
+      }
+    ]
+  }
+}

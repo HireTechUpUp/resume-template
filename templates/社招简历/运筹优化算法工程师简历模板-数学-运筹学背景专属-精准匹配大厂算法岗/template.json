@@ -1,0 +1,154 @@
+{
+  "id": "947",
+  "title": "运筹优化算法工程师简历模板：数学/运筹学背景专属，精准匹配大厂算法岗",
+  "description": "本模板专为运筹优化算法工程师设计，尤其适合具备深厚数学、运筹学背景的求职者。结构清晰，突出项目经验、算法实现能力和数学建模功底，帮助您在众多候选人中脱颖而出，精准匹配互联网、科技大厂及物流、供应链等领域的算法岗位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-yun-chou-you-hua-suan-fa-gong-cheng-shi-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出数学/运筹学背景与算法落地能力",
+    "强化项目经验与成果数据化呈现",
+    "优化算法、模型设计与实现细节展示",
+    "强调问题解决与创新思维能力",
+    "适配互联网、科技及物流供应链行业需求"
+  ],
+  "tags": [
+    "AI人工智能",
+    "数据科学类",
+    "程序员简历",
+    "理学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "运筹优化算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/947.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研能力和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2019-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰学业成绩优异，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-xxxx-xxxx",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "线性规划",
+          "整数规划",
+          "组合优化",
+          "网络流",
+          "动态规划"
+        ],
+        "category": "运筹优化"
+      },
+      {
+        "items": [
+          "Gurobi",
+          "CPLEX",
+          "OR-Tools",
+          "PuLP"
+        ],
+        "category": "优化求解器"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "SQL",
+          "Pandas",
+          "NumPy",
+          "Scikit-learn"
+        ],
+        "category": "数据分析与建模"
+      },
+      {
+        "items": [
+          "启发式算法",
+          "元启发式算法",
+          "精确算法",
+          "机器学习算法"
+        ],
+        "category": "算法设计"
+      }
+    ],
+    "summary": "资深运筹优化算法工程师，拥有扎实的数学和运筹学背景，精通组合优化、线性规划、整数规划等算法，熟练运用Gurobi、CPLEX等求解器进行大规模问题建模与求解。具备丰富的实际项目经验，擅长将复杂的业务问题抽象为数学模型，并通过算法设计与实现提升系统效率和资源利用率。致力于通过技术创新，为企业创造显著的商业价值。",
+    "education": [
+      {
+        "major": "运筹学与控制论",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>高级运筹学</strong>、<strong>组合优化</strong>、<strong>随机过程</strong>、<strong>机器学习</strong>、<strong>数值分析</strong>、<strong>最优化理论</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li><li>参与多项科研项目，发表<strong>SCI论文1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "数学与应用数学",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>高等代数</strong>、<strong>数学分析</strong>、<strong>概率论与数理统计</strong>、<strong>离散数学</strong>。</li><li>连续<strong>三年</strong>获得<strong>校级奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "运筹优化算法工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心物流调度与路径规划系统的优化，负责构建大规模<strong>整数线性规划（ILP）模型</strong>，解决<strong>车辆路径问题（VRP）</strong>及<strong>排班优化问题</strong>。通过引入<strong>自适应大邻域搜索（ALNS）</strong>等启发式算法，成功将配送效率提升<strong>15%</strong>，每日节约运输成本超过<strong>10万元</strong>。</li><li>主导开发智能仓储管理系统中的<strong>拣货路径优化算法</strong>，综合考虑货品SKU、订单量、拣货员数量等因素，设计并实现了基于<strong>遗传算法</strong>和<strong>模拟退火算法</strong>的动态路径优化方案，使拣货效率提升<strong>20%</strong>，平均拣货时间缩短<strong>10%</strong>。</li><li>负责供应链网络规划与库存优化项目，利用<strong>非线性规划和动态规划</strong>方法，建立了多层级供应链库存优化模型，预测未来<strong>3-6个月</strong>需求波动，降低<strong>10%</strong>的库存积压，同时保证<strong>99%</strong>的订单满足率。</li><li>利用<strong>Python</strong>和<strong>Gurobi/CPLEX</strong>进行算法原型开发、测试与部署，并与工程团队紧密协作，确保算法模型的稳定运行与高效迭代。累计优化了<strong>30+</strong>个业务场景，支撑了公司业务的快速发展。</li></ul>",
+        "organization": "某头部互联网物流公司"
+      },
+      {
+        "type": "project",
+        "title": "智能生产排程优化平台",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对离散制造业多工序、多机台、多约束的复杂生产排程问题，传统人工排程效率低下且易出错，急需智能优化解决方案。</li><li><strong>个人角色：</strong>核心算法设计者与实现者，负责模型构建、算法选择与验证。</li><li><strong>项目执行：</strong>构建了基于<strong>混合整数线性规划（MILP）</strong>的数学模型，综合考虑机器产能、工序依赖、交货期等约束。针对大规模问题，设计并实现了结合<strong>列生成（Column Generation）</strong>和<strong>启发式规则</strong>的混合算法。</li><li><strong>项目成果：</strong>开发的平台在模拟环境下，相较于传统排程方案，生产总周期缩短<strong>25%</strong>，机器利用率提升<strong>18%</strong>，有效降低了生产成本并提高了交付准时率。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "数学建模竞赛指导",
+        "endDate": "2018-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>作为核心成员，指导<strong>5支</strong>本科生团队参与全国大学生数学建模竞赛，其中<strong>2支</strong>团队获得国家级奖项。</li><li>负责讲解<strong>线性规划、图论、动态规划</strong>等优化算法在实际问题中的应用。</li></ul>",
+        "organization": "大学数学建模协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Gurobi Certified User",
+        "issuer": "Gurobi Optimization",
+        "description": "证明熟练掌握Gurobi优化求解器的使用。"
+      },
+      {
+        "date": "2021-01",
+        "name": "高级数据分析师认证",
+        "issuer": "中国统计教育学会",
+        "description": "证明具备进行复杂数据分析和建模的能力。"
+      }
+    ]
+  }
+}

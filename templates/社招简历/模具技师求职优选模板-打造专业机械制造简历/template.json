@@ -1,0 +1,154 @@
+{
+  "id": "2672",
+  "title": "模具技师求职优选模板：打造专业机械制造简历",
+  "description": "本模具技师简历模板专为机械制造领域的专业人士设计，突出技能专长、项目经验和职业成就。模板结构清晰，版式专业，旨在帮助模具技师、制造工程师等机械类岗位求职者，高效展示其在模具设计、制造、维修、工艺优化等方面的能力，助力其在竞争激烈的机械制造行业中脱颖而出，获得理想的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-mo-ju-ji-shi-qiu-zhi-you-xuan-mo-ban-da-zao-zhuan-ye-ji-xie-zhi-zao-jian-li-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "专业技能模块：突出模具设计、加工、维修等核心技能",
+    "项目经验展示：有效呈现模具相关项目的参与度和成果",
+    "职业成就量化：引导用户量化工作成果，彰显价值",
+    "版面简洁专业：符合机械制造行业严谨的审美偏好",
+    "可编辑性强：方便用户根据自身情况进行个性化定制"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "模具技师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2672.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "精密制造有限公司",
+        "description": "因在模具维护和工艺改进方面的突出贡献获得年度优秀员工荣誉。"
+      },
+      {
+        "date": "2021-06",
+        "title": "创新技术贡献奖",
+        "issuer": "创新机械制造厂",
+        "description": "表彰在汽车零部件模具自动化升级项目中的关键技术贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "注塑模具",
+          "冲压模具",
+          "模具结构设计",
+          "CAE分析"
+        ],
+        "category": "模具设计与制造"
+      },
+      {
+        "items": [
+          "CNC加工",
+          "电火花加工",
+          "线切割",
+          "模具调试与维修",
+          "预防性维护"
+        ],
+        "category": "模具加工与维护"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "UG NX",
+          "AutoCAD",
+          "Moldflow"
+        ],
+        "category": "机械设计软件"
+      },
+      {
+        "items": [
+          "GD&T",
+          "CMM操作",
+          "质量控制",
+          "SPC"
+        ],
+        "category": "质量与测量"
+      },
+      {
+        "items": [
+          "工程塑料",
+          "模具钢材",
+          "注塑工艺",
+          "冲压工艺"
+        ],
+        "category": "材料与工艺"
+      }
+    ],
+    "summary": "资深模具技师，拥有<strong>5年</strong>以上精密模具设计、制造、调试与维护经验。精通各类模具结构和加工工艺，熟练运用CAD/CAM软件进行三维建模和路径编程。具备卓越的问题解决能力和质量管理意识，致力于通过持续优化模具性能，提升生产效率和产品质量，为企业创造更大价值。曾主导或参与<strong>10+</strong>项目，成功实现了<strong>15%</strong>的成本节约和<strong>20%</strong>的生产周期缩短。",
+    "education": [
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "主修机械制图、机械原理、材料力学、互换性与技术测量、数控技术、模具设计与制造等核心课程。在校期间积极参与各类工程实践项目，掌握了扎实的理论基础和实践操作技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级模具技师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责精密注塑模具的日常维护、故障诊断与紧急抢修，确保生产线稳定运行，将模具停机时间降低<strong>15%</strong>。</li><li>主导模具结构优化和工艺改进，针对<strong>50+</strong>套模具进行改良，有效提升产品一次性合格率<strong>10%</strong>，并减少材料损耗<strong>5%</strong>。</li><li>精通各类加工设备操作，包括CNC加工中心、电火花机、线切割机等，独立完成复杂模具零件的加工与装配。</li><li>实施模具预防性维护计划，定期检查、保养和更换易损件，延长模具使用寿命<strong>20%</strong>，降低后期维护成本。</li><li>指导并培训初级模具技师，分享模具维护经验和操作技巧，提升团队整体技术水平。</li></ul>",
+        "organization": "精密制造有限公司"
+      },
+      {
+        "type": "work",
+        "title": "模具工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与新产品开发阶段的模具可行性评估和结构设计，提出优化建议以满足生产需求和成本控制。</li><li>独立完成<strong>10+</strong>套中小型冲压模具和注塑模具的设计与制造，确保模具精度和生产效率符合设计要求。</li><li>负责模具的首次试模、调试及性能验证，解决试模过程中出现的问题，确保产品尺寸精度和表面质量。</li><li>与生产部门紧密协作，根据生产反馈持续改进模具性能，协助解决生产现场的模具技术难题。</li><li>建立模具档案管理系统，详细记录模具设计、制造、维护和维修历史，便于追溯和分析。</li></ul>",
+        "organization": "创新机械制造厂"
+      },
+      {
+        "type": "project",
+        "title": "高精度医疗器械模具开发项目",
+        "endDate": "2024-01",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景与角色</strong>：作为核心模具技师，负责医疗器械精密注塑模具的制造、调试与精度保证，该项目对产品尺寸精度和表面光洁度有极高要求。</li><li><strong>关键行动</strong>：<ul><li>运用<strong>三维测量设备</strong>（CMM）对模具型腔和型芯进行精确测量与校准，确保模具零件尺寸公差控制在<strong>±0.005mm</strong>以内。</li><li>针对医疗级塑料特性，优化模具流道和浇口设计，有效降低注塑周期<strong>18%</strong>，并通过多次试模调整，将产品飞边和缩水率控制在<strong>0.1%</strong>以下。</li><li>引入<strong>模具冷却系统优化方案</strong>，通过调整冷却水路布局，使模具温度均匀性提升<strong>25%</strong>，显著改善产品变形问题。</li></ul></li><li><strong>项目成果</strong>：成功开发出<strong>3套</strong>高精度医疗器械模具，产品一次合格率达到<strong>99.5%</strong>，为公司带来了<strong>200万+</strong>元的新业务订单，并获得了客户的高度认可。</li></ul>",
+        "organization": "精密制造有限公司"
+      },
+      {
+        "type": "project",
+        "title": "汽车零部件模具结构优化与自动化升级",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li><strong>项目背景与角色</strong>：参与汽车内饰件模具的结构优化与自动化改造项目，旨在提高模具生产效率和降低人工成本。</li><li><strong>关键行动</strong>：<ul><li>分析现有模具结构缺陷，提出并实施<strong>多腔模具</strong>设计方案，将单次生产效率提升<strong>50%</strong>。</li><li>设计并集成<strong>自动化取件机械手接口</strong>，实现产品自动脱模与取出，减少人工干预，提高生产节拍<strong>25%</strong>。</li><li>与软件工程师协作，优化模具控制系统，实现生产参数的<strong>智能化监控与调整</strong>，降低废品率<strong>8%</strong>。</li></ul></li><li><strong>项目成果</strong>：通过模具结构优化和自动化升级，使该系列模具的单件生产成本降低了<strong>12%</strong>，显著提升了生产线的自动化水平和市场竞争力。</li></ul>",
+        "organization": "创新机械制造厂"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "高级模具技师职业资格证书",
+        "issuer": "国家人社部",
+        "description": "国家认可的模具行业高级专业技能认证。"
+      },
+      {
+        "date": "2020-03",
+        "name": "SolidWorks高级认证工程师",
+        "issuer": "Dassault Systèmes",
+        "description": "证明具备使用SolidWorks进行复杂三维建模和装配设计的专业能力。"
+      }
+    ]
+  }
+}

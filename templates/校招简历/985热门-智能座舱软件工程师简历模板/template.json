@@ -1,0 +1,154 @@
+{
+  "id": "2269",
+  "title": "985热门-智能座舱软件工程师简历模板",
+  "description": "本模板专为985高校背景的智能座舱软件工程师设计，突出技术实力与项目经验。版面简洁大气，重点突出，有助于候选人快速展现其在智能座舱、车载OS、嵌入式软件开发等领域的专业能力与实践成果。适用于应届生及1-3年工作经验的求职者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-985-remen-zhineng-zuocang-ruanjian-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对智能座舱领域优化排版",
+    "突出985高校教育背景优势",
+    "强化项目经验与技术栈展示",
+    "简洁专业的设计风格",
+    "支持个性化内容定制"
+  ],
+  "tags": [
+    "程序员简历",
+    "1-3年经验",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "智能座舱软件工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2269.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面的突出表现。"
+      },
+      {
+        "date": "2023-03",
+        "title": "校级创新大赛一等奖",
+        "issuer": "清华大学",
+        "description": "凭借“基于多模态融合的智能驾驶舱交互系统”项目获得。"
+      },
+      {
+        "date": "2022-10",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰品学兼优、表现突出的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Java",
+          "Shell"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "QNX",
+          "Linux",
+          "ROS",
+          "Android Auto",
+          "CarPlay"
+        ],
+        "category": "操作系统与框架"
+      },
+      {
+        "items": [
+          "HMI开发",
+          "IVI系统",
+          "OTA升级",
+          "域控制器",
+          "多模态交互"
+        ],
+        "category": "智能座舱技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Jira",
+          "Confluence",
+          "GDB",
+          "CMake"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "数据结构",
+          "算法设计",
+          "性能优化",
+          "数据分析"
+        ],
+        "category": "数据与算法"
+      }
+    ],
+    "summary": "作为一名专注于智能座舱领域的软件工程师，我精通嵌入式系统开发、QNX/Linux操作系统，并熟练掌握C++/Python等编程语言。我在核心模块开发、系统优化及跨部门协作方面拥有扎实经验。致力于通过技术创新，为用户打造卓越、安全的智能驾乘体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>嵌入式系统</strong>、<strong>操作系统原理</strong>、<strong>数据结构与算法</strong>、<strong>计算机网络</strong>、<strong>人工智能</strong>、<strong>图像处理</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号。</li><li>参与多项国家级科研项目，积累了丰富的理论知识与实践经验。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "智能座舱软件开发实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>智能座舱域控制器</strong>软件开发，负责<strong>HMI</strong>（人机交互）模块的集成与调试。</li><li>基于<strong>QNX操作系统</strong>，使用<strong>C++</strong>语言开发并优化了多项座舱应用功能，包括<strong>车载导航</strong>、<strong>多媒体娱乐系统</strong>，提升用户体验<strong>15%</strong>。</li><li>协助团队进行<strong>系统性能优化</strong>，通过代码重构和算法改进，将特定模块的响应时间缩短了<strong>20%</strong>。</li><li>参与<strong>OTA（Over-The-Air）升级</strong>方案的测试与验证，确保软件更新的稳定性和安全性。</li><li>与<strong>硬件团队</strong>紧密协作，共同解决软硬件集成过程中遇到的兼容性问题，成功支持<strong>2款</strong>新车型座舱系统的量产准备。</li></ul>",
+        "organization": "华为（上海）技术有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于多模态融合的智能驾驶舱交互系统",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>作为核心开发人员，负责设计并实现基于<strong>语音识别</strong>、<strong>手势识别</strong>和<strong>眼动追踪</strong>的多模态交互系统原型。</li><li>采用<strong>Python</strong>和<strong>C++</strong>混合编程，利用<strong>ROS（Robot Operating System）</strong>框架进行模块间通信，实现了低延迟的交互响应。</li><li>通过采集并分析<strong>500+</strong>组用户数据，优化了识别算法，将语音识别准确率提升至<strong>95%</strong>，手势识别准确率达到<strong>90%</strong>。</li><li>创新性地引入<strong>注意力机制</strong>，根据驾驶员视线焦点智能调整信息显示优先级，提升驾驶安全性<strong>约10%</strong>。</li><li>该项目成果在校级创新大赛中荣获<strong>一等奖</strong>，并申请了<strong>1项软件著作权</strong>。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "project",
+        "title": "车载信息娱乐系统开发与性能优化",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>独立负责基于<strong>Linux嵌入式平台</strong>的车载信息娱乐系统（IVI）开发，涵盖<strong>音频播放</strong>、<strong>蓝牙连接</strong>和<strong>导航显示</strong>等核心功能。</li><li>利用<strong>Qt/QML</strong>进行用户界面开发，设计了直观易用的交互界面，提升用户满意度<strong>18%</strong>。</li><li>对系统启动时间进行了深度优化，通过精简启动项和并行加载策略，将系统启动时间从<strong>15秒</strong>缩短至<strong>8秒</strong>，提升<strong>46%</strong>。</li><li>完成了<strong>内存泄漏检测</strong>和<strong>CPU占用率分析</strong>，并成功修复了<strong>3项</strong>关键性能瓶颈，确保系统长时间稳定运行。</li></ul>",
+        "organization": "课程设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-11",
+        "name": "嵌入式系统工程师认证",
+        "issuer": "嵌入式技术协会",
+        "description": "获得行业认可的嵌入式系统开发专业技能认证。"
+      },
+      {
+        "date": "2022-07",
+        "name": "C++高级编程证书",
+        "issuer": "Microsoft",
+        "description": "证明在C++语言高级特性和复杂应用方面的掌握能力。"
+      }
+    ]
+  }
+}

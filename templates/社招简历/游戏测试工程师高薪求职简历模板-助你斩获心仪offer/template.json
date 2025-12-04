@@ -1,0 +1,148 @@
+{
+  "id": "1204",
+  "title": "游戏测试工程师高薪求职简历模板：助你斩获心仪Offer",
+  "description": "本模板专为游戏测试工程师量身定制，突出游戏测试经验、测试工具掌握能力以及对游戏品质的追求。结构清晰，重点突出，助您在众多求职者中脱颖而出，快速获得面试机会，实现职业发展新突破。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-youxi-ceshi-gongchengshi-gaoxin-qiuzhi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "专业排版，突出游戏测试核心技能",
+    "针对性模块设计，强化项目经验与测试成果展示",
+    "兼容主流ATS系统，提高简历筛选通过率",
+    "色彩搭配沉稳大气，彰显专业度",
+    "提供个性化修改建议，提升简历竞争力"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏测试工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1204.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》PC版本性能优化项目中的突出贡献"
+      },
+      {
+        "date": "2020-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩和综合表现方面的优异成果"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "Postman",
+          "Fiddler",
+          "Charles"
+        ],
+        "category": "测试工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Selenium",
+          "Appium",
+          "Pytest",
+          "Robot Framework"
+        ],
+        "category": "自动化测试"
+      },
+      {
+        "items": [
+          "LoadRunner",
+          "JMeter",
+          "Unity Profiler",
+          "Android Studio Profiler"
+        ],
+        "category": "性能测试"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine (基础)"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Windows",
+          "Android",
+          "iOS",
+          "Linux"
+        ],
+        "category": "操作系统"
+      }
+    ],
+    "summary": "资深游戏测试工程师，拥有丰富的PC与移动游戏测试经验，精通功能、性能、兼容性及自动化测试，熟悉游戏开发生命周期。擅长发现并定位复杂缺陷，具备优秀的跨部门沟通与协作能力。致力于通过严谨的测试流程和创新技术，确保游戏产品的高质量发布，提升用户体验，实现产品商业目标。",
+    "education": [
+      {
+        "major": "���算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、数据库原理</li><li>多次获得<strong>校级奖学金</strong>，积极参与<strong>ACM程序设计竞赛</strong>并取得优异成绩</li><li>毕业设计项目《基于AI的智能游戏NPC行为模拟系统》获得<strong>优秀毕业设计</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏测试工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>《王者荣耀》</strong>PC版本及移动端核心玩法的<strong>功能测试、性能测试和兼容性测试</strong>，覆盖超过<strong>1000</strong>种测试用例，确保版本迭代质量。</li><li>主导自动化测试框架搭建与维护，使用<strong>Python</strong>和<strong>Selenium/Appium</strong>编写测试脚本，将核心模块的<strong>自动化测试覆盖率提升了30%</strong>，发现<strong>高优先级Bug超过200个</strong>，有效减少回归测试时间<strong>25%</strong>。</li><li>深度参与<strong>性能瓶颈分析与优化</strong>，通过<strong>LoadRunner</strong>和<strong>JMeter</strong>对服务器端进行压力测试，识别并解决了<strong>50+</strong>个并发性能问题，使服务器响应时间平均降低<strong>15%</strong>。</li><li>与开发、产品团队紧密协作，参与需求评审，提供测试可行性分析与风险评估，协助产品上线，确保了<strong>3个大型版本</strong>和<strong>10+个小型版本</strong>的顺利发布。</li><li>负责<strong>新入职测试工程师的培训与指导</strong>，分享测试经验与最佳实践，帮助团队成员快速成长。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "《星际探险》游戏性能优化项目",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>《星际探险》在特定设备上存在帧率不稳定、卡顿等性能问题，影响用户体验。</li><li><strong>个人角色：</strong>核心测试工程师，负责性能测试方案设计、执行及数据分析。</li><li><strong>工作内容：</strong><br/>  • 制定详细的性能测试计划，包括负载测试、压力测试、稳定性测试等，使用<strong>Unity Profiler</strong>和<strong>Android Studio Profiler</strong>进行数据采集。<br/>  • 识别出<strong>50+</strong>个关键性能瓶颈，如渲染批次过高、内存泄漏、资源加载优化不足等。<br/>  • 协同开发团队进行优化，验证优化效果，确保修改的有效性。</li><li><strong>项目成果：</strong><br/>  • 成功将游戏在主流中低端设备上的<strong>平均帧率提升了20%</strong>，卡顿现象减少<strong>35%</strong>。<br/>  • 内存占用降低<strong>10%</strong>，显著提升了用户满意度，为游戏后续版本更新奠定基础。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "extracurricular",
+        "title": "独立游戏《像素迷城》开发与测试",
+        "endDate": "2022-03",
+        "startDate": "2021-01",
+        "description": "<ul><li><strong>项目背景：</strong>从零开始独立设计并开发一款像素风格的RPG游戏，旨在提升全栈开发与测试能力。</li><li><strong>个人角色：</strong>主创兼主测试，负责游戏设计、部分代码实现、全部测试工作。</li><li><strong>工作内容：</strong><br/>  • 负责游戏核心玩法的<strong>功能测试、逻辑测试和用户体验测试</strong>。<br/>  • 自行设计并实施测试用例，覆盖<strong>200+</strong>个游戏场景和交互。<br/>  • 利用<strong>Pygame</strong>进行开发，并使用<strong>Pytest</strong>编写了单元测试和集成测试，确保代码质量。<br/>  • 收集并分析玩家反馈，迭代优化游戏内容。</li><li><strong>项目成果：</strong><br/>  • 成功开发并发布了《像素迷城》的<strong>Alpha版本</strong>，在独立游戏社区获得积极反馈。<br/>  • 发现并修复了<strong>100+</strong>个游戏Bug，提升了游戏的稳定性和可玩性。<br/>  • 深刻理解了游戏从开发到测试的全生命周期，积累了宝贵的实战经验。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "软件测试工程师（高级）认证",
+        "issuer": "中国软件评测中心",
+        "description": "国家级软件测试专业技能认证"
+      }
+    ]
+  }
+}

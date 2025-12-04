@@ -1,0 +1,151 @@
+{
+  "id": "292",
+  "title": "应届生求职优选：简洁专业大学生简历模板",
+  "description": "本模板专为应届大学生设计，版面简洁大方，条理清晰，突出学业成就、实习经历和项目经验。模块化设计方便内容填充，助力毕业生快速制作出专业且富有竞争力的简历，迈出职业生涯成功第一步。适合寻求实习和初级职位的大学生。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-ying-jie-sheng-qiu-zhi-you-xuan-da-xue-sheng-jian-li-mo-ban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "为应届生量身定制，突出学习与实践",
+    "简洁明了的布局，重点信息一目了然",
+    "可快速编辑和自定义内容",
+    "支持多格式导出，方便投递"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "经济学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/292.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生干部",
+        "issuer": "北京大学",
+        "description": "表彰在学生组织工作中的突出贡献和领导能力。"
+      },
+      {
+        "date": "2022-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰学业优秀且积极进取的大学生。"
+      },
+      {
+        "date": "2022-05",
+        "title": "大学生创新创业大赛二等奖",
+        "issuer": "北京大学",
+        "description": "凭借“智能招聘系统”项目获得，肯定了项目的创新性和实用价值。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "JavaScript",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React.js",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Spring Boot",
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "后端与数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "VS Code",
+          "Maven",
+          "Jira"
+        ],
+        "category": "版本控制与工具"
+      },
+      {
+        "items": [
+          "面向对象编程",
+          "数据结构与算法",
+          "软件测试",
+          "敏捷开发"
+        ],
+        "category": "工程实践"
+      }
+    ],
+    "summary": "积极主动、学习能力强的计算机科学专业应届毕业生，熟练掌握Java、Python等编程语言，对软件开发生命周期有深入理解。具备扎实的理论基础和丰富的项目实践经验，善于团队协作，致力于通过技术解决实际问题。渴望在前端开发领域贡献所长，持续学习和成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "��京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能</strong>等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与学术研讨和创新实践项目，培养了扎实的理论基础和解决问题的能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能招聘系统前端开发",
+        "endDate": "2024-01",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景</strong>：针对传统招聘流程效率低下、信息不对称问题，设计并开发了一款基于Web的智能招聘系统，旨在优化用户体验，提升招聘效率。</li><li><strong>个人角色</strong>：核心前端开发者，负责系统的UI/UX设计与实现，以及前后端交互逻辑的开发。</li><li><strong>技术栈</strong>：<strong>React.js</strong>、<strong>Ant Design</strong>、<strong>Axios</strong>、<strong>Node.js</strong> (后端接口联调)。</li><li><strong>关键贡献</strong>：<ul><li>独立完成系统前端界面的搭建与组件开发，包括用户登录/注册、简历投递、职位发布、面试管理等模块，确保界面的<strong>响应式布局</strong>和<strong>良好用户体验</strong>。</li><li>优化了数据请求和渲染性能，通过懒加载和虚拟列表技术，将页面加载时间缩短了<strong>20%</strong>，提升了用户操作流畅度。</li><li>与后端团队紧密协作，完成了<strong>RESTful API</strong>的对接与调试，确保数据传输的准确性和实时性。</li><li>引入<strong>单元测试</strong>和<strong>E2E测试</strong>，覆盖核心业务逻辑，使代码缺陷率降低了<strong>15%</strong>。</li></ul></li><li><strong>项目价值</strong>：该系统成功模拟了招聘全流程，验证了前端技术在复杂业务场景下的应用能力，并为后续功能扩展奠定了坚实基础。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责部门<strong>15人</strong>技术团队的管理与日常运营，组织并指导团队成员开展技术学习和项目实践活动。</li><li>策划并组织了<strong>5场</strong>面向全校学生的技术分享会，内容涵盖Web开发、人工智能入门等，平均每场参与人数超过<strong>100人</strong>，有效提升了学生的技术兴趣和实践能力。</li><li>主导开发了科协官方网站及内部管理系统，提升了科协<strong>20%</strong>的运营效率，并为校内活动提供了技术支持。</li><li>负责技术项目的需求分析、技术选型和进度管理，确保项目按时高质量完成。</li></ul>",
+        "organization": "北京大学学生科协"
+      },
+      {
+        "type": "extracurricular",
+        "title": "Web开发训练营助教",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>协助主讲老师进行Web开发课程的教学辅导，解答学员在<strong>HTML</strong>、<strong>CSS</strong>、<strong>JavaScript</strong>等基础技术上的疑问。</li><li>批改学员作业，提供<strong>个性化反馈</strong>和改进建议，帮助学员巩固所学知识。</li><li>参与设计并实现了训练营的<strong>结业项目原型</strong>，指导学员完成项目开发，提升了学员的实践能力。</li><li>通过此次经历，提升了自身的<strong>沟通表达能力</strong>和<strong>问题解决能力</strong>。</li></ul>",
+        "organization": "校内技术社团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "分数：580"
+      },
+      {
+        "date": "2023-11",
+        "name": "计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部",
+        "description": "中级职称，考核软件设计与开发能力"
+      }
+    ]
+  }
+}

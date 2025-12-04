@@ -1,0 +1,154 @@
+{
+  "id": "519",
+  "title": "内容/社区产品经理：打造高用户粘性与活跃度的产品经理简历模板",
+  "description": "这份简历模板专为内容/社区产品经理设计，旨在突出您在用户增长、社区运营和产品粘性方面的卓越能力与实战经验。模板结构清晰，强调数据驱动的决策和用户行为洞察，帮助您在众多候选人中脱颖而出，展现您打造高活跃度、高粘性产品的核心竞争力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-neirong-shequ-chanpinjingli-yonghu-nianxing-huoyuedu-preview.jpg",
+  "category": "产品/运营",
+  "features": [
+    "突出用户增长与社区运营成果展示",
+    "强调数据分析与用户行为洞察能力",
+    "优化项目经验呈现，聚焦产品粘性提升",
+    "简洁专业的设计，易于阅读和筛选",
+    "提供用户粘性相关关键词优化建议"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/519.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "字节跳动年度优秀产品经理",
+        "issuer": "字节跳动",
+        "description": "表彰在产品创新和用户增长方面做出的突出贡献"
+      },
+      {
+        "date": "2017-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业成绩和综合素质方面的优异表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@up.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "原型设计",
+          "用户调研",
+          "数据分析"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "用户增长策略",
+          "内容生态建设",
+          "社群管理",
+          "用户激励体系"
+        ],
+        "category": "社区运营"
+      },
+      {
+        "items": [
+          "SQL",
+          "Tableau",
+          "Google Analytics",
+          "Mixpanel"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "产品路线图"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "资深内容/社区产品经理，具备深厚的用户洞察和社区运营经验。擅长通过数据分析驱动产品迭代，构建高粘性用户生态，实现用户增长和商业价值。曾主导多款亿级用户产品的社区功能设计与优化，有效提升用户活跃度和留存率，致力于打造有温度、有价值的社区产品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>、<strong>人工智能</strong>、<strong>机器学习</strong>、<strong>数据库系统原理</strong></li><li>参与多项校级科研项目，在<strong>自然语言处理</strong>和<strong>推荐系统</strong>方向积累了丰富经验</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>荣获<strong>国家奖学金</strong>、<strong>优秀毕业生</strong>等荣誉，GPA排名专业前<strong>5%</strong></li><li>积极参与学生社团活动，担任<strong>学生会技术部部长</strong>，组织并实施了多项校园技术分享活动</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级内容产品经理",
+        "endDate": "2024-03",
+        "startDate": "2021-07",
+        "description": "深度参与字节跳动亿级日活核心产品的用户增长与内容生态优化项目，面对用户粘性提升和内容消费效率挑战，通过精细化运营和A/B测试驱动产品迭代，显著提升用户体验和平台数据表现。<br/><ul><li>主导设计并上线<strong>个性化内容推荐算法</strong>优化，通过引入用户行为序列模型，使核心内容点击率提升<strong>15%</strong>，用户停留时长增加<strong>10%</strong></li><li>负责<strong>社区互动功能</strong>的迭代升级，包括评论、点赞、分享、圈子等模块，通过优化产品路径和激励机制，日均互动量增长<strong>20%</strong>，用户活跃度提升<strong>8%</strong></li><li>牵头<strong>UGC内容质量管理体系</strong>的搭建，通过引入AI审核与人工复审结合的方式，有效识别并处理低质内容，内容合规率提升至<strong>99.5%</strong>，用户投诉率下降<strong>30%</strong></li><li>通过数据埋点与用户行为分析，发现用户痛点并提出解决方案，迭代<strong>30+</strong>项产品功能，其中<strong>5</strong>项核心功能带来<strong>百万级</strong>日活用户增长</li><li>协同运营、研发、设计团队，确保产品方案高质量落地，成功上线<strong>5</strong>个大型版本，<strong>10+</strong>个小型版本，均按期保质完成</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "内容社区用户增长项目",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "作为核心产品经理，负责提升某垂类内容社区的用户活跃度和粘性，通过创新功能和运营策略，解决用户留存率低的问题。<br/><ul><li>通过<strong>用户行为路径分析</strong>和<strong>问卷调研</strong>，识别用户流失关键节点，并针对性设计<strong>新手引导流程</strong>和<strong>内容兴趣订阅</strong>功能</li><li>主导开发<strong>“社区挑战赛”</strong>和<strong>“内容共创”</strong>模块，通过游戏化机制和用户激励，激发用户创作和互动热情，使社区日均发帖量增长<strong>25%</strong>，用户次日留存率提升<strong>7%</strong></li><li>引入<strong>KOL孵化计划</strong>，通过数据分析筛选潜在优质创作者，并提供创作工具和流量扶持，成功孵化<strong>50+</strong>名垂类KOL，带动社区整体内容消费增长<strong>18%</strong></li><li>项目期间，社区整体DAU提升<strong>12%</strong>，用户平均使用时长增加<strong>10%</strong>，显著提升了社区的商业价值和用户口碑</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2020-12",
+        "startDate": "2020-07",
+        "description": "参与微信读书产品团队，辅助产品经理进行需求分析、竞品分析和版本迭代工作，深入学习移动互联网产品设计与开发流程。<br/><ul><li>协助完成<strong>用户调研</strong>和<strong>竞品分析报告</strong>，为产品功能优化提供数据支撑，撰写<strong>5+</strong>份详细分析报告</li><li>参与<strong>产品需求文档（PRD）</strong>撰写，负责部分模块的原型设计和流程图绘制，协助完成<strong>3</strong>个版本迭代的需求文档</li><li>跟进产品开发进度，协助测试和验收新功能，发现并提交<strong>20+</strong>个Bug，确保产品质量</li><li>参与<strong>A/B测试</strong>方案设计，并协助分析测试结果，为产品决策提供数据支持，通过测试发现某功能优化可提升用户转化率<strong>5%</strong></li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "产品经理高级认证",
+        "issuer": "中国产品经理协会",
+        "description": "获得产品经理高级认证，掌握产品全生命周期管理技能"
+      },
+      {
+        "date": "2021-03",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum.org",
+        "description": "通过Scrum Master认证，熟悉敏捷开发流程和团队管理"
+      }
+    ]
+  }
+}

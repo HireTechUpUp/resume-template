@@ -1,0 +1,136 @@
+{
+  "id": "962",
+  "title": "供应链数据分析师专业简历模板：优化物流，驱动决策",
+  "description": "本简历模板专为供应链数据分析师设计，突出物流、供应链管理与数据分析的交叉能力。模板结构清晰，重点强调数据驱动的决策能力、供应链优化项目经验以及相关分析工具的熟练运用。适用于有物流/供应链背景，追求通过数据洞察提升业务效率的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-gong-ying-lian-shu-ju-fen-xi-shi-zhuan-ye-jian-li-mo-ban-preview.jpg",
+  "category": "数据科学类",
+  "features": [
+    "突出数据分析与供应链管理结合的专业性",
+    "强调数据驱动的决策和优化案例",
+    "预留空间展示物流/供应链项目经验",
+    "优化结构，便于招聘方快速定位核心能力",
+    "适用多种供应链数据分析场景"
+  ],
+  "tags": [
+    "数据科学类",
+    "数据分析师",
+    "制造业",
+    "数据分析师",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "供应链数据分析师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/962.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13888888888",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy, SciPy)",
+          "Excel (高级函数, VBA)",
+          "Tableau",
+          "Power BI"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "需求预测",
+          "库存优化",
+          "物流管理",
+          "SCM系统",
+          "绩效评估"
+        ],
+        "category": "供应链管理"
+      },
+      {
+        "items": [
+          "回归分析",
+          "分类模型",
+          "时间序列预测",
+          "机器学习",
+          "统计建模"
+        ],
+        "category": "数据建模与算法"
+      },
+      {
+        "items": [
+          "Python",
+          "R",
+          "VBA"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "数据可视化",
+          "报告撰写",
+          "跨部门沟通",
+          "问题解决",
+          "项目管理"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "资深供应链数据分析师，拥有<strong>4年</strong>以上物流与供应链领域的丰富经验，精通数据分析、建模与可视化，擅长利用<strong>SQL</strong>、<strong>Python</strong>、<strong>Tableau</strong>等工具解决复杂业务问题。在库存优化、成本控制及物流效率提升方面取得显著成效，具备卓越的跨部门沟通协作能力，致力于通过数据驱动实现供应链的智能化与高效化。",
+    "education": [
+      {
+        "major": "物流工程与管理",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：供应链管理、运筹学、数据挖掘、管理统计学、高级物流系统</li><li>毕业论文：《基于机器学习的供应链需求预测与库存优化研究》，利用<strong>XGBoost</strong>和<strong>LSTM</strong>模型，将预测精度提升了<strong>12%</strong>，有效降低库存积压</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“学业优秀奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "工业工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：生产计划与控制、人因工程、质量管理、统计学、运筹学</li><li>参与<strong>“智能制造系统优化”</strong>课题研究，协助建立了生产线仿真模型，提升生产效率<strong>8%</strong></li><li>荣获<strong>“校级三好学生”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级供应链数据分析师",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>深度参与公司核心物流网络的<strong>数据分析与优化</strong>，负责搭建并维护<strong>供应链绩效仪表盘</strong>，实时监控关键指标（KPIs），为管理层提供决策支持。通过数据洞察，识别并解决了<strong>3个</strong>关键物流瓶颈，提升整体运输效率<strong>15%</strong>。</li><li>主导开发<strong>库存优化模型</strong>，利用历史销售数据、季节性趋势和促销活动信息，预测需求并动态调整安全库存水平，成功将<strong>平均库存周转天数缩短了10%</strong>，降低了<strong>800万</strong>的库存持有成本。</li><li>利用<strong>SQL</strong>、<strong>Python</strong>（Pandas, NumPy）及<strong>Tableau</strong>进行大规模数据集的清洗、转换、分析与可视化，生成<strong>定制化报告</strong>，有效支持了<strong>20+</strong>跨部门协作项目，确保数据驱动的决策落地。</li><li>构建<strong>物流成本分析模型</strong>，精细化分析运输、仓储、配送等各项成本构成，识别高成本环节并提出优化建议，协助部门领导<strong>降低了年度物流总成本的5%</strong>。</li><li>负责供应链风险识别与预警体系的数据支持，通过分析供应商绩效、运输时效等数据，为供应链韧性建设提供数据支撑，成功规避了<strong>2次</strong>潜在的重大供应中断风险。</li></ul>",
+        "organization": "某头部电商物流公司"
+      },
+      {
+        "type": "work",
+        "title": "供应链数据分析师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责日常供应链运营数据的收集、整理与分析，包括订单履约率、准时交货率、退货率等，每周生成<strong>运营报告</strong>，及时发现并解决运营异常，确保供应链顺畅运行。</li><li>参与<strong>需求预测模型</strong>的迭代优化，通过分析历史销售数据、市场趋势和促销活动，将预测准确率提升了<strong>7%</strong>，有效减少了缺货和过剩库存现象。</li><li>协助搭建<strong>供应商绩效评估体系</strong>，通过收集和分析供应商的交付准时率、质量合格率等数据，为供应商选择和管理提供数据依据，提升了供应链整体的稳定性。</li><li>利用<strong>Excel</strong>和<strong>SQL</strong>进行数据处理和报表制作，为销售、采购、生产等部门提供数据支持，优化了<strong>3个</strong>跨部门协作流程，提高了数据共享效率。</li><li>参与公司<strong>WMS（仓库管理系统）</strong>和<strong>TMS（运输管理系统）</strong>的数据集成项目，确保数据流的准确性和实时性，为后续数据分析奠定基础。</li></ul>",
+        "organization": "某国际快消品集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级数据分析师认证",
+        "issuer": "CDA数据分析师协会",
+        "description": "涵盖数据建模、统计分析、机器学习基础等"
+      },
+      {
+        "date": "2021-11",
+        "name": "供应链管理专业认证 (CSCP)",
+        "issuer": "APICS",
+        "description": "掌握端到端供应链管理核心知识体系"
+      }
+    ]
+  }
+}

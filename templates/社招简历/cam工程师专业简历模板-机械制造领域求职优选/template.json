@@ -1,0 +1,145 @@
+{
+  "id": "2657",
+  "title": "CAM工程师专业简历模板：机械制造领域求职优选",
+  "description": "本CAM工程师简历模板专为机械制造、智能制造领域的CAM工程师、数控工程师等专业技术人才设计。模板结构清晰，重点突出项目经验、数控编程能力、CAD/CAM软件应用熟练度以及解决实际生产问题的能力。适合有一定工作经验的机械类专业求职者，助您在竞争激烈的行业中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-cam-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "机械制造类",
+  "features": [
+    "突出项目经验与成果",
+    "强化数控编程及软件技能展示",
+    "专业排版，提升简历阅读体验",
+    "适用于机械制造、智能制造相关岗位",
+    "可灵活调整内容模块，适应个性化需求"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "3-5年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "CAM工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2657.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "上海精密机械制造有限公司",
+        "description": "表彰在CAM编程优化和成本控制方面的突出贡献。"
+      },
+      {
+        "date": "2019-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "在硕士期间学习成绩优异，综合排名位列前<strong>5%</strong>。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "UG NX",
+          "Mastercam",
+          "PowerMill",
+          "Cimatron"
+        ],
+        "category": "CAM软件"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "Pro/ENGINEER"
+        ],
+        "category": "CAD软件"
+      },
+      {
+        "items": [
+          "数控铣削",
+          "数控车削",
+          "5轴加工",
+          "模具加工",
+          "CNC编程"
+        ],
+        "category": "机械加工"
+      },
+      {
+        "items": [
+          "切削参数优化",
+          "刀具选型",
+          "工装夹具设计",
+          "GD&T"
+        ],
+        "category": "工艺分析"
+      },
+      {
+        "items": [
+          "G代码",
+          "M代码",
+          "Python (数据分析辅助)"
+        ],
+        "category": "编程语言"
+      }
+    ],
+    "summary": "资深CAM工程师，在机械制造领域拥有<strong>5年</strong>以上经验，精通UG NX、Mastercam等CAM软件，擅长复杂曲面、多轴加工路径的编程与优化。具备深厚的机械加工工艺知识和现场问题解决能力，致力于通过<strong>高效的CAM编程</strong>和<strong>工艺改进</strong>，提升生产效率和产品���量，曾成功将加工时间缩短<strong>15%</strong>，废品率降低<strong>10%</strong>。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修机械设计、机械制造及其自动化、材料科学与工程等核心课程。</li><li>深入研究<strong>数控加工技术</strong>、<strong>CAD/CAM集成应用</strong>，参与多项校企合作项目。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习机械工程基础理论，掌握<strong>机械设计</strong>、<strong>制造工艺</strong>、<strong>控制工程</strong>等专业知识。</li><li>参与<strong>智能制造实验室</strong>项目，熟悉自动化生产线搭建与调试。</li><li>毕业设计获得<strong>“优秀毕业设计”</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "CAM工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责公司复杂模具及零部件的<strong>CAM编程</strong>，主要使用<strong>UG NX</strong>和<strong>Mastercam</strong>，确保加工路径的<strong>精度和效率</strong>。</li><li>针对<strong>多轴联动加工</strong>（3轴、5轴）进行工艺分析和程序优化，成功将关键产品的加工时间缩短<strong>15%</strong>，提升产能。</li><li>与CAD部门紧密协作，参与产品<strong>可制造性设计（DFM）评审</strong>，提出改进建议，在项目早期规避潜在加工难题，减少设计变更次数<strong>20%</strong>。</li><li>对现场加工问题进行<strong>技术支持和故障排除</strong>，分析刀具磨损、切削参数、机床精度等因素，将废品率从<strong>5%</strong>降低至<strong>2%</strong>。</li><li>开发并维护<strong>标准化刀具库和加工模板</strong>，提高CAM编程效率<strong>30%</strong>，并确保程序质量和一致性。</li><li>参与新设备和新工艺的<strong>评估与导入</strong>，如高速加工、硬质合金刀具应用等，为公司节省刀具成本<strong>8%</strong>。</li></ul>",
+        "organization": "上海精密机械制造有限公司"
+      },
+      {
+        "type": "internship",
+        "title": "数控编程实习生",
+        "endDate": "2020-08",
+        "startDate": "2020-03",
+        "description": "<ul><li>协助工程师进行<strong>数控程序的编写和仿真</strong>，熟悉G代码和M代码。</li><li>参与车间<strong>机床调试和首件加工</strong>，学习加工工艺参数的设定与优化。</li><li>对加工过程中的<strong>数据进行记录和分析</strong>，协助完成工艺报告，积累了宝贵的现场经验。</li></ul>",
+        "organization": "深圳先进制造技术有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "UG NX高级应用工程师认证",
+        "issuer": "西门子工业软件",
+        "description": "证明在UG NX软件操作和高级曲面、多轴编程方面的专业能力。"
+      },
+      {
+        "date": "2021-09",
+        "name": "Mastercam编程认证",
+        "issuer": "CNC Software, Inc.",
+        "description": "熟练掌握Mastercam软件进行2D、3D及多轴加工路径编程。"
+      }
+    ]
+  }
+}

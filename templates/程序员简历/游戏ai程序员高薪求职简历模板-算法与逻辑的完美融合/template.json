@@ -1,0 +1,156 @@
+{
+  "id": "1112",
+  "title": "游戏AI程序员高薪求职简历模板：算法与逻辑的完美融合",
+  "description": "本模板专为游戏AI程序员量身定制，侧重展示核心算法能力、AI模型开发经验和游戏逻辑实现技能。版面简洁大气，信息条理清晰，突出项目经验和技术栈，助您在竞争激烈的游戏行业中脱颖而出，获得理想高薪职位。适用于对AI技术有深入研究，并渴望在游戏领域实现突破的AI程序员。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-youxi-ai-chengxuyuan-gaoxin-qiuzhi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出AI算法和机器学习项目经验",
+    "强化游戏AI逻辑设计与实现能力展示",
+    "清晰呈现技术栈与开发工具熟练度",
+    "优化项目描述，强调成果和 impacto",
+    "专为游戏行业定制的视觉风格"
+  ],
+  "tags": [
+    "AI人工智能",
+    "技术开发",
+    "程序员简历",
+    "游戏行业"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "游戏AI程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1112.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《Project Horizon》AI系统开发中的突出贡献。"
+      },
+      {
+        "date": "2017-11",
+        "title": "ACM/ICPC区域赛二等奖",
+        "issuer": "ACM国际大学生程序设计竞赛组委会",
+        "description": "在团队合作中展现出卓越的算法设计与编程能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Lua",
+          "C#"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity3D",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "行为树",
+          "状态机",
+          "路径规划",
+          "强化学习",
+          "机器学习"
+        ],
+        "category": "AI技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce",
+          "Jira",
+          "Visual Studio",
+          "PyTorch",
+          "TensorFlow"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "A*寻路",
+          "NavMesh",
+          "决策树",
+          "神经网络",
+          "数据结构与算法"
+        ],
+        "category": "算法与数据结构"
+      }
+    ],
+    "summary": "资深游戏AI程序员，精通游戏AI设计与实现，擅长使用C++、Python进行复杂AI系统开发。在路径规划、行为树、状态机、机器学习等领域拥有深厚积累。具备出色的问题解决能力和团队协作精神，致力于通过创新AI技术提升游戏体验与用户沉浸感。曾主导或参与多个大型游戏项目的AI模块开发，有效提升游戏智能性与可玩性。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>人工智能</strong>、<strong>机器学习</strong>、<strong>数据结构与算法</strong>、<strong>计算机图形学</strong>、<strong>游戏设计原理</strong>等。</li><li>参与多个校级科研项目，深入研究<strong>强化学习在游戏NPC行为决策中的应用</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>算法分析与设计</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>等。</li><li>积极参与各类编程竞赛，获得<strong>ACM/ICPC区域赛二等奖</strong>。</li><li>担任学院<strong>学生会技术部部长</strong>，负责<strong>校园信息化系统</strong>的开发与维护。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏AI程序员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>大型MMORPG《Project Horizon》</strong>的核心AI系统设计与开发，包括NPC行为树、状态机、寻路导航等模块，有效提升了游戏内NPC的<strong>智能性和互动性</strong>。</li><li>主导开发<strong>基于强化学习的AI对战系统</strong>，使PVP模式下的AI对手具备<strong>自适应学习能力</strong>，提升了玩家的挑战体验，游戏留存率提升了<strong>15%</strong>。</li><li>优化现有AI算法，将游戏内AI的计算开销降低了<strong>20%</strong>，显著提升了游戏客户端的<strong>帧率稳定性</strong>。</li><li>参与AI团队技术栈搭建与规范制定，引入<strong>AI行为可视化调试工具</strong>，提高开发效率<strong>25%</strong>。</li><li>指导初级AI程序员，协助解决技术难题，确保项目按时高质量交付。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "自适应游戏AI框架研究与实现",
+        "endDate": "2023-12",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现一个<strong>通用的游戏AI框架</strong>，支持多种AI范式（如<strong>行为树、状态机、目标导向行为</strong>），并集成<strong>Unity</strong>和<strong>Unreal Engine</strong>插件。</li><li>引入<strong>机器学习算法</strong>（如Q-learning）实现AI的自适应行为，通过模拟不同玩家的游戏风格，AI能够动态调整其策略，提升了AI的<strong>可预测性和挑战性</strong>。</li><li>在<strong>GitHub</strong>上开源项目代码，获得超过<strong>500</strong>颗星，并在多个游戏开发者社区进行技术分享，促进了行业交流。</li><li>项目成果在多个独立游戏项目中得到应用，有效缩短了AI开发周期<strong>30%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "游戏AI开发实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>《永劫无间》</strong>早期AI原型开发，负责部分NPC的<strong>寻路算法优化</strong>与<strong>技能释放逻辑</strong>实现，提升了NPC在复杂地形下的运动流畅度。</li><li>协助团队进行<strong>AI性能测试</strong>与<strong>Bug修复</strong>，通过压力测试发现并解决了<strong>10+</strong>个AI相关性能瓶颈。</li><li>学习并应用<strong>行为树编辑器</strong>，辅助设计师快速配置AI行为，提升了迭代效率。</li><li>独立完成<strong>小规模AI对抗系统</strong>的Demo开发，验证了特定AI算法的可行性。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-05",
+        "name": "C++高级程序设计",
+        "issuer": "Coursera (加州大学圣迭戈分校)",
+        "description": "系统学习了C++高级特性、模板、多线程和性能优化。"
+      },
+      {
+        "date": "2021-03",
+        "name": "机器学习工程师",
+        "issuer": "Udacity",
+        "description": "掌握机器学习核心算法，包括深度学习、强化学习等。"
+      }
+    ]
+  }
+}

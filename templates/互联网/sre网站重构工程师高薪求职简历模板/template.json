@@ -1,0 +1,135 @@
+{
+  "id": "2535",
+  "title": "SRE网站重构工程师高薪求职简历模板",
+  "description": "本模板专为SRE（网站可靠性工程师）及网站重构工程师设计，突出技术深度与项目经验。模板采用简洁专业的布局，强调技术栈、项目成果和解决问题的能力。适用于希望在互联网、科技行业寻求高级工程师职位的技术人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-sre-wangzhan-chonggou-gongchengshi-gaoxin-qiuzhi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出SRE核心能力：故障排查、系统优化、自动化运维",
+    "强调前端性能优化和用户体验提升成果",
+    "模块化设计，清晰展示项目经验与技术栈",
+    "专业排版，适配技术类岗位招聘标准",
+    "可自定义内容，灵活匹配个人独特优势"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师",
+    "后端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "网站重构工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2535.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "Redux",
+          "Vuex"
+        ],
+        "category": "前端框架"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Express",
+          "Webpack",
+          "CI/CD"
+        ],
+        "category": "后端与DevOps"
+      },
+      {
+        "items": [
+          "Prometheus",
+          "Grafana",
+          "ELK Stack",
+          "故障排查"
+        ],
+        "category": "SRE与监控"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Git",
+          "GitHub",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "版本控制与协作"
+      }
+    ],
+    "summary": "资深网站重构工程师，拥有<strong>5年</strong>以上前端开发与SRE经验，精通<strong>React</strong>、<strong>Vue</strong>等主流前端框架及<strong>Node.js</strong>后端服务开发。擅长性能优化、自动化部署与监控，具备全栈开发能力及解决复杂技术问题的能力。致力于通过技术创新提升用户体验和系统稳定性，实现业务目标，追求卓越的工程实践。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、人工智能</li><li>参与实验室科研项目，专注于分布式系统性能优化研究，发表<strong>1篇</strong>核心期刊论文</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "资深前端工程师/SRE",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，负责前端架构设计与重构，通过模块化和组件化策略，将页面加载速度提升<strong>20%</strong>，用户跳出率降低<strong>5%</strong>。</li><li>主导开发并维护高性能的<strong>React/Vue</strong>组件库，有效提升团队开发效率<strong>30%</strong>，并确保跨平台一致性。</li><li>负责线上系统稳定性与性能监控，构建完善的SRE监控体系（基于<strong>Prometheus</strong>、<strong>Grafana</strong>），及时发现并解决生产环境问题，将平均故障恢复时间（MTTR）缩短<strong>15%</strong>。</li><li>优化<strong>CI/CD</strong>流程，引入自动化测试和部署工具（<strong>Jenkins</strong>、<strong>GitLab CI</strong>），将发布周期从<strong>每日1次</strong>缩短至<strong>每日多次</strong>，部署成功率提升至<strong>99.5%</strong>。</li><li>参与后端<strong>Node.js</strong>微服务开发与维护，实现前后端数据交互优化，降低接口响应时间<strong>10%</strong>。</li><li>通过代码审查、技术分享等方式，指导团队成员提升前端开发与SRE技能，促进团队整体技术水平提升。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "前端开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与核心业务线的Web前端开发，基于<strong>Vue.js</strong>和<strong>Webpack</strong>构建多页面应用，并完成<strong>3个</strong>大型营销活动的页面开发与上线。</li><li>负责移动端H5页面适配与优化，通过响应式布局和懒加载策略，提升页面渲染速度<strong>15%</strong>，兼容性覆盖<strong>95%</strong>以上主流移动设备。</li><li>协同后端工程师完成API接口联调，确保数据传输的准确性和安全性。</li><li>参与组件库的维护与迭代，贡献<strong>10+</strong>通用组件，提高项目复用率。</li><li>通过持续学习和实践，熟练掌握前端性能优化技巧，如代码分割、图片优化、CDN加速等。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "分布式日志监控系统 (个人项目)",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>为解决微服务架构下日志分散、难以统一监控和分析的问题，独立设计并开发了一套分布式日志监控系统。</li><li><strong>个人角色：</strong>独立开发者，负责系统架构设计、前后端开发、部署与测试。</li><li><strong>技术栈：</strong>前端采用<strong>React</strong> + <strong>Ant Design</strong>构建可视化界面，后端使用<strong>Node.js</strong> + <strong>Express</strong>提供API服务，日志收集使用<strong>Fluentd</strong>，存储采用<strong>Elasticsearch</strong>，可视化工具使用<strong>Kibana</strong>。</li><li><strong>项目成果：</strong>实现了日志的实时收集、分析、查询与告警功能，支持多维度检索和图表展示。系统上线后，日志查询效率提升<strong>80%</strong>，故障排查时间缩短<strong>50%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "在线教育平台前端重构",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>负责公司旗下在线教育平台的前端架构升级与性能优化，以应对日益增长的用户量和复杂功能需求。</li><li><strong>个人角色：</strong>核心前端开发，负责技术选型、模块设计、关键功能开发及性能调优。</li><li><strong>技术栈：</strong>将原有jQuery项目重构为<strong>React + Redux</strong>架构，引入<strong>TypeScript</strong>提升代码健壮性，使用<strong>Webpack 5</strong>进行构建优化。</li><li><strong>项目成果：</strong>通过组件化、按需加载和SSR（服务器端渲染）策略，将首屏加载时间从<strong>5秒</strong>缩短至<strong>2秒</strong>，用户体验显著提升。新架构支持高并发访问，有效支撑了百万级用户同时在线学习的需求。</li></ul>",
+        "organization": "字节跳动 (内部项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS上设计分布式系统方面的专业知识"
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "336",
+  "title": "实习生简历模板：助你快速斩获名企Offer",
+  "description": "本实习生简历模板专为在校学生和应届毕业生设计，版面简洁大方，内容突出实践经历和学习能力。旨在帮助实习生清晰展现自身优势，快速吸引招聘官眼球，提高获得名企实习机会的成功率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-shixisheng-jianli-muban-zhu-ni-kuaisu-zhanhuo-mingqi-offer-preview.jpg",
+  "category": "通用",
+  "features": [
+    "侧重项目与实践经验展示",
+    "突出个人学习能力与潜力",
+    "简洁排版，信息一目了然",
+    "适用于多行业实习岗位",
+    "可快速编辑，高效制作"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "实习",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/336.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得，表彰学业优秀"
+      },
+      {
+        "date": "2021-10",
+        "title": "国家励志奖学金",
+        "issuer": "复旦大学",
+        "description": "表彰在校期间勤奋学习、成绩优异"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C++",
+          "Go"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Flask",
+          "Django",
+          "Gin"
+        ],
+        "category": "后端框架"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Vue.js"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "IntelliJ IDEA",
+          "PyCharm"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn"
+        ],
+        "category": "机器学习"
+      }
+    ],
+    "summary": "作为一名充满激情和求知欲的应届毕业生，我具备扎实的理论基础和实践能力。在项目和实习中，我积极主动，善于学习新知识，并能快速适应新环境。我期待在实习岗位上贡献我的才能，并通过实际工作进一步提升专业技能，为团队带来价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2025-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>高级数据结构</strong>、<strong>算法设计与分析</strong>、<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>软件工程</strong>等。</li><li>连续两年获得<strong>校级奖学金</strong>，GPA位列专业前<strong>5%</strong>。</li><li>积极参与<strong>学术研讨会</strong>和<strong>技术沙龙</strong>，拓展专业视野。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "复旦大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>Java开发</strong>、<strong>数据库系统</strong>、<strong>Web开发技术</strong>、<strong>人工智能导论</strong>等。</li><li>获得<strong>国家励志奖学金</strong>，并担任班级<strong>学习委员</strong>，积极组织学习活动。</li><li>参与多个<strong>校级科研项目</strong>，锻炼了团队协作和问题解决能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>参与<strong>微信小程序</strong>后端服务开发，使用<strong>Java Spring Boot</strong>框架，优化接口响应速度<strong>15%</strong>。</li><li>负责<strong>支付模块</strong>联调测试，确保交易流程顺畅，减少线上故障<strong>20%</strong>。</li><li>协助完成<strong>数据统计报表</strong>自动化，利用<strong>Python脚本</strong>提升数据处理效率<strong>30%</strong>。</li><li>参与<strong>Code Review</strong>，提交高质量代码，并提出有效优化建议<strong>10+条</strong>。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-12",
+        "startDate": "2023-09",
+        "description": "<ul><li>独立负责<strong>电影推荐系统</strong>的后端架构设计与开发，采用<strong>Python Flask</strong>框架。</li><li>利用<strong>协同过滤算法</strong>和<strong>SVD</strong>算法进行模型训练，推荐准确率提升<strong>10%</strong>。</li><li>处理<strong>20万+</strong>用户数据和<strong>5万+</strong>电影数据，优化数据存储和查询效率。</li><li>项目演示获得课程最高分，并被选为优秀项目在院系展示。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "project",
+        "title": "基于图像识别的垃圾分类系统",
+        "endDate": "2022-05",
+        "startDate": "2021-09",
+        "description": "<ul><li>主导设计并实现基于<strong>TensorFlow</strong>和<strong>Keras</strong>的<strong>卷积神经网络（CNN）模型</strong>，用于图像识别。</li><li>采集并标注<strong>2000+</strong>张垃圾图片数据集，模型识别准确率达到<strong>92%</strong>。</li><li>开发<strong>Android前端应用</strong>，集成<strong>实时图像识别功能</strong>，用户体验评分提升<strong>15%</strong>。</li><li>该项目获得校级优秀毕业设计称号。</li></ul>",
+        "organization": "复旦大学（毕业设计）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责学生会<strong>官方网站</strong>的维护与更新，确保平台稳定运行<strong>99.9%</strong>。</li><li>组织并指导<strong>5名</strong>部员完成<strong>3+</strong>次校园活动技术支持，包括<strong>线上投票系统</strong>、<strong>活动报名系统</strong>开发。</li><li>成功策划并举办<strong>“编程之夜”</strong>技术分享会，吸引<strong>100+</strong>名学生参与。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "软件设计师证书",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "国家级计算机技术与软件专业技术资格认证"
+      },
+      {
+        "date": "2020-12",
+        "name": "英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "CET-6，分数580"
+      }
+    ]
+  }
+}

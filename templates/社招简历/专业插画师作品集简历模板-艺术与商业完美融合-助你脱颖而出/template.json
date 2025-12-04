@@ -1,0 +1,139 @@
+{
+  "id": "819",
+  "title": "专业插画师作品集简历模板：艺术与商业完美融合，助你脱颖而出",
+  "description": "本插画师简历模板专为视觉艺术家、插画师及相关创意设计职位量身定制。模板注重作品集的视觉呈现，排版简洁大方，突出个人风格与项目经验。通过精心设计的布局，帮助插画师清晰展示创意能力、项目成果和专业技能，助力求职者在竞争激烈的创意行业中，有效吸引招聘官的目光，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-29-showcase-chahuashi-zuopinj-jianli-muban-preview.jpg",
+  "category": "设计师类",
+  "features": [
+    "作品集优先布局，突出视觉冲击力",
+    "艺术风格与商业项目平衡展示",
+    "可定制配色方案，彰显个性",
+    "技能与工具清晰罗列",
+    "项目经验案例化呈现"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "UI/UX设计师",
+    "设计师简历",
+    "广告传媒",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "插画师",
+  "experience": "不限",
+  "industry": "广告传媒",
+  "sourceUrl": "https://upcv.tech/jianlimoban/819.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "年度最佳童书插画奖",
+        "issuer": "中国儿童文学艺术基金会",
+        "description": "凭借《奇幻森林历险记》中的杰出插画表现获得此项荣誉。"
+      },
+      {
+        "date": "2019-07",
+        "title": "优秀毕业生",
+        "issuer": "中央美术学院",
+        "description": "因在校期间学习成绩优异及毕业作品突出而获此称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13888888888",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Procreate",
+          "Adobe Photoshop",
+          "Adobe Illustrator"
+        ],
+        "category": "插画软件"
+      },
+      {
+        "items": [
+          "数字插画",
+          "手绘插画",
+          "矢量插画",
+          "Q版插画",
+          "国潮风"
+        ],
+        "category": "插画风格"
+      },
+      {
+        "items": [
+          "色彩理论",
+          "构图学",
+          "视觉叙事",
+          "艺术史"
+        ],
+        "category": "设计理论"
+      },
+      {
+        "items": [
+          "角色设计",
+          "场景绘制",
+          "分镜绘制",
+          "IP形象设计"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "资深插画师，拥有<strong>5年</strong>以上插画设计与创作经验，擅长多种风格，包括数字插画、手绘插画和矢量插画。精通<strong>Procreate</strong>、<strong>Photoshop</strong>、<strong>Illustrator</strong>等主流设计软件。曾主导或参与多个商业项目，包括品牌推广、图书出版和游戏角色设计，作品多次获得行业认可。具备优秀的视觉叙事能力和跨团队协作能力，致力于通过创意插画提升品牌价值和用户体验。",
+    "education": [
+      {
+        "major": "插画艺术",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2019-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修插画艺术、视觉传达、艺术史等课程，系统学习了插画理论与实践技能。</li><li>荣获<strong>“优秀毕业生”</strong>称号，毕业作品<strong>《城市律动》</strong>入选学院年度作品展。</li><li>积极参与学院组织的艺术交流活动，拓展了国际视野和艺术创作思路。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级插画师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导并完成了<strong>10+</strong>个大型商业插画项目，包括品牌故事插画、产品包装插画和社交媒体推广插画，为客户带来了<strong>XX%</strong>的品牌曝光提升。</li><li>负责公司核心IP形象的视觉风格定义与系列插画创作，成功孵化<strong>3</strong>个新IP，推动销售额增长<strong>15%</strong>。</li><li>独立完成<strong>5+</strong>本儿童图书插画创作，其中<strong>《奇幻森林历险记》</strong>销量突破<strong>10万</strong>册，获得<strong>“年度最佳童书插画奖”</strong>。</li><li>指导并培养<strong>2名</strong>初级插画师，提升团队整体设计水平，确保项目按时高质量交付。</li><li>与市场、产品团队紧密协作，将插画艺术融入商业策略，有效提升<strong>用户转化率5%</strong>。</li></ul>",
+        "organization": "创意视界文化传媒有限公司"
+      },
+      {
+        "type": "work",
+        "title": "插画师",
+        "endDate": "2021-07",
+        "startDate": "2019-08",
+        "description": "<ul><li>参与<strong>20+</strong>个商业插画项目，包括广告插画、网站插画、活动主视觉设计，累计创作插画作品<strong>200+</strong>幅。</li><li>负责为<strong>5+</strong>个品牌设计专属IP吉祥物，通过生动形象的插画赋予品牌独特个性，提升品牌辨识度。</li><li>协助完成项目前期调研、概念草图绘制、色彩搭配及后期修饰，确保插画作品符合客户需求和市场趋势。</li><li>积极学习并掌握多种插画风格（如：扁平化、赛博朋克、国潮风），拓宽个人创作边界，满足多元化项目需求。</li><li>通过作品集展示和积极沟通，为工作室成功拓展<strong>3家</strong>新客户，增加营收<strong>10%</strong>。</li></ul>",
+        "organization": "艺创设计工作室"
+      },
+      {
+        "type": "project",
+        "title": "《城市脉搏》个人插画集创作",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立策划并完成了个人插画集<strong>《城市脉搏》</strong>的创作，共包含<strong>30幅</strong>原创插画作品。</li><li>主题聚焦于现代都市生活中的情感瞬间与人文景观，运用独特的色彩和构图展现城市活力。</li><li>从概念构思、草图绘制、细节刻画到最终呈现，全面实践了个人艺术风格的探索与表达。</li><li>作品集在社交媒体平台发布后，获得<strong>5000+</strong>次点赞和<strong>500+</strong>次分享，吸引了多家出版社关注。</li></ul>",
+        "organization": "独立项目"
+      },
+      {
+        "type": "project",
+        "title": "游戏角色概念设计项目",
+        "endDate": "2022-07",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心插画师，参与一款大型策略游戏的<strong>角色概念设计</strong>，为<strong>10+</strong>个主要角色绘制了初期概念图和精修图。</li><li>根据游戏世界观和剧情设定，设计了角色的服装、道具和表情，确保角色形象与游戏背景高度契合。</li><li>与游戏设计师、3D建模师紧密协作，确保插画概念图的可实施性，并根据反馈进行迭代优化。</li><li>设计的角色形象在游戏内测中获得用户高度评价，为游戏上线积累了良好口碑。</li></ul>",
+        "organization": "游戏公司合作项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Adobe认证平面设计师",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Adobe Photoshop、Illustrator、InDesign等设计软件。"
+      }
+    ]
+  }
+}

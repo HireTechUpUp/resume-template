@@ -1,0 +1,134 @@
+{
+  "id": "1431",
+  "title": "教育行业精英之选：教学主管专业简历模板（社招版）",
+  "description": "本教学主管简历模板专为教育行业资深人士设计，突出管理与教学双重能力。模板结构清晰，重点强调教学成果、团队管理经验及课程研发能力，助您在众多求职者中脱颖而出。适用于有3年以上教学或管理经验的教育专业人士，特别是寻求在教育机构、培训学校、在线教育平台等担任教学主管、教务主管等职位的求职者。模板简洁大气，专业度高，易于HR快速锁定核心优势。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-jiaoxue-zhuguan-zhuanye-jianli-moban-shezhao-preview.jpg",
+  "category": "教育管理类",
+  "features": [
+    "突出教学成果和数据量化",
+    "强化团队管理和领导力展现",
+    "优化课程研发与项目经验描述",
+    "专业排版，易于HR快速抓取重点",
+    "适配社招，强调过往成就"
+  ],
+  "tags": [
+    "教育行业",
+    "3-5年经验",
+    "教育学类",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "教学主管",
+  "experience": "3-5年经验, 5年以上经验",
+  "industry": "教育行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1431.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2015-06",
+        "title": "优秀毕业生",
+        "issuer": "华东师范大学",
+        "description": "表彰在学业和综合素质方面的卓越表现"
+      },
+      {
+        "date": "2014-09",
+        "title": "一等学业奖学金",
+        "issuer": "华东师范大学",
+        "description": "因学业成绩优异和综合表现突出获得"
+      },
+      {
+        "date": "2018-12",
+        "title": "优秀教师",
+        "issuer": "新东方教育科技集团",
+        "description": "表彰在教学业绩和学生满意度方面的突出贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "课程研发",
+          "教学质量评估",
+          "教师培训",
+          "团队建设"
+        ],
+        "category": "教学管理"
+      },
+      {
+        "items": [
+          "K12教育",
+          "数学教学",
+          "在线课程设计",
+          "教材编写"
+        ],
+        "category": "课程开发"
+      },
+      {
+        "items": [
+          "教学效果评估",
+          "学生学习数据分析",
+          "绩效管理",
+          "Excel"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "家长沟通",
+          "团队激励",
+          "问题解决"
+        ],
+        "category": "沟通协作"
+      }
+    ],
+    "summary": "资深教学主管，拥有<strong>8年</strong>以上教育培训行业经验，专注于课程研发、教学管理和团队建设。精通K12及成人教育体系，擅长通过数据驱动提升教学质量和学生满意度。成功带领团队实现教学目标，显著提升学员学习成果和续费率。致力于打造高效、创新的教学模式，培养卓越师资。",
+    "education": [
+      {
+        "major": "教育学",
+        "degree": "硕士",
+        "school": "华东师范大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修教育心理学、课程与教学论、教育管理等核心课程。</li><li>参与多项教育改革课题研究，发表<strong>1篇</strong>核心期刊论文。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li><li>在校期间积极参与社会实践，担任学生会干部，组织多场学术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "教学主管",
+        "endDate": "2024-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>K12数学</strong>学科的教学体系规划、课程研发与优化，确保教学内容与时俱进，符合新课标要求。</li><li>组建并管理<strong>15人</strong>的教学团队，通过定期培训、教学研讨和绩效考核，将团队整体教学质量提升<strong>20%</strong>。</li><li>引入<strong>翻转课堂和个性化学习</strong>模式，使学生学习兴趣和参与度提高<strong>30%</strong>，平均成绩提高<strong>10-15分</strong>。</li><li>独立设计并实施<strong>“卓越教师培养计划”</strong>，成功培养<strong>5名</strong>教学骨干，其中<strong>2名</strong>晋升为学科带头人。</li><li>通过教学质量监控和反馈机制，学员续费率稳定在<strong>85%</strong>以上，家长满意度达到<strong>95%</strong>。</li><li>应对在线教育转型挑战，主导开发线上教学资源和互动工具，保障线上教学效果与线下一致。</li></ul>",
+        "organization": "学而思培优（上海）"
+      },
+      {
+        "type": "work",
+        "title": "高级数学教师",
+        "endDate": "2019-06",
+        "startDate": "2015-07",
+        "description": "<ul><li>担任<strong>初高中数学</strong>核心课程主讲教师，累计授课时长超过<strong>4000小时</strong>，学生人数超过<strong>2000人次</strong>。</li><li>根据学生特点和学习进度，定制个性化教学方案，帮助<strong>80%</strong>以上学生在期末考试中取得显著进步。</li><li>参与<strong>教学资料编写和教研活动</strong>，贡献创新教学方法和解题技巧，被采纳并推广至其他校区。</li><li>积极与家长沟通，反馈学生学习情况，提供专业学习建议，建立良好的家校合作关系。</li><li>多次荣获<strong>“优秀教师”</strong>称号，所带班级学生平均成绩在同级别班级中名列前茅。</li></ul>",
+        "organization": "新东方教育科技集团（上海）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2015-08",
+        "name": "高级中学教师资格证",
+        "issuer": "教育部",
+        "description": "数学学科"
+      },
+      {
+        "date": "2014-05",
+        "name": "普通话水平测试一级乙等",
+        "issuer": "国家语言文字工作委员会",
+        "description": ""
+      }
+    ]
+  }
+}

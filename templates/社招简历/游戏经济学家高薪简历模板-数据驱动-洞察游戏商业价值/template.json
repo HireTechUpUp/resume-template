@@ -1,0 +1,157 @@
+{
+  "id": "1354",
+  "title": "游戏经济学家高薪简历模板：数据驱动，洞察游戏商业价值",
+  "description": "此模板专为游戏经济学家量身定制，强调数据分析能力、经济模型构建与游戏商业策略洞察。版面简洁专业，重点突出量化成果和项目经验，助力您在竞争激烈的游戏行业中脱颖而出，获得高薪职位。适用于有数据分析、经济学或相关背景，并对游戏行业充满热情的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-youxi-jingjixuejia-gaoxin-jianli-muban-preview.jpg",
+  "category": "行业类",
+  "features": [
+    "突出数据分析与建模能力",
+    "强调游戏商业价值洞察",
+    "量化项目成果展示模块",
+    "简洁专业的设计风格",
+    "适应不同经验级别"
+  ],
+  "tags": [
+    "经济学类",
+    "数据分析师",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏经济学家",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1354.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀贡献奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》经济系统优化项目中做出的卓越贡献"
+      },
+      {
+        "date": "2019-11",
+        "title": "网易游戏数据分析竞赛一等奖",
+        "issuer": "网易游戏",
+        "description": "在游戏用户行为预测与付费模型构建竞赛中荣获第一名"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "游戏经济系统设计",
+          "数值平衡",
+          "通货膨胀控制",
+          "市场供需分析",
+          "博弈论应用"
+        ],
+        "category": "经济模型与分析"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "R",
+          "数据可视化 (Tableau, Power BI)",
+          "A/B测试"
+        ],
+        "category": "数据分析与建模"
+      },
+      {
+        "items": [
+          "MMORPG",
+          "MOBA",
+          "卡牌游戏",
+          "用户行为分析",
+          "付费转化策略"
+        ],
+        "category": "游戏理解与策略"
+      },
+      {
+        "items": [
+          "跨部门协作",
+          "需求沟通",
+          "报告撰写",
+          "团队领导"
+        ],
+        "category": "沟通与协作"
+      },
+      {
+        "items": [
+          "Excel",
+          "Jira",
+          "Confluence",
+          "Git"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "资深游戏经济学家，在游戏经济系统设计与调优领域拥有<strong>5年</strong>以上经验，精通数据分析、模型构建与策略制定。具备深厚的游戏行业洞察力，擅长通过经济系统优化提升用户活跃度、付费转化率及长期留存。曾主导设计并优化多款千万级DAU游戏的经济系统，实现<strong>核心经济指标显著增长</strong>。致力于通过严谨的经济学原理和数据驱动方法，为游戏产品带来可持续的商业成功。",
+    "education": [
+      {
+        "major": "应用经济学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修计量经济学、微观经济学、宏观经济学、博弈论等课程，奠定扎实的经济学理论基础</li><li>参与<strong>《数字经济时代下的游戏产业发展研究》</strong>课题，负责数据收集与模型构建，深入分析游戏经济生态</li><li>荣获<strong>“优秀毕业生”</strong>称号</li></ul>"
+      },
+      {
+        "major": "数学与应用数学",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习高等数学、线性代数、概率论与数理统计等课程，培养严密的逻辑思维与数据分析能力</li><li>参与<strong>“大数据在金融市场中的应用”</strong>校级科研项目，负责数据清洗与初步建模</li><li>多次荣获<strong>“校级奖学金”</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏经济学家",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>《王者荣耀》</strong>核心经济系统的深度优化与版本迭代，主导设计新的货币体系和道具产出消耗循环，成功提升付费用户<strong>ARPU 12%</strong>，活跃用户<strong>次日留存率提升1.5%</strong></li><li>基于大规模用户行为数据，构建并维护复杂的游戏内经济模型，通过<strong>A/B测试</strong>验证调整方案，确保经济系统的健康与平衡，有效控制通货膨胀率在<strong>5%</strong>以内</li><li>与产品、研发团队紧密协作，将经济学理论应用于游戏设计，为新玩法和新系统提供经济可行性分析和风险评估，成功上线<strong>3个大型资料片</strong>，带动<strong>DAU增长10%</strong></li><li>定期撰写经济系统分析报告，识别潜在问题并提出解决方案，为管理层提供决策支持，成功规避<strong>2次</strong>潜在的经济系统崩溃风险</li><li>指导并培养初级经济学家，提升团队整体数据分析与模型构建能力，团队效率提升<strong>15%</strong></li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏经济分析师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>经济系统日常监控与数据分析，通过实时数据洞察，发现并解决了<strong>10+</strong>个经济漏洞和数值异常，保障了游戏内经济环境的稳定</li><li>协助高级经济学家进行游戏内商品定价、活动奖励设计及资源投放策略制定，参与执行了<strong>20+</strong>次线上活动，平均提升活动参与度<strong>8%</strong></li><li>利用SQL、Python进行大量数据提取、清洗与分析，构建用户消费行为画像，为精准营销提供数据支持，促使<strong>付费转化率提升3%</strong></li><li>负责竞品游戏经济系统研究，定期产出竞品分析报告，为产品迭代提供市场参考，辅助团队迭代<strong>5个</strong>重要版本功能</li><li>与运营团队紧密合作，共同制定并优化用户激励体系和反作弊机制，有效降低外挂对经济系统的冲击<strong>20%</strong></li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研游戏经济模型设计与模拟",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现一款<strong>MMORPG游戏</strong>的完整经济模型，包括货币、道具、装备、交易系统，旨在模拟真实经济环境下的用户行为与经济波动</li><li>使用<strong>Python</strong>结合<strong>蒙特卡洛模拟</strong>方法，对设计的经济系统进行压力测试和稳定性分析，模拟超过<strong>100万次</strong>交易行为，验证模型健壮性</li><li>构建可视化面板，实时展示游戏内通货膨胀率、货币流通速度、道具价格曲线等核心经济指标，并根据模拟结果进行参数调优，确保系统平衡性达到<strong>90%以上</strong>的预期水平</li><li>撰写详细设计文档，阐述经济模型的核心原理、参数设定及潜在风险预警机制，为未来游戏开发提供理论基础</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "高级数据分析师 (CDA)",
+        "issuer": "中国商业统计学会",
+        "description": "证明具备高级数据分析与建模能力"
+      },
+      {
+        "date": "2019-06",
+        "name": "Python数据科学认证",
+        "issuer": "Coursera",
+        "description": "完成Python数据科学核心课程学习"
+      }
+    ]
+  }
+}

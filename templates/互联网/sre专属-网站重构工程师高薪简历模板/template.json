@@ -1,0 +1,159 @@
+{
+  "id": "2325",
+  "title": "SRE专属：网站重构工程师高薪简历模板",
+  "description": "专为网站重构工程师（SRE方向）量身定制的专业简历模板。本模板突出SRE在网站稳定性、性能优化和自动化运维方面的核心能力，采用简洁高效的设计，帮助候选人精准展现技术实力和项目经验，快速吸引招聘官眼球，助力您获得心仪的SRE高薪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-wangzhan-zhonggou-gongchengshi-sre-gaoxin-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "SRE核心技能突出展示区",
+    "项目经验量化成果强调",
+    "自动化运维与性能优化专栏",
+    "简洁专业的设计风格",
+    "快速排版，高效制作"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "网站重构工程师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2325.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "基于在学术研究和综合表现方面的卓越成就"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间的杰出学业表现和综合素质"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript (ES6+)",
+          "TypeScript",
+          "React",
+          "Vue.js",
+          "Webpack",
+          "Vite"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "前端性能优化",
+          "监控报警 (Prometheus, Grafana, Sentry)",
+          "CI/CD",
+          "CDN",
+          "Nginx",
+          "Docker"
+        ],
+        "category": "SRE/运维"
+      },
+      {
+        "items": [
+          "Python",
+          "Node.js",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Git",
+          "Jira",
+          "Confluence",
+          "VS Code",
+          "Figma"
+        ],
+        "category": "工具/平台"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "SCRUM",
+          "需求分析",
+          "团队协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深网站重构工程师，专注于前端性能优化与系统稳定性。精通HTML、CSS、JavaScript等前端技术栈，熟练运用React、Vue等主流框架，具备丰富的SRE实践经验。擅长构建高可用、高性能的Web应用，通过持续优化提升用户体验和系统效率。致力于将前沿技术应用于实际业务，以数据驱动实现产品价值最大化。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、软件工程、人工智能</li><li>参与多项校级科研项目，在分布式系统性能优化方向取得突破，发表<strong>SCI论文1篇</strong></li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：面向对象程序设计、数据库原理、Web开发技术、软件测试、离散数学</li><li>担任班级学习委员，协助老师组织多场技术讲座与实践活动</li><li>获得<strong>“校级三好学生”</strong>荣誉称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级网站重构工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>作为核心成员，深度参与<strong>亿级日活</strong>核心产品的<strong>前端架构设计与重构</strong>，引入微前端架构，提升<strong>开发效率30%</strong>，降低<strong>发布风险20%</strong>。</li><li>主导前端性能优化项目，通过<strong>代码分割</strong>、<strong>图片懒加载</strong>、<strong>关键路径CSS优化</strong>等技术，将页面首屏加载时间从<strong>3.5s缩短至1.2s</strong>，提升<strong>用户留存率5%</strong>。</li><li>负责构建高可用前端监控报警体系，覆盖<strong>JS错误率</strong>、<strong>API请求成功率</strong>、<strong>页面加载性能</strong>等关键指标，异常发现率提升<strong>90%</strong>，平均故障恢复时间（MTTR）缩短<strong>50%</strong>。</li><li>与后端SRE团队紧密协作，优化前端资源CDN配置及缓存策略，使静态资源访问成功率达<strong>99.99%</strong>。</li><li>推动前端工程化建设，搭建<strong>CI/CD流程</strong>，集成自动化测试与代码扫描，将每次发布的<strong>人工干预成本降低60%</strong>。</li><li>参与团队技术分享与知识沉淀，编写<strong>技术规范文档10余篇</strong>，帮助新成员快速融入项目。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能招聘平台前端SRE实践",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li>针对个人开发的智能招聘平台，设计并实施了一套完整的前端SRE方案，旨在提升系统可靠性和可维护性。</li><li>引入<strong>Webpack Bundle Analyzer</strong>进行打包分析，优化资源加载策略，将首页<strong>加载时间缩短30%</strong>。</li><li>集成<strong>Sentry</strong>进行错误监控，捕获并分析线上JS错误，平均<strong>每周解决3-5个关键Bug</strong>，提升用户体验。</li><li>利用<strong>Lighthouse</strong>持续监测页面性能，并根据报告进行迭代优化，确保性能指标维持在<strong>90分以上</strong>。</li><li>搭建<strong>Grafana+Prometheus</strong>可视化监控面板，实时展示前端性能指标，如FCP、LCP、TTI等，实现对系统运行状况的<strong>全面掌控</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "分布式文件存储系统前端模块",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>作为主要开发者，负责分布式文件存储系统Web管理界面的设计与实现，采用<strong>React + Ant Design</strong>技术栈。</li><li>设计并实现了文件上传、下载、权限管理、存储状态可视化等核心功能模块，确保界面操作的直观性和用户友好性。</li><li>优化前端与后端API的交互逻辑，采用<strong>异步请求和数据缓存</strong>机制，减少用户等待时间<strong>约25%</strong>。</li><li>通过单元测试和集成测试，确保代码质量和功能稳定性，测试覆盖率达到<strong>90%以上</strong>。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "证明在AWS上设计和部署可扩展、高可用、容错、经济高效的分布式系统的能力"
+      },
+      {
+        "date": "2023-01",
+        "name": "PMP (项目管理专业人士认证)",
+        "issuer": "Project Management Institute (PMI)",
+        "description": "证明在项目管理领域的专业知识和技能"
+      }
+    ]
+  }
+}

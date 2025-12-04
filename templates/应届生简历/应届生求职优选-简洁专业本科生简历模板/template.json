@@ -1,0 +1,141 @@
+{
+  "id": "312",
+  "title": "应届生求职优选：简洁专业本科生简历模板",
+  "description": "本模板专为本科应届毕业生设计，版面简洁大方，内容结构清晰，突出教育背景、项目经验和实习经历，帮助应届生快速构建专业形象，提升求职竞争力。适用于首次求职、校招及实习申请。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-ben-ke-ying-jie-sheng-jian-li-mo-ban-you-xuan-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "突出教育背景和学术成就",
+    "预留充足空间展示项目和实践经验",
+    "简洁明了的排版，易于HR快速浏览",
+    "支持个性化内容定制",
+    "提供专业措辞建议"
+  ],
+  "tags": [
+    "应届生简历",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "本科应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/312.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得此荣誉，表彰在学业和综合表现上的突出成就。"
+      },
+      {
+        "date": "2022-05",
+        "title": "“挑战杯”大学生课外学术科技作品竞赛三等奖",
+        "issuer": "北京市教育委员会",
+        "description": "凭借“基于深度学习的智能推荐系统”项目获得此奖项。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "category": "数据分析与机器学习"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "SQL"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Linux",
+          "Git",
+          "Docker"
+        ],
+        "category": "操作系统与工具"
+      },
+      {
+        "items": [
+          "数据结构",
+          "算法设计",
+          "面向对象编程"
+        ],
+        "category": "软件开发"
+      }
+    ],
+    "summary": "作为一名积极进取、学习能力强的应届本科毕业生，我渴望在充满活力的团队中贡献所学。我熟练掌握Python、Java等编程语言，具备扎实的计算机科学基础和数据分析能力。在校期间，我积极参与多个项目和社团活动，展现出卓越的问题解决能力、团队协作精神和创新思维。我致力于将理论知识应用于实际，并通过不断学习和实践，为公司的发展创造价值，期待在贵公司开启职业生涯新篇章。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>等。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA位列专业前<strong>10%</strong>。</li><li>积极参与学术研讨，完成多项课程设计项目，培养了扎实的理论基础和实践能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景</strong>：针对现有推荐系统冷启动问题和用户兴趣漂移问题，设计并实现一个基于深度学习的智能推荐系统。</li><li><strong>个人角色</strong>：核心开发成员，负责<strong>数据预处理</strong>、<strong>模型构建</strong>与<strong>算法优化</strong>。</li><li><strong>技术栈</strong>：使用<strong>Python</strong>、<strong>TensorFlow</strong>/<strong>PyTorch</strong>构建推荐模型，利用<strong>协同过滤</strong>与<strong>矩阵分解</strong>算法。</li><li><strong>核心贡献与成果</strong>：<ul><li>通过引入用户行为序列和物品属性特征，将推荐准确率（<strong>Precision@K</strong>）提升了<strong>12%</strong>。</li><li>优化了模型训练流程，使模型收敛速度加快了<strong>15%</strong>，降低了计算资源消耗。</li><li>完成了系统的模块化设计与实现，并撰写了详细的技术文档，为后续的迭代优化奠定了基础。</li></ul></li></ul>",
+        "organization": "北京大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2023-09",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>职责定位</strong>：负责科协技术部日常运营及技术支持，组织并策划多场技术交流活动。</li><li><strong>核心贡献与成果</strong>：<ul><li>成功组织并举办了<strong>8场</strong>技术分享会，涵盖人工智能、前端开发等热门领域，累计吸引<strong>500余名</strong>同学参与。</li><li>主导开发科协内部活动管理系统，提升了活动报名与信息发布的效率，减少了<strong>20%</strong>的人力成本。</li><li>负责新成员的技术培训，指导<strong>20余名</strong>同学掌握基础编程技能，提升了团队整体技术水平。</li></ul></li></ul>",
+        "organization": "北京大学学生科协"
+      },
+      {
+        "type": "extracurricular",
+        "title": "数据分析志愿者",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li><strong>职责与贡献</strong>：参与公益项目数据收集与分析，协助团队更好地理解受益群体需求。</li><li>利用<strong>Excel</strong>和<strong>Python</strong>对问卷数据进行清洗、整理和可视化，生成<strong>5份</strong>数据分析报告。</li><li>通过数据洞察，为组织优化服务策略提供了关键支持，间接帮助提升了<strong>10%</strong>的满意度。</li></ul>",
+        "organization": "某公益组织"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级（Python）",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握Python语言的编程能力。"
+      },
+      {
+        "date": "2022-06",
+        "name": "英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "具备良好的英语听说读写能力。"
+      }
+    ]
+  }
+}

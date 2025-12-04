@@ -1,0 +1,129 @@
+{
+  "id": "934",
+  "title": "AI训练师/数据标注项目经理：AIGC时代智能数据管理专家简历模板",
+  "description": "本简历模板专为AI训练师和数据标注项目经理量身定制，强调在AIGC（人工智能生成内容）时代下，您在智能数据管理、模型优化及团队协作方面的核心竞争力。模板设计简洁专业，重点突出项目经验、技术栈以及对AI伦理和数据质量的理解，助您在快速发展的AI领域脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-ai-xunlian-shi-shuju-biaozhu-xiangmu-jingli-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI项目经验与成果",
+    "强调数据标注与质量管理能力",
+    "展现跨职能团队协作与项目管理技能",
+    "适配AIGC领域最新趋势",
+    "简洁专业，易于HR快速筛选"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC创作者",
+    "AI助手开发",
+    "数据分析师",
+    "项目经理"
+  ],
+  "primaryTag": "数据分析师",
+  "position": "AI训练师 / 数据标注项目经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/934.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "表彰在数据标注项目管理中取得的卓越成就和对团队的贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "技术创新奖",
+        "issuer": "百度",
+        "description": "因在文本数据预处理自动化方面的创新贡献而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "youremail@example.com",
+      "phone": "+86 138-xxxx-xxxx",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "敏捷项目管理",
+          "团队协作",
+          "流程优化",
+          "质量控制"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "数据标注",
+          "数据清洗",
+          "数据质检",
+          "标注规范制定"
+        ],
+        "category": "AI数据处理"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Jupyter",
+          "Excel"
+        ],
+        "category": "编程与工具"
+      },
+      {
+        "items": [
+          "LLM",
+          "NLP",
+          "CV",
+          "机器学习"
+        ],
+        "category": "AI领域知识"
+      }
+    ],
+    "summary": "资深AI训练师与数据标注项目经理，具备逾5年AI数据生命周期管理经验。精通大模型数据标注、数据清洗及质量控制，擅长构建高效标注流程与团队管理。在多个大型AI项目中，通过优化数据策略，显著提升模型性能和项目交付效率，致力于为AI产品提供高质量数据支撑。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修人工智能、机器学习、数据结构与算法等核心课程。</li><li>参与多项国家级科研项目，在数据预处理与特征工程方面积累了丰富经验。</li><li><strong>优秀毕业生</strong>，获得<strong>国家奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "数据标注项目经理",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导并管理<strong>多个大型AI数据标注项目</strong>，包括<strong>LLM语料标注</strong>、<strong>图像识别</strong>和<strong>语音识别数据</strong>，项目总规模超<strong>1000万条</strong>数据，确保数据按时按质交付。</li><li>设计并优化数据标注流程，引入<strong>自动化质检工具</strong>和<strong>多轮交叉审核机制</strong>，将数据合格率从<strong>90%提升至99.5%</strong>，显著降低返工率。</li><li>负责<strong>20人</strong>数据标注团队的日常管理、培训与绩效考核，建立完善的培训体系，使团队效率平均提升<strong>25%</strong>。</li><li>与AI算法工程师、产品经理紧密协作，将算法需求转化为清晰的标注规范，有效支持了<strong>3个核心AI模型</strong>的迭代优化，其中一个模型在上线后准确率提升了<strong>3%</strong>。</li><li>引入并实施<strong>数据安全与隐私保护措施</strong>，确保标注过程符合合规要求，零安全事故。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI训练师 / 数据分析师",
+        "endDate": "2021-07",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责<strong>自然语言处理（NLP）</strong>模型的数据清洗、标注与预处理工作，累计处理<strong>500万+条</strong>文本数据，为模型训练提供高质量输入。</li><li>参与构建和维护<strong>图像识别</strong>数据集，进行图像分类、目标检测等任务的标注，通过精细化标注，使模型在特定场景下的识别准确率提升了<strong>2%</strong>。</li><li>利用<strong>Python</strong>、<strong>SQL</strong>等工具进行数据分析，识别数据质量问题和标注偏差，并提供改进建议，有效减少了<strong>15%</strong>的标注错误。</li><li>编写详细的数据标注规范和操作手册，并对新入职标注员进行培训，确保标注一致性。</li><li>协助算法工程师进行模型效果评估与调优，提供数据层面的支持和反馈，优化模型在特定数据集上的表现。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升项目规划、执行、监控和收尾能力。"
+      },
+      {
+        "date": "2018-11",
+        "name": "机器学习工程师认证",
+        "issuer": "Google",
+        "description": "证明在机器学习理论、算法和应���方面的专业知识。"
+      }
+    ]
+  }
+}

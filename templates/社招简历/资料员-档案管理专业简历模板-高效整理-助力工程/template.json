@@ -1,0 +1,136 @@
+{
+  "id": "450",
+  "title": "资料员/档案管理专业简历模板：高效整理，助力工程",
+  "description": "本资料员/档案管理专业简历模板专为建筑、工程或各类企事业单位的资料员和档案管理人员设计。模板结构清晰，重点突出工作职责、文档管理能力、数据录入效率及项目支持经验。帮助您高效展示在资料收集、分类、归档、维护和信息检索方面的专业技能，提升简历通过率，助力您在土木、建筑、房地产等行业中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-ziliaoyuan-dangan-guanli-zhuanye-jianli-muban-preview.jpg",
+  "category": "职能类",
+  "features": [
+    "结构化展示资料管理流程",
+    "突出项目资料支持经验",
+    "强调数据准确性和效率",
+    "可定制化技能与工具列表",
+    "适配不同经验层级"
+  ],
+  "tags": [
+    "房地产",
+    "1-3年经验",
+    "3-5年经验",
+    "运营专员",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "资料员",
+  "experience": "不限",
+  "industry": "建筑/房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/450.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "优秀毕业生",
+        "issuer": "同济大学",
+        "description": "表彰在学业表现、社会实践及综合素质方面的突出贡献。"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励学业成绩优异且综合表现突出的大学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "资料收集与整理",
+          "档案归档",
+          "竣工资料编制",
+          "资料台账管理"
+        ],
+        "category": "工程资料管理"
+      },
+      {
+        "items": [
+          "Microsoft Office (Word/Excel/PowerPoint)",
+          "WPS Office",
+          "Visio"
+        ],
+        "category": "办公软件"
+      },
+      {
+        "items": [
+          "广联达",
+          "筑龙网",
+          "AutoCAD",
+          "BIM"
+        ],
+        "category": "工程软件"
+      },
+      {
+        "items": [
+          "建筑施工规范",
+          "档案管理规范",
+          "质量管理",
+          "安全管理"
+        ],
+        "category": "专业知识"
+      }
+    ],
+    "summary": "凭借扎实的档案管理知识和丰富的工程项目资料管理经验，熟悉各类工程资料的收集、整理、归档流程。熟练运用Office办公软件及相关工程管理系统，具备高度的责任心和严谨细致的工作态度。致力于通过高效的资料管理，为项目顺利推进提供<strong>XX%</strong>的支撑，确保信息流的顺畅与可追溯性。",
+    "education": [
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "同济大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：工程力学、结构设计原理、建筑材料、工程项目管理等核心课程，成绩优异。</li><li>参与“<strong>混凝土结构抗震性能研究</strong>”项目，负责实验数据收集与整理，提升数据分析能力。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“国家励志奖学金”</strong>，展现出色的学习能力和综合素质。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "资料员",
+        "endDate": "2024-05",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>XX</strong>个大型建筑工程项目的全周期资料管理工作，包括施工图纸、技术交底、施工日志、质量验收记录、安全检查记录等各类工程文件，确保资料的<strong>完整性</strong>和<strong>准确性</strong>。</li><li>建立并优化项目资料管理台账及索引系统，将资料查找效率提升了<strong>15%</strong>，有效支持现场施工进度。</li><li>独立完成<strong>XX</strong>份工程竣工资料的编制与归档，符合国家及行业标准，顺利通过档案验收。</li><li>利用<strong>广联达</strong>、<strong>筑龙网</strong>等专业软件进行资料管理与信息共享，实现资料流转的<strong>无纸化</strong>与<strong>高效化</strong>。</li><li>协助项目经理和技术负责人进行资料审核与报批，确保资料报送的及时性与合规性，累计完成<strong>XX</strong>次重要资料报审。</li><li>参与项目例会，及时了解项目进展和资料需求，提供及时的资料支持，保障项目顺利推进，避免了<strong>XX</strong>次因资料问题导致的延误。</li></ul>",
+        "organization": "中建八局"
+      },
+      {
+        "type": "project",
+        "title": "智慧工地BIM资料管理系统优化",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统资料管理效率低下、信息孤岛问题，公司计划优化现有BIM资料管理系统。</li><li><strong>个人角色：</strong>核心资料管理组成员，负责系统需求分析与资料规范化建议。</li><li><strong>项目执行：</strong><ul><li>参与<strong>BIM</strong>模型与施工资料的关联性分析，提出<strong>XX</strong>项优化建议，提升资料与实体工程的对应准确性。</li><li>协助开发团队进行系统功能测试与验收，确保新功能符合实际资料管理需求。</li><li>组织并实施系统操作培训，培训项目部<strong>XX</strong>名资料员，提升其系统使用效率。</li></ul></li><li><strong>项目成果：</strong><ul><li>系统上线后，资料查询与调阅时间平均缩短<strong>30%</strong>。</li><li>资料错误率降低<strong>XX%</strong>，显著提升资料管理质量。</li><li>荣获公司<strong>“技术创新奖”</strong>，为公司数字化转型贡献力量。</li></ul></li></ul>",
+        "organization": "中建八局（内部项目）"
+      },
+      {
+        "type": "internship",
+        "title": "工程助理实习生",
+        "endDate": "2021-09",
+        "startDate": "2021-07",
+        "description": "<ul><li>协助项目部进行工程资料的初步整理与分类，熟悉施工现场资料的生成与流转。</li><li>参与现场巡检，记录施工日志与进度，协助工程师进行数据录入。</li><li>学习并应用<strong>AutoCAD</strong>进行图纸的简单修改与审阅，提升图纸理解能力。</li><li>协助采购部门进行材料清单核对，确保物料与图纸的一致性。</li></ul>",
+        "organization": "上海建工集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "BIM工程师（初级）",
+        "issuer": "中国建筑业协会",
+        "description": "掌握BIM技术基础知识及应用，提升数字化资料管理能力。"
+      },
+      {
+        "date": "2022-09",
+        "name": "档案管理师（初级）",
+        "issuer": "人力资源和社会保障部",
+        "description": "系统学习档案管理理论与实践，提升专业素养。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "3311",
+  "title": "精工匠造：车身工程师专属简历模板，助你驰骋职场",
+  "description": "本简历模板专为车身工程师量身定制，深度结合汽车制造行业特点，突出专业技能与项目经验。模板版式简洁大气，内容结构清晰，旨在帮助车身工程师高效展示其在车身设计、结构优化、材料应用、生产工艺及质量控制等方面的核心竞争力，助力求职者在竞争激烈的汽车行业中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-che-shen-gong-cheng-shi-zhuanshu-jianli-muban-preview.jpg",
+  "category": "工学类",
+  "features": [
+    "专业模块：针对车身设计、CAE分析、材料选型等核心技能优化排版",
+    "项目经验突出：专设项目成果展示区，量化工作成就",
+    "行业词汇适配：融入汽车制造及车身工程专业术语，提升专业度",
+    "简洁高效：清晰结构与视觉设计，确保简历内容一目了然",
+    "可定制化：灵活调整版式与内容，适应不同企业需求"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "车身工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3311.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "上汽大众汽车有限公司",
+        "description": "表彰在车身轻量化项目中的突出贡献"
+      },
+      {
+        "date": "2019-06",
+        "title": "技术创新奖",
+        "issuer": "长城汽车股份有限公司",
+        "description": "表彰在车身结构拓扑优化方面的创新应用"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 13812345678",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "白车身(BIW)设计",
+          "车身结构优化",
+          "轻量化设计",
+          "碰撞安全",
+          "NVH性能"
+        ],
+        "category": "车身工程"
+      },
+      {
+        "items": [
+          "Abaqus",
+          "HyperWorks",
+          "Ls-Dyna",
+          "有限元分析",
+          "拓扑优化"
+        ],
+        "category": "CAE分析"
+      },
+      {
+        "items": [
+          "CATIA",
+          "UG NX",
+          "AutoCAD",
+          "MATLAB",
+          "Python"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "产品开发流程",
+          "供应商管理",
+          "跨部门协作",
+          "风险评估"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "高强度钢",
+          "铝合金",
+          "复合材料",
+          "冲压",
+          "焊接",
+          "涂装"
+        ],
+        "category": "材料与制造"
+      }
+    ],
+    "summary": "资深车身工程专家，在汽车车身设计、结构优化、CAE分析及轻量化技术领域拥有超过8年的丰富经验。精通车身开发全流程，擅长解决复杂工程问题，致力于通过创新技术提升产品性能和市场竞争力。具备卓越的团队协作和项目管理能力，成功主导并交付多个高价值车身项目。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：汽车构造、车身设计、CAE技术、材料力学、有限元分析</li><li>参与国家级科研项目“高性能轻量化车身结构设计与优化”</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>一等奖学金</strong></li></ul>"
+      },
+      {
+        "major": "车辆工程",
+        "degree": "本科",
+        "school": "吉林大学",
+        "endDate": "2012-06",
+        "startDate": "2008-09",
+        "description": "<ul><li>主修课程：汽车理论、机械设计、工程热力学、电工电子技术</li><li>参与校级“智能车身系统”创新项目，负责结构设计与仿真</li><li>荣获<strong>“三好学生”</strong>称号，并多次获得<strong>校级奖学金</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级车身工程师",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责全新电动汽车平台车身结构设计与开发，主导<strong>白车身</strong>（BIW）的造型可行性分析、结构方案评审及性能目标分解。成功将车身扭转刚度提升<strong>25%</strong>，弯曲刚度提升<strong>18%</strong>，并通过CAE分析验证设计，有效支撑项目按期推进。</li><li>牵头低成本<strong>轻量化</strong>材料应用研究，引入高强度钢和铝合金混合结构，实现单车减重<strong>20kg</strong>，在保证碰撞安全性的前提下，优化了续航里程，为公司节约材料成本约<strong>300万元/年</strong>。</li><li>主导多轮<strong>CAE仿真分析</strong>（包括碰撞、NVH、疲劳、强度），识别并解决设计缺陷<strong>120余项</strong>，确保产品符合法规要求及企业标准，将产品开发周期缩短<strong>15%</strong>。</li><li>与供应商紧密合作，推动车身制造工艺改进，优化冲压、焊接、涂装等生产流程，将生产良品率提升<strong>5%</strong>，降低废品率。</li><li>负责团队内部技术培训与知识分享，指导初级工程师完成设计任务，提升团队整体技术水平。</li></ul>",
+        "organization": "上汽大众汽车有限公司"
+      },
+      {
+        "type": "work",
+        "title": "车身设计工程师",
+        "endDate": "2020-02",
+        "startDate": "2015-07",
+        "description": "<ul><li>参与多个SUV及轿车项目车身开发，负责局部结构设计、有限元建模与分析，确保设计满足强度、刚度、碰撞等性能要求。</li><li>完成车身部件<strong>拓扑优化</strong>及尺寸优化，在不增加成本的前提下，实现关键结构件减重<strong>8%</strong>，有效降低了整车重量。</li><li>协助完成车身模具设计及制造工艺评审，参与试生产阶段的问题诊断与解决方案制定，解决生产线技术问题<strong>50余项</strong>。</li><li>积极参与新材料、新工艺的预研工作，为后续项目储备技术方案，完成<strong>3项</strong>技术报告和<strong>1项</strong>专利申请。</li></ul>",
+        "organization": "长城汽车股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2017-09",
+        "name": "高级CAE工程师认证",
+        "issuer": "中国汽车工程学会",
+        "description": "证明在有限元分析领域的专业能力"
+      },
+      {
+        "date": "2021-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "证明在项目管理知识体系方面的专业性"
+      }
+    ]
+  }
+}

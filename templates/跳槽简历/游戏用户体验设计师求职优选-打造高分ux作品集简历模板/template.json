@@ -1,0 +1,164 @@
+{
+  "id": "1175",
+  "title": "游戏用户体验设计师求职优选：打造高分UX作品集简历模板",
+  "description": "本简历模板专为游戏用户体验设计师量身定制，突出UX/UI设计能力、用户研究方法和游戏行业项目经验。模板结构清晰，强调作品集展示，助您在众多求职者中脱颖而出，直击心仪游戏大厂。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-youxi-yonghu-tiyan-shejishi-ux-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "作品集重点展示区域",
+    "突出用户研究与设计流程",
+    "适配游戏行业审美风格",
+    "强调数据驱动的UX决策",
+    "简洁专业，易于阅读"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "游戏用户体验设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1175.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯互娱星光奖",
+        "issuer": "腾讯互娱",
+        "description": "表彰在《王者荣耀》用户体验优化项目中的卓越贡献"
+      },
+      {
+        "date": "2020-01",
+        "title": "网易游戏年度优秀设计师",
+        "issuer": "网易游戏",
+        "description": "嘉奖在《阴阳师》新玩法体验设计中的创新表现"
+      },
+      {
+        "date": "2014-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "本科期间学习成绩优异，综合素质突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户研究",
+          "交互设计",
+          "UI设计",
+          "可用性测试",
+          "信息架构",
+          "用户旅程图"
+        ],
+        "category": "用户体验设计"
+      },
+      {
+        "items": [
+          "核心玩法设计",
+          "系统设计",
+          "游戏心理学",
+          "数值平衡",
+          "关卡设计"
+        ],
+        "category": "游戏设计"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Unity UGUI",
+          "Photoshop",
+          "Illustrator"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户行为分析",
+          "A/B测试",
+          "数据可视化",
+          "SQL"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨团队协作",
+          "需求管理",
+          "版本规划"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深游戏用户体验设计师，拥有<strong>5年</strong>以上游戏行业经验，专注于<strong>游戏系统设计</strong>、<strong>用户行为分析</strong>与<strong>体验优化</strong>。擅长将玩家需求转化为创新设计方案，通过<strong>数据驱动</strong>和<strong>用户研究</strong>提升产品���心指标。主导多款<strong>千万级用户</strong>游戏的用户体验设计，实现显著的用户满意度和留存率提升。致力于打造沉浸式、高黏性的游戏体验。",
+    "education": [
+      {
+        "major": "人机交互",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>用户体验设计</strong>、<strong>认知心理学</strong>、<strong>游戏设计原理</strong>、<strong>数据可视化</strong>、<strong>可用性测试</strong></li><li>参与“<strong>沉浸式VR游戏交互系统研究</strong>”科研项目，负责用户研究与原型设计</li><li><strong>优秀毕业生</strong>，硕士论文获评优秀</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>软件工程</strong>、<strong>计算机图形学</strong></li><li>荣获<strong>国家奖学金</strong>、<strong>校级优秀学生</strong>称号</li><li>参与“<strong>基于AI的智能游戏NPC行为设计</strong>”项目，负责AI逻辑实现</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级用户体验设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导<strong>MOBA手游《王者荣耀》</strong>核心系统用户体验迭代，包括局内UI、英雄技能表现、新手引导等，通过迭代将<strong>用户满意度提升8%</strong>，<strong>新用户留存率提升5%</strong></li><li>负责<strong>MMORPG手游《天涯明月刀》</strong>社交系统、经济系统、PVE玩法的体验优化，通过<strong>A/B测试</strong>验证设计方案，实现<strong>用户活跃度增长12%</strong></li><li>深入研究玩家行为数据，利用<strong>用户画像</strong>和<strong>行为路径分析</strong>，发现痛点并提出解决方案，成功解决<strong>30+</strong>关键用户体验问题</li><li>与产品、研发、美术团队紧密协作，确保设计方案的落地与实现，参与<strong>3款</strong>新游从概念到上线的全链路体验设计</li><li>建立并优化团队内部<strong>用户体验设计规范与流程</strong>，提升设计效率<strong>15%</strong></li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "用户体验设计师",
+        "endDate": "2021-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>二次元回合制手游《阴阳师》</strong>新式神、新活动、新玩法模块的用户体验设计，通过迭代优化，提升<strong>付费转化率6%</strong></li><li>负责<strong>武侠MMORPG《逆水寒》</strong>PC端游戏内UI、交互逻辑优化，针对用户反馈进行快速迭代，<strong>用户流失率降低7%</strong></li><li>独立完成<strong>用户访谈</strong>、<strong>可用性测试</strong>、<strong>问卷调研</strong>等多种用户研究方法，收集并分析用户需求与反馈，撰写<strong>20+</strong>份用户研究报告</li><li>绘制<strong>用户旅程图</strong>、<strong>信息架构图</strong>、<strong>线框图</strong>及<strong>高保真原型</strong>，清晰传达设计理念与方案</li><li>协同跨职能团队，参与游戏版本迭代<strong>10+</strong>次，确保设计方案在技术可行性和美术表现上的平衡</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研独立游戏《星际探险家》用户体验设计",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景</strong>：一款基于Unity引擎开发的科幻题材Rogue-lite独立游戏，旨在探索创新的随机生成与成长体验。</li><li><strong>个人角色</strong>：主导游戏的<strong>核心玩法交互</strong>、<strong>UI系统</strong>、<strong>新手引导</strong>及<strong>反馈机制</strong>的用户体验设计。</li><li><strong>项目执行</strong>：<ul><li>通过竞品分析和用户调研，确定游戏核心体验目标，绘制<strong>用户画像</strong>和<strong>行为路径</strong>。</li><li>设计并迭代游戏内HUD、背包系统、技能树、任务系统等<strong>关键UI交互</strong>，提升操作流畅性。</li><li>引入<strong>动态难度调整机制</strong>和<strong>即时反馈系统</strong>，优化玩家挫败感和成就感体验。</li><li>利用<strong>Unity UGUI</strong>和<strong>Figma</strong>进行原型设计与快速迭代，完成<strong>30+</strong>个交互模块的设计。</li></ul></li><li><strong>项目成果</strong>：在小规模内部测试中，玩家对游戏操作的<strong>易用性评价提升20%</strong>，对游戏<strong>沉浸感满意度达到85%</strong>，为后续商业化开发奠定良好基础。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "用户体验设计高级认证 (CXPA)",
+        "issuer": "国际用户体验专业协会 (UXPA)",
+        "description": "证明在用户体验设计领域的专业知识和实践能力"
+      },
+      {
+        "date": "2021-08",
+        "name": "游戏心理学与行为设计",
+        "issuer": "Coursera",
+        "description": "完成关于游戏玩家心理机制与行为驱动的在线课程"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "1498",
+  "title": "智行无界：高级自动驾驶产品经理专业简历模板",
+  "description": "本模板专为自动驾驶领域的产品经理量身定制，融合前沿科技感与专业度，突出您在自动驾驶、智能座舱、传感器融合等方面的产品规划与落地能力。设计简洁大气，重点突出项目经验、技术理解和跨团队协作能力，助您在竞争激烈的AI与自动驾驶行业中脱颖而出，获得心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-6-showcase-zidong-jiashi-chanpin-jingli-zhuan-ye-jianli-muban-preview.jpg",
+  "category": "产品经理",
+  "features": [
+    "针对自动驾驶领域的产品职责深度优化",
+    "突出AI、大数据、传感器技术的产品理解与应用",
+    "模块化设计，灵活展示项目经验与成果",
+    "强调跨部门协作与团队领导力",
+    "支持多版本导出，适应不同企业需求"
+  ],
+  "tags": [
+    "AI人工智能",
+    "产品经理",
+    "产品经理简历",
+    "3-5年经验",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "自动驾驶产品经理",
+  "experience": "5-10年",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1498.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "某头部自动驾驶科技公司",
+        "description": "表彰在L4级自动驾驶产品线规划与落地中的突出贡献"
+      },
+      {
+        "date": "2020-06",
+        "title": "技术创新奖",
+        "issuer": "某知名汽车主机厂",
+        "description": "奖励在智能座舱人机交互体验优化项目中的创新设计和显著成果"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品路线图",
+          "需求分析",
+          "竞品分析",
+          "用户故事",
+          "PRD"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "L2-L4自动驾驶",
+          "高精地图",
+          "传感器融合",
+          "决策规划",
+          "HMI"
+        ],
+        "category": "自动驾驶技术"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "跨团队协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "数据可视化",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure",
+          "Confluence",
+          "Tableau"
+        ],
+        "category": "工具与软件"
+      }
+    ],
+    "summary": "资深自动驾驶产品经理，拥有<strong>5年</strong>以上智能驾驶领域产品规划与落地经验，精通从需求分析到产品发布的全生命周期管理。擅长将复杂技术转化为用户价值，通过数据驱动实现产品优化，致力于推动自动驾驶技术商业化落地，曾主导多项关键自动驾驶产品功能从概念到量产，实现<strong>XX%</strong>的效率提升和用户满意度增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、深度学习、模式识别、自动驾驶系统等课程，奠定坚实理论基础。</li><li>参与智能交通系统相关科研项目，深入研究车辆路径规划与交通流优化算法。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级自动驾驶产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-03",
+        "description": "<ul><li>负责<strong>L4级自动驾驶</strong>乘用车产品线规划与迭代，主导制定产品路线图和功能定义，确保产品策略与市场需求及技术发展方向高度匹配。</li><li>深度参与<strong>Robotaxi</strong>核心功能（如：高精地图融合、传感器融合、决策规划、人机交互HMI）的需求分析、原型设计与用户故事编写，推动产品从概念到量产，成功上线<strong>3款</strong>核心功能模块。</li><li>与工程、算法、测试团队紧密协作，协调资源，解决跨部门协作问题，确保项目按时交付，平均项目交付周期缩短<strong>15%</strong>。</li><li>通过用户访谈、A/B测试和数据分析，持续优化产品体验，用户满意度提升<strong>20%</strong>，并有效降低了<strong>10%</strong>的误报率。</li><li>负责竞品分析与市场洞察，定期输出行业分析报告，为公司战略决策提供数据支持。</li></ul>",
+        "organization": "某头部自动驾驶科技公司"
+      },
+      {
+        "type": "work",
+        "title": "自动驾驶产品经理",
+        "endDate": "2021-02",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>L2/L2+级辅助驾驶系统</strong>（如：ACC、LKA、APA）的产品定义与需求管理，负责撰写PRD和用户故事，并跟进开发进度。</li><li>协同供应商进行技术方案评估与选型，确保技术方案满足产品功能和性能要求，成功引入<strong>2家</strong>核心供应商。</li><li>组织并参与<strong>HIL/SIL测试</strong>及路测，收集用户反馈和系统性能数据，提出产品改进建议，累计优化<strong>50+</strong>项功能点。</li><li>负责自动驾驶相关法律法规研究与合规性评估，确保产品开发符合国家及行业标准。</li><li>协助市场团队进行产品推广和用户教育，提升用户对辅助驾驶功能的认知度和接受度，促使搭载该功能的车型销量增长<strong>8%</strong>。</li></ul>",
+        "organization": "某知名汽车主机厂"
+      },
+      {
+        "type": "project",
+        "title": "高精度定位模块产品化项目",
+        "endDate": "2023-03",
+        "startDate": "2022-08",
+        "description": "<ul><li><strong>项目背景：</strong>为提升自动驾驶车辆在复杂城市场景下的定位精度和鲁棒性，公司启动了高精度定位模块的产品化研发。</li><li><strong>个人角色：</strong>核心产品经理，负责该模块的需求定义、技术选型与产品落地。</li><li><strong>项目执行：</strong><ul><li>主导用户场景分析和需求梳理，明确了模块在不同工况下的性能指标，如厘米级定位精度和<strong>99%</strong>的可用性。</li><li>与算法团队紧密合作，评估了RTK-GNSS、IMU、视觉里程计、高精地图匹配等多种融合定位方案，并最终选定了最优技术栈。</li><li>设计了模块的API接口和与上层决策规划系统的交互逻辑，确保无缝集成。</li><li>全程参与了原型开发、内测、外场测试，并根据测试数据迭代优化产品，定位精度提升了<strong>30%</strong>，系统启动时间缩短了<strong>25%</strong>。</li></ul></li><li><strong>项目成果：</strong>成功将高精度定位模块集成到公司L4级自动驾驶系统中，显著提升了车辆在无GPS信号区域和复杂交通流下的定位稳定性与安全性，为后续Robotaxi商业化运营奠定基础。</li></ul>",
+        "organization": "某头部自动驾驶科技公司"
+      },
+      {
+        "type": "project",
+        "title": "智能座舱人机交互（HMI）体验优化项目",
+        "endDate": "2020-06",
+        "startDate": "2019-11",
+        "description": "<ul><li><strong>项目背景：</strong>提升用户在辅助驾驶模式下的感知和操控体验，降低误操作风险。</li><li><strong>个人角色：</strong>产品经理，负责HMI界面设计与用户体验优化。</li><li><strong>项目执行：</strong><ul><li>通过用户调研和可用性测试，识别出当前HMI界面在信息显示、反馈及时性、操作便捷性等方面的问题，收集了<strong>200+</strong>条用户反馈。</li><li>基于用户反馈和人因工程学原理，重新设计了辅助驾驶状态显示、预警提示、接管请求等关键HMI元素，并制作了交互原型。</li><li>与UI/UE团队协作，确保设计美观且符合车载环境特点，并进行多轮迭代。</li><li>组织进行驾驶模拟器测试和实际路测，验证优化效果，测试结果显示用户对系统状态的理解度提升了<strong>15%</strong>，紧急接管响应时间缩短了<strong>0.5秒</strong>。</li></ul></li><li><strong>项目成果：</strong>成功优化了智能座舱HMI，显著提升了用户在辅助驾驶模式下的驾驶安全性和舒适性，为车型上市提供了有力支持，新车用户满意度调研中HMI评分提升<strong>10%</strong>。</li></ul>",
+        "organization": "某知名汽车主机厂"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-09",
+        "name": "产品经理国际资格认证(NPDP)",
+        "issuer": "产品开发与管理协会"
+      },
+      {
+        "date": "2019-03",
+        "name": "自动驾驶系统工程师认证",
+        "issuer": "某行业协会"
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "3079",
+  "title": "深度洞察，精准呈现：用户体验研究员UX Researcher专业简历模板",
+  "description": "本模板专为用户体验研究员（UX Researcher）设计，深入理解该岗位的核心要求，强调研究方法、数据分析、用户洞察和项目影响力。模板结构清晰，版面专业，能够有效突出您的研究成果、洞察能力和沟通协作技巧。特别适用于希望在互联网、科技、设计等领域寻求UX Researcher职位的专业人士，助您在众多求职者中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-yonghu-tiyan-yanjiuyuan-ux-researcher-jianli-muban-preview.jpg",
+  "category": "冷门岗位",
+  "features": [
+    "突出研究方法与成果展示",
+    "强调数据分析与用户洞察能力",
+    "可视化项目影响力与贡献",
+    "优化排版结构，提升专业度",
+    "易于定制，适配各类研究背景"
+  ],
+  "tags": [
+    "实习生简历",
+    "AI助手开发",
+    "设计师简历",
+    "转行简历",
+    "社招简历"
+  ],
+  "primaryTag": "实习生简历",
+  "position": "用户体验研究员 (UX Researcher)",
+  "experience": "不限",
+  "industry": "互联网, 科技, 设计, 咨询",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3079.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予学业成绩优异且综合表现突出的硕士研究生。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "北京大学",
+        "description": "表彰在校期间学业、科研、社会实践等方面表现卓越的毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "定性研究",
+          "定量研究",
+          "可用性测试",
+          "用户访谈",
+          "问卷设计",
+          "眼动追踪",
+          "A/B测试"
+        ],
+        "category": "用户研究方法"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Excel",
+          "SQL",
+          "Tableau"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "用户旅程地图",
+          "用户画像"
+        ],
+        "category": "设计与原型"
+      },
+      {
+        "items": [
+          "认知心理学",
+          "社会心理学",
+          "人机交互理论",
+          "行为经济学"
+        ],
+        "category": "心理学与理论"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨部门协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深用户体验研究员，具备扎实的心理学和人机交互背景。擅���运用定性与定量研究方法，深入洞察用户需求与行为，成功驱动产品设计优化和用户体验提升。具备出色的沟通协调能力，致力于将研究成果转化为可落地的产品策略，助力业务增长。",
+    "education": [
+      {
+        "major": "应用心理学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>认知心理学</strong>、<strong>社会心理学</strong>、<strong>实验心理学</strong>、<strong>统计学</strong>、<strong>人机交互</strong>、<strong>用户研究方法</strong>。</li><li>硕士论文：《移动社交应用用户沉浸体验与行为意图研究》，运用问卷调查、深度访谈、眼动追踪等多种研究方法，分析用户心理机制。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "心理学",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>普通心理学</strong>、<strong>发展心理学</strong>、<strong>教育心理学</strong>、<strong>统计学</strong>、<strong>心理测量学</strong>。</li><li>参与<strong>“大学生创新创业训练计划”</strong>项目，研究在线学习平台的用户体验。</li><li>连续四年获得<strong>“校级优秀学生”</strong>奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级用户体验研究员",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责字节跳动旗下核心社交产品用户体验研究，支撑产品迭代和创新，该产品日活跃用户超过<strong>1亿</strong>。</li><li>主导多项大型用户研究项目，包括产品可用性测试、用户访谈、问卷调查、数据分析等，月均完成<strong>3-5个</strong>研究项目。</li><li>通过深度用户访谈和行为数据分析，发现用户痛点<strong>15+</strong>项，并提出解决方案，采纳率达<strong>80%</strong>，有效提升用户满意度<strong>10%</strong>。</li><li>构建并维护用户画像和用户旅程地图，为产品团队提供精准的用户洞察，助力产品DAU增长<strong>12%</strong>。</li><li>与产品经理、设计师、工程师紧密协作，将研究成果转化为可落地的设计方案，优化核心功能转化率<strong>8%</strong>。</li><li>开发并推广用户研究工具和流程，提升团队研究效率<strong>20%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "用户体验研究员",
+        "endDate": "2022-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与微信支付的用户体验优化项目，针对支付流程、安全感知等痛点进行研究，覆盖用户规模达<strong>数亿</strong>。</li><li>协助进行用户行为数据分析，识别用户流失原因，提出改进建议，采纳后使支付成功率提升<strong>2.5%</strong>。</li><li>执行可用性测试和A/B测试，收集用户反馈，撰写测试报告，为产品迭代提供量化依据，支持<strong>5+</strong>次产品版本发布。</li><li>组织并实施用户访谈<strong>50+</strong>场，深入挖掘用户潜在需求，形成研究报告<strong>10+</strong>份。</li><li>参与用户研究知识库建设，共享研究经验与方法，提升团队整体研究能力。</li></ul>",
+        "organization": "腾讯公司"
+      },
+      {
+        "type": "project",
+        "title": "智能家居系统用户体验优化",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责智能家居APP的用户体验研究与优化，旨在提升用户操作便捷性和系统稳定性。</li><li>通过竞品分析和用户调查，识别出当前智能家居系统存在的连接不稳定、操作复杂等<strong>5个</strong>主要用户痛点。</li><li>设计并执行了<strong>3轮</strong>可用性测试，共邀请<strong>20名</strong>用户参与，发现并记录了<strong>30+</strong>个可用性问题。</li><li>基于研究结果，提出优化建议并设计了新的交互流程和界面原型，将用户首次连接设备的时间缩短了<strong>20%</strong>，操作错误率降低了<strong>15%</strong>。</li><li>编写详细的用户研究报告和产品优化建议书，为后续产品开发提供数据支持。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-01",
+        "name": "用户体验设计专业认证 (UX Design Professional)",
+        "issuer": "Nielsen Norman Group",
+        "description": "涵盖用户研究、可用性测试、信息架构等核心UX领域知识。"
+      },
+      {
+        "date": "2019-07",
+        "name": "SPSS统计分析师认证",
+        "issuer": "中国统计学会",
+        "description": "证明具备使用SPSS软件进行数据处理和统计分析的能力。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "2286",
+  "title": "985高校精英专属：烟草/电网/能源国企高薪岗位简历模板",
+  "description": "本模板专为985/211高校毕业生及有志于进入烟草、电网、能源等国家重点企业的高素质人才量身定制。模板设计注重突出求职者的学术背景、项目经验和综合素质，尤其强调与国企岗位要求高度契合的稳定性和奉献精神。结构清晰，内容严谨，助力您在众多优秀求职者中脱颖而出，成功叩开国企大门。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-985-yan-cao-dian-wang-guo-qi-gang-wei-jian-li-mo-ban-preview.jpg",
+  "category": "国企央企",
+  "features": [
+    "针对国企招聘特点优化排版，突出稳定性和奉献精神",
+    "强化项目经验与实习经历展现，契合国企对实践能力要求",
+    "预设985/211高校教育背景模块，凸显学术优势",
+    "提供专业措辞建议，助力求职者精准表达",
+    "简洁大气设计，符合国企严谨风格"
+  ],
+  "tags": [
+    "应届生简历",
+    "工学类",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "烟草/电网/能源等国企岗位",
+  "experience": "应届生/1-3年经验",
+  "industry": "能源/电力/烟草/国有企业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2286.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "某985院校",
+        "description": "表彰在学业成绩、科研创新、社会实践等方面表现突出的毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级一等奖学金",
+        "issuer": "某985院校",
+        "description": "连续两年获得，表彰学业成绩优异，综合表现突出。"
+      },
+      {
+        "date": "2019-09",
+        "title": "国家励志奖学金",
+        "issuer": "中国教育部",
+        "description": "表彰品学兼优、家庭经济困难的优秀大学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "数据可视化",
+          "统计分析"
+        ],
+        "category": "数据分析与建模"
+      },
+      {
+        "items": [
+          "Web开发",
+          "数据库设计",
+          "软件测试",
+          "Git"
+        ],
+        "category": "软件开发"
+      },
+      {
+        "items": [
+          "需求分析",
+          "团队协作",
+          "沟通协调",
+          "文档撰写"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "作为一名具有<strong>985院校</strong>教育背景的复合型人才，我具备扎实的<strong>数据分析</strong>、<strong>项目管理</strong>和<strong>沟通协调</strong>能力。在校期间积极参与各类实践项目，并积累了丰富的<strong>团队协作经验</strong>。我致力于在<strong>烟草、电网、能源</strong>等国企单位发挥所长，为国家重要行业的发展贡献力量，追求<strong>长期稳定发展</strong>。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "某985院校",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能基础</strong>、<strong>软件工程</strong>、<strong>机器学习</strong></li><li>在校期间积极参与各类科研项目与学科竞赛，深入学习前沿技术，并在多个项目中担任核心角色。</li><li>荣获<strong>校级优秀毕业生</strong>称号，GPA排名专业前<strong>10%</strong>，连续两年获得<strong>校级一等奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "某985院校",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>高级语言程序设计</strong>、<strong>离散数学</strong>、<strong>线性代数</strong>、<strong>概率论与数理统计</strong>、<strong>算法设计与分析</strong>、<strong>编译原理</strong></li><li>积极参加专业社团活动，担任学习部部长，组织多场技术分享会，提升团队协作和组织管理能力。</li><li>获得<strong>国家励志奖学金</strong>，并通过大学英语六级考试。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能电网负荷预测系统设计与实现",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "<ul><li>项目背景：针对<strong>电网负荷预测</strong>的复杂性和准确性挑战，参与设计并实现一套基于<strong>机器学习算法</strong>的智能电网负荷预测系统。</li><li>个人角色：核心算法设计与实现者，负责<strong>数据预处理</strong>、<strong>模型选择</strong>与<strong>优化</strong>。</li><li>项目执行：<br>  <ul><li>收集并清洗历史电网运行数据（包括气象、节假日等影响因素），数据量达<strong>百万级</strong>。</li><li>应用<strong>LSTM深度学习模型</strong>和<strong>XGBoost集成学习模型</strong>进行负荷预测模型的构建与训练，并对模型参数进行精细调优。</li><li>开发了基于Python的<strong>数据可视化模块</strong>，实现了预测结果的直观展示。</li></ul></li><li>项目成果：<br>  <ul><li>系统预测准确率达到<strong>95%以上</strong>，相较传统方法提升了<strong>8%</strong>的预测精度。</li><li>为电网调度提供了更精准的决策支持，有效降低了因预测不准带来的<strong>运营风险XX%</strong>。</li><li>项目成果在<strong>校级学术会议</strong>上获得<strong>优秀论文奖</strong>。</li></ul></li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会外联部部长",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责学生会对外合作与资源拓展，成功联系并引入<strong>5家知名企业</strong>作为活动赞助商，累计获得赞助金额超过<strong>10万元</strong>。</li><li>策划并组织了<strong>3场大型校园活动</strong>，包括<strong>“校园招聘会”</strong>和<strong>“创新创业大赛”</strong>，吸引了超过<strong>2000名学生</strong>参与。</li><li>建立了长期合作关系的企业名单，为后续学生会活动提供了稳定资金支持，提升了学生会的社会影响力。</li></ul>",
+        "organization": "某985院校学生会"
+      },
+      {
+        "type": "project",
+        "title": "基于区块链的供应链溯源系统原型开发",
+        "endDate": "2020-06",
+        "startDate": "2020-03",
+        "description": "<ul><li>项目背景：针对传统供应链信息不透明、溯源困难的问题，设计并开发一个基于<strong>区块链技术</strong>的供应链溯源系统原型。</li><li>个人角色：主要开发者，负责<strong>智能合约编写</strong>和<strong>前端界面设计</strong>。</li><li>项目执行：<br>  <ul><li>利用<strong>Solidity语言</strong>在<strong>Ethereum平台</strong>上开发智能合约，实现商品信息上链、流转记录和溯源查询功能。</li><li>使用<strong>React.js</strong>构建用户友好的前端界面，实现与智能合约的交互。</li><li>完成系统测试，确保数据上链的<strong>安全性</strong>和<strong>不可篡改性</strong>。</li></ul></li><li>项目成果：<br>  <ul><li>成功实现商品从生产到消费全流程的<strong>透明化溯源</strong>，用户可查询商品<strong>所有环节信息</strong>。</li><li>原型系统演示获得课程设计<strong>“优秀”</strong>评价，展现了对<strong>区块链技术</strong>的实际应用能力。</li></ul></li></ul>",
+        "organization": "课程设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "全国计算机等级考试三级（数据库技术）",
+        "issuer": "教育部考试中心",
+        "description": "掌握数据库系统原理、数据库设计及SQL语言应用。"
+      },
+      {
+        "date": "2019-12",
+        "name": "英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "具备熟练的英语阅读、写作和听说能力，总分<strong>550+</strong>。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "966",
+  "title": "数据驱动决策：分析工程师(Analytics Engineer)专业简历模板",
+  "description": "本模板专为分析工程师设计，聚焦于数据管道构建、ETL流程优化、数据建模与可视化等核心技能。通过清晰的模块划分，突出您在SQL、Python、BI工具等方面的专业能力和项目经验，助力您在数据分析与工程领域脱颖而出。模板结构严谨，逻辑清晰，适合希望展现数据洞察力和技术实力的分析工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-24-showcase-fenxi-gongchengshi-zhuan-ye-jian-li-muban-preview.jpg",
+  "category": "岗位",
+  "features": [
+    "突出数据处理与建模能力",
+    "强化SQL/Python等技术栈展示",
+    "优化项目经验与成果呈现",
+    "简洁专业的设计风格",
+    "支持个性化内容定制"
+  ],
+  "tags": [
+    "互联网",
+    "数据分析师",
+    "数据分析师",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "分析工程师(Analytics Engineer)",
+  "experience": "未指定",
+  "industry": "未指定",
+  "sourceUrl": "https://upcv.tech/jianlimoban/966.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在数据平台建设和业务支持方面的突出贡献。"
+      },
+      {
+        "date": "2020-07",
+        "title": "技术创新奖",
+        "issuer": "滴滴出行",
+        "description": "奖励在数据模型优化和数据质量提升方面的创新实践。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "维度建模",
+          "事实建模",
+          "范式与反范式",
+          "数据湖",
+          "数据治理"
+        ],
+        "category": "数据仓库与建模"
+      },
+      {
+        "items": [
+          "SQL (PostgreSQL, MySQL, Hive)",
+          "Python",
+          "dbt",
+          "Git"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "Spark",
+          "Kafka",
+          "Hadoop",
+          "Presto",
+          "ClickHouse"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "Tableau",
+          "Power BI",
+          "Metabase",
+          "数据报告"
+        ],
+        "category": "BI与可视化"
+      },
+      {
+        "items": [
+          "AWS",
+          "GCP",
+          "Docker",
+          "Airflow",
+          "CI/CD"
+        ],
+        "category": "云平台与DevOps"
+      }
+    ],
+    "summary": "资深分析工程师，拥有<strong>5年</strong>以上数据分析与工程经验，精通SQL、Python、数据仓库建模及BI工具。擅长构建高效、可扩展的数据管道和分析模型，提供精准业务洞察，驱动决策优化。在数据治理、性能优化和团队协作方面表现出色，致力于通过数据赋能业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修数据结构、算法、数据库系统、机器学习等核心课程。</li><li>在校期间积极参与科研项目，深入研究<strong>大数据处理技术</strong>与<strong>分布式系统</strong>。</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“一等奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2015-07",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习软件开发生命周期、编程范式、操作系统等基础知识。</li><li>参与多个课程设计项目，掌握<strong>Java</strong>、<strong>C++</strong>等编程语言。</li><li>担任班级学习委员，获得<strong>“三好学生”</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级分析工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-08",
+        "description": "<ul><li>在字节跳动核心业务部门担任高级分析工程师，负责构建和优化数据模型，支持业务决策与增长。</li><li>主导设计并实现了新的<strong>实时数据仓库架构</strong>，处理每日<strong>TB级</strong>数据，将数据延迟从<strong>30分钟</strong>降低到<strong>5分钟</strong>，提升了<strong>83%</strong>的数据时效性。</li><li>开发并维护了<strong>100+</strong>个数据模型和<strong>50+</strong>个ETL管道，确保数据质量和一致性，支持了<strong>20+</strong>个业务指标的准确计算。</li><li>通过深度分析用户行为数据，识别出产品转化漏斗中的<strong>3个</strong>关键瓶颈，并提出优化建议，助力产品团队实现用户留存率提升<strong>10%</strong>。</li><li>利用<strong>SQL</strong>、<strong>Python</strong>和<strong>dbt</strong>构建了自动化数据质量监控系统，将数据异常发现时间缩短了<strong>70%</strong>，显著提升了数据可信度。</li><li>与数据科学家、产品经理紧密协作，为新功能上线提供数据支持和效果评估，支撑了<strong>5个</strong>大型产品迭代的数据需求。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "分析工程师",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>作为核心成员参与滴滴出行大数据平台建设，专注于数据建模和报表开发。</li><li>负责构建和优化出行订单、司机收入等核心业务指标的数据模型，支持了<strong>20+</strong>个业务报表和仪表盘的开发，为管理层提供决策依据。</li><li>使用<strong>Hive SQL</strong>和<strong>Spark</strong>处理海量数据，优化了<strong>15+</strong>个复杂查询的执行效率，平均响应时间缩短了<strong>40%</strong>。</li><li>与后端工程师合作，设计并实现了新的数据埋点规范，将数据上报准确率提升至<strong>99%</strong>。</li><li>参与构建了<strong>数据字典</strong>和<strong>元数据管理系统</strong>，提升了数据资产的可发现性和易用性，减少了<strong>20%</strong>的数据查询沟通成本。</li><li>为业务团队提供数据咨询和支持，协助分析师解决数据难题，每年支持<strong>50+</strong>个专项数据分析需求。</li></ul>",
+        "organization": "滴滴出行"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统数据平台构建",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>背景：针对电商平台用户行为数据，构建一个支持实时推荐的分析数据平台。</li><li>角色：核心开发者，负责数据ETL、建模及实时数据流处理部分。</li><li>执行：设计并实现了基于<strong>Kafka</strong>、<strong>Spark Streaming</strong>和<strong>ClickHouse</strong>的实时数据管道，用于收集和处理用户行为日志。</li><li>成果：构建了<strong>星型数据模型</strong>，支持商品、用户、行为等多维度分析；平台上线后，推荐系统的数据延迟降低至<strong>秒级</strong>，支持了<strong>100万+</strong>用户的数据处理需求，提高了推荐准确性<strong>5%</strong>。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "大数据分析平台性能优化",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>背景：现有大数据分析平台查询性能瓶颈，影响业务数据分析效率。</li><li>角色：项目负责人，主导性能诊断与优化方案设计。</li><li>执行：通过深入分析查询日志和数据库性能指标，识别出<strong>20+</strong>个慢查询SQL和<strong>5个</strong>性能瓶颈的数据表结构。</li><li>成果：优化了数据存储格式、分区策略和索引设计，并引入<strong>Presto</strong>进行查询加速。最终，核心报表查询速度提升了<strong>3倍</strong>，减少了<strong>15%</strong>的计算资源消耗，每年节省成本约<strong>XX万元</strong>。</li></ul>",
+        "organization": "字节跳动（工作项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Databricks Certified Associate Developer for Apache Spark",
+        "issuer": "Databricks",
+        "description": "证明在Apache Spark开发和应用方面的专业能力。"
+      },
+      {
+        "date": "2019-11",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services (AWS)",
+        "description": "证明在AWS云平台架构设计方面的知识和技能。"
+      }
+    ]
+  }
+}

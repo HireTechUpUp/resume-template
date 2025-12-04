@@ -1,0 +1,141 @@
+{
+  "id": "309",
+  "title": "应届毕业生个人简历空白表格模板",
+  "description": "此模板为应届毕业生设计，采用简洁明了的表格形式，方便填写个人信息、教育背景、实习经历和项目经验。结构清晰，内容全面，旨在帮助毕业生快速制作一份专业且易于阅读的简历，突出个人优势和发展潜力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-ying-jie-bi-ye-sheng-ge-ren-jian-li-kong-bai-biao-ge-mo-ban-preview.jpg",
+  "category": "通用",
+  "features": [
+    "标准表格布局，信息一目了然",
+    "预留充足空间，便于手写或电脑填写",
+    "适用于各类专业应届毕业生",
+    "突出教育背景和实习实践",
+    "简洁专业，易于HR快速筛选"
+  ],
+  "tags": [
+    "应届生简历",
+    "经济学类",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "毕业生个人",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/309.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得，表彰在学业和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校内选拔赛三等奖",
+        "issuer": "北京大学",
+        "description": "凭借“基于Spring Boot和Vue.js的在线学习平台”项目获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C/C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Spring Cloud",
+          "RESTful API"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "JavaScript",
+          "HTML/CSS"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "Git",
+          "Maven"
+        ],
+        "category": "数据库与工具"
+      },
+      {
+        "items": [
+          "Linux",
+          "数据结构",
+          "算法"
+        ],
+        "category": "操作系统与其他"
+      }
+    ],
+    "summary": "应届毕业生，具备扎实的计算机科学基础知识，在校期间积极参与多个软件开发项目，熟练掌握Java、Python等编程语言，熟悉Spring Boot、Vue.js等主流框架。拥有良好的学习能力和团队协作精神，渴望在软件开发领域贡献所学，实现个人价值与职业成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2024-07",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>、<strong>人工智能导论</strong>。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与学术研讨会，提交并发表了关于<strong>机器学习算法优化</strong>的课程论文。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于Spring Boot和Vue.js的在线学习平台",
+        "endDate": "2024-03",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景</strong>：针对传统在线教育平台交互性差、学习体验不佳的问题，设计并开发了一个前后端分离的在线学习平台。</li><li><strong>个人角色</strong>：作为<strong>核心开发成员</strong>，负责后端API设计与实现、用户认证模块开发及数据库优化。</li><li><strong>技术栈</strong>：后端采用<strong>Spring Boot</strong>，前端使用<strong>Vue.js</strong>，数据库为<strong>MySQL</strong>，通过<strong>Redis</strong>实现缓存优化。</li><li><strong>核心贡献</strong>：<br/><ul><li>设计并实现了<strong>RESTful API接口15+个</strong>，支持用户管理、课程管理、视频播放、在线答题等功能。</li><li>优化了数据库查询效率，通过索引和缓存策略，将核心课程加载速度提升了<strong>30%</strong>。</li><li>利用<strong>Spring Security</strong>实现了完善的用户认证与授权机制，确保系统安全性。</li><li>独立完成了<strong>视频上传与转码模块</strong>的集成，支持多种视频格式播放。</li></ul></li><li><strong>项目成果</strong>：平台功能完善，界面友好，成功通过毕业答辩，并获得指导老师的<strong>高度评价</strong>。</li></ul>",
+        "organization": "个人毕业设计项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>参与学生会官方网站的日常维护与功能迭代，负责<strong>前端页面优化</strong>和<strong>后端数据接口</strong>的联调。</li><li>协同团队完成了学生会<strong>线上活动报名系统</strong>的开发，支持<strong>并发用户量2000+</strong>，有效提升了活动组织效率。</li><li>协助组织并参与了多次<strong>校园技术分享沙龙</strong>，为校内技术爱好者提供交流平台，参与人数累计超过<strong>500人次</strong>。</li><li>熟练运用<strong>Git</strong>进行版本控制和团队协作，确保代码质量和项目进度。</li></ul>",
+        "organization": "北京大学学生会"
+      },
+      {
+        "type": "project",
+        "title": "基于Python的数据分析与可视化工具",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景</strong>：为解决大型数据集的快速分析与直观展示问题，开发了一款基于Python的数据分析与可视化工具。</li><li><strong>个人角色</strong>：主要负责<strong>数据清洗模块</strong>的开发、<strong>数据模型构建</strong>以及<strong>可视化图表生成</strong>。</li><li><strong>技术栈</strong>：使用<strong>Python</strong>及其库（<strong>Pandas</strong>、<strong>NumPy</strong>、<strong>Matplotlib</strong>、<strong>Seaborn</strong>）进行开发。</li><li><strong>核心贡献</strong>：<br/><ul><li>设计并实现了高效的数据清洗流程，处理了<strong>超过10GB</strong>的原始数据，数据处理速度提升了<strong>25%</strong>。</li><li>开发了多种交互式图表，包括折线图、柱状图、散点图等，支持用户自定义参数，提升了数据洞察力。</li><li>通过自动化报告生成功能，将报告生成时间从<strong>数小时缩短至数分钟</strong>。</li></ul></li><li><strong>项目成果</strong>：项目成果在课程展示中获得<strong>优秀评价</strong>，并被同学广泛应用于其他课程的数据分析任务。</li></ul>",
+        "organization": "课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩<strong>550分</strong>，具备良好的英语阅读和写作能力。"
+      },
+      {
+        "date": "2021-06",
+        "name": "全国计算机等级考试二级 C语言",
+        "issuer": "教育部考试中心",
+        "description": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "881",
+  "title": "AI插画师专属：创新AIGC领域简历模板，助你脱颖而出！",
+  "description": "专为AI插画师量身定制的简历模板，融合前沿AIGC技术元素，突出您的创意设计能力和AI工具运用经验。模板设计简洁现代，排版专业，助您完美展示作品集和项目经验，在快速发展的AIGC内容创作领域中抓住机遇。适用于AI插画、数字艺术、概念设计等相关职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-ai-chahuashi-chuangxin-aigc-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC项目经验模块",
+    "艺术作品集展示优化",
+    "AI工具技能专区",
+    "现代艺术风格设计",
+    "易于定制和编辑"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "UI/UX设计师",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AI插画师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/881.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-12",
+        "title": "全国大学生艺术设计大赛优秀奖",
+        "issuer": "教育部艺术教育委员会",
+        "description": "凭借数字插画作品《城市脉搏》获得全国大学生艺术设计大赛优秀奖。"
+      },
+      {
+        "date": "2020-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国美术学院",
+        "description": "因学业成绩优异，综合表现突出，被评为校级优秀毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "RunwayML",
+          "DALL-E 3",
+          "ControlNet"
+        ],
+        "category": "AI绘画工具"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Procreate",
+          "Clip Studio Paint"
+        ],
+        "category": "图像处理软件"
+      },
+      {
+        "items": [
+          "商业插画",
+          "概念设计",
+          "视觉传达",
+          "色彩理论",
+          "构图"
+        ],
+        "category": "设计与艺术"
+      },
+      {
+        "items": [
+          "提示词工程",
+          "LoRA模型",
+          "风格迁移",
+          "图像Inpainting/Outpainting"
+        ],
+        "category": "AI模型优化"
+      },
+      {
+        "items": [
+          "需求分析",
+          "创意管理",
+          "团队协作",
+          "迭代优化"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深AI插画师，精通Midjourney、Stable Diffusion等AI绘画工具，具备深厚艺术功底与创新思维。擅长将AI技术与传统艺术手法融合，高效产出高质量插画作品。在商业插画、概念设计、品牌视觉等领域经验丰富，致力于通过AI赋能视觉内容创作，为项目带来独特的艺术价值和商业影响力。",
+    "education": [
+      {
+        "major": "视觉传达设计",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修视觉传达设计、插画艺术、平面设计、数字媒体艺术等课程。</li><li>在校期间多次参与校级艺术展览及设计竞赛，获得优秀作品奖。</li><li>深入研究色彩理论、构图技巧、艺术史，为AI绘画打下坚实的美学基础。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI插画师",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责公司AI插画项目的创意、设计与落地执行，利用<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>、<strong>RunwayML</strong>等工具，高效产出商业插画作品。</li><li>主导开发AI插画风格库与提示词优化策略，将生成效率提升<strong>40%</strong>，作品风格多样性增加<strong>30%</strong>。</li><li>参与多个大型品牌视觉项目，为<strong>3个</strong>头部IP创作系列宣传插画，助力品牌形象升级，相关推广活动覆盖超<strong>1000万</strong>用户。</li><li>指导并培训<strong>2名</strong>初级AI插画师，建立了AI插画工作流程规范，提升团队整体效率<strong>25%</strong>。</li><li>持续关注AI绘画前沿技术，成功引入<strong>ControlNet</strong>、<strong>LoRA</strong>等先进模型，实现了更高精度和可控性的插画创作。</li></ul>",
+        "organization": "幻视数字传媒有限公司"
+      },
+      {
+        "type": "work",
+        "title": "插画设计师",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责商业插画、品牌宣传物料、书籍封面等设计项目，熟练运用<strong>Photoshop</strong>、<strong>Illustrator</strong>、<strong>Procreate</strong>进行创作。</li><li>独立完成<strong>15+</strong>商业插画项目，作品上线后获得客户高度评价，其中<strong>5个</strong>项目被评为年度优秀案例。</li><li>与营销团队紧密合作，根据市场需求设计视觉内容，助力客户产品销售额平均增长<strong>15%</strong>。</li><li>积极探索数字绘画新技术，开始接触AI生成艺术，为后续转向AI插画奠定基础。</li></ul>",
+        "organization": "创意星光设计工作室"
+      },
+      {
+        "type": "project",
+        "title": "AI赋能文化遗产系列插画《古韵新声》",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong>旨在通过AI技术重新诠释中国传统文化遗产，提升其在年轻群体中的影响力。</li><li><strong>个人角色：</strong>项目发起人及核心AI插画师。</li><li><strong>项目执行：</strong><ul><li>利用<strong>Midjourney</strong>和<strong>Stable Diffusion</strong>生成基础视觉元素，结合<strong>Photoshop</strong>进行后期精修与风格统一。</li><li>研究并提取了<strong>30+</strong>传统文化符号（如青铜器纹样、敦煌壁画元素），并将其融入AI提示词设计。</li><li>创作了<strong>20组</strong>系列插画，涵盖了传统节日、神话故事、历史人物等主题。</li></ul></li><li><strong>项目成果：</strong><ul><li>作品在社交媒体平台发布后，获得超过<strong>5万</strong>次浏览和<strong>2000+</strong>次点赞，引起广泛关注。</li><li>成功将传统文化与现代AI技术融合，展现了AI在艺术创作领域的巨大潜力。</li><li>部分作品被文化机构采纳，用于公益宣传，扩大了项目影响力。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "互动式儿童绘本《奇妙动物园》AI插画设计",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>为一款新型互动式儿童绘本提供全部插画内容，要求风格统一且富有想象力。</li><li><strong>个人角色：</strong>AI插画主创。</li><li><strong>项目执行：</strong><ul><li>与儿童教育专家、故事作者紧密协作，理解绘本主题和目标受众需求。</li><li>利用<strong>Midjourney</strong>生成各种动物、场景的插画草图，并根据反馈迭代优化<strong>50+</strong>次。</li><li>运用<strong>ControlNet</strong>精确控制动物姿态和表情，确保与故事情节高度契合。</li><li>完成了全本<strong>80页</strong>插画的绘制与后期调整，确保色彩明亮、线条流畅。</li></ul></li><li><strong>项目成果：</strong><ul><li>绘本上线后，获得家长和儿童的高度喜爱，首月销量突破<strong>1万</strong>册。</li><li>插画风格独特，被誉为“充满想象力且富有教育意义”，用户评价提升<strong>0.5</strong>分。</li><li>证明了AI插画在商业应用中，尤其是在特定风格和批量产出方面的显著优势。</li></ul></li></ul>",
+        "organization": "独立合作项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Adobe认证设计师",
+        "issuer": "Adobe公司",
+        "description": "获得Adobe Photoshop和Illustrator专业认证。"
+      },
+      {
+        "date": "2022-05",
+        "name": "AI绘画高级研修班结业证书",
+        "issuer": "AI艺术学院",
+        "description": "系统学习AI绘画前沿技术、模型优化及商业应用。"
+      }
+    ]
+  }
+}

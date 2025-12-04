@@ -1,0 +1,154 @@
+{
+  "id": "2619",
+  "title": "结构工程师专业简历模板：助您在机械制造领域脱颖而出",
+  "description": "此结构工程师简历模板专为机械类岗位设计，突出候选人在结构设计、力学分析、材料选用等方面的专业能力和项目经验。模板布局清晰，重点突出，旨在帮助结构工程师快速获得面试机会，尤其适用于制造、工程咨询等行业的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-jiegou-gongchengshi-jianli-muban-jixie-zhizao-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出项目经验与工程成果展示",
+    "强化专业技能与软件应用能力",
+    "优化教育背景与科研经历呈现",
+    "适用于机械、土木等多领域结构岗位",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "工学类"
+  ],
+  "primaryTag": "制造业",
+  "position": "结构工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2619.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司技术创新奖",
+        "issuer": "ABB（中国）有限公司",
+        "description": "表彰在高精度协作机器人末端执行器结构优化项目中做出的突出贡献。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励在机械工程领域取得优异学业成绩和科研成果。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间综合表现优异，学业和科研成果突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "有限元分析（FEA）",
+          "静力学分析",
+          "模态分析",
+          "疲劳分析",
+          "拓扑优化"
+        ],
+        "category": "结构设计与分析"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "ANSYS Workbench",
+          "HyperMesh",
+          "AutoCAD",
+          "MATLAB"
+        ],
+        "category": "工程软件"
+      },
+      {
+        "items": [
+          "金属材料",
+          "复合材料",
+          "增材制造",
+          "数控加工",
+          "装配工艺"
+        ],
+        "category": "材料与制造"
+      },
+      {
+        "items": [
+          "需求分析",
+          "方案设计",
+          "测试验证",
+          "跨部门协作",
+          "风险评估"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深结构工程师，在机械结构设计、有限元分析和产品研发领域拥有丰富的经验。擅长运用SolidWorks、ANSYS等工具进行精密设计与仿真验证，主导并优化多项复杂机械结构项目，有效提升产品��能与可靠性。期望在创新驱动型企业中，持续发挥专业特长，攻克技术难题，为产品成功上市贡献力量。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：机械设计、材料力学、有限元分析、结构动力学、先进制造技术、机器人学</li><li>参与多项校级科研项目，在有限元仿真优化、轻量化设计方面积累丰富经验</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：理论力学、材料科学基础、机械原理、机械设计、工程力学</li><li>积极参与各类工程实践项目，掌握机械产品设计与制造基础</li><li>获得<strong>“校级三好学生”</strong>荣誉称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级结构工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责机器人本体及核心部件的结构设计与优化，主导完成<strong>3款</strong>新型工业机器人的结构开发，成功应对高负载、高精度工况挑战。</li><li>运用<strong>SolidWorks</strong>进行三维建模和装配，通过<strong>ANSYS Workbench</strong>进行静力学、动力学、疲劳分析，优化设计方案<strong>15%</strong>，显著提升产品可靠性。</li><li>主导某大型自动化生产线结构升级项目，通过结构轻量化设计，将整体重量降低<strong>20%</strong>，同时提升生产效率<strong>10%</strong>。</li><li>协同生产部门解决结构件制造过程中的技术难题，优化装配工艺，将装配时间缩短<strong>8%</strong>，降低废品率<strong>5%</strong>。</li><li>负责新材料、新工艺在结构设计中的应用研究，成功引入<strong>2种</strong>新型复合材料，为产品性能提升提供创新解决方案。</li></ul>",
+        "organization": "ABB（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "高精度协作机器人末端执行器结构优化",
+        "endDate": "2023-11",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有协作机器人末端执行器在高速抓取时存在的振动大、定位精度下降问题，需进行结构优化以提升整体性能。</li><li><strong>个人角色：</strong>项目负责人，全面负责结构设计、仿真分析及测试验证。</li><li><strong>项目执行：</strong><ul><li>进行系统性的<strong>模态分析</strong>和<strong>谐响应分析</strong>，识别并抑制关键振动频率，优化结构刚度和阻尼特性。</li><li>引入拓扑优化技术，对关键受力部件进行轻量化设计，成功将执行器重量减轻<strong>12%</strong>，同时保持甚至提升了刚度。</li><li>设计并实施了刚度测试、振动测试方案，验证优化效果，测试结果与仿真预测误差小于<strong>5%</strong>。</li></ul></li><li><strong>项目成果：</strong>优化后的末端执行器振动幅值降低了<strong>30%</strong>，定位精度提升了<strong>15%</strong>，显著增强了机器人抓取与搬运的稳定性和效率，获得公司内部<strong>“技术创新奖”</strong>。</li></ul>",
+        "organization": "ABB（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于有限元分析的汽车底盘结构轻量化研究",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>汽车行业对轻量化需求日益增长，本项目旨在通过有限元分析方法，优化汽车底盘结构，实现减重目标。</li><li><strong>个人角色：</strong>项目主要研究员，负责底盘模型建立、网格划分、载荷施加及仿真分析。</li><li><strong>项目执行：</strong><ul><li>利用<strong>HyperMesh</strong>对复杂底盘结构进行高精度网格划分，并应用<strong>ANSYS</strong>进行静力学、模态、疲劳分析。</li><li>基于应力、应变云图分析结果，识别结构薄弱环节，提出包括材料替代、截面优化、拓扑优化等多种轻量化方案。</li><li>对<strong>3种</strong>主要优化方案进行迭代仿真验证，评估其减重效果与性能影响。</li></ul></li><li><strong>项目成果：</strong>成功将某典型汽车底盘结构重量降低<strong>8%</strong>，同时满足原设计强度、刚度要求。研究成果为后续汽车轻量化设计提供了理论依据和实践指导，并发表一篇核心期刊论文。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-08",
+        "name": "SolidWorks高级认证工程师",
+        "issuer": "Dassault Systèmes",
+        "description": "证明具备高级三维机械设计与分析能力。"
+      },
+      {
+        "date": "2022-05",
+        "name": "ANSYS仿真工程师认证",
+        "issuer": "ANSYS, Inc.",
+        "description": "证明在有限元分析（FEA）领域的专业技能和实践能力。"
+      }
+    ]
+  }
+}

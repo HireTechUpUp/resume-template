@@ -1,0 +1,152 @@
+{
+  "id": "2087",
+  "title": "高效数据产品经理简历模板：洞察数据，驱动产品增长",
+  "description": "本模板专为数据产品经理量身定制，突出数据分析、产品规划和项目管理能力。版面简洁专业，重点突出数据洞察力与业务增长成果，帮助你在众多竞争者中脱颖而出，快速获得面试机会。适用于希望通过数据驱动产品决策，实现业务价值的数据产品经理。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-8-showcase-gaoxiao-shuju-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "产品类",
+  "features": [
+    "突出数据分析及建模能力模块",
+    "强调数据驱动产品决策的案例展示",
+    "优化项目管理与跨部门协作经验呈现",
+    "简洁专业的设计风格，聚焦核心能力",
+    "可定制化模块，适应不同经验水平"
+  ],
+  "tags": [
+    "互联网",
+    "产品经理",
+    "产品经理简历",
+    "数据分析师",
+    "数据分析师"
+  ],
+  "primaryTag": "互联网",
+  "position": "数据产品经理",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2087.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研成果和社会实践方面表现突出的毕业生。"
+      },
+      {
+        "date": "2019-09",
+        "title": "学业奖学金（一等）",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得，表彰学业成绩名列前茅的优秀学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "数据埋点",
+          "A/B测试",
+          "用户画像",
+          "产品策略",
+          "竞品分析",
+          "PRD撰写"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy)",
+          "Excel",
+          "Tableau",
+          "Power BI",
+          "Google Analytics"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "Figma",
+          "跨部门沟通"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "大数据架构",
+          "机器学习基础",
+          "推荐系统",
+          "数据仓库",
+          "ETL"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深数据产品经理，在数据驱动的产品设计与优化领域拥有丰富的经验。擅长用户行为分析、数据埋点、A/B测试及数据可视化，通过数据洞察驱动业务增长和产品创新。精通产品全生命周期管理，具备优秀的跨部门沟通协作能力，致力于将复杂数据转化为可执行的产品策略，实现商业价值最大化。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修数据结构、算法、数据库系统、机器学习、自然语言处理等课程。</li><li>参与多项数据挖掘与人工智能相关项目，奠定坚实的数据分析与建模基础。</li><li>获得“优秀毕业生”荣誉称号，并多次获得学业奖学金。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "复旦大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件工程、面向对象编程、操作系统、计算机网络等专业知识。</li><li>积极参与各类编程竞赛与实践项目，培养扎实的编程与系统设计能力。</li><li>担任班级学习委员，获得“优秀学生干部”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级数据产品经理",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导设计并上线<strong>3个</strong>A/B测试方案，成功实现新用户次日留存率提升<strong>1.8%</strong>，整体用户活跃度提升<strong>15%</strong>。</li><li>负责构建用户行为数据分析平台，从零到一搭建数据埋点规范、数据指标体系及可视化报表，支持<strong>5+</strong>产品线的日常数据分析需求，提升数据获取效率<strong>30%</strong>。</li><li>主导用户画像与标签体系的规划与落地，整合多源数据，构建<strong>50+</strong>用户标签，赋能精准营销与个性化推荐，带动广告点击率提升<strong>10%</strong>。</li><li>协调研发、运营、BI团队，推动数据产品迭代，优化数据链路，确保数据质量和时效性，成功支撑<strong>20+</strong>数据驱动功能上线，平均上线周期缩短<strong>20%</strong>。</li><li>定期进行市场竞品分析和行业趋势研究，输出<strong>10+</strong>份深度分析报告，为产品战略决策提供数据支持，促成<strong>2</strong>项创新功能立项。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "数据产品经理",
+        "endDate": "2022-02",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与微信小程序生态数据产品的规划与设计，负责用户增长和商业化数据模型的搭建与优化，支撑<strong>10+</strong>小程序开发者的数据需求。</li><li>负责数据后台产品的设计与开发跟进，包括数据报表、用户行为路径分析工具等，提升运营团队数据分析效率<strong>25%</strong>。</li><li>协同数据科学家团队，参与推荐算法优化项目，通过数据反馈与A/B测试，使得内容推荐精准度提升<strong>8%</strong>。</li><li>撰写产品需求文档（PRD）、原型设计，并进行用户访谈和需求调研，确保产品符合用户和业务需求。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "internship",
+        "title": "产品经理实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>协助产品经理进行用户调研和竞品分析，参与淘宝某核心功能模块的需求文档撰写。</li><li>负责数据埋点方案的梳理与测试，确保数据采集的准确性。</li><li>参与用户反馈收集与分析，协助产品优化迭代，提升用户满意度<strong>5%</strong>。</li><li>熟悉产品开发流程，与设计、开发团队进行日常沟通与协作。</li></ul>",
+        "organization": "阿里巴巴"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "NPDP认证是产品管理领域唯一的国际认证，涵盖产品战略、组合管理、新产品开发等核心知识体系。"
+      },
+      {
+        "date": "2022-05",
+        "name": "SQL高级查询认证",
+        "issuer": "Coursera",
+        "description": "验证在复杂SQL查询、数据库优化和数据分析方面的能力。"
+      }
+    ]
+  }
+}

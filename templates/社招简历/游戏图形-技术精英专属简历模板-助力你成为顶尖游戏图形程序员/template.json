@@ -1,0 +1,149 @@
+{
+  "id": "1111",
+  "title": "【游戏图形】技术精英专属简历模板：助力你成为顶尖游戏图形程序员",
+  "description": "本模板专为游戏图形程序员量身定制，突出技术实力和项目经验。模块化设计，清晰展示图形学、渲染、引擎开发等核心技能，并强调解决复杂图形问题的能力。适用于希望在游戏行业深耕，追求技术突破的图形程序员。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-33-showcase-youxi-tuxing-chengxuyuan-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出图形学和渲染技术",
+    "强调引擎开发与优化经验",
+    "项目经验模块化展示",
+    "适配高技术要求岗位",
+    "专业技术术语优化"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏图形程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1111.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-03",
+        "title": "腾讯游戏年度技术创新奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在引擎渲染管线重构项目中做出的卓越贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "上海交通大学优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "嘉奖在校期间的学术成就与综合表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "DirectX (DX11, DX12)",
+          "Vulkan",
+          "OpenGL",
+          "WebGL"
+        ],
+        "category": "图形API"
+      },
+      {
+        "items": [
+          "PBR渲染",
+          "实时光照 (GI, CSM)",
+          "Shader编程 (HLSL, GLSL)",
+          "后处理特效 (TAA, SSAO, Bloom)",
+          "延迟渲染",
+          "前向渲染"
+        ],
+        "category": "渲染技术"
+      },
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity3D",
+          "RenderDoc",
+          "PIX",
+          "Visual Studio"
+        ],
+        "category": "游戏引擎/工具"
+      },
+      {
+        "items": [
+          "GPU Profiling",
+          "CPU Profiling",
+          "内存优化",
+          "多线程渲染"
+        ],
+        "category": "性能优化"
+      }
+    ],
+    "summary": "资深游戏图形程序员，具备<strong>5年</strong>以上游戏引擎开发与优化经验，精通<strong>图形渲染管线</strong>、<strong>GPU性能优化</strong>和<strong>主流图形API</strong>（DirectX、Vulkan）。擅长利用<strong>Shader编程</strong>实现高性能视觉效果，对<strong>PBR渲染</strong>、<strong>实时光照</strong>和<strong>后处理特效</strong>有深入理解。致力于通过技术创新提升游戏画面表现力与运行效率，期待在富有挑战性的项目中贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>计算机图形学</strong>、<strong>游戏引擎架构</strong>、<strong>高级算法设计</strong>、<strong>并行计算</strong></li><li>参与实验室<strong>实时渲染优化项目</strong>，研究基于体素的全局光照技术</li><li>荣获<strong>优秀毕业生</strong>称号，发表核心期刊论文<strong>1篇</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "浙江大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>面向对象程序设计</strong></li><li>参与校级<strong>游戏开发竞赛</strong>，获得三等奖</li><li>连续<strong>三年</strong>获得校级奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级图形开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>自研3D游戏引擎</strong>的图形渲染模块设计与实现，主导<strong>PBR渲染管线</strong>的升级，使画面表现力提升<strong>25%</strong>，同时保持帧率稳定在<strong>60FPS</strong>以上</li><li>深入优化<strong>实时光照系统</strong>（包括GI、阴影、反射），通过<strong>Screen Space Reflections (SSR)</strong> 和<strong>Cascaded Shadow Maps (CSM)</strong> 等技术，将光照计算性能提升<strong>30%</strong>，为多个AAA级项目提供技术支持</li><li>开发并维护<strong>高度定制化的Shader库</strong>，实现高级后处理特效（如<strong>TAA、SSAO、Bloom、DOF</strong>），显著提升视觉沉浸感，并降低整体渲染开销<strong>15%</strong></li><li>针对<strong>PC和主机平台</strong>进行性能瓶颈分析与优化，通过<strong>GPU Profiling</strong>工具（如RenderDoc, PIX）定位并解决渲染性能问题，成功将特定场景的渲染耗时降低<strong>20%</strong></li><li>参与<strong>Vulkan API</strong>的集成与性能调优，为引擎的次世代渲染技术储备奠定基础，使引擎兼容性更强，未来可扩展性更高</li><li>指导初级图形程序员，分享渲染技术经验，提升团队整体技术水平</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "次世代游戏引擎渲染模块重构",
+        "endDate": "2023-12",
+        "startDate": "2023-01",
+        "description": "<ul><li>作为核心图形程序员，主导<strong>自研游戏引擎的渲染模块重构</strong>，目标是支持更高级的图形技术和跨平台部署</li><li>设计并实现了基于<strong>Vulkan</strong>的<strong>延迟渲染管线</strong>，相比传统前向渲染，在复杂场景下Draw Call数量减少<strong>40%</strong>，有效提升渲染效率</li><li>引入<strong>基于物理的材质系统（PBR）</strong>，实现能量守恒的材质表达，并通过<strong>BRDF优化</strong>和<strong>Image Based Lighting (IBL)</strong> 技术，使场景光照更加真实，美术迭代效率提升<strong>20%</strong></li><li>开发了<strong>GPU驱动的实例渲染系统</strong>，用于处理大量重复几何体（如植被、粒子），使得同屏渲染对象数量增加<strong>3倍</strong>，同时保持帧率稳定</li><li>成功解决了<strong>多线程渲染</strong>中的同步与数据一致性问题，确保渲染帧的稳定性与正确性</li></ul>",
+        "organization": "腾讯游戏 (内部项目)"
+      },
+      {
+        "type": "internship",
+        "title": "图形研发实习生",
+        "endDate": "2021-03",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与<strong>MMORPG项目</strong>的图形优化工作，主要负责<strong>Shader代码的性能分析与优化</strong>，通过减少纹理采样、简化计算逻辑等手段，使部分Shader执行效率提升<strong>10-15%</strong></li><li>协助开发团队实现新的<strong>角色渲染效果</strong>，如基于<strong>次表面散射（SSS）</strong>的皮肤渲染，提升角色真实感</li><li>学习并实践<strong>DirectX 12</strong>和<strong>HLSL</strong>编程，为引擎添加新的图形特性提供支持</li><li>参与<strong>渲染调试工具</strong>的开发与维护，辅助团队快速定位渲染问题</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "高级图形API认证 (DirectX/Vulkan)",
+        "issuer": "Khronos Group",
+        "description": "证明在主流图形API方面的专业技能"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "3313",
+  "title": "【专业定制】汽车电子工程师简历模板：智驾时代，成就未来出行",
+  "description": "本简历模板专为汽车电子工程师精心设计，融合了智能化、网联化、电动化等前沿技术元素。版面布局清晰，突出项目经验、技术栈和解决问题能力。适用于从事智能驾驶、车载信息娱乐、动力电池管理、车身电子控制等领域的工程师，助您在智驾浪潮中脱颖而出，抓住未来出行发展机遇。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-qiche-dianzi-gongchengshi-jianli-muban-zhijia-shidai-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出项目经验与成果：重点展示在汽车电子领域的具体项目职责和量化成果。",
+    "专业技术栈呈现：清晰罗列CAN/LIN/Ethernet、AUTOSAR、嵌入式系统、功能安全等核心技能。",
+    "模块化设计：可根据个人经历灵活调整教育、工作、项目、技能等模块顺序。",
+    "关键词优化：内嵌行业高频词汇，提高ATS系统匹配度。",
+    "视觉专业化：采用简洁大气的工业风格设计，符合汽车行业技术严谨性。"
+  ],
+  "tags": [
+    "电子信息类",
+    "技术开发",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "汽车电子工程师",
+  "experience": "未指定",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3313.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "上汽通用汽车有限公司",
+        "description": "表彰在智能座舱域控制器项目中的突出贡献和创新能力。"
+      },
+      {
+        "date": "2021-06",
+        "title": "技术创新奖",
+        "issuer": "上汽通用汽车有限公司",
+        "description": "因在ECU诊断与刷写策略优化方面取得显著成果而获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "AUTOSAR",
+          "功能安全 (ISO 26262)",
+          "诊断 (UDS/OBD)",
+          "刷写 (DoIP/KWP2000)",
+          "CAN/LIN/Ethernet通信"
+        ],
+        "category": "汽车电子技术"
+      },
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "RTOS (QNX/FreeRTOS)",
+          "单片机开发",
+          "调试工具 (Lauterbach/Trace32)"
+        ],
+        "category": "嵌入式开发"
+      },
+      {
+        "items": [
+          "MIL/SIL/HIL",
+          "Vector CANoe/CANape/vTESTstudio",
+          "dSPACE ControlDesk",
+          "故障诊断"
+        ],
+        "category": "测试与验证"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Git",
+          "SVN",
+          "V-Cycle开发流程"
+        ],
+        "category": "项目管理与工具"
+      },
+      {
+        "items": [
+          "新能源汽车",
+          "智能驾驶",
+          "域控制器",
+          "传感器融合",
+          "车载操作系统"
+        ],
+        "category": "专业领域"
+      }
+    ],
+    "summary": "资深汽车电子工程师，在汽车电子控制单元（ECU）开发、嵌入式系统设计与软件集成方面拥有<strong>5年</strong>以上丰富经验。熟练掌握AUTOSAR架构、功能安全（ISO 26262）和信息安全，具备从需求分析到量产支持的全生命周期项目管理能力。致力于通过创新技术提升汽车电子系统的性能、可靠性和安全性，推动智能驾驶和新能源汽车技术发展。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：汽车电子控制技术、嵌入式系统、汽车诊断技术、车辆动力学、发动机原理。</li><li>参与“智能网联汽车V2X通信与协同控制”课题研究，负责车载端通信模块设计与测试。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "汽车工程",
+        "degree": "本科",
+        "school": "吉林大学",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>主修课程：汽车构造、汽车理论、电工电子技术、机械设计。</li><li>参与大学生创新项目<strong>“新能源汽车电池管理系统（BMS）优化设计”</strong>，提升电池充放电效率<strong>10%</strong>。</li><li>荣获<strong>“校级优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级汽车电子工程师",
+        "endDate": "2024-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>负责<strong>新能源汽车</strong>动力域控制器（VCU/MCU）的软件开发与集成，成功交付<strong>3款</strong>量产车型，累计生产<strong>超50万辆</strong>。</li><li>主导AUTOSAR基础软件（BSW）的配置、集成与测试，确保软件符合<strong>ISO 26262 ASIL-D</strong>功能安全要求，通过独立第三方审核。</li><li>优化ECU诊断与刷写策略，将诊断时间缩短<strong>20%</strong>，刷写成功率提升至<strong>99.5%</strong>。</li><li>参与<strong>智能驾驶域控制器</strong>（ADCU）的早期研发，负责底层驱动和通信模块设计，支持L2+自动驾驶功能实现。</li><li>指导并培训初级工程师<strong>5名</strong>，提升团队整体技术水平和项目交付效率。</li></ul>",
+        "organization": "上汽通用汽车有限公司"
+      },
+      {
+        "type": "work",
+        "title": "汽车电子研发工程师",
+        "endDate": "2020-02",
+        "startDate": "2018-07",
+        "description": "<ul><li>参与<strong>发动机管理系统（EMS）ECU</strong>的软件开发与测试，负责部分控制算法模块的实现。</li><li>使用CANape、INCA等工具进行ECU标定与数据分析，累计完成<strong>1000+项</strong>测试用例。</li><li>协助完成车载网络通信（CAN/LIN）协议栈开发与调试，确保数据传输的稳定性与可靠性。</li><li>参与故障诊断与排查，协助解决生产线及客户反馈的<strong>50+项</strong>软件相关问题。</li><li>熟悉V-Cycle开发流程，参与需求分析、设计评审、代码审查等环节，确保开发质量。</li></ul>",
+        "organization": "博世汽车部件（苏州）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能座舱域控制器软件开发",
+        "endDate": "2023-12",
+        "startDate": "2022-08",
+        "description": "<ul><li><strong>项目背景：</strong>为新一代智能电动平台开发集成信息娱乐、HMI、智能互联功能的座舱域控制器。</li><li><strong>个人角色：</strong>核心软件开发工程师，负责底层软件、通信协议栈及OTA升级模块的实现。</li><li><strong>关键技术：</strong>基于QNX操作系统，采用SOME/IP、Ethernet通信，实现车内高速数据交换。</li><li><strong>项目成果：</strong>成功集成多媒体、导航、语音助手等功能，首次OTA升级成功率达<strong>98%</strong>，提升用户体验<strong>25%</strong>。</li><li><strong>价值贡献：</strong>确保了智能座舱系统的稳定性和可扩展性，为公司产品竞争力带来显著提升。</li></ul>",
+        "organization": "上汽通用汽车有限公司"
+      },
+      {
+        "type": "project",
+        "title": "车载高精度定位模块开发",
+        "endDate": "2019-12",
+        "startDate": "2019-03",
+        "description": "<ul><li><strong>项目背景：</strong>为自动驾驶L3及以上系统开发高精度GNSS/IMU融合定位模块。</li><li><strong>个人角色：</strong>嵌入式软件工程师，负责传感器数据融合算法的软件实现与优化。</li><li><strong>关键技术：</strong>基于C++实现卡尔曼滤波、粒子滤波等算法，优化定位精度和实时性。</li><li><strong>项目成果：</strong>在复杂城市环境下，定位精度从<strong>米级提升至厘米级</strong>，满足高精地图匹配需求。</li><li><strong>价值贡献：</strong>为公司在自动驾驶领域的核心技术积累提供了重要支撑。</li></ul>",
+        "organization": "博世汽车部件（苏州）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "ISO 26262 功能安全工程师认证",
+        "issuer": "TÜV SÜD",
+        "description": "证明在汽车功能安全领域具备专业知识和实践能力。"
+      },
+      {
+        "date": "2020-05",
+        "name": "AUTOSAR基础软件配置与开发",
+        "issuer": "Vector China",
+        "description": "掌握AUTOSAR架构及相关工具链的使用。"
+      }
+    ]
+  }
+}

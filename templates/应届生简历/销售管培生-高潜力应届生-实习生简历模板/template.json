@@ -1,0 +1,137 @@
+{
+  "id": "2164",
+  "title": "【销售管培生】高潜力应届生/实习生简历模板",
+  "description": "本模板专为有志于销售管培生岗位的应届毕业生和实习生设计。模板结构清晰，突出个人学习能力、沟通能力和实践经验，帮助您在众多求职者中脱颖而出，展现高潜力特质，是求职销售管培生、销售助理、市场助理等初级岗位的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-xiaoshou-guanpeisheng-yingjiesheng-shixisheng-jianli-muban-preview.jpg",
+  "category": "销售类",
+  "features": [
+    "突出潜力：强调学习能力、可塑性和成长性",
+    "项目经验：优化排版，清晰展示实习/实践项目成果",
+    "技能专区：强化销售相关技能和工具掌握",
+    "简洁专业：设计风格干练，符合商业职场审美",
+    "可快速定制：易于修改，适应不同公司要求"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "销售经理",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "销售管培生",
+  "experience": "应届生/实习生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2164.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业、社会实践和志愿服务方面的突出表现"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，学业成绩和综合表现优异"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "市场调研",
+          "竞品分析",
+          "客户拓展",
+          "商务谈判",
+          "销售演示"
+        ],
+        "category": "销售与市场"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "Python (Pandas)",
+          "数据可视化"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "项目策划",
+          "进度管理",
+          "团队协作",
+          "风险控制"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "演讲",
+          "报告撰写",
+          "团队领导"
+        ],
+        "category": "沟通与协作"
+      }
+    ],
+    "summary": "充满激情和结果导向的应届毕业生，具备出色的沟通、协调和解决问题能力。在校期间通过多项实践活动和项目，积累了市场分析、客户拓展与团队协作经验。渴望加入销售管理培训生项目，通过系统性学习和实践，快速成长为销售精英，为企业带来显著业绩增长。",
+    "education": [
+      {
+        "major": "市场营销",
+        "degree": "管理学学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：市场营销学、消费者行为学、销售管理、品牌管理、商务谈判、数据分析与应用</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名<strong>前10%</strong></li><li>荣获“<strong>优秀毕业生</strong>”称号，积极参与社会实践与志愿服务</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "市场营销实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>协助团队进行市场调研与竞品分析，撰写了<strong>5份</strong>市场分析报告，为产品策略调整提供数据支持</li><li>参与<strong>抖音电商</strong>直播营销活动策划与执行，负责主播招募与培训，协助直播间实现<strong>GMV增长15%</strong></li><li>负责社群运营与用户反馈收集，通过优化社群互动策略，用户活跃度提升<strong>20%</strong></li><li>协助内容团队进行营销文案撰写与传播渠道管理，推广内容触达用户超过<strong>10万</strong></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "“智慧校园”市场推广项目",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li>担任项目组长，负责“智慧校园”APP的市场推广策略制定与执行</li><li>通过线上问卷和线下访谈，收集<strong>500+</strong>用户反馈，精准定位用户需求</li><li>策划并组织校园推广活动<strong>3场</strong>，包括主题讲座和互动体验，吸引<strong>3000+</strong>师生参与</li><li>推广期间，APP下载量月均增长<strong>30%</strong>，注册用户数达到<strong>1万+</strong>，提升校园数字化服务体验</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      },
+      {
+        "type": "organization",
+        "title": "学生会外联部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>成功拓展<strong>10+</strong>校外合作企业，为学生会活动争取到<strong>5万元+</strong>赞助资金</li><li>策划并执行<strong>5场</strong>大型校园活动，包括迎新晚会和职业发展论坛，累计服务师生<strong>8000+</strong></li><li>负责部门团队管理与协调，带领<strong>15名</strong>成员高效完成各项任务，部门工作效率提升<strong>25%</strong></li><li>通过邮件、电话、面谈等多种方式，与企业建立并维护良好合作关系，提升学生会影响力</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      },
+      {
+        "date": "2023-03",
+        "name": "全国计算机等级考试二级 (Python)",
+        "issuer": "教育部考试中心",
+        "description": null
+      }
+    ]
+  }
+}

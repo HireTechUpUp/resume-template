@@ -1,0 +1,167 @@
+{
+  "id": "1478",
+  "title": "AI语音产品经理简历模板：ASR/TTS领域专家首选",
+  "description": "本模板专为AI语音领域的产品经理设计，尤其适合在ASR（自动语音识别）和TTS（语音合成）方向有深入经验的求职者。模板结构清晰，突出项目经验、技术理解和跨团队协作能力，帮助您在激烈的AI产品岗位竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-26-showcase-ai-yuyin-chanpin-jingli-jianli-muban-asr-tts-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI语音产品项目经验",
+    "强调ASR/TTS核心技术理解",
+    "优化跨部门协调与沟通能力展示",
+    "专业化排版，提升简历阅读体验"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理",
+    "产品经理简历"
+  ],
+  "primaryTag": "产品经理",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1478.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "百度年度优秀产品经理",
+        "issuer": "百度",
+        "description": "因在语音产品创新和商业化落地方面的突出贡献而获得此项荣誉。"
+      },
+      {
+        "date": "2020-06",
+        "title": "科大讯飞创新之星",
+        "issuer": "科大讯飞",
+        "description": "表彰在智能客服ASR/TTS解决方案设计与交付中的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品生命周期管理",
+          "需求分析",
+          "竞品分析",
+          "用户研究",
+          "原型设计",
+          "PRD撰写"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "ASR (语音识别)",
+          "TTS (语音合成)",
+          "NLP (自然语言处理)",
+          "机器学习",
+          "深度学习"
+        ],
+        "category": "AI技术"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨部门沟通",
+          "团队协作"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas)",
+          "Excel",
+          "Tableau",
+          "GA"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "智能硬件",
+          "智能客服",
+          "车载AI",
+          "IoT",
+          "人机交互"
+        ],
+        "category": "行业知识"
+      }
+    ],
+    "summary": "资深语音产品经理，具备6年AI产品全生命周期管理经验，专注于ASR/TTS技术在智能硬件、智能客服及车载场景的商业化落地。精通需求分析、原型设计、项目管理及数据驱动迭代。成功主导多个亿级用户产品的语音交互优化，有效提升用户体验和业务指标。致力于通过创新语音AI技术赋能产品，实现卓越的用户价值和商业增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等核心课程，为语音技术产品化奠定坚实理论基础。</li><li>参与多项国家级科研项目，发表EI论文2篇，重点研究基于深度学习的语音识别优化算法。</li><li>荣获“优秀毕业生”称号及“国家奖学金”等荣誉。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京邮电大学",
+        "endDate": "2015-07",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习软件开发生命周期、数据结构与算法、操作系统等专业知识，打下扎实工程基础。</li><li>在校期间积极参与各类编程竞赛，获得全国大学生软件设计大赛二等奖。</li><li>担任班级学习委员，协助组织多场学术交流活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级语音产品经理",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责百度智能音箱、百度地图等核心产品线的<strong>ASR/TTS语音技术</strong>产品规划与迭代，主导用户需求调研和竞品分析，撰写详细产品MRD/PRD，确保产品方向与市场需求高度契合。</li><li>成功推动智能音箱语音唤醒率提升<strong>15%</strong>，误唤醒率降低<strong>20%</strong>，通过优化声学模型和语言模型，显著提升用户体验和语音交互流畅性。</li><li>主导车载语音助手<strong>TTS音色定制化</strong>项目，支持多达<strong>10+种</strong>情感化音色及方言发音，上线后用户满意度提升<strong>8%</strong>，并带来额外<strong>1000万+</strong>营收。</li><li>与研发团队紧密协作，落地<strong>ASR端侧算法优化</strong>，将唤醒延迟降低<strong>30ms</strong>，并发处理能力提升<strong>25%</strong>，有效支持亿级用户的高频次语音交互。</li><li>通过A/B测试和数据分析，持续优化语音交互流程，使核心语音指令识别准确率达到<strong>98%</strong>以上，用户粘性提升<strong>12%</strong>。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "work",
+        "title": "语音产品经理",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责智能客服<strong>ASR/TTS解决方案</strong>的产品设计与交付，包括语音识别、语音合成、语义理解等核心模块，满足金融、电信等行业大客户定制化需求。</li><li>成功交付<strong>3个大型企业级智能客服项目</strong>，平均为客户提升<strong>30%</strong>的坐席效率，降低<strong>15%</strong>的运营成本，获得客户高度认可。</li><li>负责语音识别模型在特定场景（如呼叫中心、会议记录）的优化，通过引入行业词库和声学模型训练，使特定领域语音识别准确率从<strong>85%</strong>提升至<strong>92%</strong>。</li><li>规划并推动<strong>TTS情感语音合成</strong>技术的产品化，支持多情感、多语种合成，提升智能外呼、有声读物等产品的用户体验，产品应用场景扩展<strong>20%</strong>。</li><li>定期进行用户反馈收集和竞品分析，为产品迭代提供数据支持，确保产品竞争力。</li></ul>",
+        "organization": "科大讯飞"
+      },
+      {
+        "type": "project",
+        "title": "多模态情感识别系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导设计并开发基于语音、文本和面部表情的<strong>多模态情感识别系统</strong>原型，旨在提升人机交互的自然性和智能化水平。</li><li>负责<strong>语音情感识别模块</strong>的算法选型与模型训练，采用深度学习（CNN-LSTM）结合声学特征，在公开数据集上准确率达到<strong>88%</strong>。</li><li>集成文本情感分析（BERT）和面部表情识别（OpenCV），实现多模态信息的融合决策，提升系统整体情感识别的鲁棒性和准确性。</li><li>系统在模拟客服场景中进行测试，能够有效识别用户情绪，为后续的智能回复和情绪安抚策略提供依据，展示了在<strong>智能客服、心理健康应用</strong>等领域的巨大潜力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "智能家居语音控制优化",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心产品经理，负责智能家居平台语音控制模块的体验优化，旨在提升设备联动效率和用户指令执行准确率。</li><li>通过分析海量用户语音指令日志，识别高频错误模式和用户痛点，设计并引入<strong>多轮对话机制</strong>，将复杂指令的识别成功率提升<strong>20%</strong>。</li><li>与算法团队协作，优化<strong>ASR唤醒词识别</strong>，降低环境噪音干扰，使远场唤醒成功率在噪音环境下提升<strong>10%</strong>。</li><li>引入<strong>声纹识别</strong>技术，实现家庭成员个性化语音控制，提升智能家居系统的安全性和便利性。</li><li>项目上线后，用户对语音控制功能的满意度提升<strong>15%</strong>，有效降低了客服关于语音控制问题的咨询量。</li></ul>",
+        "organization": "公司内部项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理知识体系，提升项目规划、执行、监控和收尾能力。"
+      },
+      {
+        "date": "2019-09",
+        "name": "CSPO认证产品负责人",
+        "issuer": "Scrum Alliance",
+        "description": "深入理解Scrum框架，提升产品Backlog管理、用户故事编写和产品价值最大化能力。"
+      }
+    ]
+  }
+}

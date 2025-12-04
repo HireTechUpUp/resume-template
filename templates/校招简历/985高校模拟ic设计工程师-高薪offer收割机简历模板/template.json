@@ -1,0 +1,165 @@
+{
+  "id": "2265",
+  "title": "985高校模拟IC设计工程师：高薪offer收割机简历模板",
+  "description": "本简历模板专为985/211等重点高校模拟IC设计工程师量身定制。模板结构清晰，突出项目经验和技术能力，尤其强化了模拟集成电路设计、版图设计、电路仿真等核心技能的展现。适用于应届生及1-3年工作经验的求职者，旨在帮助您在激烈的竞争中脱颖而出，直击高薪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-985-moni-ic-sheji-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性突出IC设计核心技能",
+    "强化项目经验和学术成果展示",
+    "排版专业，符合技术岗位招聘偏好",
+    "预留空间展示高水平论文与专利",
+    "适配校招和社招早期工程师"
+  ],
+  "tags": [
+    "电子信息类",
+    "程序员简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "模拟IC设计工程师",
+  "experience": "应届生",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2265.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "清华大学“优秀硕士论文”奖",
+        "issuer": "清华大学",
+        "description": "表彰在硕士研究期间取得的卓越学术成就，论文主题为高精度ADC设计。"
+      },
+      {
+        "date": "2020-09",
+        "title": "清华大学“学业优秀奖学金”",
+        "issuer": "清华大学",
+        "description": "连续三年获得，表彰学业成绩优异，专业排名前5%。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "ADC",
+          "PLL",
+          "LDO",
+          "Bandgap",
+          "运放",
+          "比较器"
+        ],
+        "category": "模拟IC设计"
+      },
+      {
+        "items": [
+          "Cadence Virtuoso",
+          "Spectre",
+          "HSPICE",
+          "Calibre",
+          "Matlab"
+        ],
+        "category": "EDA工具"
+      },
+      {
+        "items": [
+          "原理图设计",
+          "仿真验证",
+          "版图设计",
+          "DRC/LVS",
+          "后仿"
+        ],
+        "category": "设计流程"
+      },
+      {
+        "items": [
+          "Verilog-A",
+          "Python",
+          "C/C++",
+          "系统级建模"
+        ],
+        "category": "编程与建模"
+      },
+      {
+        "items": [
+          "半导体物理",
+          "模拟/数模混合电路",
+          "低功耗设计",
+          "噪声分析"
+        ],
+        "category": "专业知识"
+      }
+    ],
+    "summary": "深耕模拟IC设计领域，拥有扎实的理论基础与丰富的项目实践经验，尤其在低功耗、高精度模数转换器（ADC）和锁相环（PLL）设计方面具备专长。熟练掌握Cadence Virtuoso、Spectre等EDA工具，具备从架构设计到版图验证的全流程能力。追求卓越，致力于通过创新技术解决复杂设计挑战，期待在模拟IC设计领域持续深耕，为公司带来卓越价值。",
+    "education": [
+      {
+        "major": "微电子学与固体电子学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>核心课程：模拟集成电路设计、数模混合集成电路、射频集成电路设计、半导体器件物理、数字信号处理、VLSI设计</li><li>荣获<strong>“优秀硕士论文”</strong>奖，研究方向聚焦于<strong>高精度ADC设计</strong></li><li>参与多项国家级科研项目，掌握前沿<strong>IC设计理论与实践</strong></li></ul>"
+      },
+      {
+        "major": "微电子科学与工程",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>核心课程：电路原理、模拟电子技术、数字电子技术、信号与系统、电磁场与电磁波、半导体物理与器件</li><li>连续三年获得<strong>“学业优秀奖学金”</strong>，成绩排名专业前<strong>5%</strong></li><li>积极参与电子设计竞赛，培养了扎实的<strong>硬件设计与调试能力</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "模拟IC设计工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责<strong>低功耗SAR ADC</strong>（逐次逼近型模数转换器）模块的电路设计与仿真验证，优化寄生参数，实现<strong>功耗降低15%</strong>。</li><li>协助完成<strong>PLL</strong>（锁相环）关键模块（如VCO、PFD）的版图设计与DRC/LVS验证，确保电路性能符合设计指标。</li><li>参与<strong>高精度运放</strong>（运算放大器）的噪声分析与匹配优化，通过仿真验证将其输入参考噪声降低<strong>10%</strong>。</li><li>使用<strong>Cadence Virtuoso</strong>进行原理图设计，利用<strong>Spectre</strong>进行瞬态、交流、噪声等多种仿真分析，并撰写详细的分析报告。</li><li>与团队成员紧密协作，参与设计评审，提出并实施了多项优化建议，有效提升了设计效率与质量。</li></ul>",
+        "organization": "华为海思半导体有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于Delta-Sigma调制器的高精度ADC设计与实现",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>主导设计一款<strong>16位Delta-Sigma ADC</strong>，目标信噪比（SNR）达到<strong>90dB</strong>以上，用于高精度传感器接口应用。</li><li>负责调制器架构选择、环路滤波器设计、量化器和DAC的非线性误差分析与校正。</li><li>使用<strong>Verilog-A</strong>进行系统级建模与仿真，验证架构可行性，并指导版图布局布线，优化关键模块的寄生效应，最终实现有效位数（ENOB）提升<strong>1.2位</strong>。</li><li>撰写详细的设计报告和测试方案，并在流片后参与测试与数据分析，验证芯片性能符合设计指标。</li></ul>",
+        "organization": "清华大学微电子所"
+      },
+      {
+        "type": "project",
+        "title": "全集成CMOS锁相环（PLL）设计与验证",
+        "endDate": "2022-04",
+        "startDate": "2021-10",
+        "description": "<ul><li>独立完成一款工作频率在<strong>1GHz</strong>的<strong>CMOS PLL</strong>设计，包括PFD、CP、VCO、分频器等关键模块。</li><li>重点关注<strong>VCO</strong>的线性度和相噪声性能，通过版图优化和工艺参数选择，将带内相噪声降低<strong>5dBc/Hz</strong>。</li><li>使用<strong>Cadence PSS/PNOISE</strong>进行相噪声仿真，并进行瞬态、锁定时间、功耗等关键指标的全面验证。</li><li>成功实现PLL的快速锁定（小于<strong>10us</strong>）和低抖动输出（RMS抖动小于<strong>5ps</strong>）。</li></ul>",
+        "organization": "清华大学集成电路学院"
+      },
+      {
+        "type": "organization",
+        "title": "电子工程系学生会学术部部长",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>策划并组织了<strong>10余场</strong>学术讲座和技术交流活动，邀请行业专家分享前沿知识，累计吸引<strong>800余名</strong>学生参与。</li><li>负责学术竞赛的宣传与组织工作，成功协助<strong>50余支</strong>队伍报名并参赛，提升了院系学生的科研积极性。</li><li>建立并维护学术资源共享平台，收集并整理了大量学习资料，提升了同学们的学习效率。</li></ul>",
+        "organization": "清华大学电子工程系"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-08",
+        "name": "全国大学生电子设计竞赛省级一等奖",
+        "issuer": "中国电子学会",
+        "description": "团队项目“智能语音识别系统”获得省级一等奖。"
+      },
+      {
+        "date": "2018-12",
+        "name": "英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "成绩580分，具备熟练的英语读写能力。"
+      }
+    ]
+  }
+}

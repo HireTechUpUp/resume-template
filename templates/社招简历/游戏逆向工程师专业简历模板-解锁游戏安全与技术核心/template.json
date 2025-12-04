@@ -1,0 +1,166 @@
+{
+  "id": "1144",
+  "title": "游戏逆向工程师专业简历模板：解锁游戏安全与技术核心",
+  "description": "本模板专为游戏逆向工程师量身打造，突出展示在游戏安全、反作弊、漏洞分析及底层技术研究方面的专业能力。结构清晰，内容聚焦，助您精准呈现技术实力与项目经验，快速获得游戏公司青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-youxi-nixiang-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出游戏安全与反作弊经验",
+    "强调底层技术与逆向分析能力",
+    "项目经验模块化呈现，易于阅读",
+    "专业术语与关键词优化，提升简历命中率",
+    "简洁专业设计，适配技术岗位招聘需求"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏逆向工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1144.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在游戏安全领域做出的突出贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀硕士毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术研究和综合表现上的优异成绩"
+      },
+      {
+        "date": "2017-09",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "表彰在学业和综合素质方面的突出表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "IDA Pro",
+          "Ghidra",
+          "OllyDbg",
+          "WinDbg",
+          "x64dbg",
+          "Process Hacker"
+        ],
+        "category": "逆向工程工具"
+      },
+      {
+        "items": [
+          "C++",
+          "Python",
+          "C#",
+          "汇编语言",
+          "Lua"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "反作弊系统",
+          "内存保护",
+          "代码混淆",
+          "虚拟机保护",
+          "Rootkit检测"
+        ],
+        "category": "游戏安全"
+      },
+      {
+        "items": [
+          "Windows内核",
+          "API Hooking",
+          "PE文件结构",
+          "进程注入",
+          "驱动开发"
+        ],
+        "category": "操作系统与底层"
+      },
+      {
+        "items": [
+          "漏洞挖掘",
+          "恶意代码分析",
+          "二进制分析",
+          "代码审计",
+          "数据加密"
+        ],
+        "category": "安全分析"
+      }
+    ],
+    "summary": "资深游戏逆向工程师，具备深厚的Windows平台逆向分析、漏洞挖掘及安全防护经验。精通C++/Python，熟练运用IDA Pro、OllyDbg等工具进行静态/动态分析。在大型游戏引擎逆向、反作弊系统研究和软件保护领域积累了丰富实战经验，致力于通过技术创新保障游戏公平性与安全性。寻求游戏安全领域高级职位。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：操作系统、计算机网络、数据结构与算法、编译原理、信息安全、密码学等。</li><li>参与导师的<strong>信息安全</strong>研究项目，深入学习<strong>逆向工程</strong>原理与实践。</li><li>获得<strong>“优秀硕士毕业生”</strong>称号。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：C++程序设计、Java编程、软件测试、数据库原理等。</li><li>参与<strong>ACM程序设计竞赛</strong>，培养了扎实的算法基础和问题解决能力。</li><li>获得<strong>“国家励志奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏逆向工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司多款<strong>大型MMORPG</strong>及<strong>竞技类游戏</strong>的<strong>反作弊系统</strong>设计与实现，负责核心模块的逆向分析与漏洞挖掘。</li><li>成功分析并破解<strong>XX款</strong>商业级游戏的反调试、代码混淆、虚拟机保护等技术，为安全团队提供关键情报，累计发现<strong>XX个</strong>高危漏洞。</li><li>主导开发<strong>自动化逆向分析工具链</strong>，集成IDA Pro脚本、自定义调试器插件等，将分析效率提升<strong>30%</strong>以上。</li><li>对<strong>Unity3D</strong>和<strong>Unreal Engine</strong>等主流游戏引擎进行深入逆向研究，识别并修复了<strong>XX处</strong>引擎层面的安全隐患。</li><li>负责捕获并分析<strong>XX种</strong>新型游戏外挂样本，通过行为模式分析和特征提取，帮助团队快速迭代反外挂策略，有效降低外挂活跃度<strong>15%</strong>。</li><li>参与构建游戏安全知识库，撰写<strong>XX篇</strong>技术分析报告，分享前沿逆向技术，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "游戏安全研究项目：自动化作弊检测系统",
+        "endDate": "2020-12",
+        "startDate": "2020-03",
+        "description": "<ul><li>针对市面上主流FPS游戏的作弊行为（如Aimbot、Wallhack），设计并实现了一套<strong>基于机器学习的自动化检测系统</strong>。</li><li>利用<strong>WinAPI Hooking</strong>和<strong>内存扫描技术</strong>采集游戏进程数据，提取玩家操作、内存变动等特征。</li><li>构建了<strong>卷积神经网络（CNN）模型</strong>，对采集到的行为序列进行分析和分类，实现了<strong>92%</strong>的作弊行为识别准确率。</li><li>开发了<strong>Python</strong>脚本，自动化收集游戏样本，并利用<strong>IDA Pro SDK</strong>进行批量静态分析，提升了样本处理效率<strong>40%</strong>。</li><li>项目成果在知乎和个人博客分享，获得超过<strong>1000次</strong>浏览和积极反馈。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于虚拟化的恶意代码分析平台",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>在导师指导下，设计并实现了一个<strong>基于QEMU/KVM的虚拟化恶意代码动态分析平台</strong>。</li><li>通过监控虚拟机内部的系统调用、内存访问、文件操作等行为，实现了对未知恶意软件的<strong>行为溯源</strong>和<strong>特征提取</strong>。</li><li>开发了<strong>Python</strong>脚本自动化部署和管理虚拟机环境，并利用<strong>Volatility Framework</strong>进行内存取证分析。</li><li>平台成功识别并分析了<strong>XX种</strong>常见的勒索软件和木马病毒，分析效率提升<strong>25%</strong>。</li><li>相关研究成果发表于<strong>国内核心期刊</strong>，被引用<strong>XX次</strong>。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "CISP-PTE注册信息安全专业人员-渗透测试工程师",
+        "issuer": "中国信息安全测评中心",
+        "description": "获得国家级信息安全专业认证"
+      },
+      {
+        "date": "2021-11",
+        "name": "Certified Reverse Engineering Analyst (CREA)",
+        "issuer": "eLearnSecurity",
+        "description": "国际认可的逆向工程分析师认证"
+      }
+    ]
+  }
+}

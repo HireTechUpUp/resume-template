@@ -1,0 +1,160 @@
+{
+  "id": "2717",
+  "title": "211高校专属：算法工程师高薪offer精英简历模板",
+  "description": "本模板专为211高校的算法工程师求职者量身定制，深度优化排版和内容结构，突出算法项目经验、核心技术能力和解决实际问题的能力。助您在众多求职者中脱颖而出，直击大厂高薪offer，尤其适合应届生和早期职业发展阶段的算法人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-11-showcase-211-gaoxiao-suanfagongchengshi-jingying-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对211高校背景优化，突出学术优势",
+    "强化算法项目展示模块，突出核心竞争力",
+    "专业数据可视化呈现，量化项目成果",
+    "简洁大气设计，符合科技行业审美",
+    "预置算法工程师热门技能关键词，提升简历匹配度"
+  ],
+  "tags": [
+    "AI人工智能",
+    "计算机类",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "算法工程师",
+  "experience": "应届生",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2717.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京邮电大学",
+        "description": "授予在学业、科研和社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2022-09",
+        "title": "一等学业奖学金",
+        "issuer": "北京邮电大学",
+        "description": "连续两年获得，表彰学习成绩优异，综合表现突出。"
+      },
+      {
+        "date": "2021-05",
+        "title": "国家级大学生创新创业项目优秀结项",
+        "issuer": "教育部",
+        "description": "参与项目“基于多模态信息的智能情感识别系统”获得优秀评价。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost",
+          "LightGBM"
+        ],
+        "category": "机器学习/深度学习"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "SQL",
+          "Spark"
+        ],
+        "category": "数据处理与分析"
+      },
+      {
+        "items": [
+          "推荐系统",
+          "自然语言处理",
+          "计算机视觉",
+          "图神经网络"
+        ],
+        "category": "算法领域"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "Jupyter",
+          "AWS"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "资深算法工程师，在机器学习、深度学习及数据分析领域拥有扎实理论基础与丰富实践经验。擅长模型设计、优化与部署，致力于通过创新算法解决复杂业务问题，提升系统性能和用户体验。具备优秀的团队协作能力和项目管理能力，渴望在挑战性环境中持续成长，为企业创造卓越价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京邮电大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：机器学习、深度学习、自然语言处理、计算机视觉、数据挖掘、高级算法设计与分析。</li><li>研究方向：专注于<strong>图神经网络</strong>在推荐系统中的应用，探索异构图结构下的用户行为预测。</li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>一等学业奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京邮电大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：数据结构、操作系统、计算机网络、软件工程、数据库原理。</li><li>参与<strong>国家级大学生创新创业项目</strong>，负责核心算法模块设计与实现。</li><li>获得<strong>校级三好学生</strong>荣誉，多次获得学业奖学金。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "算法工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与公司核心短视频推荐系统优化，负责<strong>召回与排序模型</strong>的迭代与A/B测试。</li><li>基于用户行为数据，设计并实现特征工程，新增<strong>20+</strong>维用户兴趣特征，将点击率（CTR）提升了<strong>1.5%</strong>，人均观看时长提升<strong>0.8%</strong>。</li><li>利用<strong>PyTorch</strong>和<strong>TensorFlow</strong>框架，训练并部署多模态融合模型，有效降低了离线评估指标<strong>RMSE 3%</strong>。</li><li>与团队协作，优化模型推理速度，将线上服务响应时间缩短了<strong>10%</strong>。</li><li>独立完成一份关于<strong>跨域推荐</strong>的调研报告，并提出创新性解决方案，获得团队认可。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "基于图神经网络的智能推荐系统",
+        "endDate": "2024-03",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统推荐系统在处理复杂用户-物品交互关系时的局限性，探索利用图神经网络的优势。</li><li><strong>个人角色：</strong>项目负责人，负责整体架构设计、核心算法实现与实验评估。</li><li><strong>技术栈：</strong>Python, PyTorch Geometric, Neo4j, Scikit-learn。</li><li><strong>核心贡献：</strong><ul><li>设计并实现一种新颖的<strong>异构图注意力网络（HGAT）</strong>，能够有效融合用户、物品、标签等多类型节点信息。</li><li>在公开数据集（如MovieLens-1M）上进行实验，相较于基线模型（如LightGCN、NGCF），推荐准确率（Recall@20）提升了<strong>8%</strong>，多样性提升了<strong>12%</strong>。</li><li>构建一套端到端的推荐系统原型，包含数据预处理、模型训练、离线评估和在线推理模块。</li><li>撰写并发表相关学术论文一篇，被<strong>CCF B类会议</strong>接收。</li></ul></li><li><strong>项目价值：</strong>为复杂关系型数据的推荐场景提供了高效且可解释的解决方案，具有广阔的应用前景。</li></ul>",
+        "organization": "个人项目/硕士毕业设计"
+      },
+      {
+        "type": "project",
+        "title": "基于Transformer的中文问答系统",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>构建一个能够理解中文自然语言并提供准确答案的智能问答系统。</li><li><strong>个人角色：</strong>核心算法开发，负责模型选择与训练。</li><li><strong>技术栈：</strong>Python, TensorFlow, Hugging Face Transformers, Flask。</li><li><strong>核心贡献：</strong><ul><li>基于预训练的<strong>BERT模型</strong>，进行中文问答数据集（如CMRC 2018）的微调。</li><li>设计并实现数据增强策略，通过回译和同义词替换，使训练数据量扩充了<strong>30%</strong>，模型泛化能力显著提高。</li><li>系统在测试集上的F1分数达到<strong>89.5%</strong>，相较于基线模型提升了<strong>5%</strong>。</li><li>开发RESTful API接口，实现问答功能的部署与调用，支持高并发查询。</li></ul></li><li><strong>项目价值：</strong>加深了对自然语言处理和深度学习模型部署的理解。</li></ul>",
+        "organization": "课程项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-11",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 - 软件设计师（中级）",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发和管理能力。"
+      },
+      {
+        "date": "2023-01",
+        "name": "CCF认证高级数据挖掘工程师",
+        "issuer": "中国计算机学会（CCF）",
+        "description": "证明在数据挖掘领域具备高级理论知识和实践能力。"
+      }
+    ]
+  }
+}

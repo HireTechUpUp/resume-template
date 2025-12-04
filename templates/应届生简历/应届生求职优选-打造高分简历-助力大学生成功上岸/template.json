@@ -1,0 +1,136 @@
+{
+  "id": "313",
+  "title": "应届生求职优选：打造高分简历，助力大学生成功上岸",
+  "description": "本模板专为大学生应届生量身定制，简洁明了，突出教育背景、实习经历和项目经验。通过优化排版和内容结构，帮助应届生清晰展示个人优势和潜力，有效吸引HR眼球，提高面试成功率。适用于各类应届生校招、实习生求职。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-18-showcase-ying-jie-sheng-qiu-zhi-you-xuan-da-zao-gao-fen-jian-li-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "突出教育背景和学术成就",
+    "强化实习实践项目经验",
+    "简洁专业的设计风格",
+    "快速填写，高效排版",
+    "适配校招和实习生岗位"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/313.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-06",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生会工作中的突出贡献和领导能力"
+      },
+      {
+        "date": "2021-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩和综合表现，连续三年获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@email.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "后端与数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "VS Code"
+        ],
+        "category": "工具与平台"
+      }
+    ],
+    "summary": "应届毕业生，拥有扎实的计算机科学基础与丰富的项目实践经验。在校期间积极参与各类竞赛与社团活动，具备出色的学习能力、团队协作能力和问题解决能力。熟练掌握多门编程语言和主流开发工具，渴望将所学知识应用于实际工作，为企业创造价值，并持续提升个人职业技能。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>与算法、<strong>操作系统</strong>、计算机网络、数据库原理、软件工程、<strong>人工智能导论</strong>等</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名<strong>前10%</strong></li><li>荣获“<strong>优秀学生干部</strong>”称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能推荐系统项目",
+        "endDate": "2023-06",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责设计并实现基于用户行为和内容特征的<strong>混合推荐算法</strong>，旨在提升用户体验和内容分发效率。</li><li>使用Python语言和Scikit-learn框架进行模型训练和评估，实现了<strong>协同过滤</strong>与<strong>内容推荐</strong>的融合。</li><li>通过A/B测试验证，系统推荐准确率提升了<strong>12%</strong>，用户点击率增加了<strong>8%</strong>。</li><li>撰写并提交项目报告，获得课程<strong>优秀等级</strong>。</li></ul>",
+        "organization": "课程设计"
+      },
+      {
+        "type": "project",
+        "title": "在线学习平台前端开发",
+        "endDate": "2022-12",
+        "startDate": "2022-09",
+        "description": "<ul><li>独立开发一个响应式<strong>在线学习平台</strong>的前端界面，支持课程浏览、章节学习、笔记记录等核心功能。</li><li>采用<strong>Vue.js</strong>框架和<strong>Element UI</strong>组件库，实现模块化开发和高效界面渲染。</li><li>优化页面加载速度，通过代码分割和懒加载技术，首屏加载时间缩短了<strong>25%</strong>。</li><li>完成<strong>用户认证</strong>和<strong>数据展示</strong>模块的开发，确保数据交互的流畅性和安全性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>官方网站的日常维护与功能迭代</strong>，确保网站稳定运行，为师生提供便捷服务。</li><li>主导开发并上线“<strong>校园活动报名系统</strong>”，支持线上报名、签到、数据统计等功能，提升活动组织效率<strong>30%</strong>。</li><li>组织并指导部门成员进行<strong>前端技术培训</strong>，提升团队整体技术水平，成功培养<strong>5名</strong>核心技术成员。</li><li>协调跨部门技术需求，为学生会各类活动提供<strong>技术支持</strong>和<strong>解决方案</strong>。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级 C语言",
+        "issuer": "教育部考试中心",
+        "description": ""
+      },
+      {
+        "date": "2021-06",
+        "name": "英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

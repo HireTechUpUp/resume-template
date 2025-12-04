@@ -1,0 +1,163 @@
+{
+  "id": "1501",
+  "title": "内容AI产品经理简历模板：赋能智能生成，洞察AI产品未来",
+  "description": "此模板专为内容AI产品经理量身定制，突出您在AIGC、大模型应用、内容策略与产品规划方面的核心能力。版面简洁专业，重点突出项目经验和数据成果，助您在AI时代脱颖而出，获得心仪的职位。适用于具备1-5年内容AI产品经验的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-26-showcase-neirong-ai-chanpinjingli-jianli-muban-preview.jpg",
+  "category": "职业发展",
+  "features": [
+    "突出AIGC及大模型项目经验",
+    "强化内容策略与商业洞察能力",
+    "简洁专业设计，易于HR快速筛选",
+    "数据驱动成果展示模块"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "AIGC内容创作",
+    "产品经理简历",
+    "3-5年经验"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AI产品经理",
+  "experience": "1-5年",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1501.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间学业成绩优异，综合表现突出。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "连续两年获得，表彰在专业学习中取得的优异成绩。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品规划",
+          "需求分析",
+          "竞品分析",
+          "数据驱动",
+          "用户研究"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "LLM大模型",
+          "NLP",
+          "推荐系统",
+          "机器学习",
+          "AIGC"
+        ],
+        "category": "AI/算法"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "跨团队协作",
+          "版本管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Tableau",
+          "Excel",
+          "Google Analytics"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "Git"
+        ],
+        "category": "编程语言/工具"
+      }
+    ],
+    "summary": "作为一名资深内容AI产品经理，我专注于将前沿AI技术与内容产品深度融合，驱动用户增长与商业变现。具备从0到1构建AI产品线的全链路经验，擅长用户洞察、数据分析及跨团队协作。我致力于通过AI赋能内容创作、分发及消费，提升用户体验和平台效率，寻求在创新驱动型企业中实现个人与产品的共同成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修人工智能、自然语言处理、机器学习、数据结构与算法等核心课程。</li><li>参与多项国家级科研项目，在<strong>自然语言处理</strong>、<strong>推荐系统</strong>领域积累了扎实的理论基础与实践经验。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习软件工程方法论、编程语言、操作系统、数据库等。</li><li>多次在<strong>校级编程竞赛</strong>中获奖，培养了扎实的编码能力和问题解决能力。</li><li>担任班级学习委员，协助组织多场技术分享活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级内容AI产品经理",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导负责<strong>核心内容推荐算法产品线</strong>，通过深度学习和用户行为分析，优化内容分发策略，实现用户<strong>点击率提升18%</strong>，人均使用时长<strong>增加15%</strong>。</li><li>从0到1搭建<strong>AIGC内容生成平台</strong>，整合多模态大模型能力，赋能内容创作者高效生产，平台上线后，内容生产效率<strong>提升了30%</strong>，新内容发布量<strong>增长25%</strong>。</li><li>负责<strong>内容风险识别与审核AI产品</strong>，结合CV和NLP技术，构建敏感内容识别模型，将违规内容拦截率<strong>提高至98%</strong>，降低人工审核成本<strong>20%</strong>。</li><li>深入分析用户反馈与市场竞品，迭代<strong>个性化内容订阅与搜索功能</strong>，用户满意度评分<strong>提升12%</strong>，核心用户留存率<strong>提高5%</strong>。</li><li>跨部门协作，与算法、研发、运营团队紧密配合，推动多个AI赋能内容产品顺利上线，并进行持续优化。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理（实习）",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与<strong>QQ看点</strong>推荐系统优化项目，负责用户画像标签体系的构建与更新，协助产品经理进行数据分析，提升推荐精准度<strong>约5%</strong>。</li><li>协助进行用户调研和竞品分析，撰写产品需求文档，参与功能模块设计，推动<strong>短视频内容分类</strong>及<strong>标签化</strong>功能上线。</li><li>跟踪产品上线后的数据表现，收集用户反馈，协助定位并解决产品问题。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "基于Transformer的中文文本摘要系统",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>独立设计并实现基于<strong>Transformer架构</strong>的中文文本摘要模型，针对长文本摘要任务进行优化。</li><li>采用<strong>预训练模型微调</strong>策略，在公开数据集上测试，ROUGE-1、ROUGE-2、ROUGE-L指标相较基线模型平均<strong>提升8%</strong>。</li><li>优化模型推理速度，使其在单张GPU上处理一篇千字文章的摘要时间<strong>缩短至2秒内</strong>。</li><li>撰写毕业论文并顺利通过答辩，获得<strong>“优秀毕业论文”</strong>荣誉。</li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      },
+      {
+        "type": "project",
+        "title": "智能客服问答机器人",
+        "endDate": "2018-01",
+        "startDate": "2017-09",
+        "description": "<ul><li>与团队成员共同开发基于<strong>知识图谱和Seq2Seq模型</strong>的智能客服问答机器人。</li><li>负责<strong>意图识别模块</strong>与<strong>答案生成模块</strong>的设计与实现，利用Python和TensorFlow。</li><li>通过多轮对话管理，实现对用户复杂问题的理解和有效回复，准确率达到<strong>85%</strong>以上。</li><li>项目在课程汇报中获得<strong>最高评分</strong>。</li></ul>",
+        "organization": "北京大学（课程项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-11",
+        "name": "国家计算机技术与软件专业技术资格（水平）考试 - 软件设计师",
+        "issuer": "工业和信息化部",
+        "description": "证明具备软件设计、开发和项目管理能力。"
+      },
+      {
+        "date": "2018-05",
+        "name": "高级英语口语证书",
+        "issuer": "剑桥大学考试中心",
+        "description": "证明具备流利的英语口语交流能力。"
+      }
+    ]
+  }
+}

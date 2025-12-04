@@ -1,0 +1,140 @@
+{
+  "id": "2660",
+  "title": "专业锻压工程师简历模板：机械制造领域求职优选",
+  "description": "本模板专为锻压工程师量身定制，突出机械制造领域的专业技能与项目经验。简洁大方的设计风格，强调核心竞争力，助力求职者在重工业、汽车制造、航空航天等行业中脱颖而出。适用于有经验的锻压工程师，以及机械类专业背景的毕业生。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-duanya-gongchengshi-jianli-muban-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出专业技能与项目经验",
+    "针对机械制造行业优化设计",
+    "简洁专业，易于HR快速浏览",
+    "强化量化成果展示",
+    "适配多种锻压工艺方向"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "锻压工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2660.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀员工",
+        "issuer": "中国重型机械研究院",
+        "description": "表彰在锻压工艺优化和新材料应用方面做出的突出贡献"
+      },
+      {
+        "date": "2020-07",
+        "title": "技术创新奖",
+        "issuer": "东方电气集团",
+        "description": "奖励在精密模锻工艺开发中的创新成果"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "模锻",
+          "自由锻",
+          "挤压",
+          "精密锻造",
+          "热处理"
+        ],
+        "category": "锻压工艺"
+      },
+      {
+        "items": [
+          "模具结构设计",
+          "模具材料选型",
+          "DEFORM",
+          "FORGE",
+          "有限元分析"
+        ],
+        "category": "模具设计与分析"
+      },
+      {
+        "items": [
+          "金属材料学",
+          "高温合金",
+          "钛合金",
+          "模具钢"
+        ],
+        "category": "材料科学"
+      },
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "MATLAB",
+          "办公软件"
+        ],
+        "category": "软件与工具"
+      },
+      {
+        "items": [
+          "精益生产",
+          "质量控制",
+          "工艺优化",
+          "项目管理"
+        ],
+        "category": "质量与管理"
+      }
+    ],
+    "summary": "资深锻压工程师，在模具设计、锻造工艺优化及生产效率提升方面拥有超过5年经验。精通各种锻压设备操作与维护，具备卓越的问题解决能力和成本控制意识。致力于通过技术创新和精益管理，实现锻造产品的高质量、高效率生产，为企业创造显著价值。",
+    "education": [
+      {
+        "major": "材料成型及控制工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：锻压理论与工艺、模具设计与制造、金属材料学、有限元分析</li><li>参与国家级科研项目“高性能合金精密锻造技术研究”，负责项目中的模具设计与优化部分，通过模拟仿真将模具寿命提升<strong>15%</strong></li><li>荣获校级“优秀毕业生”称号，发表学术论文<strong>1篇</strong>于核心期刊</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级锻压工程师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责大型锻件的<strong>锻造工艺设计与优化</strong>，包括自由锻、模锻、挤压等，确保产品质量和生产效率。成功优化某关键航空部件的锻造工艺，将材料利用率提升<strong>8%</strong>，废品率降低<strong>5%</strong></li><li>主导新材料（如高温合金、钛合金）的锻造性能研究及工艺验证，为多项国家重点项目提供技术支持，完成<strong>3项</strong>新材料锻造工艺的成功导入</li><li>运用<strong>有限元仿真软件（如DEFORM、FORGE）</strong>进行锻造过程模拟与分析，预测缺陷并优化模具结构，累计减少模具试制成本<strong>约20万元</strong></li><li>指导并培训初级工程师和技术员，组建高效的锻压技术团队，提升团队整体技术水平<strong>20%</strong></li><li>参与设备选型、安装调试及日常维护，确保锻压生产线稳定运行，保障生产任务按时完成</li></ul>",
+        "organization": "中国重型机械研究院"
+      },
+      {
+        "type": "work",
+        "title": "锻压工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责汽轮机叶片、转子等核心部件的<strong>精密模锻工艺开发</strong>，从图纸到批量生产的全流程管理。成功开发<strong>2款</strong>新型叶片模锻工艺，产品一次合格率达到<strong>95%</strong></li><li>进行锻造模具的<strong>结构设计、材料选型和热处理工艺</strong>制定，与模具供应商紧密合作，确保模具质量与寿命。通过优化模具设计，将模具使用寿命延长<strong>10%</strong></li><li>现场生产技术支持，解决锻造过程中出现的各种工艺问题和质量异常，降低生产成本<strong>约10%</strong></li><li>参与质量管理体系建设，推行<strong>精益生产原则</strong>，持续改进生产流程，提高生产效率。负责编制工艺文件和技术标准，确保生产操作规范化</li></ul>",
+        "organization": "东方电气集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级工程师职称证书",
+        "issuer": "人力资源和社会保障部",
+        "description": "国家认可的专业技术职称"
+      },
+      {
+        "date": "2018-11",
+        "name": "SolidWorks认证工程师",
+        "issuer": "Dassault Systèmes",
+        "description": "证明在三维CAD设计方面的专业能力"
+      }
+    ]
+  }
+}

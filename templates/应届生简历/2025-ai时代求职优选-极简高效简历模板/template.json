@@ -1,0 +1,144 @@
+{
+  "id": "274",
+  "title": "2025 AI时代求职优选：极简高效简历模板",
+  "description": "此模板专为2025年及未来求职市场设计，融合现代审美与功能性。版面简洁明了，信息排布逻辑清晰，突出个人核心竞争力。适用于追求简洁高效、注重内容呈现的求职者，尤其适合应届生、早期职业发展者以及希望快速吸引招聘官注意力的专业人士。模板提供灵活的自定义选项，助您在AI时代脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-2025-ai-shidai-qiuzhi-youxuan-jijian-gaoxiao-jianli-muban-preview.jpg",
+  "category": "通用型",
+  "features": [
+    "现代化极简设计，视觉清爽",
+    "信息模块化布局，易于阅读",
+    "支持高度自定义，灵活适配",
+    "兼容ATS系统，提高简历筛选通过率",
+    "突出核心优势，快速吸引HR目光"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "1-3年经验",
+    "转行简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "不限",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/274.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级奖学金",
+        "issuer": "华东师范大学",
+        "description": "基于学业成绩和综合表现，连续三年获得校级奖学金。"
+      },
+      {
+        "date": "2023-06",
+        "title": "优秀学生干部",
+        "issuer": "华东师范大学",
+        "description": "在科技协会担任核心成员期间，因积极组织活动和贡献突出，荣获此称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Flask",
+          "Spring Boot",
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "后端与数据库"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Keras"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux"
+        ],
+        "category": "版本控制与工具"
+      }
+    ],
+    "summary": "作为一名充满潜力的应届毕业生，我具备扎实的计算机科学基础，在算法、数据结构及软件开发方面展现出极强的学习能力与实践热情。通过参与多个项目，我不仅掌握了Python、Java等编程语言，更培养了优秀的团队协作和问题解决能力。我渴望将所学知识应用于实际业务挑战，为团队和公司创造价值，并持续学习，追求技术卓越与个人成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "华东师范大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程包括：数据结构、算法分析与设计、操作系统、计算机网络、数据库原理、软件工程、人工智能导论等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与学术研究和项目实践，培养了扎实的理论基础和动手能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于深度学习的图像识别系统",
+        "endDate": "2024-03",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景</strong>：针对现有图像识别准确率和效率的挑战，设计并实现一个基于深度学习的图像识别系统。</li><li><strong>个人角色</strong>：项目核心开发人员，负责模型选择、数据预处理、模型训练与评估。</li><li><strong>关键技术</strong>：采用<strong>Python</strong>语言，利用<strong>TensorFlow/PyTorch</strong>深度学习框架，实现<strong>CNN</strong>模型（如ResNet、VGG）。</li><li><strong>项目成果</strong>：在公开数据集<strong>ImageNet</strong>上，识别准确率达到<strong>92%</strong>，相较于传统方法提升了<strong>15%</strong>；系统处理速度提升了<strong>20%</strong>，有效验证了深度学习在图像识别领域的潜力。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "科技协会核心成员",
+        "endDate": "2024-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>组织并参与多场技术分享会和编程竞赛，提升了自身技术水平和组织协调能力。</li><li>协助指导新生进行编程入门学习，累计辅导<strong>50+</strong>名同学，帮助他们快速掌握基础编程技能。</li><li>策划并执行<strong>“AI技术周”</strong>系列活动，吸引了超过<strong>300</strong>名学生参与，普及了人工智能前沿知识。</li></ul>",
+        "organization": "华东师范大学科技协会"
+      },
+      {
+        "type": "project",
+        "title": "校园二手交易平台（Web端）",
+        "endDate": "2022-06",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景</strong>：为解决校园内二手物品流通不便的问题，设计并开发一个Web端交易平台。</li><li><strong>个人角色</strong>：前端开发负责人，负责用户界面设计与交互实现。</li><li><strong>关键技术</strong>：使用<strong>HTML、CSS、JavaScript</strong>构建前端页面，后端采用<strong>Python Flask</strong>框架，数据库为<strong>MySQL</strong>。</li><li><strong>项目成果</strong>：实现了商品发布、浏览、搜索、在线聊天等核心功能，界面友好，操作流畅；项目获得课程设计<strong>“优秀”</strong>等级评价。</li></ul>",
+        "organization": "课程设计项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2024-05",
+        "name": "计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发和管理方面的专业知识和能力。"
+      },
+      {
+        "date": "2023-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩达到<strong>550</strong>分，具备良好的英语阅读、写作和听力能力。"
+      }
+    ]
+  }
+}

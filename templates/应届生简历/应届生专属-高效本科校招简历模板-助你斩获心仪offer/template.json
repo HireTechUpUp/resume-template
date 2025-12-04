@@ -1,0 +1,147 @@
+{
+  "id": "300",
+  "title": "应届生专属：高效本科校招简历模板，助你斩获心仪Offer",
+  "description": "本模板专为本科应届生和实习生量身打造，结构清晰，重点突出，能够帮助你有效展示学术背景、项目经验、实习经历和个人技能。简洁专业的设计风格，符合企业招聘偏好，助你轻松应对校招和实习申请，提高面试成功率。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-yingjiesheng-zhuan%20shu-gaoxiao-benke-xiaozhao-jianli-muban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "为应届生量身定制，突出教育背景与项目经验",
+    "简洁专业设计，符合主流企业招聘审美",
+    "可灵活调整模块，适应不同专业和求职方向",
+    "提供简历填写指引，帮助优化内容",
+    "支持在线编辑与导出，方便快捷"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "计算机类",
+    "管理学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "本科",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/300.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "校级优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得，表彰在学业成绩和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校级二等奖",
+        "issuer": "上海交通大学",
+        "description": "凭借“智能家居控制系统”项目获得，肯定了项目的创新性和实用价值。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Flask",
+          "Spring Boot",
+          "RESTful API",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "后端开发"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "Vue.js",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Docker",
+          "Git",
+          "Linux",
+          "Nginx"
+        ],
+        "category": "云计算/DevOps"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "数据分析"
+        ],
+        "category": "机器学习"
+      }
+    ],
+    "summary": "作为一名积极进取的应届本科毕业生，我渴望将我在计算机科学领域的扎实理论基础、项目实践经验以及快速学习能力应用于实际工作中。我具备卓越的团队协作精神和解决问题的能力，期待在充满挑战和机遇的职位上贡献我的才华，与团队共同成长，实现个人价值和职业目标。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构与算法、操作系统、计算机网络、数据库原理、软件工程、人工智能</li><li>获得<strong>校级优秀学生奖学金</strong>，连续两年位列专业前<strong>10%</strong></li><li>积极参与学术研讨会，拓展专业视野，为未来的职业发展奠定坚实基础</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能家居控制系统开发",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统家居控制不便、智能化程度低的痛点，设计并开发一套基于物联网技术的智能家居控制系统，旨在提升居住舒适度和能源效率。</li><li><strong>个人角色：</strong>核心开发人员，负责系统架构设计、后端API开发及部分前端界面实现。</li><li><strong>项目价值：</strong>实现设备远程控制、场景联动、数据可视化等功能，为用户提供便捷、个性化的智能家居体验。</li><li><strong>核心贡献：</strong><ul><li>主导设计了基于<strong>MQTT协议</strong>的设备通信模块，实现了设备与云平台的实时双向通信，提升数据传输效率<strong>20%</strong>。</li><li>使用<strong>Python/Flask</strong>构建后端服务，设计并优化<strong>MySQL数据库</strong>结构，有效支持<strong>500+</strong>设备并发连接。</li><li>通过单元测试，确保核心功能模块的<strong>95%</strong>代码覆盖率，显著提升系统稳定性。</li><li>成功集成<strong>语音识别API</strong>，使用户可以通过语音指令控制设备，提升用户体验<strong>30%</strong>。</li></ul></li></ul>",
+        "organization": "个人项目/课程设计"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的股票预测模型",
+        "endDate": "2023-01",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>为探究机器学习在金融领域的应用潜力，利用历史股票数据构建预测模型。</li><li><strong>个人角色：</strong>数据分析与模型开发，负责数据预处理、特征工程、模型选择与优化。</li><li><strong>项目价值：</strong>通过预测模型为投资决策提供数据支持，降低市场波动风险。</li><li><strong>核心贡献：</strong><ul><li>收集并清洗<strong>近5年</strong>沪深300指数的交易数据，构建时间序列数据集，数据处理效率提升<strong>40%</strong>。</li><li>对比分析<strong>LSTM、XGBoost、Random Forest</strong>等多种机器学习模型，最终选择<strong>LSTM</strong>作为核心预测模型。</li><li>通过交叉验证和超参数调优，将模型预测准确率提升至<strong>65%</strong>，相较基准模型提升<strong>10%</strong>。</li><li>撰写项目报告，详细阐述模型原理、实现过程及实验结果，获得课程<strong>A+</strong>评价。</li></ul></li></ul>",
+        "organization": "课程项目"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部干事",
+        "endDate": "2022-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>参与学生会官网的日常维护与更新，确保信息发布的及时性和准确性。</li><li>协助组织策划多项校园线上活动，负责技术支持和平台搭建，保障活动顺利进行。</li><li>成功协助开发并上线学生会内部管理系统，提升部门间工作效率<strong>25%</strong>。</li><li>积极响应并解决同学在使用技术平台时遇到的问题，累计解决<strong>50+</strong>用户反馈。</li></ul>",
+        "organization": "上海交通大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "大学英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": ""
+      },
+      {
+        "date": "2023-11",
+        "name": "计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

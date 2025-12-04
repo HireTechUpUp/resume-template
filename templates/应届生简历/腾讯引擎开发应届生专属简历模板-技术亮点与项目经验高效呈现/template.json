@@ -1,0 +1,163 @@
+{
+  "id": "2958",
+  "title": "腾讯引擎开发应届生专属简历模板：技术亮点与项目经验高效呈现",
+  "description": "此模板专为腾讯引擎开发岗位的应届毕业生设计。突出技术栈、项目经验和学习能力，通过清晰的模块划分和重点突出，帮助候选人高效展示其在游戏引擎开发、图形学、C++编程等方面的专业技能和潜力。模板结构简洁，内容聚焦，旨在帮助应届生在激烈的竞争中脱颖而出，获得腾讯等一线大厂的青睐。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-2-showcase-tengxun-yinqing-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性突出C++/图形学/游戏引擎等核心技术",
+    "高效呈现实习/课程设计/个人项目经验",
+    "强调学习能力与解决问题能力",
+    "适配腾讯等大厂招聘偏好",
+    "简洁专业的设计，提升简历可读性"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "游戏行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "引擎开发工程师",
+  "experience": "应届生",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2958.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面的突出表现。"
+      },
+      {
+        "date": "2018-09",
+        "title": "清华大学学业优秀奖学金",
+        "issuer": "清华大学",
+        "description": "连续四年获得，表彰在校期间GPA排名前5%的优异学业表现。"
+      },
+      {
+        "date": "2020-11",
+        "title": "ACM/ICPC区域赛铜奖",
+        "issuer": "ACM国际大学生程序设计竞赛组委会",
+        "description": "在东北亚区域赛中取得优异成绩。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "深圳"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "C#"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity",
+          "Vulkan",
+          "OpenGL",
+          "DirectX"
+        ],
+        "category": "游戏引擎与图形API"
+      },
+      {
+        "items": [
+          "图形渲染",
+          "物理模拟",
+          "性能优化",
+          "内存管理",
+          "多线程"
+        ],
+        "category": "引擎开发与优化"
+      },
+      {
+        "items": [
+          "算法设计",
+          "数据结构",
+          "计算几何",
+          "并行计算"
+        ],
+        "category": "数据结构与算法"
+      },
+      {
+        "items": [
+          "Visual Studio",
+          "CMake",
+          "Git",
+          "Perforce"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "作为一名充满激情的应届生，我专注于游戏引擎开发，熟练掌握C++、数据结构与算法，并在多个项目中实践图形渲染、物理模拟和性能优化。我渴望加入腾讯，贡献我的技术专长和创新思维，参与构建高性能、沉浸式的游戏体验，并与顶尖团队共同成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>高级数据结构</strong>、<strong>算法设计与分析</strong>、<strong>计算机图形学</strong>、<strong>游戏引擎架构</strong>、<strong>操作系统原理</strong>、<strong>并行计算</strong>。</li><li>荣获<strong>校级优秀毕业生</strong>称号（2024年）。</li><li>参与<strong>国家重点研发计划</strong>“高性能图形渲染技术研究”项目，负责部分模块的算法实现与性能优化。</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>C++程序设计</strong>、<strong>离散数学</strong>、<strong>线性代数</strong>、<strong>计算机网络</strong>、<strong>编译原理</strong>。</li><li>连续四年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>5%</strong>。</li><li>积极参与ACM/ICPC竞赛，获得<strong>区域赛铜奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏引擎研发实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>参与<strong>次世代游戏引擎</strong>的研发，负责<strong>渲染管线</strong>中<strong>PBR材质系统</strong>的优化与扩展，将部分<strong>着色器计算</strong>从CPU迁移至GPU，提升渲染效率<strong>15%</strong>。</li><li>协助开发<strong>多线程物理模拟模块</strong>，优化碰撞检测算法，减少了<strong>20%</strong>的物理计算耗时，提升了复杂场景下物理模拟的稳定性。</li><li>负责<strong>内存管理系统</strong>的性能分析与调优，通过引入<strong>对象池</strong>和<strong>自定义分配器</strong>，将游戏启动时的内存碎片率降低了<strong>10%</strong>，提升了资源加载速度。</li><li>参与<strong>引擎工具链</strong>的开发，为美术和策划团队提供<strong>可视化编辑功能</strong>，提升了团队协作效率<strong>约25%</strong>。</li></ul>",
+        "organization": "网易互娱"
+      },
+      {
+        "type": "project",
+        "title": "基于Vulkan的3D渲染引擎",
+        "endDate": "2023-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>独立设计并实现了一个基于<strong>Vulkan API</strong>的<strong>3D渲染引擎</strong>，涵盖了<strong>PBR渲染</strong>、<strong>延迟着色</strong>、<strong>阴影贴图</strong>（Cascaded Shadow Maps）等核心渲染技术。</li><li>实现了<strong>基于物理的相机系统</strong>和<strong>光照模型</strong>，支持多种光源类型（点光源、方向光、聚光灯），确保渲染效果的真实感。</li><li>集成了<strong>Dear ImGui</strong>作为调试UI，实现了<strong>实时参数调整</strong>和<strong>性能监控</strong>，优化了开发调试流程。</li><li>通过<strong>多线程并行渲染</strong>和<strong>GPU驱动渲染</strong>优化，在测试场景下，渲染帧率提升了<strong>30%</strong>，达到<strong>60FPS</strong>稳定运行。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "游戏物理引擎核心模块开发",
+        "endDate": "2021-12",
+        "startDate": "2021-09",
+        "description": "<ul><li>作为核心开发者，参与设计并实现了一个<strong>简化的游戏物理引擎</strong>，包括<strong>刚体动力学</strong>、<strong>碰撞检测</strong>（GJK/EPA算法）和<strong>碰撞响应</strong>（Impulse-based）。</li><li>使用<strong>C++17</strong>实现核心算法，并利用<strong>SIMD指令集</strong>对向量和矩阵运算进行优化，计算效率提升<strong>20%</strong>。</li><li>成功模拟了多达<strong>500个</strong>相互作用的物理对象，并保持了<strong>流畅的帧率</strong>，验证了算法的有效性与性能。</li></ul>",
+        "organization": "课程设计"
+      },
+      {
+        "type": "organization",
+        "title": "校ACM/ICPC集训队成员",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>作为核心成员，参与日常训练与算法竞赛，主攻<strong>数据结构</strong>、<strong>动态规划</strong>、<strong>图论</strong>等领域。</li><li>与队友协作，在<strong>区域赛</strong>中获得<strong>铜奖</strong>，提升了问题解决能力和团队协作精神。</li><li>负责新队员的算法辅导和代码审查，帮助多名队员快速掌握竞赛技巧。</li></ul>",
+        "organization": "清华大学计算机系"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-05",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "获得了软件设计师中级资格证书。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "904",
+  "title": "AI时尚设计师简历模板：新锐AI与设计融合，打造未来时尚",
+  "description": "此模板专为AI时尚设计师量身定制，融合了最新的AI技术应用与时尚设计理念。版面设计现代感十足，突出AI工具应用能力、创意设计作品集和跨学科背景。适合希望在时尚与科技交叉领域发展的专业人士，助力你在竞争激烈的市场中脱颖而出，展现前瞻性和创新力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-32-showcase-ai-shishang-shejishi-jianli-muban-weilai-ronghe-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出AI工具与软件应用能力",
+    "强化创意作品集展示区域",
+    "强调跨学科背景与创新思维",
+    "现代感设计，符合时尚行业审美",
+    "支持多媒体作品链接嵌入"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "UI/UX设计师",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "AI时尚设计师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/904.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "优秀研究生奖学金",
+        "issuer": "清华大学",
+        "description": "表彰在学术研究和综合表现方面的突出成就。"
+      },
+      {
+        "date": "2022-06",
+        "title": "优秀毕业设计奖",
+        "issuer": "中央美术学院",
+        "description": "表彰毕业设计作品《未来几何》在创新性、艺术性和完成度上的卓越表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "DALL-E",
+          "RunwayML"
+        ],
+        "category": "AI设计工具"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "CLO 3D",
+          "Marvelous Designer"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "Python",
+          "TensorFlow",
+          "PyTorch",
+          "数据分析"
+        ],
+        "category": "编程与数据"
+      },
+      {
+        "items": [
+          "服装设计",
+          "时尚趋势分析",
+          "色彩理论",
+          "面料知识"
+        ],
+        "category": "时尚与艺术"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "跨团队协作"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名充满创新精神的AI时尚设计师，我融合前沿人工智能技术与深厚时尚洞察力，致力于推动设计革新。精通AI辅助设计工具、3D建模及渲染，具备从概念到落地的全链路设计能力。在AI驱动的时尚产品开发、趋势预测及个性化定制方面拥有丰富经验，热衷于探索科技与美学的无限可能，期待将创新理念转化为商业价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术 (AI方向)",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2025-07",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修人工智能、机器学习、计算机视觉、图形学等课程，深入研究AI在创意设计领域的应用。</li><li>参与“AI时尚趋势预测与个性化推荐系统”项目，负责模型开发与数据分析，系统预测准确率达到<strong>85%</strong>。</li><li>获得<strong>“优秀研究生奖学金”</strong>，并在核心期刊发表论文<strong>1篇</strong>。</li></ul>"
+      },
+      {
+        "major": "服装与服饰设计",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2022-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>系统学习服装设计、时尚理论、材料学、制版工艺等专业知识，打下坚实的设计基础。</li><li>毕业设计作品<strong>《未来几何》</strong>荣获<strong>“优秀毕业设计奖”</strong>，并在校展中受到广泛关注。</li><li>积极参与校内外设计竞赛，培养了敏锐的时尚洞察力和独立设计能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "AI设计师实习生",
+        "endDate": "2024-09",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与<strong>亿级日活</strong>核心产品的用户增长优化项目，面对用户增长瓶颈挑战，负责AI辅助设计工具的测试与优化，提升设计效率<strong>20%</strong>。</li><li>协助团队进行<strong>AI时尚趋势预测模型</strong>的数据标注与特征工程，模型准确率提升<strong>15%</strong>。</li><li>利用<strong>Stable Diffusion</strong>、<strong>Midjourney</strong>等AI工具，辅助生成时尚概念图、产品渲染图，在<strong>3天内</strong>产出<strong>50+</strong>设计方案，有效缩短设计周期。</li><li>参与构建<strong>3D服装模型库</strong>，协助设计师将2D设计稿快速转化为3D虚拟样衣，提升样衣制作效率<strong>30%</strong>。</li><li>收集并分析用户反馈，优化AI生成设计方案的风格与细节，用户满意度提升<strong>10%</strong>。</li></ul>",
+        "organization": "字节跳动（时尚AI实验室）"
+      },
+      {
+        "type": "project",
+        "title": "AI驱动的个性化服装定制平台",
+        "endDate": "2024-02",
+        "startDate": "2023-08",
+        "description": "<ul><li><strong>项目背景：</strong>针对消费者个性化需求日益增长，传统定制效率低下、成本高昂的痛点，自主开发基于AI的个性化服装定制平台原型。</li><li><strong>个人角色：</strong>项目负责人，负责需求分析、AI模型选型、前端交互设计及后端数据接口联调。</li><li><strong>项目执行：</strong><ul><li>设计并实现了用户上传照片/喜好标签，AI自动生成服装款式、面料、图案搭配的智能推荐模块。</li><li>采用<strong>GAN（生成对抗网络）</strong>技术训练图像生成模型，实现了高保真度的服装设计图生成，模型训练效率提升<strong>25%</strong>。</li><li>集成<strong>3D虚拟试衣功能</strong>，允许用户在虚拟环境中预览定制效果，用户体验评分提升<strong>18%</strong>。</li><li>搭建<strong>用户反馈循环机制</strong>，持续优化AI推荐算法，推荐准确率达到<strong>88%</strong>。</li></ul></li><li><strong>项目成果：</strong>成功构建了从个性化需求输入到虚拟试穿的全链路AI定制流程，验证了AI在服装定制领域的巨大潜力，获得早期用户<strong>100+</strong>的积极反馈，并成功吸引<strong>2家</strong>小型服装工作室的合作意向。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "“科技时尚”主题沙龙策划与组织",
+        "endDate": "2023-06",
+        "startDate": "2023-04",
+        "description": "<ul><li>作为核心成员，成功策划并组织了<strong>“AI赋能时尚：未来设计新范式”</strong>主题沙龙。</li><li>邀请了来自时尚界和AI领域的<strong>3位</strong>知名专家进行分享，吸引了<strong>150余名</strong>师生及业界人士参与。</li><li>负责活动宣传推广，通过线上线下渠道，实现报名人数超出预期<strong>20%</strong>。</li><li>沙龙期间，积极引导互动讨论，促进了跨学科交流与合作，提升了社团在校内外的影响力。</li></ul>",
+        "organization": "清华大学创新实践社"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "Adobe Certified Professional (Photoshop)",
+        "issuer": "Adobe",
+        "description": "获得Adobe Photoshop专业认证，熟练掌握图像处理与设计技能。"
+      },
+      {
+        "date": "2023-03",
+        "name": "Python数据分析与机器学习工程师",
+        "issuer": "中国科学院大学",
+        "description": "完成Python数据分析与机器学习课程，掌握数据处理、模型构建与评估技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "2270",
+  "title": "985热门-车辆控制系统工程师简历模板",
+  "description": "本模板专为985/211院校车辆控制系统工程师设计，突出项目经验、技术能力与学术背景。版式简洁专业，重点展示C++/Python编程、控制算法、嵌入式系统等核心技能，助力您在智能汽车、自动驾驶领域脱颖而出。适用于校招、社招及希望进入知名车企或科技公司的工程师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-36-showcase-985-remmen-cheliang-kongzhi-xitong-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出项目经验与技术栈",
+    "强化985/211学术背景优势",
+    "专业排版，易于ATS系统识别",
+    "侧重车辆控制、嵌入式等核心能力",
+    "适配智能汽车、自动驾驶领域招聘需求"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "车辆控制系统工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2270.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "研究生国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "授予在学业成绩、科研创新、社会实践等方面表现突出的优秀研究生，硕士期间专业排名位列前5%。"
+      },
+      {
+        "date": "2023-06",
+        "title": "校级优秀毕业生",
+        "issuer": "某985大学",
+        "description": "授予在校期间综合表现优异、学业成绩突出、积极参与社会实践的毕业生。"
+      },
+      {
+        "date": "2019-08",
+        "title": "全国大学生智能汽车竞赛二等奖",
+        "issuer": "中国自动化学会",
+        "description": "团队合作完成智能小车设计与制作，在规定赛道上实现自主导航、避障，获得全国决赛二等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Simulink/Stateflow",
+          "模型预测控制(MPC)",
+          "PID控制",
+          "能量管理"
+        ],
+        "category": "控制系统开发"
+      },
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Matlab",
+          "Targetlink",
+          "CANalyzer"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "HIL/SIL测试",
+          "实车测试",
+          "故障诊断",
+          "数据分析"
+        ],
+        "category": "测试与验证"
+      },
+      {
+        "items": [
+          "车辆动力学",
+          "汽车电子",
+          "自动驾驶",
+          "功能安全"
+        ],
+        "category": "车辆工程专业"
+      }
+    ],
+    "summary": "作为一名专注于车辆控制系统开发的工程师，我拥有扎实的车辆工程、控制理论及嵌入式系统知识。精通Simulink、C/C++等工具，具备从需求分析到系统集成测试的全流程开发经验。在纯电动汽车和智能驾驶辅助系统领域有丰富的项目实践，致力于通过创新技术提升车辆性能与安全性，期待在挑战性环境中持续成长并贡献价值。",
+    "education": [
+      {
+        "major": "车辆工程",
+        "degree": "硕士",
+        "school": "某985大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：车辆动力学与控制、汽车电子控制系统、自动驾驶技术、嵌入式系统原理与应用、现代控制理论、机器学习</li><li>硕士期间参与多项国家级科研项目，深入研究纯电动汽车的能量管理与控制策略，并发表多篇核心期刊论文。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“研究生国家奖学金”</strong>（2022年），专业排名位列前<strong>5%</strong>。</li></ul>"
+      },
+      {
+        "major": "车辆工程",
+        "degree": "本科",
+        "school": "某985大学",
+        "endDate": "2020-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：汽车构造、发动机原理、底盘控制系统、电工电子技术、机械设计、理论力学</li><li>积极参与学科竞赛和创新实验项目，曾获<strong>“全国大学生智能汽车竞赛”</strong><strong>二等奖</strong>。</li><li>荣获<strong>“校级优秀学生干部”</strong>称号，并连续三年获得<strong>“校级奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "车辆控制系统工程师",
+        "endDate": "2024-06",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责纯电动汽车（BEV）能量管理系统（EMS）的控制策略开发与优化，包括能量回收、动力分配、热管理等，通过算法优化使整车能耗降低<strong>8%</strong>，续航里程提升<strong>5%</strong>。</li><li>基于<strong>Simulink/Stateflow</strong>进行模型开发，并运用<strong>Targetlink</strong>自动生成<strong>C代码</strong>，负责代码集成与验证，确保控制软件的稳定性和实时性，累计完成<strong>30+</strong>个控制模块的开发与调试。</li><li>参与高级驾驶辅助系统（ADAS）的决策与控制模块开发，具体包括自适应巡航（ACC）和车道保持辅助（LKA）功能，通过参数标定与功能测试，使系统误报率降低<strong>10%</strong>。</li><li>进行整车级<strong>HIL/SIL</strong>测试与实车验证，分析测试数据并进行故障诊断与问题排查，累计定位并解决<strong>20+</strong>个系统级问题，确保系统符合功能安全要求。</li><li>与供应商及跨部门团队紧密协作，参与需求分析、系统设计评审及技术方案沟通，确保项目按时交付，并推动多项技术改进方案落地。</li></ul>",
+        "organization": "某知名汽车主机厂"
+      },
+      {
+        "type": "project",
+        "title": "基于模型预测控制（MPC）的电动汽车能量管理系统研究",
+        "endDate": "2023-05",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景与目标：</strong>针对纯电动汽车在复杂工况下的能量管理优化问题，旨在开发一种基于MPC的能量管理策略，以提升能量利用效率和续航里程。</li><li><strong>主要职责与成果：</strong><ul><li>设计并建立了电动汽车整车动力学模型和电池、电机、制动系统模型，在<strong>Matlab/Simulink</strong>环境下完成仿真平台搭建。</li><li>开发了基于<strong>MPC</strong>的能量管理算法，实时优化驱动力分配和能量回收策略，使车辆在NEDC工况下能耗降低<strong>7%</strong>，相较于传统策略提升<strong>3%</strong>。</li><li>通过<strong>CarSim</strong>与<strong>Simulink</strong>联合仿真验证，验证了算法的有效性和鲁棒性，并在实际测试车辆上进行了小规模验证，结果与仿真高度吻合。</li><li>撰写并发表<strong>SCI论文1篇</strong>，详细阐述了研究方法和成果。</li></ul></li></ul>",
+        "organization": "某985大学（硕士毕业设计）"
+      },
+      {
+        "type": "project",
+        "title": "智能驾驶辅助系统（ADAS）车道保持功能开发",
+        "endDate": "2022-01",
+        "startDate": "2021-09",
+        "description": "<ul><li><strong>项目背景与目标：</strong>作为课程设计项目，目标是开发一个能够实现车道保持功能的ADAS模块，提升驾驶安全性。</li><li><strong>主要职责与成果：</strong><ul><li>负责车道线识别算法的选择与实现，基于<strong>OpenCV</strong>进行图像处理，实现了车道线的实时检测与跟踪。</li><li>设计并实现了基于<strong>PID控制</strong>的车道保持控制器，通过控制方向盘转角使车辆保持在车道中央，在仿真环境中偏差控制在<strong>±10cm</strong>以内。</li><li>在<strong>ROS</strong>环境下搭建仿真平台，并使用<strong>Gazebo</strong>进行虚拟测试，验证了功能的有效性和稳定性。</li><li>团队协作完成项目，负责控制算法部分，使项目按时高质量完成，并获得课程<strong>“优秀项目”</strong>评价。</li></ul></li></ul>",
+        "organization": "某985大学（课程项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-03",
+        "name": "国家计算机等级考试（NCRE）二级 C语言",
+        "issuer": "教育部考试中心",
+        "description": "掌握C语言程序设计基础，具备解决一般性程序设计问题的能力。"
+      },
+      {
+        "date": "2019-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "具备扎实的英语听说读写能力。"
+      }
+    ]
+  }
+}

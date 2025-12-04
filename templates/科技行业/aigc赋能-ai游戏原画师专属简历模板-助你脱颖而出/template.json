@@ -1,0 +1,136 @@
+{
+  "id": "899",
+  "title": "AIGC赋能：AI游戏原画师专属简历模板，助你脱颖而出",
+  "description": "此模板专为AI游戏原画师量身定制，深度融合AIGC领域最新趋势，突出现代审美与技术融合。版面设计简洁大气，强调作品集展示与AI工具应用能力，助您在竞争激烈的游戏行业中，精准展现创意与技术实力。无论是资深原画师还是AI艺术探索者，都能通过此模板有效提升简历的专业度与吸引力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-26-showcase-ai-youxi-yuanhuashi-zhuan-shu-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "AIGC作品集专属展示区",
+    "突出AI工具熟练度与应用经验",
+    "视觉冲击力强，符合游戏行业审美",
+    "支持多平台作品链接嵌入",
+    "结构清晰，易于HR快速捕捉关键信息"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历",
+    "游戏行业",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AI游戏原画师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/899.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "ControlNet",
+          "LoRA",
+          "Prompt Engineering"
+        ],
+        "category": "AI绘图工具"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Painter",
+          "Clip Studio Paint",
+          "ZBrush",
+          "Substance Painter"
+        ],
+        "category": "美术设计软件"
+      },
+      {
+        "items": [
+          "概念设计",
+          "角色原画",
+          "场景原画",
+          "UI设计",
+          "PBR材质"
+        ],
+        "category": "游戏美术"
+      },
+      {
+        "items": [
+          "人体结构",
+          "色彩理论",
+          "构图",
+          "光影表现",
+          "视觉叙事"
+        ],
+        "category": "专业技能"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨部门沟通",
+          "版本控制",
+          "Jira",
+          "Figma"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深AI游戏原画师，擅长将艺术创意与前沿AI技术融合，高效产出高质量游戏角色、场景及概念设计。精通主流AI绘图工具与传统美术基础，具备深厚的美术功底和创新思维。致力于通过AI提升工作效率和艺术表现力，为游戏项目提供卓越的视觉解决方案，推动游戏美术的创新边界。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修数字绘画、三维建模、游戏设计原理、动画制作等课程，为游戏美术设计打下坚实基础。</li><li>深入学习艺术史、色彩理论、构图法则，培养了敏锐的艺术洞察力和审美能力。</li><li>参与多个校级项目，包括独立游戏开发项目《星际迷航》，负责角色概念设计与场景绘制，获得<strong>“优秀毕业设计”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI游戏原画师",
+        "endDate": "2024-03",
+        "startDate": "2022-07",
+        "description": "<ul><li>深度参与公司多款A级手游与PC游戏项目的概念设计与原画创作，包括<strong>《虚空纪元》</strong>和<strong>《龙之觉醒》</strong>。</li><li>主导AI辅助设计流程的建立与优化，将AI绘图工具如<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>、<strong>ControlNet</strong>等引入原画创作管线，使概念图产出效率提升<strong>30%</strong>，迭代周期缩短<strong>20%</strong>。</li><li>负责核心角色、怪物、道具及场景的概念设计与精修，通过AI迭代生成海量创意草图，最终产出<strong>100+</strong>高质量角色原画与<strong>50+</strong>复杂场景气氛图。</li><li>与3D建模师、动画师紧密协作，确保原画设计在三维实现中的还原度与表现力，提升最终游戏资产的视觉品质。</li><li>研究并应用<strong>AI风格迁移</strong>、<strong>AI材质生成</strong>等前沿技术，有效弥补传统绘制瓶颈，将概念图到最终效果图的转化时间缩短<strong>15%</strong>。</li></ul>",
+        "organization": "幻世互动科技有限公司"
+      },
+      {
+        "type": "project",
+        "title": "AI辅助次世代场景设计项目",
+        "endDate": "2024-01",
+        "startDate": "2023-11",
+        "description": "<ul><li>利用<strong>Stable Diffusion</strong>结合<strong>ControlNet</strong>及<strong>LoRA</strong>模型，独立完成了<strong>一套未来科技风格的次世代场景概念设计</strong>。</li><li>通过AI快速生成大量场景元素和结构布局，再进行人工精修与细节刻画，将单个场景的设计周期从<strong>5天缩短至2天</strong>。</li><li>项目成果包括<strong>5套高精度场景概念图</strong>，展示了AI在复杂场景设计中的高效性和潜力，并成功应用于个人作品集。</li><li>探索AI在光影、材质、氛围渲染方面的优势，最终作品在细节丰富度和整体表现力上均达到较高水准。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "AI艺术设计线上课程讲师",
+        "endDate": "2023-09",
+        "startDate": "2023-05",
+        "description": "<ul><li>受邀担任线上AI艺术设计课程讲师，面向<strong>200+</strong>学员教授AI绘图工具如Midjourney、Stable Diffusion的进阶应用。</li><li>设计并优化课程内容，涵盖Prompt工程、模型训练、风格融合等核心知识点，学员反馈满意度高达<strong>95%</strong>。</li><li>通过案例分析和实操指导，帮助学员掌握AI在概念设计、插画创作中的应用技巧，提升其AI艺术创作能力。</li></ul>",
+        "organization": "ArtTech教育平台"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "Adobe Photoshop 专家认证",
+        "issuer": "Adobe"
+      },
+      {
+        "date": "2022-01",
+        "name": "游戏艺术设计高级证书",
+        "issuer": "中国游戏行业协会"
+      }
+    ]
+  }
+}

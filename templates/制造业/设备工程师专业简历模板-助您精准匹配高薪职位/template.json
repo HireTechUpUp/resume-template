@@ -1,0 +1,148 @@
+{
+  "id": "2148",
+  "title": "设备工程师专业简历模板：助您精准匹配高薪职位",
+  "description": "本模板专为设备工程师量身定制，突出您的专业技能、项目经验和解决问题能力。版面布局清晰，重点突出，助您在众多求职者中脱颖而出，精准匹配制造业、科技行业等高薪设备工程师职位。无论您是资深专家还是初级工程师，都能通过本模板展现最佳职业形象。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-shebei-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "专业类",
+  "features": [
+    "突出项目经验与成果",
+    "强化专业技能与工具掌握",
+    "清晰展示问题解决能力",
+    "模块化设计，易于内容填充",
+    "适配各类设备管理及维护岗位"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "制造业",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "制造业",
+  "position": "设备工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2148.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "上海芯动半导体有限公司",
+        "description": "表彰在设备稼动率提升和故障率降低方面的突出贡献。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "华中科技大学",
+        "description": "表彰在硕士期间的优异学习成绩和科研表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "故障诊断与排除",
+          "预防性维护 (PM)",
+          "预测性维护 (PdM)",
+          "OEE分析",
+          "备件管理"
+        ],
+        "category": "设备管理与维护"
+      },
+      {
+        "items": [
+          "PLC编程 (西门子/三菱)",
+          "SCADA系统",
+          "工业机器人应用",
+          "MES集成",
+          "传感器技术"
+        ],
+        "category": "自动化与控制"
+      },
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "MATLAB",
+          "数据可视化",
+          "Excel"
+        ],
+        "category": "编程与数据分析"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "SolidWorks",
+          "Pro/E"
+        ],
+        "category": "工程软件"
+      },
+      {
+        "items": [
+          "ISO9001",
+          "ISO14001",
+          "Six Sigma",
+          "5S管理"
+        ],
+        "category": "行业标准"
+      }
+    ],
+    "summary": "资深设备工程师，拥有多年半导体制造及自动化设备维护经验。精通设备故障诊断与排除，擅长预防性维护计划制定与实施，有效提升设备稼动率和生产效率。熟悉自动化控制系统及MES集成，具备卓越的问题解决能力和团队协作精神，致力于通过技术创新推动生产线智能化升级。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修机械设计、自动化控制、材料科学、制造工艺等核心课程，成绩优异。</li><li>参与多项机器人与智能制造相关科研项目，深入研究<strong>工业机器人路径规划</strong>与<strong>视觉识别系统</strong>。</li><li>获得“<strong>优秀毕业生</strong>”称号及“<strong>国家奖学金</strong>”一次，学术成果曾发表于核心期刊。</li></ul>"
+      },
+      {
+        "major": "机械工程及其自动化",
+        "degree": "学士",
+        "school": "武汉理工大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习机械工程、电气控制、传感器技术、PLC编程等专业知识，为设备维护与自动化打下坚实基础。</li><li>积极参与校级<strong>创新创业项目</strong>，负责<strong>智能巡检机器人</strong>的机械结构设计与调试。</li><li>荣获“<strong>三好学生</strong>”和“<strong>优秀学生干部</strong>”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级设备工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责半导体封装测试产线<strong>关键自动化设备（如：贴片机、绑定机、测试机）</strong>的日常维护、故障诊断与排除，确保设备高效稳定运行，将设备<strong>平均稼动率从92%提升至97%</strong>，减少停机时间<strong>15%</strong>。</li><li>主导制定并实施设备预防性维护（PM）计划，优化保养流程，将设备<strong>年度故障率降低了20%</strong>，延长设备使用寿命。</li><li>牵头引入并调试新一代<strong>AOI（自动光学检测）设备</strong>，提升检测精度<strong>10%</strong>，降低人工检测成本<strong>18%</strong>。</li><li>与研发团队紧密协作，参与设备改造升级项目，针对生产瓶颈提出改进方案，成功将某生产线<strong>产能提升了12%</strong>。</li><li>建立并完善设备<strong>备件管理系统</strong>，优化备件库存结构，降低备件采购成本<strong>5%</strong>，确保关键备件及时供应。</li><li>培训初级设备工程师团队，分享故障诊断经验和维护技巧，提升团队整体技术水平。</li></ul>",
+        "organization": "上海芯动半导体有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能工厂设备预测性维护系统开发",
+        "endDate": "2023-12",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong> 为提升设备管理智能化水平，降低非计划停机风险，公司启动基于大数据和AI的设备预测性维护系统研发。</li><li><strong>个人角色：</strong> 核心技术成员，负责设备数据采集模块设计与实施，以及故障模式库构建。</li><li><strong>核心贡献：</strong> <ul><li>设计并部署了<strong>传感器数据采集方案</strong>，成功从<strong>200余台</strong>关键设备实时获取<strong>温度、振动、电流</strong>等运行参数，数据采集准确率达<strong>99%</strong>。</li><li>利用<strong>Python</strong>和<strong>SQL</strong>对历史故障数据进行清洗、分析，构建了包含<strong>500+种</strong>常见故障模式的知识库，为机器学习模型提供训练数据。</li><li>参与开发<strong>故障预警算法</strong>，在试点设备上成功预测<strong>80%</strong>的潜在故障，提前<strong>2-5天</strong>发出预警，有效避免了<strong>3次</strong>重大停产事故。</li><li>项目上线后，设备非计划停机时间<strong>减少了15%</strong>，维护成本<strong>降低了8%</strong>。</li></ul></li></ul>",
+        "organization": "上海芯动半导体有限公司（内部项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "高级维修电工证书",
+        "issuer": "国家职业技能鉴定中心",
+        "description": "证明具备高级电工操作和维护能力。"
+      },
+      {
+        "date": "2022-08",
+        "name": "Six Sigma绿带认证",
+        "issuer": "国际六西格玛学会",
+        "description": "掌握数据驱动的流程改进方法，提升生产效率和质量。"
+      }
+    ]
+  }
+}

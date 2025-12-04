@@ -1,0 +1,141 @@
+{
+  "id": "3000",
+  "title": "沉浸式未来：虚拟现实体验设计师高端简历模板，助您斩获VR前沿岗位",
+  "description": "专为虚拟现实（VR）体验设计师量身打造的简历模板，设计风格前卫，强调项目经验、交互设计能力和沉浸式体验创造力。此模板能有效突出您在VR/AR领域的专业技能，助您在竞争激烈的冷门高科技岗位中脱颖而出，是您进入虚拟世界设计领域的敲门砖。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-35-showcase-xuni-xian-shi-ti-yan-she-ji-shi-gao-duan-jian-li-mo-ban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出项目成果与沉浸式设计理念",
+    "强化UX/UI与VR交互设计技能展示",
+    "创新视觉排版，符合科技前沿审美",
+    "可定制模块，灵活展示VR/AR作品集链接"
+  ],
+  "tags": [
+    "1-3年经验",
+    "3-5年经验",
+    "转行简历",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "虚拟现实体验设计师 (VR Experience Designer)",
+  "experience": "不限",
+  "industry": "高科技、游戏、元宇宙",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3000.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业设计",
+        "issuer": "上海交通大学",
+        "description": "硕士毕业设计《基于VR技术的沉浸式历史文化体验系统》获得学校优秀毕业设计奖。"
+      },
+      {
+        "date": "2020-09",
+        "title": "学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "在校期间两次获得学业奖学金，表彰学业成绩与科研表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Sketch",
+          "Figma",
+          "Adobe XD",
+          "Blender"
+        ],
+        "category": "设计工具"
+      },
+      {
+        "items": [
+          "用户研究",
+          "交互设计",
+          "原型制作",
+          "可用性测试",
+          "设计系统"
+        ],
+        "category": "设计方法"
+      },
+      {
+        "items": [
+          "VR交互范式",
+          "空间音频",
+          "触觉反馈",
+          "XR开发",
+          "WebXR"
+        ],
+        "category": "VR/AR技术"
+      },
+      {
+        "items": [
+          "C#",
+          "Python",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "需求分析",
+          "跨职能协作",
+          "产品规划"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "资深虚拟现实体验设计师，拥有丰富的产品设计与用户体验优化经验。擅长将前沿技术与用户需求深度融合，主导并参与多款VR/AR产品的设计与迭代，精通从概念到落地的全流程。致力于创造沉浸式、高互动性的用户体验，通过设计驱动业务增长，实现技术与艺术的完美结合。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修交互设计、用户体验研究、虚拟现实与增强现实技术应用等课程。</li><li>毕业设计《基于VR技术的沉浸式历史文化体验系统》获得<strong>优秀毕业设计</strong>称号，并申请<strong>软件著作权</strong>一项。</li><li>荣获<strong>两次学业奖学金</strong>，积极参与学科竞赛与项目研究。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级虚拟现实体验设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导并参与<strong>3款</strong>核心VR教育应用和<strong>1款</strong>VR娱乐游戏的<strong>体验设计全流程</strong>，从用户研究、概念设计、原型制作到可用性测试及迭代优化。</li><li>针对VR教育产品《未来课堂》，通过<strong>沉浸式情境设计</strong>与<strong>交互优化</strong>，将用户学习效率提升<strong>15%</strong>，用户留存率提高<strong>10%</strong>。</li><li>负责<strong>VR交互范式研究与设计规范制定</strong>，建立了公司级VR/AR设计系统，提升设计效率<strong>20%</strong>，确保产品体验一致性。</li><li>与研发团队紧密协作，将设计稿高效转化为实际产品，确保技术可行性与设计还原度，成功上线项目<strong>4个</strong>。</li><li>引入<strong>A/B测试</strong>和<strong>眼动追踪技术</strong>评估VR体验，根据数据分析迭代设计方案，使用户满意度平均提升<strong>8%</strong>。</li></ul>",
+        "organization": "幻境科技（上海）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "VR沉浸式文化遗产导览系统",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并开发<strong>VR沉浸式文化遗产导览系统</strong>原型，旨在通过虚拟现实技术重现历史场景。</li><li>负责<strong>场景建模、交互设计、叙事结构搭建</strong>及<strong>用户路径规划</strong>，实现高度沉浸感与知识传递。</li><li>利用<strong>Unity3D</strong>和<strong>C#</strong>完成核心功能开发，并集成<strong>空间音频</strong>和<strong>触觉反馈</strong>增强真实感。</li><li>通过小范围用户测试，用户平均停留时间增加<strong>25%</strong>，反馈对文化内容的理解度显著提升。</li></ul>",
+        "organization": "独立项目"
+      },
+      {
+        "type": "internship",
+        "title": "用户体验设计实习生",
+        "endDate": "2020-09",
+        "startDate": "2020-03",
+        "description": "<ul><li>参与移动端APP的用户研究与界面设计，协助完成<strong>竞品分析报告3份</strong>和<strong>用户画像构建</strong>。</li><li>辅助设计师进行<strong>线框图、原型设计</strong>，并参与<strong>可用性测试</strong>，收集用户反馈。</li><li>协助优化产品流程，提出<strong>5项</strong>交互优化建议，其中<strong>2项</strong>被采纳并应用于产品迭代中。</li><li>熟悉设计工具如<strong>Sketch、Figma</strong>，并学习了基本的前端知识（HTML/CSS）。</li></ul>",
+        "organization": "视界互动科技有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "VR/AR内容开发工程师认证",
+        "issuer": "中国虚拟现实与元宇宙产业联盟",
+        "description": "通过专业认证，掌握VR/AR内容开发的核心技术与实践。"
+      }
+    ]
+  }
+}

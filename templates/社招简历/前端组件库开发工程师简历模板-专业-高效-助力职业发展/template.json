@@ -1,0 +1,163 @@
+{
+  "id": "2005",
+  "title": "前端组件库开发工程师简历模板：专业、高效、助力职业发展",
+  "description": "本模板专为前端组件库开发工程师量身定制，突出展示技术专长、项目经验和组件库贡献。设计简洁专业，内容结构清晰，旨在帮助求职者高效展现核心竞争力，提升简历筛选通过率，助力成功获取心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-qianduan-zujianku-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "专业技术栈突出：强化JavaScript、TypeScript、React/Vue等核心技能展示",
+    "组件库项目经验：设有独立版块详细描述组件库设计、开发与维护经验",
+    "性能优化与工程化：强调在组件库开发中对性能、可维护性、构建流程的贡献",
+    "模块化与复用性：突出在构建可复用、高质量组件方面的能力",
+    "简洁高效设计：排版清晰，信息一目了然，符合技术岗位招聘偏好"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "前端工程师",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "前端组件库开发工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2005.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "字节跳动",
+        "description": "因在组件库项目中的突出贡献，被评为年度优秀员工"
+      },
+      {
+        "date": "2015-09",
+        "title": "校级奖学金",
+        "issuer": "北京航空航天大学",
+        "description": "连续四年获得校级奖学金"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript (ES6+)",
+          "TypeScript",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React.js",
+          "Vue.js",
+          "Next.js",
+          "Ant Design",
+          "Element UI"
+        ],
+        "category": "前端框架/库"
+      },
+      {
+        "items": [
+          "Webpack",
+          "Vite",
+          "Rollup",
+          "Babel",
+          "ESLint",
+          "Prettier",
+          "Monorepo (Lerna/Yarn Workspaces)"
+        ],
+        "category": "前端工程化"
+      },
+      {
+        "items": [
+          "Jest",
+          "React Testing Library",
+          "Cypress",
+          "Storybook",
+          "Chrome DevTools"
+        ],
+        "category": "测试与调试"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "版本控制与协作"
+      },
+      {
+        "items": [
+          "Node.js",
+          "NPM/Yarn",
+          "UI/UX设计原则",
+          "性能优化",
+          "可访问性(Accessibility)"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深前端开发工程师，专注于高性能、可复用前端组件库的开发与维护。精通JavaScript、TypeScript、React/Vue等主流前端技术栈，具备深厚的组件设计、工程化和性能优化经验。熟悉UI/UX设计原则，致力于通过高质量组件提升开发效率和产品用户体验。在复杂组件库从零到一的构建、版本迭代及跨团队协作方面拥有丰富实践，能够独立解决前端工程中的关键技术难题。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：高级数据结构、算法设计与分析、操作系统、计算机网络、软件工程、人机交互、前端开发原理与实践</li><li>研究方向：前端性能优化与Web组件化技术</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "北京航空航天大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>连续四年获得校级奖学金，校级优秀毕业生</li><li>参与“智能推荐系统”本科生科研项目，负责前端交互与数据可视化模块，项目成果在校级创新创业大赛中获得<strong>二等奖</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司级<strong>UI组件库</strong>的规划、设计与开发，主导核心组件（如表格、表单、弹窗等）的重构与优化，提升组件库稳定性与可维护性，平均<strong>减少组件Bug率15%</strong>。</li><li>负责基于<strong>React/Vue</strong>生态的组件库核心架构设计与工程化实践，引入<strong>TypeScript</strong>进行强类型校验，提升代码质量和开发效率，<strong>降低运行时错误20%</strong>。</li><li>构建并维护组件库<strong>自动化测试体系</strong>（单元测试、集成测试、E2E测试），确保组件质量，<strong>测试覆盖率达到90%以上</strong>。</li><li>推动组件库国际化（i18n）和主题化（Theming）方案落地，支持多语言和多风格切换，满足不同业务线需求。</li><li>提供组件库技术支持与培训，协助<strong>超过10个业务团队</strong>高效使用组件库，显著加速产品迭代周期，<strong>平均缩短开发周期约10%</strong>。</li><li>优化组件库打包策略与按需加载机制，将组件库体积<strong>减小25%</strong>，显著提升业务应用的首次加载速度。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "企业级通用前端组件库 (内部项目)",
+        "endDate": "2023-08",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong> 为解决公司内部各业务线前端开发效率低下、UI风格不统一的问题，主导设计并开发一套企业级通用组件库。</li><li><strong>个人角色：</strong> 核心开发者与技术负责人，负责组件库的整体架构设计、核心组件开发及工程化建设。</li><li><strong>技术栈：</strong> React, TypeScript, Storybook, Less, Webpack, Jest, Cypress</li><li><strong>主要贡献：</strong><ul><li>从零开始设计并实现<strong>超过50个</strong>基础和业务组件，包括数据展示、数据录入、导航等，覆盖<strong>80%以上</strong>的常见业务场景。</li><li>引入<strong>Monorepo</strong>管理模式，优化组件开发与维护流程，提升多组件协同效率。</li><li>集成<strong>Storybook</strong>作为组件开发调试与文档平台，提供可视化组件示例和API文档，极大提升了组件的使用便利性。</li><li>通过<strong>性能优化</strong>（如虚拟列表、懒加载、Memo等）确保复杂组件在大数据量下的流畅运行，列表渲染性能<strong>提升30%</strong>。</li><li>制定并推广组件设计规范，确保组件库在公司内部的<strong>一致性和可扩展性</strong>。</li></ul></li><li><strong>项目成果：</strong> 该组件库成功应用于公司<strong>超过30个内部系统</strong>，显著提升了前端开发效率<strong>约20%</strong>，统一了用户体验，并成为公司内部前端团队的重要基础设施。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "前端开发实习生",
+        "endDate": "2020-10",
+        "startDate": "2020-04",
+        "description": "<ul><li>参与百度地图前端团队，负责地图可视化工具的交互优化与功能开发。</li><li>使用<strong>Vue.js</strong>和<strong>ECharts</strong>开发数据可视化组件，实现了地图数据图层的动态加载与展示。</li><li>协助完成项目模块的<strong>单元测试</strong>编写，确保代码质量，共完成<strong>20+</strong>个测试用例。</li><li>参与前端性能优化，通过代码拆分和图片优化，使页面加载速度<strong>提升了10%</strong>。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "高级前端开发工程师认证",
+        "issuer": "中国软件行业协会",
+        "description": ""
+      }
+    ]
+  }
+}

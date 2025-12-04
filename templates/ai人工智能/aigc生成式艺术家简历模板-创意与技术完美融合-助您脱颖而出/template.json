@@ -1,0 +1,152 @@
+{
+  "id": "882",
+  "title": "AIGC生成式艺术家简历模板：创意与技术完美融合，助您脱颖而出",
+  "description": "本模板专为AIGC生成式艺术家量身定制，突出您的创意能力、技术专长和项目成果。版面设计简洁现代，视觉元素丰富，能够有效展示您的作品集链接和多模态创作经验。适用于希望在数字艺术、游戏、影视动画、元宇宙等领域寻求生成式艺术相关职位的专业人士。通过此模板，您可以清晰呈现您在AI绘画、3D建模、风格迁移、算法艺术等方面的独特优势，帮助您在竞争激烈的市场中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-sheng-cheng-shi-yi-shu-jia-jian-li-mo-ban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出创意作品集链接，直观展示艺术成果",
+    "强调技术栈与AIGC工具使用经验",
+    "视觉化设计，符合艺术审美，提升简历吸引力",
+    "模块化布局，可灵活调整以适应不同项目经验",
+    "兼容多模态作品展示，如图像、视频、音频等"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "AIGC创作者",
+    "设计师简历"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "生成式艺术家",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/882.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-11",
+        "title": "全国大学生艺术作品展优秀奖",
+        "issuer": "教育部",
+        "description": "凭借作品《数据景观》获得国家级奖项，肯定了在数字艺术领域的创新与实践能力。"
+      },
+      {
+        "date": "2024-06",
+        "title": "中央美术学院研究生优秀毕业作品奖",
+        "issuer": "中央美术学院",
+        "description": "毕业设计《数据景观》被评为校级优秀作品，展现了高水平的艺术创作与技术融合能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Stable Diffusion",
+          "Midjourney",
+          "DALL-E",
+          "RunwayML"
+        ],
+        "category": "AI生成工具"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe After Effects",
+          "Blender"
+        ],
+        "category": "图像/视频处理"
+      },
+      {
+        "items": [
+          "Python",
+          "JavaScript",
+          "GLSL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "TouchDesigner",
+          "Processing"
+        ],
+        "category": "3D/交互技术"
+      },
+      {
+        "items": [
+          "算法艺术",
+          "数字媒体艺术",
+          "交互艺术",
+          "视觉叙事"
+        ],
+        "category": "艺术理论"
+      }
+    ],
+    "summary": "作为一名富有创新精神的生成式艺术家，我致力于探索人工智能与艺术的融合边界。精通各类AI图像生成工具与后期处理技术，具备从概念构思到最终作品呈现的全链路创作能力。我擅长通过算法和数据驱动视觉叙事，创造独特且富有冲击力的艺术作品。期待将我的创意与技术应用于前沿艺术项目，为观众带来沉浸式体验。",
+    "education": [
+      {
+        "major": "实验艺术专业",
+        "degree": "硕士",
+        "school": "中央美术学院",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>深入研究<strong>AI艺术理论、数字媒体艺术</strong>及<strong>交互艺术</strong>，探索前沿技术在艺术创作中的应用。</li><li>完成多项跨学科艺术项目，包括<strong>算法生成绘画、交互装置艺术</strong>等，多次获得校级优秀作品奖。</li><li>主导毕业设计《<strong>数据景观</strong>》，通过实时数据流驱动视觉生成，获得导师团队高度评价。</li></ul>"
+      },
+      {
+        "major": "数字媒体艺术专业",
+        "degree": "学士",
+        "school": "中国美术学院",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习<strong>数字图像处理、三维建模、动画制作、编程基础</strong>等核心课程。</li><li>参与多个校内合作项目，负责<strong>视觉设计与交互原型开发</strong>，积累了扎实的实践经验。</li><li>获得<strong>校级一等奖学金</strong>，并在校艺术展中展出个人作品。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "生成式艺术研究员",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>主导或参与多个前沿<strong>生成式艺术项目</strong>，探索<strong>AI在视觉艺术、交互装置、虚拟现实</strong>中的应用。</li><li>负责<strong>AI模型训练与优化</strong>，特别是针对<strong>Stable Diffusion、Midjourney</strong>等工具进行<strong>参数调优和风格定制</strong>，实现作品的艺术性与技术性完美结合。</li><li>与工程师团队紧密合作，将艺术概念转化为技术实现方案，成功落地<strong>3个</strong>大型公共艺术装置与<strong>2个</strong>线上互动体验项目。</li><li>在国际艺术科技大会上发表关于“<strong>AI与艺术共创</strong>”的专题演讲，吸引<strong>超过200名</strong>观众关注，并获得<strong>300万+</strong>线上曝光。</li><li>持续追踪最新AI技术与艺术趋势，将<strong>前沿算法</strong>（如GANs、Diffusion Models）应用于艺术创作，推动实验室在生成式艺术领域的领先地位。</li></ul>",
+        "organization": "未来艺术实验室"
+      },
+      {
+        "type": "project",
+        "title": "《城市回响》交互装置艺术项目",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>项目背景：受邀为某城市艺术节创作一件反映城市变迁与居民情感的交互艺术装置。</li><li>个人角色：项目主创艺术家，负责<strong>概念设计、AI视觉生成、交互逻辑</strong>及<strong>最终呈现</strong>。</li><li>项目执行：<br>  - 利用<strong>Python</strong>编写脚本，整合<strong>城市开放数据</strong>（如交通流量、环境噪音），并将其作为输入参数驱动<strong>AI生成抽象视觉图案</strong>。<br>  - 采用<strong>Unity3D</strong>构建虚拟场景，实现<strong>实时交互渲染</strong>，观者可通过声音和动作影响视觉变化。<br>  - 运用<strong>Stable Diffusion</strong>进行<strong>风格迁移与图像增强</strong>，确保生成图像的艺术质量与连贯性，生成了<strong>超过1000张</strong>高质量图像素材。<br>  - 负责装置的硬件选型与搭建指导，确保艺术作品的稳定运行。</li><li>项目成果：<br>  - 成功在城市艺术节展出，吸引<strong>超过10,000名</strong>观众体验，获得广泛好评。<br>  - 作品被本地媒体报道<strong>5次</strong>，并被多家艺术机构收藏。</li></ul>",
+        "organization": "独立创作"
+      },
+      {
+        "type": "internship",
+        "title": "数字内容创意实习生",
+        "endDate": "2022-12",
+        "startDate": "2022-07",
+        "description": "<ul><li>协助团队进行<strong>数字内容创意概念设计</strong>，参与<strong>VR/AR项目</strong>的视觉原型开发。</li><li>熟练运用<strong>Adobe Creative Suite</strong>（Photoshop, Illustrator, After Effects）进行图像与视频后期处理，完成<strong>20余项</strong>创意素材的制作。</li><li>参与<strong>AI图像生成模型</strong>的初步探索与测试，利用<strong>Midjourney</strong>等工具生成概念图，提升了设计效率<strong>约15%</strong>。</li><li>协助进行用户体验测试与反馈收集，优化交互流程，贡献了<strong>3项</strong>关键优化建议。</li></ul>",
+        "organization": "影创科技（北京）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "Adobe认证专家 (ACE)",
+        "issuer": "Adobe",
+        "description": "获得Adobe Photoshop和Illustrator的专业认证。"
+      },
+      {
+        "date": "2022-05",
+        "name": "Python数据可视化高级证书",
+        "issuer": "Coursera",
+        "description": "完成Python数据可视化相关课程，掌握Seaborn、Matplotlib等库的应用。"
+      }
+    ]
+  }
+}

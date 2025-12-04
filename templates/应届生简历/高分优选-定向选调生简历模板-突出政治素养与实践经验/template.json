@@ -1,0 +1,158 @@
+{
+  "id": "2151",
+  "title": "【高分优选】定向选调生简历模板：突出政治素养与实践经验",
+  "description": "本模板专为定向选调生量身定制，深度契合公务员招录特点。突出个人政治素养、社会实践、学生工作和学术成果，强化文字表达的严谨性和逻辑性，助您在众多优秀学子中脱颖而出，成功迈入国家治理人才队伍。适用于应届毕业生及具备相关基层实践经验的优秀人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-dingxiang-xuan-diao-sheng-jian-li-mo-ban-preview.jpg",
+  "category": "公务员/事业单位",
+  "features": [
+    "政治素养模块：强化党性与服务意识呈现",
+    "实践经验凸显：量化基层实习与社会活动成果",
+    "荣誉奖项专区：集中展示校内外各类荣誉",
+    "结构严谨：符合公务员招录标准，信息清晰",
+    "公文式语言风格：体现专业与成熟度"
+  ],
+  "tags": [
+    "应届生简历",
+    "法学类",
+    "校招简历",
+    "教育学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "定向选调生",
+  "experience": "应届生",
+  "industry": "政府/公共服务",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2151.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "北京市优秀毕业生",
+        "issuer": "北京市教育委员会",
+        "description": "表彰在学业、实践和社会服务方面表现突出的应届毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "校级优秀学生干部",
+        "issuer": "中国人民大学",
+        "description": "表彰在学生组织工作中表现卓越，为学校发展做出贡献的学生干部。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "国家级最高荣誉，表彰学习成绩优异、综合表现突出的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "政策调研",
+          "数据分析",
+          "报告撰写",
+          "宏观经济分析"
+        ],
+        "category": "政策研究与分析"
+      },
+      {
+        "items": [
+          "基层治理",
+          "行政法务",
+          "公共政策",
+          "社会调查"
+        ],
+        "category": "公共管理与治理"
+      },
+      {
+        "items": [
+          "项目管理",
+          "团队协作",
+          "会议组织",
+          "跨部门沟通"
+        ],
+        "category": "组织协调与沟通"
+      },
+      {
+        "items": [
+          "SPSS",
+          "Excel",
+          "PowerPoint",
+          "Word"
+        ],
+        "category": "数据处理与工具"
+      }
+    ],
+    "summary": "作为一名具备扎实理论基础和丰富实践经验的复合型人才，我深入理解宏观政策与基层治理，致力于通过创新思维和高效执行力解决实际问题。在校期间积极参与社会实践与志愿服务，展现卓越的组织协调和沟通能力。渴望投身基层，贡献所学，为国家治理现代化贡献青春力量。",
+    "education": [
+      {
+        "major": "行政管理",
+        "degree": "法学硕士",
+        "school": "中国人民大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：<strong>公共管理学</strong>、<strong>行政法学</strong>、<strong>社会调查研究方法</strong>、<strong>公共政策分析</strong>、<strong>地方政府管理</strong>等。</li><li>深入研究<strong>基层治理创新</strong>与<strong>乡村振兴战略</strong>，撰写多篇高质量学术论文。</li><li>积极参与学院组织的<strong>政策模拟与案例分析</strong>，提升理论联系实际的能力。</li></ul>"
+      },
+      {
+        "major": "公共事业管理",
+        "degree": "管理学学士",
+        "school": "北京大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>管理学原理</strong>、<strong>经济学</strong>、<strong>统计学</strong>、<strong>公共财政</strong>、<strong>人力资源管理</strong>等。</li><li>连续三年获得<strong>校级优秀学生奖学金</strong>，GPA排名位于专业前<strong>5%</strong>。</li><li>积极参与<strong>社会实践项目</strong>，积累了丰富的团队协作与项目管理经验。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "政策研究助理",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>“十四五”规划相关政策的调研与分析工作</strong>，协助完成<strong>3份</strong>政策研究报告初稿，其中<strong>1份</strong>被采纳为内部参考资料。</li><li>负责收集、整理、分析<strong>区域经济发展数据</strong>，搭建<strong>宏观经济指标数据库</strong>，为研究员提供精准数据支持，数据处理效率提升<strong>20%</strong>。</li><li>协助组织<strong>2次</strong>专家研讨会与<strong>1次</strong>部委座谈会，负责会议记录与纪要整理，确保会议成果高效转化。</li><li>撰写<strong>5篇</strong>政策解读文章，内容涵盖产业政策、区域协调发展等，其中<strong>2篇</strong>发表于内参刊物。</li></ul>",
+        "organization": "国家发展和改革委员会宏观经济研究院"
+      },
+      {
+        "type": "organization",
+        "title": "学生会主席",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>领导并管理<strong>5个</strong>部门、<strong>30余名</strong>学生干部，成功组织策划<strong>15余项</strong>学生活动，覆盖学生<strong>3000余人次</strong>，活动满意度平均达到<strong>95%</strong>。</li><li>成功策划并执行<strong>“法治进社区”</strong>普法活动，累计开展<strong>8场</strong>讲座，服务社区居民<strong>500余人</strong>，提升法治意识。</li><li>建立并优化学生会内部沟通与协作机制，将活动筹备周期缩短<strong>15%</strong>。</li><li>负责学生会预算管理与经费申请，有效节约开支<strong>10%</strong>，确保各项活动顺利开展。</li></ul>",
+        "organization": "中国人民大学法学院学生会"
+      },
+      {
+        "type": "project",
+        "title": "北京市基层社区治理创新调研项目",
+        "endDate": "2022-12",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为项目核心成员，负责<strong>问卷设计、数据采集与统计分析</strong>，共访谈<strong>20个</strong>社区，收集有效问卷<strong>1000余份</strong>。</li><li>运用<strong>SPSS</strong>等统计软件对数据进行深入分析，发现基层治理中的<strong>3个</strong>关键痛点，并提出创新解决方案。</li><li>撰写<strong>1.5万字</strong>的调研报告，提出<strong>5条</strong>针对性政策建议，获得指导老师高度评价，并在校级学术会议上进行汇报。</li><li>项目成果被<strong>北京市某街道办事处</strong>采纳，作为其社区治理改进的参考依据。</li></ul>",
+        "organization": "中国人民大学法学院（校级重点项目）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "支教志愿者",
+        "endDate": "2019-08",
+        "startDate": "2019-07",
+        "description": "<ul><li>在湖南省某乡村小学进行为期<strong>1个月</strong>的支教活动，担任小学语文教师，教授<strong>2个班级共50余名学生</strong>。</li><li>独立设计并实施<strong>15节</strong>趣味语文课程，激发学生学习兴趣，期末考试平均成绩提升<strong>8%</strong>。</li><li>组织<strong>5场</strong>课外活动，包括阅读分享会、体育竞技等，丰富学生课余生活，促进全面发展。</li><li>与当地教师和学生家长建立良好沟通，了解学生实际需求，提供个性化辅导。</li></ul>",
+        "organization": "“希望之光”乡村教育支持计划"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-12",
+        "name": "大学英语六级（CET-6）",
+        "issuer": "教育部考试中心",
+        "description": "成绩：580分"
+      },
+      {
+        "date": "2018-06",
+        "name": "计算机二级（MS Office高级应用）",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握Word、Excel、PowerPoint等办公软件高级功能"
+      }
+    ]
+  }
+}

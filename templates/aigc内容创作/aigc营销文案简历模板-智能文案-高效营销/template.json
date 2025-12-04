@@ -1,0 +1,144 @@
+{
+  "id": "884",
+  "title": "AIGC营销文案简历模板：智能文案，高效营销",
+  "description": "本模板专为AIGC营销文案岗位设计，突出AI工具应用能力和创新营销思维。版面简洁现代，重点展示文案作品集和数据分析能力，助您在激烈的市场竞争中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-43-showcase-aigc-yingxiao-wenan-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC工具应用能力",
+    "强化营销策划与文案撰写结合",
+    "作品集与项目经验模块清晰",
+    "数据驱动型文案能力展示",
+    "简洁现代设计，适配各类企业审美"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "AIGC创作者",
+    "市场营销",
+    "广告传媒"
+  ],
+  "primaryTag": "AIGC内容创作",
+  "position": "AIGC营销文案",
+  "experience": "不限",
+  "industry": "AIGC内容创作",
+  "sourceUrl": "https://upcv.tech/jianlimoban/884.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "优秀毕业生",
+        "issuer": "北京大学",
+        "description": "学院最高荣誉，表彰在学术和社会实践中的杰出表现。"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予学业成绩优异、综合表现突出的本科生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "GPT-4",
+          "Midjourney",
+          "Stable Diffusion",
+          "RunwayML"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "内容营销",
+          "品牌策略",
+          "用户增长",
+          "整合营销传播"
+        ],
+        "category": "营销策划"
+      },
+      {
+        "items": [
+          "广告文案",
+          "品牌故事",
+          "短视频脚本",
+          "SEO文案"
+        ],
+        "category": "文案撰写"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "百度统计",
+          "A/B测试",
+          "数据驱动优化"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "资深AIGC营销文案专家，具备深厚的市场洞察力和创意文案功底。精通利用AI工具赋能内容创作、提升营销效率，擅长品牌故事讲述、数字化内容策划及用户增长策略。致力于通过创新技术驱动商业价值最大化，实现内容营销的突破性增长。",
+    "education": [
+      {
+        "major": "新闻与传播学",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修整合营销传播、新媒体内容生产、数字传播策略等核心课程。</li><li>研究方向：人工智能在内容创作领域的应用及伦理。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "汉语言文学",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习文学理论、写作技巧、中国语言文化等，为扎实的文案功底奠定基础。</li><li>积极参与校报编辑工作，负责<strong>社论撰写</strong>和<strong>专题报道</strong>，累计发表文章<strong>30余篇</strong>。</li><li>荣获<strong>“校级优秀学生干部”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AIGC内容营销经理",
+        "endDate": "2024-05",
+        "startDate": "2023-01",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导AIGC营销文案策略制定与执行。</li><li>负责利用<strong>GPT-4</strong>、<strong>Midjourney</strong>等AI工具，生成并优化营销文案、广告语和短视频脚本，使<strong>广告点击率（CTR）提升了15%</strong>，<strong>转化率提升了8%</strong>。</li><li>策划并执行<strong>3场</strong>大型线上营销活动，通过AIGC赋能内容创意，总曝光量超过<strong>5000万</strong>，新用户增长<strong>200万+</strong>。</li><li>建立并优化AIGC文案生产流程，将文案产出效率提升<strong>40%</strong>，同时保持内容高质量和品牌一致性。</li><li>对AIGC生成内容进行效果数据分析与迭代优化，通过A/B测试验证不同文案版本的表现，累计进行<strong>100+次</strong>优化迭代。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "品牌文案策划",
+        "endDate": "2022-12",
+        "startDate": "2021-08",
+        "description": "<ul><li>负责腾讯旗下<strong>多款旗舰产品</strong>的品牌文案策划与撰写，包括产品Slogan、品牌故事、发布会文案等。</li><li>参与<strong>年度品牌整合营销传播方案</strong>的制定，确保文案内容与整体营销目标一致，并驱动用户情感共鸣。</li><li>与市场、设计、产品团队紧密协作，将复杂的产品功能转化为用户易懂且有吸引力的<strong>营销话术</strong>，累计撰写<strong>200+篇</strong>高质量营销稿件。</li><li>通过<strong>内容营销</strong>和<strong>社交媒体运营</strong>，提升品牌知名度和用户参与度；参与运营的社交媒体账号粉丝量增长<strong>30%</strong>。</li><li>独立完成<strong>2个</strong>新产品上市项目的文案全案，助力产品成功上线并达到预期市场声量。</li></ul>",
+        "organization": "腾讯公司"
+      },
+      {
+        "type": "project",
+        "title": "AI智能文案生成器研发项目",
+        "endDate": "2023-12",
+        "startDate": "2023-08",
+        "description": "<ul><li>背景：针对市场对高效、创意文案的需求，个人主导开发一款基于AI的文案生成工具。</li><li>角色：项目负责人、核心算法设计与文案评估。</li><li>过程：运用<strong>Python</strong>及相关<strong>NLP库</strong>（如Hugging Face Transformers），整合<strong>GPT-3.5</strong> API，设计并实现了多场景（如广告语、社交媒体文案、标题）的文案生成模块。</li><li>成果：开发出能够根据用户输入关键词和行业背景，自动生成<strong>多版本创意文案</strong>的原型系统，经小范围测试，其生成的营销文案在<strong>创意度</strong>和<strong>用户吸引力</strong>方面取得了<strong>80%</strong>的满意度，有效提升文案产出效率<strong>50%</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "高级数字营销师认证",
+        "issuer": "中国营销协会",
+        "description": "验证在数字营销策略、内容营销、SEO/SEM等方面的专业能力。"
+      },
+      {
+        "date": "2021-11",
+        "name": "Google Ads 认证",
+        "issuer": "Google",
+        "description": "掌握Google Ads平台操作、广告投放优化及效果分析。"
+      }
+    ]
+  }
+}

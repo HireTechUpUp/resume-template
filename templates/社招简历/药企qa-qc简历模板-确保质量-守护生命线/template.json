@@ -1,0 +1,139 @@
+{
+  "id": "1455",
+  "title": "药企QA/QC简历模板：确保质量，守护生命线",
+  "description": "本模板专为质量保证/质量控制（QA/QC）专业人士设计，尤其适用于药企质量管理岗位。模板突出强调了QA/QC在确保产品符合质量标准、保障人类健康方面的关键作用。结构清晰，内容专业，旨在帮助您高效展示在质量体系建立、质量风险管理、法规符合性、检验检测等方面的专业能力和项目经验，助力您在药企质量领域脱颖而出。确保产品符合质量标准，是药企的生命线。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-yaoqi-qa-qc-jianli-muban-quebao-zhiliang-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "专业药企质量管理术语与框架",
+    "突出质量体系与合规经验",
+    "强调检验检测与风险控制能力",
+    "适配药企招聘官阅读习惯",
+    "简洁高效，信息一目了然"
+  ],
+  "tags": [
+    "技术开发",
+    "医疗行业",
+    "工学类",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "质量保证/质量控制（QA/QC）",
+  "experience": "未指定",
+  "industry": "医疗行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1455.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "GMP",
+          "GLP",
+          "GSP",
+          "ISO 9001",
+          "QMS"
+        ],
+        "category": "质量管理体系"
+      },
+      {
+        "items": [
+          "偏差管理",
+          "CAPA",
+          "OOS调查",
+          "根本原因分析",
+          "质量风险评估"
+        ],
+        "category": "质量工具与方法"
+      },
+      {
+        "items": [
+          "HPLC",
+          "GC",
+          "UV-Vis",
+          "ICP-MS",
+          "微生物检验"
+        ],
+        "category": "实验室技术"
+      },
+      {
+        "items": [
+          "中国药典",
+          "FDA cGMP",
+          "欧盟GMP",
+          "ICH指导原则"
+        ],
+        "category": "法规与标准"
+      },
+      {
+        "items": [
+          "内外部审计",
+          "供应商审计",
+          "产品放行",
+          "合规性管理"
+        ],
+        "category": "审计与合规"
+      }
+    ],
+    "summary": "资深质量保证/质量控制（QA/QC）专家，在医药制造领域拥有<strong>8年+</strong>的丰富经验。精通GMP、GLP、GSP等质量管理体系，擅长质量体系建立、内外部审计、偏差处理、CAPA管理及风险评估。专注于确保产品符合<strong>高质量标准</strong>和<strong>法规要求</strong>，致力于通过<strong>持续改进</strong>和<strong>精益管理</strong>，提升产品质量和生产效率，为企业提供<strong>坚实的质量保障</strong>。",
+    "education": [
+      {
+        "major": "药学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "获得<strong>硕士学位</strong>，深入学习药物分析、药物制剂、药理学等专业知识，为质量控制和质量保证打下坚实基础。参与多项实验室研究项目，掌握<strong>高效液相色谱（HPLC）</strong>、<strong>气相色谱（GC）</strong>等分析仪器的操作与维护。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级质量保证（QA）经理",
+        "endDate": "2024-05",
+        "startDate": "2021-03",
+        "description": "<ul><li>全面负责公司<strong>质量管理体系（QMS）</strong>的建立、维护与持续改进，确保符合<strong>中国GMP、FDA cGMP</strong>及<strong>欧盟GMP</strong>法规要求。主导更新<strong>20+</strong>项SOP，提升QMS运行效率<strong>15%</strong>。</li><li>策划并执行<strong>年度内外部审计计划</strong>，成功通过国家药监局、FDA及欧盟EMA的<strong>3次</strong>现场审计，<strong>零严重缺陷</strong>，确保产品上市合规性。</li><li>领导偏差调查、根本原因分析（RCA）及<strong>CAPA（纠正预防措施）</strong>的制定与实施，将重复偏差发生率降低<strong>25%</strong>。</li><li>负责产品放行管理，审核批生产记录、检验报告等，确保每批产品<strong>100%符合</strong>质量标准和注册要求，保障市场供应。</li><li>组织并实施<strong>供应商质量审计</strong>，评估新供应商<strong>15+</strong>家，确保采购物料质量符合要求，降低供应链风险<strong>10%</strong>。</li></ul>",
+        "organization": "XX制药股份有限公司"
+      },
+      {
+        "type": "work",
+        "title": "质量控制（QC）主管",
+        "endDate": "2021-02",
+        "startDate": "2017-07",
+        "description": "<ul><li>负责QC实验室的日常运营管理，包括仪器校准、方法验证、人员培训，确保检验数据的<strong>准确性与可靠性</strong>。</li><li>监督原辅料、中间体、成品及稳定性样品的检验工作，确保<strong>99%以上</strong>的检验报告按时出具，支持生产计划。</li><li>主导开发并验证<strong>5个新产品</strong>的分析方法，优化<strong>3个现有方法</strong>，将分析周期缩短<strong>20%</strong>，提升检验效率。</li><li>处理实验室偏差和<strong>OOS（超标结果）</strong>调查，协助定位问题并实施纠正措施，减少不合格品率<strong>5%</strong>。</li><li>参与质量风险评估，针对检验过程中的潜在风险点提出改进方案，提升实验室整体<strong>管理水平</strong>和<strong>数据完整性</strong>。</li></ul>",
+        "organization": "YY生物科技公司"
+      },
+      {
+        "type": "work",
+        "title": "质量保证（QA）专员",
+        "endDate": "2017-06",
+        "startDate": "2015-07",
+        "description": "<ul><li>协助QA经理进行<strong>GMP文件管理</strong>，编写修订SOP、批生产记录等质量文件<strong>50+</strong>份，确保文件体系的规范性。</li><li>参与生产现场的<strong>质量巡检</strong>，监控生产过程符合GMP要求，及时发现并纠正<strong>20+</strong>项不符合项。</li><li>协助处理<strong>客户投诉</strong>和<strong>产品退货</strong>，参与投诉调查并提供解决方案，提升客户满意度。</li><li>参与偏差、变更控制和CAPA系统的日常管理，录入并跟踪<strong>100+</strong>条质量事件，确保及时关闭。</li><li>协助进行员工的<strong>GMP培训</strong>，培训<strong>100+</strong>人次，提升全员质量意识。</li></ul>",
+        "organization": "ZZ医药有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-09",
+        "name": "ISO 9001内审员证书",
+        "issuer": "中国质量认证中心"
+      },
+      {
+        "date": "2020-11",
+        "name": "高级质量工程师",
+        "issuer": "中国质量协会"
+      },
+      {
+        "date": "2016-05",
+        "name": "GMP体系认证",
+        "issuer": "国家药品监督管理局"
+      }
+    ]
+  }
+}

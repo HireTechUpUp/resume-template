@@ -1,0 +1,145 @@
+{
+  "id": "301",
+  "title": "应届生求职优选：简洁高效本科生简历模板",
+  "description": "本模板专为应届本科毕业生量身定制，采用简洁明了的设计风格，突出教育背景、实习经历和项目经验。模块化布局，确保信息清晰易读，帮助求职者在众多简历中脱颖而出，是本科生求职的理想选择。适用于各类行业和目标职位的应届生。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-ying-jie-sheng-qiu-zhi-you-xuan-jian-jie-gao-xiao-ben-ke-sheng-jian-li-mo-ban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "为应届生优化内容结构",
+    "突出教育与实践经历",
+    "简洁专业设计风格",
+    "模块化内容布局",
+    "易于HR快速筛选关键信息"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "本科生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/301.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "因综合成绩优异、积极参与科研实践而获得此荣誉。"
+      },
+      {
+        "date": "2023-05",
+        "title": "“挑战杯”全国大学生课外学术科技作品竞赛校级一等奖",
+        "issuer": "北京大学",
+        "description": "参与“基于深度学习的智能图像识别系统”项目，在竞赛中荣获校级一等奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Vue.js",
+          "HTML",
+          "CSS",
+          "响应式设计"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Flask",
+          "Spring Boot",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "后端技术与框架"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "NLP"
+        ],
+        "category": "机器学习与深度学习"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "VS Code",
+          "Jupyter Notebook"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "作为一名积极进取、成绩优异的本科毕业生，我具备扎实的计算机科学基础和出色的学习能力。在校期间，我积极参与各类项目和竞赛，积累了丰富的团队协作和问题解决经验。我渴望将所学知识应用于实际工作，在充满挑战和机遇的职业环境中不断成长，为公司的发展贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>、<strong>软件工程</strong>等</li><li>连续三年获得校级<strong>“优秀学生奖学金”</strong>，综合成绩排名专业前<strong>10%</strong></li><li>积极参与学术研讨，完成多项课程设计与实践项目，培养了扎实的理论基础和实践能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能客服问答系统开发",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景</strong>：针对现有客服系统效率低下问题，设计并开发基于<strong>自然语言处理（NLP）</strong>的智能客服问答系统，旨在提升用户服务体验和客服响应效率。</li><li><strong>个人角色</strong>：作为核心开发者，负责系统架构设计、<strong>核心算法实现</strong>和<strong>前后端联调</strong>。</li><li><strong>关键技术与方法</strong>：采用了<strong>Python</strong>作为主要开发语言，利用<strong>TensorFlow</strong>和<strong>PyTorch</strong>框架构建<strong>深度学习模型</strong>（如BERT、Transformer），实现<strong>语义理解</strong>和<strong>意图识别</strong>。前端采用<strong>Vue.js</strong>，后端基于<strong>Flask</strong>框架。</li><li><strong>项目成果</strong>：系统上线后，用户问题解决率提升了<strong>25%</strong>，平均响应时间从<strong>5分钟</strong>缩短至<strong>30秒</strong>，显著降低了人工客服压力，提升了用户满意度。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "校园IT服务志愿者",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>定期为全校师生提供<strong>计算机软硬件故障诊断与维修</strong>、网络连接问题排查等技术支持服务。</li><li>协助信息技术中心维护<strong>校园网络基础设施</strong>，确保网络稳定运行。</li><li>累计解决各类技术问题超过<strong>100例</strong>，获得师生一致好评，提升了个人<strong>技术支持</strong>和<strong>沟通解决</strong>能力。</li></ul>",
+        "organization": "北京大学信息技术中心"
+      },
+      {
+        "type": "organization",
+        "title": "学习部干事",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>协助组织策划多场<strong>学术讲座</strong>和<strong>技术分享会</strong>，邀请行业专家和优秀校友进行交流，服务学生超过<strong>500人次</strong>。</li><li>负责维护学院<strong>学习资源库</strong>，收集整理课程资料、学习笔记和往年试题，方便同学查阅。</li><li>组织<strong>学习互助小组</strong>，提升团队协作能力和组织协调能力，促进了学院的学术氛围。</li></ul>",
+        "organization": "北京大学计算机学院学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "全国计算机等级考试（NCRE）二级C++",
+        "issuer": "教育部考试中心",
+        "description": "掌握C++语言程序设计基本技能，具备解决实际问题的能力。"
+      },
+      {
+        "date": "2021-06",
+        "name": "英语四级证书 (CET-4)",
+        "issuer": "教育部考试中心",
+        "description": "具备基本的英语听、说、读、写能力。"
+      }
+    ]
+  }
+}

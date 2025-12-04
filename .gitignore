@@ -1,0 +1,16 @@
+# 同步脚本（包含API调用，不提交到仓库）
+scripts/sync-templates.js
+
+# Node.js
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+

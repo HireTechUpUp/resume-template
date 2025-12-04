@@ -1,0 +1,134 @@
+{
+  "id": "1474",
+  "title": "大模型产品经理（LLM产品经理）简历模板：AI时代产品人求职优选",
+  "description": "专为大模型产品经理（LLM产品经理）量身打造的简历模板。深度融合AI/LLM领域的产品开发与管理经验，突出您在模型理解、需求分析、产品规划及项目落地方面的核心竞争力。本模板结构清晰，重点突出，助您在激烈的AI产品岗位竞争中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-21-showcase-da-mo-xing-chan-pin-jing-li-jian-li-mo-ban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "AI/LLM领域专业术语优化",
+    "突出模型理解与应用能力",
+    "强调数据驱动与用户洞察",
+    "项目经验模块化展示",
+    "适配大厂及创新型公司招聘需求"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "跳槽简历",
+    "科技行业"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "大模型产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1474.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在AIGC产品孵化和用户增长方面的突出贡献。"
+      },
+      {
+        "date": "2020-06",
+        "title": "技术创新奖",
+        "issuer": "百度",
+        "description": "表彰在智能语音助手多模态交互功能上的创新设计。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "your.email@example.com",
+      "phone": "+1234567890",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "产品战略规划",
+          "需求分析",
+          "竞品分析",
+          "用户调研",
+          "产品路线图",
+          "A/B测试",
+          "数据驱动"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "LLM（大语言模型）",
+          "AIGC",
+          "自然语言处理NLP",
+          "机器学习ML",
+          "推荐系统",
+          "知识图谱"
+        ],
+        "category": "人工智能与大模型"
+      },
+      {
+        "items": [
+          "敏捷开发Scrum",
+          "产品生命周期管理",
+          "跨职能团队协作",
+          "项目管理"
+        ],
+        "category": "项目与团队协作"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (数据分析)",
+          "Tableau",
+          "Google Analytics"
+        ],
+        "category": "数据分析工具"
+      }
+    ],
+    "summary": "资深产品经理，在人工智能和大数据领域拥有<strong>5年+</strong>产品经验，专注于大模型（LLM）产品从概念到落地的全生命周期管理。擅长将复杂技术转化为用户友好的产品功能，通过深度用户洞察和市场分析，成功推动多项AI产品实现<strong>用户增长</strong>和<strong>商业变现</strong>。精通产品战略规划、需求管理、跨团队协作及数据驱动的迭代优化，致力于打造市场领先的创新AI产品。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等课程，奠定坚实<strong>AI理论基础</strong>。</li><li>参与多项<strong>国家级科研项目</strong>，发表学术论文<strong>2篇</strong>，其中<strong>1篇</strong>被EI收录。</li><li>获得“优秀毕业生”荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理 (大模型方向)",
+        "endDate": "2024-05",
+        "startDate": "2021-08",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导并落地基于<strong>大模型（LLM）</strong>的智能推荐系统迭代。通过引入个性化内容生成和交互逻辑，实现用户点击率提升<strong>15%</strong>，日均使用时长增加<strong>10%</strong>，为产品带来显著的用户活跃度增长。</li><li>负责<strong>AIGC产品线</strong>从0到1的孵化，包括市场调研、竞品分析、用户画像构建及产品路线图规划。成功定义并上线<strong>首个基于文生图大模型</strong>的创意辅助工具，上线<strong>3个月</strong>内吸引<strong>100万+</strong>注册用户，并实现<strong>20%</strong>的付费转化率。</li><li>牵头负责<strong>大模型能力平台</strong>的需求管理与产品设计，抽象通用API接口和能力组件，支持内部<strong>5+</strong>业务线快速接入和应用，有效缩短产品开发周期<strong>30%</strong>，提升研发效率。</li><li>协同研发、算法、设计团队，进行敏捷开发与迭代，确保产品高质量交付。通过A/B测试和数据分析，持续优化产品体验，用户满意度评分从<strong>8.5</strong>提升至<strong>9.2</strong>。</li><li>构建并维护<strong>大模型产品知识库</strong>，定期进行行业趋势分析和技术分享，确保团队对最新技术和市场动态的理解保持领先。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责百度智能语音助手的<strong>核心功能迭代</strong>和<strong>用户体验优化</strong>。通过用户访谈和数据分析，识别用户痛点，成功上线多模态交互功能，提升用户唤醒率<strong>20%</strong>，交互成功率提升<strong>10%</strong>。</li><li>主导智能问答系统的<strong>知识图谱构建与优化</strong>，与算法团队紧密合作，提升问答准确率<strong>5%</strong>，覆盖领域拓展<strong>30%</strong>。</li><li>参与<strong>AI开放平台</strong>的生态建设，负责开发者工具和文档的设计，吸引<strong>5000+</strong>开发者接入，提升平台活跃度。</li><li>定期进行用户反馈收集与分析，迭代产品版本，确保产品竞争力。</li></ul>",
+        "organization": "百度"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "PMP (项目管理专业人士认证)",
+        "issuer": "PMI",
+        "description": "熟练掌握项目管理知识体系和实践方法。"
+      },
+      {
+        "date": "2022-09",
+        "name": "Certified Scrum Product Owner (CSPO)",
+        "issuer": "Scrum Alliance",
+        "description": "掌握敏捷产品管理原则和技巧。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "897",
+  "title": "AIGC电商设计师专属：智能生成时代的高效简历模板",
+  "description": "本简历模板专为AIGC电商设计师量身定制，融合了最新的AIGC技术应用趋势与电商行业特点。模板设计简洁现代，突出设计师的创意能力、AIGC工具运用经验和电商项目成果。通过清晰的模块划分和视觉优化，帮助您在众多求职者中脱颖而出，精准展现AIGC在电商设计领域的独特价值和应用能力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-30-showcase-aigc-dianshang-shejishi-zhuanqu-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "AIGC项目经验专区，突出AI应用能力",
+    "电商设计作品集优化排版，视觉冲击力强",
+    "技能树模块，清晰展示AI工具掌握程度",
+    "简洁现代设计风格，符合设计行业审美",
+    "可编辑性强，轻松定制个性化内容"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "AIGC创作者",
+    "UI/UX设计师",
+    "设计师简历",
+    "电商行业"
+  ],
+  "primaryTag": "AIGC内容创作",
+  "position": "AIGC电商设计师",
+  "experience": "不限",
+  "industry": "电商行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/897.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "年度优秀设计师",
+        "issuer": "某头部电商平台",
+        "description": "表彰在AIGC电商设计领域取得的显著成就和对团队的杰出贡献。"
+      },
+      {
+        "date": "2017-09",
+        "title": "全国大学生广告艺术大赛一等奖",
+        "issuer": "中国广告协会",
+        "description": "以《创意赋能未来》为主题的视觉传达作品，获得评委一致好评。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "RunwayML",
+          "ChatGPT"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Figma",
+          "After Effects"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "电商视觉设计",
+          "品牌形象设计",
+          "用户体验设计",
+          "动效设计"
+        ],
+        "category": "设计能力"
+      },
+      {
+        "items": [
+          "电商运营",
+          "市场营销",
+          "数据分析",
+          "用户心理"
+        ],
+        "category": "业务理解"
+      }
+    ],
+    "summary": "资深AIGC电商设计师，拥有资深设计经验和AIGC工具的深度应用能力，擅长将创意与技术融合，通过AIGC赋能高效产出高质量电商视觉内容。精通图像生成、智能排版、视频制作等AIGC技术，具备从概念到落地的全链路设计能力，致力于通过创新设计驱动业务增长。",
+    "education": [
+      {
+        "major": "设计艺术学",
+        "degree": "硕士",
+        "school": "中国美术学院",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修<p>设计艺术理论、视觉传达设计、数字媒体艺术</p></li><li>荣获<strong>“优秀毕业设计奖”</strong>，作品《未来电商视觉语言探索》结合AI技术，获得高度评价</li><li>参与校级科研项目<strong>“AI辅助设计工具在商业应用中的潜力研究”</strong>，负责数据分析与视觉呈现</li></ul>"
+      },
+      {
+        "major": "视觉传达设计",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修<p>视觉传达、平面设计、品牌形象设计、网页设计</p></li><li>连续三年获得<strong>“学业优秀奖学金”</strong>，综合成绩排名专业前<strong>5%</strong></li><li>担任学生会宣传部部长，组织策划多项校园文化活动，提升活动影响力<strong>20%</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AIGC电商设计师",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导构建并优化AIGC电商设计工作流，通过引入<strong>Midjourney</strong>、<strong>Stable Diffusion</strong>、<strong>RunwayML</strong>等工具，将设计效率提升<strong>40%</strong>，缩短新品上线周期<strong>25%</strong>。</li><li>负责核心品类（如：服饰、美妆）的详情页、主图、营销海报等视觉内容的AIGC生成与精修，成功打造多个爆款视觉案例，助力商品转化率平均提升<strong>15%</strong>。</li><li>创新性地将AIGC技术应用于直播间背景、虚拟试穿等场景，提升用户互动体验，直播间观看时长增长<strong>10%</strong>。</li><li>培训并指导团队成员掌握AIGC设计工具及技巧，组建AIGC设计兴趣小组，提升团队整体AIGC应用能力。</li><li>参与制定AIGC视觉内容质量评估标准及规范，确保生成内容符合品牌调性和市场要求。</li></ul>",
+        "organization": "某头部电商平台"
+      },
+      {
+        "type": "work",
+        "title": "资深电商视觉设计师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责品牌官方旗舰店的整体视觉风格设计与维护，包括首页、产品详情页、专题活动页等，确保品牌形象统一性与吸引力。</li><li>主导完成多款新品上市的视觉包装设计，从概念到执行，覆盖主图、详情页、营销素材等，其中某系列产品上线首月销量增长<strong>30%</strong>。</li><li>深度参与营销活动视觉创意及落地执行，通过视觉优化，使活动页面点击率平均提升<strong>12%</strong>。</li><li>协同运营、产品团队，根据数据反馈持续优化设计方案，提升用户体验和转化效率。</li><li>独立完成日常设计需求，包括广告素材、社交媒体配图、H5页面等，每月平均产出设计稿件<strong>50+</strong>份。</li></ul>",
+        "organization": "某知名线上品牌"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "Adobe Certified Expert (ACE) - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明在Adobe Photoshop软件应用方面的专业能力。"
+      },
+      {
+        "date": "2023-06",
+        "name": "AIGC内容创作与应用高级证书",
+        "issuer": "行业协会",
+        "description": "通过AIGC工具理论与实践的专业认证，掌握前沿AIGC技术应用。"
+      }
+    ]
+  }
+}

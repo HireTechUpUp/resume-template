@@ -1,0 +1,167 @@
+{
+  "id": "804",
+  "title": "专业信息架构师简历模板：助您构建卓越职业生涯",
+  "description": "本信息架构师简历模板专为期望在互联网、科技或设计领域深耕的信息架构师量身定制。模板布局清晰，突出用户体验设计、信息组织、系统分析等核心技能，助您清晰呈现项目经验与专业能力，有效吸引招聘官目光，快速提升面试机会。适用于有一定经验的信息架构师及相关领域专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-25-showcase-xinxi-jiagoushi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出信息组织与系统设计能力",
+    "强化用户研究与需求分析专长",
+    "清晰展示项目成果与影响力",
+    "专业布局，提升简历可读性",
+    "适配多种信息架构师职位"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "项目经理"
+  ],
+  "primaryTag": "互联网",
+  "position": "信息架构师",
+  "experience": "1-3年",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/804.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯年度优秀员工",
+        "issuer": "腾讯科技",
+        "description": "表彰在企业级产品信息架构设计与团队协作中的突出贡献"
+      },
+      {
+        "date": "2021-10",
+        "title": "百度创新奖",
+        "issuer": "百度（中国）有限公司",
+        "description": "奖励在智能客服系统信息架构优化项目中带来的显著业务价值"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "用户研究",
+          "内容策略",
+          "分类体系设计",
+          "导航设计",
+          "搜索优化"
+        ],
+        "category": "信息架构设计"
+      },
+      {
+        "items": [
+          "可用性测试",
+          "线框图",
+          "原型设计",
+          "设计思维",
+          "人机交互"
+        ],
+        "category": "用户体验设计"
+      },
+      {
+        "items": [
+          "Google Analytics",
+          "SQL",
+          "Excel",
+          "Tableau",
+          "用户行为分析"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "设计与协作工具"
+      },
+      {
+        "items": [
+          "知识图谱",
+          "NLP",
+          "数据建模",
+          "系统设计",
+          "API接口"
+        ],
+        "category": "技术理解"
+      }
+    ],
+    "summary": "资深信息架构师，在复杂系统和多平台产品的信息设计领域拥有<strong>5年</strong>以上经验。擅长通过用户研究、内容策略和系统性思维，将抽象业务需求转化为直观、高效的用户界面结构。精通信息分类、导航设计、搜索优化及内容建模，致力于提升产品可用性和用户体验，实现业务目标。曾主导多个大型企业级产品的信息架构重构，有效提升用户满意度和数据查询效率<strong>超过20%</strong>。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京大学",
+        "endDate": "2020-07",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：<strong>人机交互</strong>、<strong>软件工程</strong>、<strong>数据结构与算法</strong>、数据库系统、<strong>信息检索</strong>、人工智能</li><li>参与实验室科研项目“基于<strong>知识图谱的信息组织与检索优化</strong>”，负责数据模型设计与原型实现</li><li>获得<strong>“优秀毕业生”</strong>称号</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2017-07",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修课程：<strong>程序设计基础</strong>、面向对象程序设计、计算机网络、操作系统、<strong>数据库原理</strong>、软件测试</li><li>参与<strong>“智能校园导航系统”</strong>课程设计项目，负责信息结构规划与导航路径优化</li><li>连续三年获得<strong>“学业优秀奖学金”</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级信息架构师",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责<strong>微信企业版</strong>核心业务模块的信息架构设计与优化，包括<strong>组织结构管理</strong>、<strong>权限体系</strong>、<strong>数据报表</strong>等，确保信息流转高效、逻辑清晰。</li><li>主导用户研究与需求分析，通过<strong>用户访谈</strong>、<strong>可用性测试</strong>、<strong>数据分析</strong>等方法，识别用户痛点和信息结构优化机会，将用户任务完成效率提升<strong>15%</strong>。</li><li>设计并维护产品<strong>内容模型</strong>、<strong>分类体系</strong>、<strong>导航结构</strong>和<strong>搜索逻辑</strong>，撰写详细的信息架构规范文档，指导设计师和开发团队落地实施。</li><li>与产品经理、设计师、开发团队紧密协作，将复杂业务规则转化为直观易懂的信息结构，有效减少用户操作路径<strong>20%</strong>，提升<strong>用户满意度</strong>。</li><li>引入<strong>卡片式信息组织原则</strong>，优化数据展示层级，使核心数据可读性提升<strong>25%</strong>，并支持个性化配置。</li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "work",
+        "title": "信息架构师",
+        "endDate": "2022-02",
+        "startDate": "2020-08",
+        "description": "<ul><li>参与<strong>百度网盘</strong>和<strong>百度文库</strong>产品的信息架构迭代与优化工作，聚焦于<strong>内容分类</strong>、<strong>标签系统</strong>、<strong>搜索体验</strong>和<strong>文件管理</strong>。</li><li>负责对现有产品信息结构进行<strong>深度分析</strong>，通过竞品分析和用户行为数据（如搜索日志、点击流）发现潜在问题，并提出改进方案。</li><li>设计并实施了新的<strong>多维度分类体系</strong>和<strong>智能标签推荐机制</strong>，使文件查找效率平均提升<strong>18%</strong>，用户上传文件后的分类准确率达到<strong>90%</strong>。</li><li>与UI/UX设计师合作，将信息架构概念转化为具体的用户界面元素，包括<strong>导航菜单</strong>、<strong>面包屑导航</strong>、<strong>筛选器</strong>和<strong>排序选项</strong>。</li><li>编写<strong>信息架构图</strong>、<strong>内容清单</strong>、<strong>卡片分类报告</strong>等文档，确保团队对信息结构的共识，减少沟通成本<strong>10%</strong>。</li></ul>",
+        "organization": "百度（中国）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "企业级知识管理平台信息架构重构",
+        "endDate": "2023-12",
+        "startDate": "2023-05",
+        "description": "<ul><li><strong>项目背景：</strong>针对现有企业知识管理平台知识体系混乱、检索效率低、用户难以快速获取所需信息的痛点，启动信息架构重构项目。</li><li><strong>个人职责：</strong>项目核心信息架构师，负责整个知识体系的<strong>重构规划</strong>、<strong>分类体系设计</strong>、<strong>内容建模</strong>与<strong>导航优化</strong>。</li><li><strong>关键行动：</strong><ul><li>主导开展<strong>用户访谈</strong>、<strong>卡片分类</strong>、<strong>树状测试</strong>等用户研究方法，深入理解用户心智模型和知识获取习惯。</li><li>设计并实施了<strong>多层级、多维度</strong>的知识分类体系，优化知识标签系统，确保知识的精准归类与高效检索。</li><li>重新设计了<strong>全局导航</strong>和<strong>上下文导航</strong>，引入<strong>知识图谱</strong>概念辅助内容关联，提升知识的发现性和可达性。</li><li>与开发团队紧密协作，确保信息架构设计在技术实现层面的可行性与高效性。</li></ul></li><li><strong>项目成果：</strong><ul><li>平台<strong>知识检索成功率提升了25%</strong>，用户查找知识所需时间平均缩短<strong>30%</strong>。</li><li>用户对知识管理平台的<strong>满意度提升了15%</strong>，知识贡献活跃度显著增加。</li><li>建立了可扩展的<strong>知识内容模型</strong>，为后续平台功能扩展提供了坚实基础。</li></ul></li></ul>",
+        "organization": "腾讯科技"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统对话流信息架构优化",
+        "endDate": "2021-09",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景：</strong>现有智能客服系统对话流程复杂，用户常因信息获取不畅而转人工，导致运营成本高。</li><li><strong>个人职责：</strong>信息架构师，负责智能客服对话流的<strong>信息结构设计</strong>、<strong>问题分类</strong>与<strong>答案组织优化</strong>。</li><li><strong>关键行动：</strong><ul><li>分析大量用户咨询日志和对话记录，识别高频问题和用户痛点。</li><li>设计并优化了<strong>FAQ知识库</strong>的信息层级与分类，确保用户能够通过自然语言快速定位问题。</li><li>规划了<strong>多轮对话</strong>中的信息传递逻辑，确保上下文连贯，避免信息冗余或缺失。</li><li>与NLP工程师合作，优化实体识别和意图识别后的信息展示结构。</li></ul></li><li><strong>项目成果：</strong><ul><li>智能客服系统首次解决率提升<strong>10%</strong>，转人工比例降低<strong>8%</strong>。</li><li>用户平均对话轮次减少<strong>15%</strong>，提升用户体验和解决效率。</li><li>建立了可复用的<strong>对话信息模块库</strong>，加速新业务线的客服机器人搭建。</li></ul></li></ul>",
+        "organization": "百度（中国）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-01",
+        "name": "用户体验设计专业证书",
+        "issuer": "Google",
+        "description": "涵盖用户研究、可用性测试、信息架构、交互设计等核心UX技能"
+      },
+      {
+        "date": "2019-06",
+        "name": "高级数据分析师认证",
+        "issuer": "大数据联盟",
+        "description": "熟练掌握数据采集、清洗、分析及可视化技能"
+      }
+    ]
+  }
+}

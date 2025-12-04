@@ -1,0 +1,141 @@
+{
+  "id": "3314",
+  "title": "未来已来：自动驾驶系统工程师精英简历模板",
+  "description": "本模板专为自动驾驶系统工程师量身定制，突出展示您在感知、决策、控制、仿真等核心领域的专业技能与项目经验。排版简洁大气，逻辑清晰，旨在帮助您在众多求职者中脱颖而出，直击未来出行科技巨头的青睐。适用于资深工程师及有相关项目背景的人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-zidongjiashi-xitong-gongchengshi-jingying-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈与项目成果",
+    "强化算法与模型开发经验",
+    "清晰展示自动驾驶系统模块掌握度",
+    "预留创新与研究成果展示区",
+    "专业排版，易于HR快速筛选"
+  ],
+  "tags": [
+    "AI人工智能",
+    "技术开发",
+    "程序员简历",
+    "科技行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "自动驾驶系统工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3314.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励学业成绩优异、综合素质突出的研究生"
+      },
+      {
+        "date": "2023-06",
+        "title": "优秀硕士毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间学业成绩、科研能力及综合表现突出的毕业生"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ROS",
+          "Apollo",
+          "Autoware"
+        ],
+        "category": "自动驾驶框架"
+      },
+      {
+        "items": [
+          "感知算法",
+          "规划控制",
+          "机器学习",
+          "深度学习"
+        ],
+        "category": "算法与模型"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Linux",
+          "OpenCV",
+          "PCL",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "传感器融合",
+          "车载系统集成",
+          "仿真测试",
+          "实车测试"
+        ],
+        "category": "系统集成与测试"
+      }
+    ],
+    "summary": "经验丰富的自动驾驶系统工程师，精通感知、规划、控制和系统集成，具备深厚的C++/Python编程功底和ROS开发经验。专注于通过技术创新提升自动驾驶系统的安全性、稳定性和效率，致力于在复杂场景中实现高级别自动驾驶功能。渴望加入创新团队，共同推动自动驾驶技术商业化落地。",
+    "education": [
+      {
+        "major": "控制科学与工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2023-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：高级控制理论、机器人学、机器学习、计算机视觉、嵌入式系统。</li><li>研究生期间参与多项国家级科研项目，在<strong>自动驾驶路径规划</strong>与<strong>环境感知</strong>领域积累了扎实的理论基础与实践经验。</li><li>获得<strong>“优秀硕士毕业生”</strong>称号，并荣获<strong>“国家奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "自动驾驶系统工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-07",
+        "description": "<ul><li>负责<strong>L4级自动驾驶系统</strong>的<strong>感知模块</strong>开发与优化，集成多传感器（激光雷达、毫米波雷达、摄像头）数据，实现高精度环境建模。通过优化融合算法，将目标检测准确率提升<strong>15%</strong>，虚警率降低<strong>10%</strong>。</li><li>参与<strong>预测与规划模块</strong>的算法设计与实现，开发基于<strong>强化学习</strong>和<strong>MPC（模型预测控制）</strong>的路径规划和行为决策算法，在复杂城市交通场景下的接管率降低<strong>20%</strong>。</li><li>使用<strong>C++</strong>和<strong>ROS</strong>进行系统集成与测试，负责从传感器数据采集到决策控制的全链路调试。优化系统性能，使端到端延迟降低<strong>8%</strong>，提升系统实时性。</li><li>主导开发<strong>自动驾驶仿真平台</strong>的场景生成与评估工具，支持<strong>1000+</strong>复杂场景的自动化测试，加速算法迭代周期<strong>25%</strong>。</li><li>与跨部门团队紧密协作，参与<strong>高精地图</strong>与<strong>定位模块</strong>的接口定义与集成，确保系统各组件协同工作，实现车辆在无GPS信号区域的厘米级定位精度。</li></ul>",
+        "organization": "某头部自动驾驶科技公司"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的交通场景理解与行为预测",
+        "endDate": "2023-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责项目总体方案设计与算法实现，旨在通过<strong>深度学习</strong>技术对复杂交通场景进行多目标识别、跟踪和行为预测。</li><li>构建并训练<strong>多模态深度学习模型</strong>（结合图像与激光雷达数据），实现对行人、车辆、骑行者等交通参与者的精准识别与轨迹预测，预测精度达到<strong>92%</strong>。</li><li>开发基于时间序列的<strong>LSTM网络</strong>预测模型，有效预测交通参与者的未来行为，为自动驾驶决策提供关键输入，预测误差降低<strong>18%</strong>。</li><li>利用<strong>PyTorch</strong>框架进行模型训练与优化，并在<strong>NVIDIA Jetson AGX Xavier</strong>平台上进行部署与性能测试，实现实时推理速度。</li><li>撰写并发表相关学术论文一篇，被<strong>IEEE Conference on Intelligent Transportation Systems</strong>录用。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计项目）"
+      },
+      {
+        "type": "project",
+        "title": "ROS机器人导航与避障系统开发",
+        "endDate": "2022-01",
+        "startDate": "2021-09",
+        "description": "<ul><li>独立设计并实现基于<strong>ROS（机器人操作系统）</strong>的移动机器人自主导航与动态避障系统。</li><li>集成<strong>激光雷达</strong>和<strong>IMU传感器</strong>，利用<strong>SLAM算法</strong>构建环境地图并进行实时定位。</li><li>开发基于<strong>TEB（Timed-Elastic-Band）局部路径规划算法</strong>，实现机器人在复杂动态环境中的实时路径生成与避障，避障成功率达<strong>98%</strong>。</li><li>使用<strong>C++</strong>编写核心算法逻辑，并通过<strong>RViz</strong>进行可视化调试与性能评估。</li><li>项目成果在课程验收中获得<strong>“优秀项目”</strong>评价。</li></ul>",
+        "organization": "上海交通大学（课程项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "高级驾驶辅助系统(ADAS)开发工程师认证",
+        "issuer": "中国汽车工程学会",
+        "description": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "1083",
+  "title": "3D游戏美工简历模板：创意与技术融合，助你斩获理想Offer",
+  "description": "此模板专为3D游戏美工量身定制，突出展示您的美术功底、建模技能和项目经验。设计简洁大气，内容结构清晰，便于招聘者快速了解您的核心竞争力。适用于追求游戏行业3D美术相关职位的专业人士，无论是初入茅庐的新人还是经验丰富的资深美工，都能通过此模板有效展现个人优势。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-3d-youxi-meigong-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "突出作品集链接与视觉表现力",
+    "强化3D建模、渲染等核心技能展示",
+    "优化项目经验描述，体现团队协作与成果",
+    "专业排版与配色，符合游戏行业审美",
+    "可定制化模块，灵活适应不同背景"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "3D游戏美工",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1083.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》次世代版本美术升级项目中的杰出贡献"
+      },
+      {
+        "date": "2020-09",
+        "title": "国家励志奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在校期间学业成绩优异及综合表现突出"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "ZBrush",
+          "3ds Max",
+          "Blender"
+        ],
+        "category": "3D建模与雕刻"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "Marmoset Toolbag",
+          "V-Ray",
+          "Arnold"
+        ],
+        "category": "材质与渲染"
+      },
+      {
+        "items": [
+          "Unity 3D",
+          "Unreal Engine 4/5",
+          "PBR流程",
+          "次世代美术规范"
+        ],
+        "category": "游戏引擎与流程"
+      },
+      {
+        "items": [
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "概念设计",
+          "UI/UX设计"
+        ],
+        "category": "平面设计与图像处理"
+      },
+      {
+        "items": [
+          "手绘能力",
+          "美术审美",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深3D游戏美工，精通游戏场景、角色、道具的建模、贴图、渲染及动画制作。熟练运用Maya、ZBrush、Substance Painter等主流三维软件，具备扎实的美术功底和创新能力。专注于提升游戏视觉表现力与用户体验，曾主导或参与多款成功游��的视觉设计与制作，对PBR流程和次世代美术规范有深入理解。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>游戏美术设计</strong>、<strong>3D建模与动画</strong>、<strong>数字雕塑</strong>、<strong>材质与渲染</strong>、<strong>交互设计</strong>等</li><li>获得<strong>“优秀毕业生”</strong>称号及<strong>“国家励志奖学金”</strong></li><li>毕业设计项目《古城新生》获得<strong>校级优秀毕业设计奖</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级3D游戏美工",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>深度参与<strong>《王者荣耀》</strong>次世代版本美术升级项目，负责核心英雄及皮肤的<strong>高精度模型制作与PBR材质绘制</strong>，提升<strong>20%</strong>的角色视觉表现力</li><li>主导<strong>《和平精英》</strong>全新地图场景资产的制作与优化，包括建筑、植被、道具等，确保在移动端设备上达到<strong>60帧</strong>流畅运行，同时提升<strong>15%</strong>的场景细节丰富度</li><li>负责游戏内<strong>特效资产的优化迭代</strong>，与程序团队紧密协作，将特效渲染效率提升<strong>10%</strong>，有效降低了游戏运行时的资源消耗</li><li>在团队中引入并推广<strong>Substance Painter</strong>的PBR流程，使美术资产的制作效率提升<strong>25%</strong>，并确保美术风格的一致性与高品质输出</li><li>参与制定并完善团队的<strong>美术资源规范与工作流程</strong>，指导初级美工，提升团队整体制作水平</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "次世代科幻RPG游戏《星际远征》角色项目",
+        "endDate": "2024-02",
+        "startDate": "2023-03",
+        "description": "<ul><li>负责<strong>3个核心主角和5个重要NPC</strong>的<strong>高精度模型制作</strong>（包含高模雕刻、拓扑、UV拆分），确保角色布线合理，满足动画绑定需求</li><li>独立完成所有角色的<strong>PBR材质绘制</strong>，利用<strong>Substance Painter</strong>制作精细的贴图，使角色材质表现力达到<strong>电影级别</strong>，获得内部一致好评</li><li>与动画师、绑定师紧密协作，优化模型结构，确保动画流畅无穿插，最终通过<strong>3轮</strong>严格的内部测试</li><li>参与项目<strong>美术风格的定稿</strong>与<strong>资产规范的制定</strong>，确保所有角色资产符合次世代游戏标准，并为后续的角色制作提供了清晰的指导</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《云间仙境》场景与道具制作",
+        "endDate": "2022-01",
+        "startDate": "2021-09",
+        "description": "<ul><li>独立完成游戏<strong>核心场景</strong>的概念设计、<strong>高模雕刻</strong>到<strong>低模优化</strong>的全流程制作，实现场景面数优化<strong>30%</strong>，同时保持视觉细节不失真</li><li>负责<strong>20+</strong>游戏道具的建模、贴图与材质制作，涵盖自然景观、建筑构件和交互道具，确保与整体美术风格高度统一</li><li>使用<strong>Unity引擎</strong>搭建场景并进行灯光烘焙与后期渲染，优化渲染参数，使场景最终渲染效率提升<strong>20%</strong>，达到预期的艺术效果</li><li>与独立游戏团队协作，根据游戏玩法需求调整美术资产，确保美术与玩法的完美结合</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Autodesk Maya高级建模认证",
+        "issuer": "Autodesk",
+        "description": "证明在Maya高级建模领域的专业技能"
+      },
+      {
+        "date": "2021-06",
+        "name": "Adobe Photoshop专家认证",
+        "issuer": "Adobe",
+        "description": "证明在图像处理和纹理绘制方面的专业能力"
+      }
+    ]
+  }
+}

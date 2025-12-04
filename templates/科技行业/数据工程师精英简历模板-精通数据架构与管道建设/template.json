@@ -1,0 +1,139 @@
+{
+  "id": "572",
+  "title": "数据工程师精英简历模板：精通数据架构与管道建设",
+  "description": "这款数据工程师简历模板专为精通数据架构设计、数据管道建设和大数据平台开发的专业人才量身定制。模板强调技术能力与项目经验的深度结合，突出您在数据整合、ETL流程优化、数据仓库构建等方面的核心优势。简洁高效的布局，助您在众多候选人中脱颖而出，直击企业对数据基础设施建设人才的需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-shuju-gongchengshi-jingying-jianli-muban-shuju-jiagou-guandao-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出数据架构与管道建设能力",
+    "强化大数据技术栈展示",
+    "清晰的项目案例呈现",
+    "专业技能模块化梳理",
+    "适配中高级数据工程师求职"
+  ],
+  "tags": [
+    "数据科学类",
+    "程序员简历",
+    "数据分析师",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "数据工程师",
+  "experience": "不限",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/572.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Hadoop",
+          "Spark",
+          "Kafka",
+          "Flink",
+          "Hive",
+          "HBase",
+          "Presto/Trino"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "数据湖",
+          "数据治理",
+          "维度建模",
+          "范式建模",
+          "OLAP"
+        ],
+        "category": "数据仓库/建模"
+      },
+      {
+        "items": [
+          "Python",
+          "Scala",
+          "SQL",
+          "Shell",
+          "Git",
+          "Airflow"
+        ],
+        "category": "编程语言/工具"
+      },
+      {
+        "items": [
+          "AWS",
+          "阿里云",
+          "MySQL",
+          "PostgreSQL",
+          "ClickHouse"
+        ],
+        "category": "云平台/数据库"
+      },
+      {
+        "items": [
+          "实时数仓",
+          "离线数仓",
+          "数据管道",
+          "数据平台建设"
+        ],
+        "category": "数据架构"
+      }
+    ],
+    "summary": "资深数据工程师，专注于构建高可用、高性能的数据架构和数据管道。精通大数据技术栈，包括Hadoop、Spark、Kafka等，具备深厚的数据仓库、ETL开发及数据治理经验。擅长将业务需求转化为可落地的技术方案，通过数据驱动业务增长和效率提升。寻求数据架构与管道建设领域的挑战，致力于用数据赋能企业决策。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修<p>数据结构、算法设计与分析、数据库系统、分布式系统、机器学习、云计算</p></li><li>荣获<p>校级优秀毕业生、国家励志奖学金</p></li><li>参与<p>多项科研项目，重点研究方向为<strong>大数据处理与分析</strong></p></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修<p>软件工程、操作系统、计算机网络、面向对象编程、数据挖掘</p></li><li>连续四年获得<p>校级奖学金，并被评为<strong>优秀学生干部</strong></p></li><li>积极参与<p>各类学科竞赛，培养了扎实的<strong>编程基础和解决问题能力</strong></p></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级数据工程师",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导构建和优化公司核心数据仓库架构，将其从传统EDW向<strong>湖仓一体架构</strong>演进，提升数据处理效率<strong>30%</strong>，支持<strong>百亿级数据量</strong>的实时分析需求。</li><li>负责设计、开发并维护高并发、高可靠的实时数据管道，利用<strong>Kafka、Flink</strong>实现数据实时采集、传输与处理，确保数据链路的稳定性和时效性，平均数据延迟降低<strong>50%</strong>。</li><li>参与核心业务指标体系的构建与数据治理，定义数据标准和质量规则，通过自动化监控和告警机制，将数据质量问题发现率提升<strong>20%</strong>，减少数据错误率<strong>15%</strong>。</li><li>优化<strong>Spark</strong>批处理任务和<strong>Presto/Trino</strong>查询性能，通过资源调度优化和SQL调优，将核心报表生成时间缩短<strong>40%</strong>，提升BI分析师工作效率。</li><li>指导并培养初级数据工程师，分享数据架构设计和开发经验，提升团队整体技术水平。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "work",
+        "title": "数据工程师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与搭建基于<strong>Hadoop、Hive</strong>的企业级数据平台，负责金融产品交易数据的ETL开发与维护，处理日均<strong>千万级交易记录</strong>。</li><li>开发并优化用户行为数据采集与处理流程，利用<strong>Flume、Sqoop</strong>实现多源异构数据的导入，为用户画像和风险控制模型提供数据支撑。</li><li>负责数据质量监控体系的建设，编写数据校验脚本和告警程序，及时发现并解决数据异常，确保数据准确率达到<strong>99.5%</strong>。</li><li>根据业务需求，构建和维护数据集市，为业务部门提供<strong>定制化数据服务</strong>，支持营销策略和风险评估。</li><li>独立完成多个数据报表自动化项目，通过脚本和调度工具，将手动报表生成时间缩短<strong>80%</strong>。</li></ul>",
+        "organization": "某大型金融科技公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Cloudera Certified Associate (CCA) Data Analyst",
+        "issuer": "Cloudera",
+        "description": "证明在大数据分析方面的专业技能，包括使用Hive、Impala和Spark SQL进行数据查询和分析。"
+      },
+      {
+        "date": "2021-08",
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "description": "掌握在AWS上设计可扩展、高可用、容错和成本效益的分布式系统的能力。"
+      }
+    ]
+  }
+}

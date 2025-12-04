@@ -1,0 +1,154 @@
+{
+  "id": "1199",
+  "title": "游戏混音师专业简历模板：音效魔法师的求职利器",
+  "description": "本模板专为游戏行业混音师量身打造，突出音效设计、音频后期制作、游戏引擎集成等核心技能，助力求职者精准展示专业实力。模板设计注重突出作品集链接和项目经验，帮助混音师在竞争激烈的游戏行业中脱颖而出。适用于有经验的混音师及相关音频技术人才。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-27-showcase-you-xi-hun-yin-shi-zhuan-ye-jian-li-mo-ban-preview.jpg",
+  "category": "艺术设计类",
+  "features": [
+    "突出作品集展示区，直观呈现音频作品",
+    "强化项目经验描述，量化项目成果",
+    "专业技能模块，细致罗列混音、音效、音频软件等技能",
+    "简洁专业的设计风格，符合游戏行业创意氛围",
+    "支持游戏引擎经验（如Unity, Unreal Engine）的重点展示"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "游戏混音师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1199.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "腾讯互娱",
+        "description": "因在《王者荣耀》音频优化项目中表现突出，显著提升用户体验而获得。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "中国传媒大学",
+        "description": "在学业、科研和实践方面表现优异，获得学校最高荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Pro Tools",
+          "Nuendo",
+          "Logic Pro X",
+          "Ableton Live"
+        ],
+        "category": "音频工作站"
+      },
+      {
+        "items": [
+          "Wwise",
+          "FMOD",
+          "Unity Audio",
+          "Unreal Audio"
+        ],
+        "category": "游戏音频引擎"
+      },
+      {
+        "items": [
+          "混音",
+          "母带处理",
+          "声音设计",
+          "空间音频",
+          "降噪"
+        ],
+        "category": "音频处理"
+      },
+      {
+        "items": [
+          "FabFilter",
+          "iZotope RX",
+          "Waves",
+          "Sonnox Oxford"
+        ],
+        "category": "音频插件"
+      },
+      {
+        "items": [
+          "Python (音频处理脚本)",
+          "C# (Unity音频集成)"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "听觉辨识",
+          "故障排除",
+          "团队协作",
+          "创新思维"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深游戏混音师，精通音频制作全流程，擅长使用多种音频制作软件和引擎，具备卓越的听觉辨识能力和创新思维。在多个知名游戏项目中负责音频后期制作和混音，显著提升了游戏音效沉浸感和用户体验。致力于将技术与艺术完美结合，为游戏产品带来高品质的听觉盛宴。",
+    "education": [
+      {
+        "major": "录音艺术",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>数字音频工作站技术</strong>、<strong>声音设计原理与实践</strong>、<strong>电影电视声音制作</strong>、<strong>游戏音频制作</strong>、<strong>混音与母带处理</strong>。</li><li>毕业论文：《互动媒体中非线性音频叙事研究》</li><li>在校期间积极参与各类音频制作项目，为多部学生短片和游戏Demo提供音频解决方案。</li></ul>"
+      },
+      {
+        "major": "录音艺术",
+        "degree": "本科",
+        "school": "北京电影学院",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>电声学基础</strong>、<strong>音乐声学</strong>、<strong>录音技术</strong>、<strong>混音技术基础</strong>。</li><li>多次获得<strong>学业奖学金</strong>，积极参与校内外音频相关实践活动。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级混音师",
+        "endDate": "2024-07",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多款<strong>S级手游项目</strong>（如《王者荣耀》、《和平精英》）的音频后期制作与混音工作，确保游戏内所有音效、语音、音乐的<strong>统一性和高品质</strong>。</li><li>主导音频混音策略制定与优化，通过<strong>声场定位</strong>、<strong>动态处理</strong>、<strong>效果器应用</strong>等技术，使游戏音效更具<strong>空间感和冲击力</strong>，用户反馈音效体验提升<strong>15%</strong>。</li><li>与音效设计师、音乐制作人紧密协作，在项目早期介入音频规划，提供<strong>专业混音建议</strong>，有效避免后期返工，提升团队协作效率<strong>20%</strong>。</li><li>独立完成<strong>XX</strong>个大型游戏版本迭代的音频混音任务，确保音频资产与游戏内容的<strong>无缝集成</strong>与<strong>优化加载</strong>。</li><li>引入<strong>Dolby Atmos</strong>技术，为特定游戏场景实现沉浸式<strong>3D音频体验</strong>，提升玩家代入感，获得玩家社区<strong>高度评价</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "混音工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-03",
+        "description": "<ul><li>参与<strong>XX</strong>款大型RPG手游的音频混音工作，包括<strong>环境音</strong>、<strong>UI音效</strong>、<strong>角色技能音效</strong>、<strong>背景音乐</strong>的平衡与融合。</li><li>负责游戏内音频资源的<strong>标准化处理</strong>和<strong>质量控制</strong>，确保音频文件符合发布平台的技术规范，降低音频相关bug率<strong>10%</strong>。</li><li>协助搭建游戏音频测试环境，对不同设备（手机、平板、PC）的音频播放效果进行<strong>兼容性测试</strong>与<strong>优化</strong>。</li><li>熟练运用<strong>Wwise</strong>和<strong>FMOD</strong>等游戏音频引擎进行音频事件的<strong>逻辑配置</strong>与<strong>调试</strong>，完成<strong>XX</strong>个音频事件的整合。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Pro Tools Expert认证",
+        "issuer": "Avid",
+        "description": "获得Avid官方认证的Pro Tools高级操作专家资质。"
+      },
+      {
+        "date": "2020-08",
+        "name": "Wwise专业音频集成认证",
+        "issuer": "Audiokinetic",
+        "description": "掌握Wwise游戏音频引擎的深度集成与优化技术。"
+      }
+    ]
+  }
+}

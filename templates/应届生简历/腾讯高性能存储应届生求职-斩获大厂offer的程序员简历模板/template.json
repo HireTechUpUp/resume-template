@@ -1,0 +1,156 @@
+{
+  "id": "2963",
+  "title": "腾讯高性能存储应届生求职，斩获大厂Offer的程序员简历模板",
+  "description": "本简历模板专为计算机科学与技术、软件工程等相关专业的应届毕业生设计，旨在帮助求职腾讯高性能存储等大厂职位的学生，突出项目经验、技术栈和实习经历。模板结构清晰，重点突出，排版专业，助力应届生在激烈的求职竞争中脱颖而出，获得心仪的Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-tengxun-gaoxingneng-cunchu-yingjiesheng-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出项目经验与技术栈",
+    "优化实习经历展示",
+    "专业排版，符合大厂审美",
+    "适应腾讯等一线互联网公司招聘要求",
+    "简洁高效，信息一目了然"
+  ],
+  "tags": [
+    "应届生简历",
+    "计算机类",
+    "程序员简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "技术开发",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2963.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "华中科技大学",
+        "description": "基于学业成绩和综合表现，获得校级优秀学生奖学金。"
+      },
+      {
+        "date": "2023-03",
+        "title": "创新实践奖",
+        "issuer": "华中科技大学",
+        "description": "在科研项目和创新实践活动中表现突出，获得学校颁发的创新实践奖。"
+      },
+      {
+        "date": "2018-10",
+        "title": "校级三好学生",
+        "issuer": "华中科技大学",
+        "description": "连续三年获得校级三好学生称号，表彰在德智体美劳全面发展的优秀表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "广东省 深圳市"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "RocksDB",
+          "LSM-Tree",
+          "分布式存储"
+        ],
+        "category": "存储技术"
+      },
+      {
+        "items": [
+          "Linux",
+          "多线程/并发",
+          "TCP/IP"
+        ],
+        "category": "操作系统与网络"
+      },
+      {
+        "items": [
+          "算法设计",
+          "性能优化",
+          "复杂性分析"
+        ],
+        "category": "数据结构与算法"
+      },
+      {
+        "items": [
+          "Git",
+          "CMake",
+          "GDB",
+          "Valgrind"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "作为一名对高性能存储技术充满热情的计算机科学应届生，我具备扎实的算法、数据结构和操作系统知识。在校期间，我积极参与多个存储系统相关的科研项目与课程设计，熟练掌握C++/Python编程，并积累了丰富的分布式系统与存储优化实践经验。我渴望将所学应用于腾讯高性能存储团队，通过创新和高效的解决方案，为构建稳定、可靠、极致性能的存储基础设施贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "华中科技大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：操作系统、数据结构与算法、计算机网络、分布式系统、数据库原理、存储系统原理与设计、高性能计算</li><li>曾获得<strong>校级优秀学生奖学金</strong>、<strong>创新实践奖</strong>等荣誉</li><li>积极参与学术研讨，掌握前沿技术动态，深化对存储架构与性能优化的理解</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：C/C++程序设计、Java程序设计、离散数学、线性代数、概率论与数理统计、数字逻辑、计算机组成原理</li><li>连续三年获得<strong>校级三好学生</strong>称号，成绩名列前<strong>10%</strong></li><li>积极参与各类编程竞赛与科技创新项目，培养了扎实的编程基础和解决问题能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于RocksDB的分布式KV存储系统优化",
+        "endDate": "2023-05",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责设计并实现一个基于<strong>RocksDB</strong>的分布式键值（KV）存储系统，旨在提升大规模数据读写性能与可靠性。</li><li>深入分析RocksDB内部机制，针对<strong>LSM-Tree</strong>结构特点，优化了Compaction策略，通过调整SST文件合并逻辑，使写放大（Write Amplification）降低了<strong>20%</strong>。</li><li>引入<strong>多级缓存机制</strong>（Block Cache、Row Cache），并采用LRU-K淘汰算法，使得点查（Point Query）平均延迟降低了<strong>15%</strong>，范围查询（Range Query）吞吐量提升了<strong>10%</strong>。</li><li>设计并实现了<strong>数据分片与负载均衡模块</strong>，利用一致性哈希算法将数据均匀分布到集群各节点，确保了系统的高可用性和可扩展性。</li><li>使用<strong>C++</strong>进行开发，通过<strong>Google Test</strong>框架进行单元测试，测试覆盖率达到<strong>90%</strong>，确保了代码质量与系统稳定性。</li></ul>",
+        "organization": "华中科技大学 存储系统实验室"
+      },
+      {
+        "type": "project",
+        "title": "高性能网络文件系统（NFS）缓存优化",
+        "endDate": "2021-12",
+        "startDate": "2021-03",
+        "description": "<ul><li>参与研究并实现高性能网络文件系统（NFS）的客户端缓存优化方案，以降低远程文件访问延迟。</li><li>设计并实现了基于<strong>LRU</strong>和<strong>LFU</strong>混合策略的<strong>二级缓存机制</strong>，有效管理客户端内存和磁盘缓存。</li><li>通过预取（Prefetching）和写回（Write-back）机制的优化，减少了与服务器的交互次数，在基准测试中，文件读取性能提升了<strong>25%</strong>，写入性能提升了<strong>18%</strong>。</li><li>使用<strong>Linux内核模块开发技术</strong>，在操作系统层面实现缓存逻辑，确保了与现有NFS协议的兼容性。</li><li>对系统进行压力测试和性能分析，利用<strong>perf</strong>和<strong>oprofile</strong>等工具定位性能瓶颈，最终在特定负载下，整体吞吐量提升了<strong>20%</strong>。</li></ul>",
+        "organization": "华中科技大学 计算机学院"
+      },
+      {
+        "type": "organization",
+        "title": "学生会技术部部长",
+        "endDate": "2020-09",
+        "startDate": "2019-09",
+        "description": "<ul><li>负责学院学生会各项活动的<strong>技术支持与系统维护</strong>工作，保障活动顺利进行。</li><li>主导开发并维护学生会官方网站，引入<strong>响应式设计</strong>，提升了用户体验，网站访问量提升了<strong>30%</strong>。</li><li>管理并培训<strong>5人</strong>的技术团队，组织技术分享会，提升团队成员的编程能力和协作效率。</li><li>成功组织并执行了<strong>3项</strong>大型校园活动的技术保障工作，包括线上报名系统、现场签到系统等，服务学生超过<strong>2000人次</strong>。</li></ul>",
+        "organization": "华中科技大学 计算机学院学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-06",
+        "name": "大学英语六级证书 (CET-6)",
+        "issuer": "教育部考试中心",
+        "description": "成绩优秀，具备良好的英语阅读、听力、口语和写作能力。"
+      },
+      {
+        "date": "2020-12",
+        "name": "全国计算机等级考试四级",
+        "issuer": "教育部考试中心",
+        "description": "熟练掌握计算机基础理论和应用技能。"
+      }
+    ]
+  }
+}

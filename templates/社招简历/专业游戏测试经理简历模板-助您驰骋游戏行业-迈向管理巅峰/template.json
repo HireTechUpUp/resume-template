@@ -1,0 +1,143 @@
+{
+  "id": "1203",
+  "title": "专业游戏测试经理简历模板：助您驰骋游戏行业，迈向管理巅峰",
+  "description": "本模板专为资深游戏测试经理量身定制，突出管理经验、团队协作能力和复杂项目测试策略。设计简洁专业，重点展示成就和领导力，助您在竞争激烈的游戏行业中脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-19-showcase-youxi-ceshi-jingli-jianli-muban-preview.jpg",
+  "category": "行业类",
+  "features": [
+    "突出项目管理和团队领导经验",
+    "强化测试策略制定与执行能力",
+    "量化测试成果与对产品质量的贡献",
+    "简洁专业的设计，易于HR快速筛选",
+    "适配游戏行业特有技能与工具"
+  ],
+  "tags": [
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏测试经理",
+  "experience": "5年以上",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1203.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-12",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》质量保障工作中做出的突出贡献"
+      },
+      {
+        "date": "2018-06",
+        "title": "网易游戏“创新测试技术”奖",
+        "issuer": "网易游戏",
+        "description": "因在自动化测试工具集成方面的创新实践获得此奖项"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "测试团队管理",
+          "质量体系建设",
+          "风险评估",
+          "测试用例设计",
+          "缺陷管理"
+        ],
+        "category": "测试管理与策略"
+      },
+      {
+        "items": [
+          "功能测试",
+          "性能测试",
+          "兼容性测试",
+          "自动化测试",
+          "灰度测试"
+        ],
+        "category": "测试类型"
+      },
+      {
+        "items": [
+          "Python",
+          "Java",
+          "Selenium",
+          "Appium",
+          "Unity Test Framework"
+        ],
+        "category": "自动化测试"
+      },
+      {
+        "items": [
+          "Jira",
+          "TestLink",
+          "Jenkins",
+          "Git",
+          "Fiddler"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Android",
+          "iOS",
+          "PC"
+        ],
+        "category": "游戏引擎与平台"
+      }
+    ],
+    "summary": "资深游戏测试经理，拥有<strong>8年</strong>以上游戏行业测试与质量管理经验，精通<strong>游戏全生命周期测试流程</strong>，擅长构建高效测试体系与团队管理。主导多款<strong>亿级流水</strong>产品的质量保障工作，通过创新测试策略与技术应用，显著提升产品稳定性与用户体验。致力于以卓越的质量标准赋能产品成功。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修软件工程、数据结构、算法分析、计算机网络等核心课程。</li><li>参与多项<strong>软件测试与质量管理</strong>研究项目，深入理解软件缺陷分析与预防机制。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“学业优秀奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "游戏测试经理",
+        "endDate": "2024-06",
+        "startDate": "2019-03",
+        "description": "<ul><li>负责<strong>《王者荣耀》</strong>核心模块（如新英雄、新模式、赛事系统）的测试管理与质量把控工作，确保亿级用户体验的流畅与稳定。</li><li>组建并管理<strong>15人</strong>的测试团队，制定团队绩效目标与职业发展规划，使团队测试效率提升<strong>20%</strong>。</li><li>引入<strong>自动化测试框架</strong>（如Unity Test Framework, Appium），实现核心功能回归测试自动化率达<strong>85%</strong>，缺陷检出率提升<strong>15%</strong>。</li><li>主导性能测试与稳定性优化，通过模拟<strong>百万级并发</strong>用户场景，发现并解决<strong>30+</strong>关键性能瓶颈，有效降低线上崩溃率<strong>10%</strong>。</li><li>建立并优化<strong>版本质量门禁</strong>与<strong>风险评估体系</strong>，将版本发布前重大缺陷遗漏率控制在<strong>1%</strong>以下。</li><li>与研发、产品、运营团队紧密协作，推动<strong>CI/CD流程</strong>中的测试左移，将缺陷平均修复时间缩短<strong>25%</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "高级游戏测试工程师",
+        "endDate": "2019-02",
+        "startDate": "2015-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>核心玩法、美术资源、服务器性能测试，负责<strong>功能测试、兼容性测试、压力测试</strong>等。</li><li>独立负责<strong>游戏客户端与服务器</strong>的缺陷提报、跟踪与验证，累计发现并有效推动解决<strong>2000+</strong>高优先级缺陷。</li><li>设计并执行<strong>测试用例</strong>，覆盖率达<strong>90%</strong>以上，并对测试流程进行持续优化，提升测试效率<strong>10%</strong>。</li><li>协助测试经理进行团队新人培训与技术指导，分享测试经验与最佳实践。</li><li>熟练运用<strong>Jira、TestLink</strong>等测试管理工具，进行测试计划、用例、报告的管理与维护。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2016-08",
+        "name": "软件测试工程师（高级）认证",
+        "issuer": "中国软件评测中心",
+        "description": "证明具备高级软件测试理论知识与实践能力"
+      },
+      {
+        "date": "2017-11",
+        "name": "ISTQB Certified Tester Advanced Level",
+        "issuer": "ISTQB",
+        "description": "国际认可的高级测试专业认证"
+      }
+    ]
+  }
+}

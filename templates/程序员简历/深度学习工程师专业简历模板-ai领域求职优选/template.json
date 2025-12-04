@@ -1,0 +1,157 @@
+{
+  "id": "2312",
+  "title": "深度学习工程师专业简历模板：AI领域求职优选",
+  "description": "本模板专为深度学习工程师量身定制，突出AI、机器学习、神经网络等核心技能与项目经验。版面简洁、专业，重点突出技术实力和解决问题能力，助力求职者在人工智能领域脱颖而出。适用于各类AI公司、研发机构和科技企业的深度学习相关职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-shendu-xuexi-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出AI/机器学习核心技能",
+    "优化项目经验展示模块",
+    "强调模型训练与部署能力",
+    "适配技术岗位专业排版",
+    "一页式设计，信息简洁高效"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "程序员简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "深度学习工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2312.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "百度年度技术创新奖",
+        "issuer": "百度",
+        "description": "表彰在智能驾驶视觉感知系统研发中的突出贡献，成功提升系统性能并降低成本。"
+      },
+      {
+        "date": "2020-08",
+        "title": "字节跳动优秀员工",
+        "issuer": "字节跳动",
+        "description": "在推荐系统算法优化和内容理解模型开发中表现卓越，为公司核心业务带来显著增长。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras",
+          "MindSpore"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "CUDA",
+          "Git",
+          "Docker"
+        ],
+        "category": "编程语言与工具"
+      },
+      {
+        "items": [
+          "CNN",
+          "RNN",
+          "Transformer",
+          "GAN",
+          "RL"
+        ],
+        "category": "核心算法"
+      },
+      {
+        "items": [
+          "计算机视觉",
+          "自然语言处理",
+          "推荐系统",
+          "强化学习"
+        ],
+        "category": "AI应用领域"
+      },
+      {
+        "items": [
+          "AWS Sagemaker",
+          "Baidu PaddlePaddle",
+          "Kubernetes",
+          "ONNX"
+        ],
+        "category": "云平台与部署"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "SciPy",
+          "SQL"
+        ],
+        "category": "数据处理与分析"
+      }
+    ],
+    "summary": "资深深度学习工程师，在计算机视觉和自然语言处理领域拥有<strong>5年</strong>以上研发经验。精通PyTorch、TensorFlow等主流深度学习框架，具备从模型设计、训练优化到部署落地的全栈能力。擅长构建高性能AI系统，通过创新算法和工程实践，成功推动多个核心业务指标显著提升，致力于将前沿AI技术转化为实际生产力。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>模式识别</strong>、<strong>自然语言处理</strong>、<strong>计算机视觉</strong>。</li><li>参与多个国家级科研项目，在<strong>核心期刊</strong>发表论文<strong>2篇</strong>，其中<strong>SCI检索1篇</strong>。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级深度学习工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>智能驾驶视觉感知系统</strong>的研发与优化，主导多模态融合模型设计，将目标检测精度提升<strong>12%</strong>，车道线识别准确率提升<strong>8%</strong>，有效降低误报率。</li><li>参与构建<strong>大规模图像识别平台</strong>，优化模型推理速度，使<strong>QPS提升30%</strong>，支持日均千万级图像处理请求，显著提升用户体验。</li><li>创新性引入<strong>自监督学习</strong>和<strong>半监督学习</strong>技术，在数据标注成本高昂的场景下，通过少量标注数据实现模型性能的<strong>5%</strong>提升。</li><li>指导并培养<strong>3名</strong>初级工程师，推动团队技术能力共同成长，提升团队整体研发效率<strong>15%</strong>。</li><li>撰写并维护核心技术文档<strong>10余份</strong>，确保知识沉淀与团队协作效率。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "work",
+        "title": "深度学习工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>深度参与<strong>推荐系统核心算法</strong>研发，针对短视频内容推荐，设计并实现<strong>深度兴趣网络模型</strong>，使用户点击率（CTR）提升<strong>1.5%</strong>，播放完成率提升<strong>2%</strong>。</li><li>负责<strong>图像内容理解</strong>与<strong>标签生成</strong>模型的开发，利用<strong>多任务学习</strong>提升标签准确率至<strong>90%</strong>，每日处理图像量达<strong>百万级</strong>，为内容审核与分发提供强力支持。</li><li>优化模型训练流程，引入<strong>分布式训练</strong>与<strong>混合精度训练</strong>，将模型训练时间缩短<strong>40%</strong>，有效加速模型迭代周期。</li><li>完成<strong>模型量化</strong>与<strong>剪枝</strong>，将移动端模型体积缩小<strong>50%</strong>，推理速度提升<strong>25%</strong>，成功应用于多款终端产品。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "医疗影像辅助诊断系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>针对医学影像（如X光、CT）诊断效率低、误诊率高的问题，开发一套基于深度学习的辅助诊断系统。</li><li><strong>个人角色：</strong>独立负责系统架构设计、模型选型、数据处理、模型训练与部署。</li><li><strong>技术栈：</strong>Python, PyTorch, OpenCV, Flask, Docker。</li><li><strong>主要工作：</strong></li><ul><li>收集并预处理<strong>10000+</strong>张胸部X光片，进行数据增强及标注。</li><li>设计并实现基于<strong>ResNet-CXR</strong>的肺部疾病分类模型，引入<strong>注意力机制</strong>提升诊断精度。</li><li>通过<strong>交叉验证</strong>与<strong>集成学习</strong>，模型在测试集上的准确率达到<strong>95.2%</strong>，召回率达到<strong>93.8%</strong>，显著优于传统方法。</li><li>开发基于<strong>Flask</strong>的Web界面，实现模型推理的可视化展示，方便医生进行辅助诊断。</li></ul><li><strong>项目价值：</strong>该系统有效提高了医疗影像诊断的效率和准确性，为医生提供可靠的辅助决策支持，具备<strong>潜在商业化价值</strong>。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "TensorFlow开发者认证",
+        "issuer": "Google",
+        "description": "证明具备使用TensorFlow构建和部署机器学习解决方案的专业能力。"
+      },
+      {
+        "date": "2019-11",
+        "name": "高级数据分析师认证",
+        "issuer": "中国统计学会",
+        "description": "掌握高级数据分析方法和工具，能够独立完成复杂数据项目。"
+      }
+    ]
+  }
+}

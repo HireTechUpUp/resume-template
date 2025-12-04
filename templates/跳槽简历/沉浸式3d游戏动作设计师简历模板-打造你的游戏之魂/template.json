@@ -1,0 +1,144 @@
+{
+  "id": "1090",
+  "title": "沉浸式3D游戏动作设计师简历模板：打造你的游戏之魂",
+  "description": "此模板专为3D游戏动作设计师量身定制，突出展示动作设计作品集、动画技能和项目经验。版面设计注重视觉冲击力，强调作品集的展示空间，助你脱颖而出，获得心仪的游戏公司职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-12-showcase-3d-youxi-dongzuo-shejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "作品集重点突出：预留大篇幅展示动画作品链接和截图",
+    "技能条可视化：清晰展示3D建模、动画软件掌握程度",
+    "项目经验细化：强调在项目中承担的角色和贡献",
+    "专业术语契合：使用游戏行业常用词汇，彰显专业度",
+    "布局简洁大气：突出设计师的艺术性和技术能力"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业",
+    "跳槽简历"
+  ],
+  "primaryTag": "跳槽简历",
+  "position": "3D游戏动作设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1090.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-07",
+        "title": "校级优秀毕业生",
+        "issuer": "中国传媒大学",
+        "description": "表彰在校期间综合表现优异，学业成绩突出，积极参与实践活动。"
+      },
+      {
+        "date": "2019-05",
+        "title": "大学生动画作品大赛一等奖",
+        "issuer": "全国大学生动画作品组委会",
+        "description": "凭借独立制作的三维动画短片《追光者》获得全国性奖项，作品在角色动作表现方面获得评委高度评价。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "3ds Max",
+          "MotionBuilder",
+          "ZBrush"
+        ],
+        "category": "3D动画软件"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 4/5"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Mocap数据处理",
+          "骨骼绑定",
+          "权重绘制",
+          "IK/FK系统"
+        ],
+        "category": "动作捕捉与绑定"
+      },
+      {
+        "items": [
+          "运动规律",
+          "动画曲线",
+          "动画状态机",
+          "动画融合"
+        ],
+        "category": "动画原理与技术"
+      },
+      {
+        "items": [
+          "角色动作设计",
+          "打击感优化",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "设计与协作"
+      }
+    ],
+    "summary": "资深3D游戏动作设计师，拥有多年的游戏开发经验，精通角色动作设计、动画制作与优化，熟悉主流游戏引擎（如Unity3D、Unreal Engine）及相关工具。擅长将创意理念转化为流畅、富有表现力的游戏角色动作，具备优秀的团队协作和问题解决能力，致力于通过精湛的动作设计提升游戏体验和产品品质。",
+    "education": [
+      {
+        "major": "动画",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修动画原理、角色设计、运动规律、三维动画制作等课程，为游戏动作设计奠定坚实基础。</li><li>参与多个动画短片和游戏项目制作，多次获得校级优秀作品奖。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级3D游戏动作设计师",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责多款<strong>3A级开放世界游戏</strong>中核心角色的战斗动作、待机动作、技能特效动作及交互动作设计与制作，确保动作风格与世界观高度统一。</li><li>主导优化<strong>100+</strong>个角色动作的<strong>骨骼绑定</strong>、<strong>权重绘制</strong>和<strong>动画曲线调整</strong>，使动作流畅度提升<strong>20%</strong>，同时大幅减少穿插和抖动问题。</li><li>运用<strong>动作捕捉（Mocap）数据</strong>进行二次编辑和精修，显著提升动画制作效率<strong>30%</strong>，并确保动作的真实性和打击感。</li><li>与策划、程序、特效团队紧密协作，共同攻克动作表现的技术难题，成功上线<strong>3个大型版本更新</strong>，其中包含<strong>50+</strong>个新角色和<strong>100+</strong>个新技能。</li><li>指导并培训初级动作设计师<strong>3名</strong>，有效提升团队整体技术水平和项目交付效率。</li></ul>",
+        "organization": "米哈游（miHoYo）"
+      },
+      {
+        "type": "work",
+        "title": "3D游戏动作设计师",
+        "endDate": "2022-02",
+        "startDate": "2020-08",
+        "description": "<ul><li>参与<strong>MMORPG手游</strong>的角色动作设计与制作，包括角色技能、普通攻击、受击、死亡等核心动作，确保动作表现力符合游戏定位。</li><li>负责<strong>20+</strong>个怪物和NPC的动画制作与优化，根据其特点设计独特的行为模式和战斗动作。</li><li>熟悉<strong>Unity3D</strong>引擎动画系统，完成动画导入、动画状态机设置、动画融合等工作，确保动画在游戏中的正确播放。</li><li>协助程序进行动作BUG调试和性能优化，将动画资源包大小减少<strong>15%</strong>，提升游戏运行效率。</li><li>积极参与团队内部的技术分享和交流，学习新的动作设计理念和工具，提升个人专业技能。</li></ul>",
+        "organization": "网易游戏（NetEase Games）"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《星际探险》动作系统开发",
+        "endDate": "2020-03",
+        "startDate": "2019-09",
+        "description": "<ul><li>独立负责一款<strong>科幻题材独立游戏</strong>中主角及敌人的<strong>全部三维动作设计与制作</strong>，包括行走、奔跑、跳跃、射击、受击、死亡等<strong>20+</strong>个基础动作。</li><li>使用<strong>Maya</strong>进行模型绑定和动画制作，并导出至<strong>Unreal Engine 4</strong>进行集成和调试。</li><li>设计并实现了基于<strong>IK/FK混合控制</strong>的瞄准系统，使得角色在不同角度下都能保持流畅的瞄准动画。</li><li>成功优化动画曲线，使角色动作在低帧率下依然保持平滑，提升了游戏在不同配置设备上的兼容性。</li><li>项目在<strong>Steam平台</strong>获得<strong>“特别好评”</strong>，其中动作流畅性得到玩家广泛认可，为个人积累了丰富的独立开发经验。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-01",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": "证明在Maya三维动画软件操作和应用方面的专业能力。"
+      },
+      {
+        "date": "2021-03",
+        "name": "Unreal Engine 4 动画系统高级课程结业证书",
+        "issuer": "Epic Games官方认证合作伙伴",
+        "description": "完成Unreal Engine 4动画系统高级课程，掌握复杂动画流程和技术。"
+      }
+    ]
+  }
+}

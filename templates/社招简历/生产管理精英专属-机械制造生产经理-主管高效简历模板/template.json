@@ -1,0 +1,145 @@
+{
+  "id": "2648",
+  "title": "生产管理精英专属：机械制造生产经理/主管高效简历模板",
+  "description": "本模板专为机械制造行业生产经理/主管量身定制，聚焦生产管理、团队领导、流程优化和成本控制等核心能力。结构清晰，逻辑严谨，突出项目成果和数据支撑，助您在众多求职者中脱颖而出，快速获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-shengchan-jingli-zhuguan-jixie-zhizao-gaoxiao-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "专业聚焦：深度契合机械制造行业生产管理岗位需求",
+    "成果导向：强调项目管理和量化绩效展示",
+    "结构清晰：模块化设计，快速定位核心竞争力",
+    "领导力凸显：预留团队管理与成员培养内容",
+    "效率提升：优化排版，提高简历阅读效率"
+  ],
+  "tags": [
+    "机械类",
+    "制造业",
+    "人力资源",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "生产经理/主管",
+  "experience": "未指定",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2648.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀员工",
+        "issuer": "XX重工有限公司",
+        "description": "表彰在生产效率提升和成本控制方面的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "精益生产推行标兵",
+        "issuer": "XX重工有限公司",
+        "description": "因在精益生产体系导入和实施中的卓越表现获得此荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "精益生产",
+          "5S管理",
+          "TPM",
+          "生产计划与排程",
+          "成本控制"
+        ],
+        "category": "生产管理"
+      },
+      {
+        "items": [
+          "ISO9001",
+          "六西格玛",
+          "质量控制",
+          "FMEA",
+          "SPC"
+        ],
+        "category": "质量管理"
+      },
+      {
+        "items": [
+          "机械设计",
+          "制造工艺",
+          "自动化设备",
+          "设备维护",
+          "CAD/CAM"
+        ],
+        "category": "机械工程"
+      },
+      {
+        "items": [
+          "绩效管理",
+          "团队建设",
+          "人才培养",
+          "沟通协调"
+        ],
+        "category": "团队管理"
+      }
+    ],
+    "summary": "资深生产经理，在机械制造领域拥有<strong>8年</strong>以上丰富经验，擅长生产计划制定、工艺优化、质量管理与团队建设。曾主导实施多项精益生产项目，有效提升生产效率<strong>15%</strong>，降低生产成本<strong>10%</strong>。具备卓越的组织协调能力和解决问题能力，致力于通过精细化管理实现生产效能最大化，助力企业持续发展。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修机械设计、制造自动化、材料科学等课程，奠定扎实的理论基础。</li><li>参与多项校级科研项目，提升实践与创新能力。</li><li>荣获<strong>“优秀毕业生”</strong>称号。</li></ul>"
+      },
+      {
+        "major": "机械工程及其自动化",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2013-06",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习机械原理、机械设计、数控技术等专业知识。</li><li>积极参与各类工程实践和课程设计，培养动手能力和解决问题能力。</li><li>获得<strong>“国家励志奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "生产经理",
+        "endDate": "2024-03",
+        "startDate": "2020-03",
+        "description": "<ul><li>全面负责公司生产运营管理，包括生产计划、物料控制、工艺流程优化及质量控制，确保生产目标达成。</li><li>主导实施<strong>精益生产</strong>体系，通过<strong>价值流分析</strong>和<strong>5S管理</strong>，使产线效率提升<strong>15%</strong>，废品率降低<strong>8%</strong>。</li><li>优化人员配置与班组管理，建立健全绩效考核机制，提升团队凝聚力和生产力。管理团队规模达<strong>XX人</strong>。</li><li>引入自动化生产设备，并进行设备维护与保养管理，确保设备稼动率达到<strong>95%</strong>以上。</li><li>严格执行<strong>ISO9001质量管理体系</strong>，组织开展定期质量检查与改进活动，客户投诉率下降<strong>10%</strong>。</li><li>负责生产部门的预算编制与成本控制，有效降低生产成本<strong>7%</strong>，实现降本增效目标。</li></ul>",
+        "organization": "XX重工有限公司"
+      },
+      {
+        "type": "work",
+        "title": "生产主管",
+        "endDate": "2020-02",
+        "startDate": "2016-07",
+        "description": "<ul><li>负责车间日常生产活动的组织、协调与监督，确保生产任务按时按质完成。</li><li>根据生产计划，合理安排生产资源，包括人员、设备和物料，确保生产流程顺畅。</li><li>参与制定并优化生产工艺流程，解决生产过程中出现的技术问题，提升产品合格率<strong>5%</strong>。</li><li>负责新员工的岗前培训和在职技能提升培训，提升员工操作技能和安全意识。</li><li>协助生产经理进行<strong>生产数据分析</strong>，定期提交生产报告，为管理决策提供数据支持。</li><li>推行<strong>TPM（全员生产维护）</strong>管理，减少设备故障停机时间<strong>20%</strong>，延长设备使用寿命。</li></ul>",
+        "organization": "YY精密机械制造公司"
+      },
+      {
+        "type": "project",
+        "title": "自动化生产线导入项目",
+        "endDate": "2023-01",
+        "startDate": "2022-05",
+        "description": "<ul><li><strong>项目背景：</strong>为提升生产效率和产品一致性，公司决定导入一套全新的自动化装配生产线。</li><li><strong>个人角色：</strong>项目核心成员，负责生产线布局规划、设备选型评估及调试运行。</li><li><strong>关键行动：</strong><ul><li>与供应商紧密协作，完成自动化设备的安装与集成，确保各项功能符合设计要求。</li><li>组织生产人员进行系统性培训，使其熟练掌握新设备的操作与维护。</li><li>制定详细的试运行计划，并根据试运行数据进行参数调优，解决初期工艺瓶颈。</li></ul></li><li><strong>项目成果：</strong>成功导入自动化生产线，使该产线生产效率提升<strong>30%</strong>，产品一次合格率由<strong>92%</strong>提升至<strong>98%</strong>，显著降低了人工成本。</li></ul>",
+        "organization": "XX重工有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "高级生产经理职业资格证书",
+        "issuer": "中国生产力促进中心"
+      },
+      {
+        "date": "2019-03",
+        "name": "六西格玛绿带认证",
+        "issuer": "ASQ"
+      }
+    ]
+  }
+}

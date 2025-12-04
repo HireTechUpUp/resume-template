@@ -1,0 +1,158 @@
+{
+  "id": "2014",
+  "title": "AI前端开发工程师专业简历模板：掌握未来，成就智能交互专家",
+  "description": "本AI前端开发工程师简历模板专为追求技术前沿、致力于智能交互领域的前端人才设计。模板结构清晰，重点突出AI与前端结合的项目经验、技术栈与创新能力，助您在激烈的市场竞争中脱颖而出，快速获得心仪的AI前端开发职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-ai-qianduan-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出AI项目经验与成果",
+    "强化前端框架与AI库结合能力展示",
+    "专业技能模块细致分类",
+    "适应未来技术发展趋势",
+    "简洁设计，高效传达核心竞争力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI助手开发",
+    "程序员简历",
+    "科技行业",
+    "前端工程师"
+  ],
+  "primaryTag": "科技行业",
+  "position": "AI前端开发工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2014.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "公司年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在AI前端项目中的突出贡献和团队协作精神。"
+      },
+      {
+        "date": "2018-08",
+        "title": "百度之星程序设计大赛一等奖",
+        "issuer": "百度",
+        "description": "在全国性编程竞赛中表现优异，展示了扎实的技术功底和创新能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "React.js",
+          "Vue.js",
+          "Next.js",
+          "Angular"
+        ],
+        "category": "前端框架"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "大模型集成",
+          "Prompt Engineering",
+          "TensorFlow.js",
+          "PyTorch"
+        ],
+        "category": "AI/机器学习"
+      },
+      {
+        "items": [
+          "Webpack",
+          "Vite",
+          "Git",
+          "Node.js",
+          "Docker",
+          "RESTful API"
+        ],
+        "category": "工具与技术"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "响应式设计",
+          "交互设计"
+        ],
+        "category": "UI/UX设计"
+      },
+      {
+        "items": [
+          "Lighthouse",
+          "Web Vitals",
+          "CDN",
+          "代码分割"
+        ],
+        "category": "性能优化"
+      }
+    ],
+    "summary": "资深AI前端开发工程师，具备<strong>5年</strong>以上前端开发经验，精通<strong>React/Vue</strong>等主流前端框架，擅长结合<strong>AI技术</strong>（如<strong>大模型集成</strong>、<strong>智能推荐算法</strong>）优化用户体验和提升产品智能化水平。在<strong>性能优化</strong>、<strong>交互设计</strong>和<strong>跨平台开发</strong>方面拥有深厚实践。致力于将创新AI技术应用于前端，打造高效、智能、用户友好的产品界面，实现业务价值最大化。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：<strong>人工智能</strong>、<strong>机器学习</strong>、<strong>数据结构与算法</strong>、<strong>前端工程</strong>、<strong>人机交互</strong>。</li><li>参与多个校级科研项目，在<strong>自然语言处理</strong>和<strong>图像识别</strong>领域积累了扎实的理论基础。</li><li>获得<strong>“优秀毕业生”</strong>称号，并荣获<strong>一等学业奖学金</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级前端开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与公司核心产品线（月活用户超<strong>5亿</strong>）的前端架构设计与开发，主导<strong>AI驱动型功能</strong>（如智能内容推荐、个性化搜索结果展示）的实现，提升用户体验<strong>15%</strong>，日均使用时长增长<strong>10%</strong>。</li><li>负责基于<strong>React/TypeScript</strong>的复杂前端组件库开发与维护，推广<strong>组件化、模块化开发</strong>，将开发效率提升<strong>20%</strong>，代码复用率达<strong>80%</strong>以上。</li><li>优化前端性能，通过<strong>Webpack优化、CDN加速、代码分割</strong>等技术，将页面首屏加载时间缩短<strong>30%</strong>，并发承载能力提升<strong>25%</strong>。</li><li>与AI算法团队紧密协作，成功集成<strong>Transformer</strong>和<strong>ERNIE</strong>等大模型API，实现前端智能问答和内容生成，项目上线后用户满意度提升<strong>18%</strong>。</li><li>主导前端<strong>A/B测试</strong>平台建设，通过数据驱动的UI/UX迭代，发现并优化<strong>3个</strong>关键用户路径，转化率平均提升<strong>5%</strong>。</li><li>指导<strong>2名</strong>初级前端工程师，促进团队技术成长与协作。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "前端开发工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与百度大脑开放平台前端界面的开发与维护，负责<strong>AI服务API调用</strong>和<strong>结果可视化</strong>模块的实现，支持<strong>10+</strong>核心AI能力（如语音识别、图像识别）。</li><li>使用<strong>Vue.js</strong>和<strong>Element UI</strong>构建响应式前端界面，确保在不同设备上的用户体验一致性。</li><li>优化数据可视化组件，将复杂AI模型输出结果以直观图表形式呈现，提升用户理解效率<strong>20%</strong>。</li><li>完成<strong>3个</strong>内部工具系统的前端开发，提高团队内部效率<strong>15%</strong>。</li><li>积极参与代码评审，提出并实施<strong>5项</strong>前端代码规范改进建议，提升代码质量和可维护性。</li></ul>",
+        "organization": "百度"
+      },
+      {
+        "type": "project",
+        "title": "AI智能简历助手（个人项目）",
+        "endDate": "2024-03",
+        "startDate": "2023-09",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统简历制作耗时费力、内容同质化的问题，开发一款AI驱动的智能简历辅助工具。</li><li><strong>个人角色：</strong>独立负责前端设计与开发，并参与后端API集成。</li><li><strong>项目价值：</strong>利用<strong>大模型API</strong>（如GPT-4）实现简历内容智能扩写、亮点提取、格式优化等功能。</li><li><strong>技术栈：React、Next.js、TypeScript、Tailwind CSS</strong>。</li><li><strong>项目成果：</strong>上线后，用户平均简历制作时间缩短<strong>50%</strong>，内容专业度提升<strong>30%</strong>。支持<strong>5种</strong>简历模板，并提供实时预览功能。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "高级前端开发工程师认证",
+        "issuer": "中国软件测评中心",
+        "description": "证明在前端领域具备高级别的专业知识和实践能力。"
+      },
+      {
+        "date": "2019-03",
+        "name": "机器学习工程师认证",
+        "issuer": "Coursera",
+        "description": "完成机器学习专项课程，掌握算法原理与应用。"
+      }
+    ]
+  }
+}

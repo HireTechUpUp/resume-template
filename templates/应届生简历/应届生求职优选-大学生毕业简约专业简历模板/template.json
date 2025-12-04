@@ -1,0 +1,166 @@
+{
+  "id": "282",
+  "title": "应届生求职优选：大学生毕业简约专业简历模板",
+  "description": "专为大学生和应届毕业生量身定制的简约专业简历模板。此模板排版清晰，重点突出，帮助毕业生快速展现学术背景、实践经验和个人技能，是迈向职业生涯第一步的理想选择。适用于校招、实习及初入职场等多种场景。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-daxuesheng-biyesheng-jianli-muban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "为应届生优化内容结构，突出教育背景和项目经验",
+    "排版简洁大方，易于HR快速浏览关键信息",
+    "提供多种配色方案，满足个性化需求",
+    "兼容Word、PDF等多种导出格式",
+    "内置简历填写指引和范例"
+  ],
+  "tags": [
+    "应届生简历",
+    "经济学类",
+    "管理学类",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生毕业",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/282.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "清华大学"
+      },
+      {
+        "date": "2022-05",
+        "title": "ACM国际大学生程序设计竞赛区域赛二等奖",
+        "issuer": "ACM ICPC组委会"
+      },
+      {
+        "date": "2023-12",
+        "title": "腾讯优秀实习生",
+        "issuer": "腾讯科技（深圳）有限公司"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "Go"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "Django",
+          "Gin",
+          "RESTful API"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Kubernetes",
+          "Linux",
+          "VS Code"
+        ],
+        "category": "开发工具与平台"
+      },
+      {
+        "items": [
+          "NumPy",
+          "Pandas",
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "category": "数据分析与机器学习"
+      }
+    ],
+    "summary": "作为一名充满激情和求知欲的应届毕业生，我具备扎实的学业基础和丰富的项目实践经验。我擅长数据分析与问题解决，并在多个项目中展现出卓越的团队协作和沟通能力。我渴望将所学知识应用于实际工作中，通过持续学习和创新，为公司发展贡献价值，实现个人职业成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构与算法</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>人工智能导论</strong>、<strong>软件工程</strong>等核心课程，平均绩点<strong>3.8/4.0</strong>。</li><li>荣获<strong>校级优秀学生奖学金</strong>（2021, 2022），并积极参与<strong>ACM国际大学生程序设计竞赛</strong>，展现出卓越的逻辑思维和编程能力。</li><li>参与<strong>“智能交通系统”</strong>研究项目，负责数据采集与初步分析，为后续算法优化提供<strong>关键数据支持</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发工程师实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>在<strong>微信支付团队</strong>实习，深度参与<strong>支付系统稳定性优化</strong>与<strong>新功能开发</strong>。</li><li>负责<strong>核心支付模块</strong>的<strong>代码重构</strong>与<strong>性能调优</strong>，通过优化SQL查询和缓存策略，使系统响应时间缩短了<strong>15%</strong>，日均处理交易量提升<strong>10%</strong>。</li><li>独立完成<strong>支付异常监控告警系统</strong>的开发与部署，实现<strong>秒级异常发现</strong>，有效降低了系统故障率<strong>8%</strong>，并减少了<strong>50%</strong>的人工干预。</li><li>参与<strong>新支付产品</strong>的需求分析、技术选型与原型开发，确保项目按期交付，并获得团队<strong>“优秀实习生”</strong>称号。</li></ul>",
+        "organization": "腾讯科技（深圳）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的图像识别系统",
+        "endDate": "2023-01",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心成员，主导开发一套基于<strong>卷积神经网络（CNN）</strong>的图像识别系统，用于<strong>医疗影像辅助诊断</strong>。</li><li>负责<strong>数据集构建与预处理</strong>（处理超过<strong>10万张</strong>医学影像），并设计与实现了<strong>ResNet</strong>和<strong>U-Net</strong>模型架构。</li><li>通过<strong>数据增强</strong>、<strong>模型剪枝</strong>等优化技术，使系统在特定疾病识别任务上的准确率达到<strong>96.5%</strong>，召回率达到<strong>94.2%</strong>，显著优于传统算法。</li><li>撰写项目报告及相关论文，该项目成果在<strong>校级科研成果展示</strong>中获得<strong>“创新奖”</strong>。</li></ul>",
+        "organization": "清华大学计算机系"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会<strong>官方网站</strong>的日常维护与功能迭代，成功上线<strong>“校园活动报名系统”</strong>，支持<strong>1000+</strong>人同时在线报名，提升了活动组织效率<strong>30%</strong>。</li><li>组织并指导<strong>20余名</strong>技术部成员进行<strong>Web开发</strong>、<strong>UI设计</strong>等技能培训，提升团队整体技术水平。</li><li>成功策划并执行<strong>“校园编程马拉松”</strong>活动，吸引了超过<strong>200名</strong>学生参与，促进了校园技术交流氛围。</li></ul>",
+        "organization": "清华大学学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "志愿支教教师",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>在山区希望小学担任支教老师，负责<strong>小学数学和计算机基础课程</strong>的教学工作。</li><li>独立设计并实施<strong>趣味编程入门课程</strong>，引导学生对科技产生兴趣，提升<strong>20%</strong>学生的逻辑思维能力。</li><li>积极参与<strong>校内外活动组织</strong>，协调资源为学校争取到<strong>一批教学物资</strong>，改善了教学条件。</li></ul>",
+        "organization": "希望小学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心"
+      },
+      {
+        "date": "2021-03",
+        "name": "全国计算机等级考试二级C++",
+        "issuer": "教育部考试中心"
+      }
+    ]
+  }
+}

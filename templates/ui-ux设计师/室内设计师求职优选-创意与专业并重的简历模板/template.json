@@ -1,0 +1,138 @@
+{
+  "id": "400",
+  "title": "室内设计师求职优选：创意与专业并重的简历模板",
+  "description": "本模板专为室内设计师量身定制，突出创意设计能力与项目落地经验。版面布局简洁大方，色彩搭配考究，强调作品集链接和项目成果展示，助您在众多求职者中脱颖而出，获得心仪的室内设计职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-shinei-shejishi-qiu-zhi-you-xuan-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出创意与美感的设计布局",
+    "预留作品集展示区域",
+    "强调项目经验与成果",
+    "专业技能可视化呈现",
+    "适应不同经验水平设计师"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "房地产",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "室内设计师",
+  "experience": "不限",
+  "industry": "建筑/设计/房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/400.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-10",
+        "title": "中国室内设计大赛优秀作品奖",
+        "issuer": "中国室内装饰协会",
+        "description": "凭借创新理念和扎实设计功底，在全国性赛事中获得认可"
+      },
+      {
+        "date": "2020-06",
+        "title": "学院一等奖（毕业设计）",
+        "issuer": "中央美术学院",
+        "description": "毕业设计作品《未来城市居住空间》荣获学院最高荣誉"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "AutoCAD",
+          "SketchUp",
+          "Lumion",
+          "3ds Max",
+          "V-Ray",
+          "Photoshop",
+          "InDesign"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "空间规划",
+          "概念设计",
+          "施工图绘制",
+          "效果图渲染",
+          "材料选型",
+          "软装搭配"
+        ],
+        "category": "设计能力"
+      },
+      {
+        "items": [
+          "需求分析",
+          "成本控制",
+          "进度管理",
+          "团队协作",
+          "客户沟通"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "人体工程学",
+          "建筑结构",
+          "装饰材料",
+          "施工工艺",
+          "设计规范"
+        ],
+        "category": "专业知识"
+      }
+    ],
+    "summary": "资深室内设计师，拥有丰富的居住空间、商业空间设计经验。精通CAD、SketchUp、Lumion等设计软件，擅长将客户需求与创新设计理念相结合，提供兼具美学与实用性的解决方案。过往项目成功提升客户满意度超过90%，并有效控制预算，实现项目成本节约达10%。致力于打造高品质、有温度的室内环境。",
+    "education": [
+      {
+        "major": "环境���术设计",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：室内设计原理、人体工程学、建筑装饰材料、施工图绘制、景观设计等</li><li>获得<strong>“优秀毕业生”</strong>称号，毕业设计作品<strong>《未来城市居住空间》</strong>荣获<strong>学院一等奖</strong></li><li>积极参加校内外设计竞赛，培养了扎实的理论基础和实践能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级室内设计师",
+        "endDate": "2024-05",
+        "startDate": "2020-08",
+        "description": "<ul><li>负责住宅及商业空间项目从概念设计到施工落地的全流程管理，包括需求沟通、方案深化、施工图绘制、材料选型、现场指导及后期软装搭配</li><li>主导设计并成功交付<strong>20+</strong>套高端住宅项目，平均客户满意度高达<strong>95%</strong>，其中<strong>5</strong>个项目被行业媒体报道</li><li>通过优化设计流程和材料采购方案，为客户平均节约<strong>10%</strong>的装修成本，且不影响设计效果和品质</li><li>熟练运用<strong>AutoCAD</strong>、<strong>SketchUp</strong>、<strong>Lumion</strong>、<strong>Photoshop</strong>等软件进行设计表现，提高设计效率<strong>20%</strong></li><li>带领并指导初级设计师团队，提升团队整体设计水平和项目交付质量</li></ul>",
+        "organization": "某知名设计事务所"
+      },
+      {
+        "type": "project",
+        "title": "XXX高端别墅设计项目",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>为一栋<strong>800平米</strong>的独栋别墅提供全案室内设计服务，客户对空间功能、美学风格及智能化有极高要求</li><li><strong>个人角色：</strong>项目主设计师，负责从前期洽谈、方案设计、施工图深化、材料选样到后期软装配饰的全过程把控</li><li><strong>关键行动：</strong><ul><li>深入分析客户生活习惯和审美偏好，设计出<strong>3套</strong>个性化方案供客户选择，并最终确定以现代轻奢风格为主调</li><li>与施工团队紧密协作，确保设计意图的精准实现，解决现场技术难题<strong>10+</strong>项，保障施工质量</li><li>严格把控预算，在保证品质的前提下，通过优化材料采购渠道，成功将项目成本控制在预算内，并节约<strong>5%</strong></li></ul></li><li><strong>项目成果：</strong>项目按时交付，客户对最终效果高度满意，评价为<strong>“超出预期”</strong>；该项目作为公司年度<strong>“最佳设计案例”</strong>，为公司带来了<strong>2</strong>个新客户推荐</li></ul>",
+        "organization": "某知名设计事务所"
+      },
+      {
+        "type": "project",
+        "title": "YYY连锁餐饮品牌空间改造项目",
+        "endDate": "2022-07",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>为某连锁餐饮品牌旗下<strong>5家</strong>门店进行空间升级改造，旨在提升顾客体验、优化动线、增加翻台率</li><li><strong>个人角色：</strong>核心设计师，负责其中<strong>2家</strong>门店的设计主导与落地执行</li><li><strong>关键行动：</strong><ul><li>通过市场调研和竞品分析，提出“沉浸式用餐体验”设计理念，并将其融入空间布局、色彩搭配和灯光设计中</li><li>优化厨房与用餐区的动线设计，将服务效率提升<strong>15%</strong>，减少顾客等待时间</li><li>引入模块化设计概念，为品牌后续门店的快速复制提供了标准化模板，有效缩短了新店开业周期<strong>30%</strong></li></ul></li><li><strong>项目成果：</strong>改造后门店的顾客流量平均增长<strong>20%</strong>，翻台率提升<strong>10%</strong>，直接贡献月营收增长<strong>15%</strong>，获得品牌方高度认可并签订长期合作协议</li></ul>",
+        "organization": "某知名设计事务所"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "国家注册室内设计师",
+        "issuer": "中国建筑装饰协会",
+        "description": "具备专业室内设计资格认证"
+      }
+    ]
+  }
+}

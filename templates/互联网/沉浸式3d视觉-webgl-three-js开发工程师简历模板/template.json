@@ -1,0 +1,148 @@
+{
+  "id": "2002",
+  "title": "沉浸式3D视觉：WebGL/Three.js开发工程师简历模板",
+  "description": "本模板专为WebGL/3D开发工程师精心设计，突出您在三维图形、交互式体验和Three.js等库的深厚技术功底。布局清晰，重点展示项目经验和技术栈，助您在元宇宙、游戏和数字孪生等前沿领域脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-webgl-3d-kaifa-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出3D项目经验，视觉化展示成果",
+    "强化WebGL/Three.js等核心技术栈",
+    "适配元宇宙、游戏、数字孪生等领域",
+    "简洁专业设计，易于HR快速定位核心竞争力",
+    "支持自定义模块，灵活适配个人亮点"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "前端工程师"
+  ],
+  "primaryTag": "互联网",
+  "position": "WebGL/3D开发工程师",
+  "experience": "未指定",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2002.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业成绩、科研创新和社会实践等方面的突出表现"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩和综合表现，获得研究生阶段最高奖学金"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Three.js",
+          "Babylon.js",
+          "CesiumJS"
+        ],
+        "category": "3D图形库"
+      },
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "WebGL",
+          "WebGPU",
+          "Shader开发 (GLSL)",
+          "性能优化",
+          "渲染管线"
+        ],
+        "category": "图形API与渲染"
+      },
+      {
+        "items": [
+          "GLTF",
+          "OBJ",
+          "Blender",
+          "3D Max"
+        ],
+        "category": "模型处理与工具"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "版本控制与项目管理"
+      }
+    ],
+    "summary": "资深WebGL/3D开发工程师，具备深厚的Three.js、Babylon.js等主流3D引擎开发经验，精通高性能3D渲染、交互设计与优化。在工业可视化、数字孪生、虚拟现实等领域积累了丰富的项目实战经验，善于将复杂业务需求转化为高效稳定的3D解决方案，致力于通过前沿技术赋能业务创新，提升用户体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：计算机图形学、虚拟现实技术、人机交互、高级算法设计与分析等</li><li>参与<strong>国家重点研发计划项目</strong>，负责3D数据可视化模块，研究高性能渲染算法</li><li>获得<strong>校级优秀毕业生</strong>称号及<strong>一等学业奖学金</strong></li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级WebGL/3D开发工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导公司<strong>数字孪生平台</strong>前端3D可视化模块的开发与优化，基于<strong>Three.js</strong>和<strong>WebGL</strong>技术栈，实现设备实时数据监控、空间漫游、故障模拟等功能，支持<strong>百万级</strong>模型面数渲染，帧率稳定在<strong>60FPS</strong>。</li><li>负责<strong>工业互联网数据可视化项目</strong>，构建可配置的3D场景编辑器，通过优化渲染管线和LOD策略，使加载速度提升<strong>40%</strong>，内存占用降低<strong>30%</strong>。</li><li>设计并实现了跨平台<strong>3D模型加载与解析系统</strong>，支持GLTF、OBJ等多种主流格式，兼容PC、移动端及VR/AR设备，有效提升开发效率<strong>25%</strong>。</li><li>参与核心<strong>3D渲染引擎组件库</strong>的建设与维护，抽象通用能力，累计贡献<strong>50+</strong>个可复用组件，为多条产品线提供技术支持，减少重复开发<strong>15%</strong>。</li><li>针对复杂场景进行性能瓶颈分析与优化，包括几何体合并、实例化渲染、着色器优化等，使特定场景渲染效率提升<strong>2倍</strong>以上。</li></ul>",
+        "organization": "某知名科技公司"
+      },
+      {
+        "type": "project",
+        "title": "智慧城市三维可视化平台",
+        "endDate": "2020-10",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>旨在构建一个基于Web的三维可视化平台，集成城市建筑模型、交通路况、环境数据等，为城市规划和管理提供直观展现。</li><li><strong>个人角色：</strong>核心开发人员，负责前端3D场景搭建与数据融合。</li><li><strong>技术栈：</strong> <strong>Three.js</strong>, WebGL, Vue.js, Node.js。</li><li><strong>核心贡献：</strong><ul><li>利用<strong>Three.js</strong>实现城市建筑群的加载与渲染，通过自定义着色器实现建筑材质、光照效果的真实感渲染。</li><li>开发基于GIS数据的点云、管线、交通流等动态数据的实时可视化模块，优化数据更新机制，确保数据实时性。</li><li>设计并实现交互式地图导航、区域选择、信息查询等功能，提升用户体验，模拟数据量达到<strong>百万级别</strong>。</li><li>通过优化模型加载策略和渲染批处理，成功将平台初始加载时间缩短<strong>30%</strong>，整体运行流畅度提升<strong>20%</strong>。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "VR虚拟展厅系统",
+        "endDate": "2020-02",
+        "startDate": "2019-09",
+        "description": "<ul><li><strong>项目背景：</strong>为某博物馆开发基于WebVR技术的虚拟展厅系统，提供沉浸式参观体验。</li><li><strong>个人角色：</strong>主要前端开发，负责VR场景构建与交互逻辑。</li><li><strong>技术栈：</strong> <strong>Babylon.js</strong>, WebVR API, React。</li><li><strong>核心贡献：</strong><ul><li>使用<strong>Babylon.js</strong>构建虚拟展厅场景，实现多展区无缝切换、展品高精度模型展示。</li><li>集成<strong>WebVR API</strong>，支持主流VR头戴设备（如Oculus Quest），提供沉浸式漫游体验。</li><li>开发展品信息交互面板，实现点击展品弹出详细介绍、音频导览等功能，用户平均停留时间增加<strong>XX%</strong>。</li><li>优化场景加载流程和资源管理，将首次加载时间控制在<strong>5秒</strong>以内，提升用户进入体验。</li></ul></li></ul>",
+        "organization": "校企合作项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "高级软件架构师认证",
+        "issuer": "中国软件行业协会",
+        "description": null
+      },
+      {
+        "date": "2022-11",
+        "name": "WebGL开发专业认证",
+        "issuer": "Udemy",
+        "description": null
+      }
+    ]
+  }
+}

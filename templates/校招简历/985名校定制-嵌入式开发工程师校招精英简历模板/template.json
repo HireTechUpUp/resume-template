@@ -1,0 +1,178 @@
+{
+  "id": "2205",
+  "title": "985名校定制：嵌入式开发工程师校招精英简历模板",
+  "description": "本模板专为985高校嵌入式开发工程师应届毕业生量身定制。模板设计简洁专业，突出重点项目经验与技术能力，强调在校期间的学术成就与实践项目，助力您在激烈的校招竞争中脱颖而出，直击名企Offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-985-qianrushi-kaifa-gongchengshi-jiaozhao-jingying-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对性突出985高校教育背景优势",
+    "强化嵌入式项目经验与技术栈展示",
+    "优化排版，清晰呈现学术成果与实习经历",
+    "专业术语精准，符合行业招聘标准",
+    "简历内容优化建议，提升投递成功率"
+  ],
+  "tags": [
+    "电子信息类",
+    "程序员简历",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "校招简历",
+  "position": "嵌入式开发工程师",
+  "experience": "应届生",
+  "industry": "科技行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2205.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励学业成绩优秀、综合素质突出的本科生与研究生"
+      },
+      {
+        "date": "2020-09",
+        "title": "北京市大学生电子设计竞赛一等奖",
+        "issuer": "北京市教育委员会",
+        "description": "基于嵌入式系统的智能循迹小车设计"
+      },
+      {
+        "date": "2022-05",
+        "title": "清华大学优秀学生干部",
+        "issuer": "清华大学",
+        "description": "表彰在学生工作中表现突出、贡献显著的学生干部"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "C/C++",
+          "Python",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Linux Kernel",
+          "Driver Development",
+          "RTOS (FreeRTOS)",
+          "STM32",
+          "ARM Architecture"
+        ],
+        "category": "嵌入式系统"
+      },
+      {
+        "items": [
+          "UART",
+          "SPI",
+          "I2C",
+          "CAN",
+          "Ethernet",
+          "LoRaWAN"
+        ],
+        "category": "通信协议"
+      },
+      {
+        "items": [
+          "Git",
+          "Jira",
+          "CMake",
+          "GDB",
+          "示波器/逻辑分析仪"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "Linux",
+          "U-Boot",
+          "Buildroot"
+        ],
+        "category": "操作系统"
+      },
+      {
+        "items": [
+          "电路原理",
+          "原理图阅读",
+          "PCB调试",
+          "示波器/逻辑分析仪"
+        ],
+        "category": "硬件知识"
+      }
+    ],
+    "summary": "深耕嵌入式系统开发领域，精通C/C++语言，具备扎实的硬件基础和丰富的Linux系统开发经验。专注于从底层驱动到应用层软件的全栈开发，擅长解决复杂技术难题���优化系统性能。致力于将创新技术应用于实际产品，追求卓越的工程质量和用户体验。渴望在高性能、高可靠性的嵌入式项目中持续学习与成长，为团队带来价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程包括：<strong>嵌入式系统原理与设计</strong>、操作系统、数据结构与算法、计算机网络、数字信号处理、高级C++编程、<strong>Linux内核与驱动开发</strong>。</li><li>参与多项国家级科研项目，在<strong>嵌入式AI加速</strong>、<strong>物联网边缘计算</strong>等前沿领域积累了丰富的理论与实践经验。</li><li>在校期间多次获得<strong>国家奖学金</strong>及<strong>优秀学生干部</strong>荣誉称号。</li></ul>"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习了电路原理、模拟电子技术、数字电子技术、微机原理与接口技术、<strong>嵌入式系统</strong>、单片机原理及应用等核心课程。</li><li>荣获<strong>校级优秀毕业生</strong>称号，在<strong>电子设计竞赛</strong>中获得省级一等奖。</li><li>积极参与实验室项目，初步掌握了<strong>STM32</strong>、<strong>FPGA</strong>等开发平台。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "嵌入式软件开发实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>参与<strong>智能车载系统</strong>的软件开发与调试，负责<strong>Linux</strong>环境下底层通信模块（CAN/UART）的开发与优化。</li><li>协助完成多核异构处理器（ARM+DSP）的<strong>驱动移植与适配</strong>工作，确保系统稳定运行，将<strong>数据吞吐量提升15%</strong>。</li><li>参与<strong>OTA升级方案</strong>的设计与实现，完成差分升级模块的编码与测试，<strong>成功率达99.8%</strong>。</li><li>使用<strong>Git</strong>进行版本控制，并参与<strong>Code Review</strong>，提升代码质量与团队协作效率。</li></ul>",
+        "organization": "华为技术有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于ROS的智能机器人导航系统",
+        "endDate": "2023-01",
+        "startDate": "2022-08",
+        "description": "<ul><li>独立设计并实现基于<strong>ROS（Robot Operating System）</strong>的智能机器人导航系统，采用<strong>SLAM算法</strong>进行环境地图构建与实时定位。</li><li>负责<strong>传感器数据融合</strong>（激光雷达、IMU、里程计），优化定位精度，将<strong>定位误差降低20%</strong>。</li><li>完成路径规划与避障算法的开发与集成，在复杂环境下实现<strong>自主导航</strong>，避障成功率达到<strong>95%</strong>以上。</li><li>使用<strong>C++</strong>编写核心算法模块，并通过<strong>Gazebo</strong>进行仿真验证，有效降低硬件调试成本。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "低功耗物联网节点开发",
+        "endDate": "2022-06",
+        "startDate": "2021-10",
+        "description": "<ul><li>作为核心成员，负责基于<strong>STM32L4系列</strong>微控制器的低功耗物联网（IoT）节点硬件选型与软件开发。</li><li>设计并实现<strong>传感器数据采集</strong>、<strong>LoRaWAN无线通信</strong>协议栈，成功将节点<strong>功耗降低30%</strong>，延长电池续航时间至<strong>1年</strong>。</li><li>优化<strong>电源管理模块</strong>，实现多种低功耗模式切换，满足工业级应用需求。</li><li>通过实际部署测试，数据传输<strong>成功率达到98%</strong>，并在极端环境下保持稳定运行。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "电子设计竞赛指导老师",
+        "endDate": "2021-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>指导低年级学生参与<strong>全国大学生电子设计竞赛</strong>，提供技术支持和项目辅导。</li><li>组织<strong>嵌入式系统</strong>、<strong>单片机编程</strong>等系列培训讲座，累计培训学生超过<strong>100人次</strong>。</li><li>协助团队搭建实验平台，解决技术难题，所指导的团队在校级竞赛中屡获佳绩，其中<strong>2支队伍</strong>晋级省级比赛。</li></ul>",
+        "organization": "校学生科技协会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-12",
+        "name": "全国计算机等级考试三级（嵌入式系统开发）",
+        "issuer": "教育部考试中心",
+        "description": "展示嵌入式系统开发的基础理论与实践能力"
+      },
+      {
+        "date": "2019-06",
+        "name": "Cisco CCNA认证",
+        "issuer": "Cisco",
+        "description": "证明在网络基础知识和路由交换技术方面的能力"
+      }
+    ]
+  }
+}

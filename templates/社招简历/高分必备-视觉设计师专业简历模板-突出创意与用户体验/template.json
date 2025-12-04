@@ -1,0 +1,142 @@
+{
+  "id": "817",
+  "title": "【高分必备】视觉设计师专业简历模板 - 突出创意与用户体验",
+  "description": "此模板专为视觉设计师量身定制，简洁大气的设计风格，有效突出您的创意作品集与用户体验设计能力。通过清晰的版块划分，您可以轻松展示项目经验、设计技能和教育背景。模板注重视觉冲击力与专业性，助您在众多求职者中脱颖而出，获得心仪的视觉设计师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-shijue-shejishi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "作品集重点突出区域，直观展示设计成果",
+    "技能树状图展示，清晰呈现专业能力",
+    "项目经验模块化设计，强调项目职责与成就",
+    "用户体验要素融入，彰显对用户中心的理解",
+    "排版简洁专业，适配多种阅读场景"
+  ],
+  "tags": [
+    "互联网",
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "视觉设计师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/817.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2018-06",
+        "title": "优秀毕业设计奖",
+        "issuer": "上海交通大学",
+        "description": "硕士毕业设计作品《智能交通系统可视化界面设计》荣获校级优秀毕业设计奖。"
+      },
+      {
+        "date": "2012-09",
+        "title": "专业奖学金",
+        "issuer": "中国美术学院",
+        "description": "在校期间多次获得专业奖学金，以表彰在视觉传达设计领域的优异表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Sketch",
+          "Figma",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Adobe XD",
+          "After Effects"
+        ],
+        "category": "设计软件"
+      },
+      {
+        "items": [
+          "UI/UX设计",
+          "品牌视觉设计",
+          "交互原型",
+          "用户研究",
+          "设计系统",
+          "动效设计"
+        ],
+        "category": "设计理论与方法"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "Zeplin",
+          "Framer",
+          "跨部门协作"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "手绘",
+          "摄影",
+          "C4D基础",
+          "HTML/CSS基础"
+        ],
+        "category": "其他技能"
+      }
+    ],
+    "summary": "资深视觉设计师，拥有<strong>5年+</strong>跨领域设计经验，在<strong>UI/UX设计</strong>、<strong>品牌视觉</strong>及<strong>营销创意</strong>方面具备深厚造诣。擅长将用户体验原则与商业目标相结合，通过创新设计方案提升产品价值和用户满意度。精通设计软件，具备出色的审美和团队协作能力，致力于打造富有影响力的视觉作品。",
+    "education": [
+      {
+        "major": "设计学",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修<p><strong>视觉传达设计、交互设计、设计心理学、品牌策略</strong></p>等课程，奠定扎实理论基础。</li><li>参与多项校级设计项目，包括<strong>智能家居界面设计</strong>和<strong>城市公共空间视觉引导系统研究</strong>，实践设计流程。</li><li>荣获<strong>“优秀毕业设计奖”</strong>，作品入选校级设计展。</li><li>积极参与学术研讨，深入探讨前沿设计趋势与技术应用。</li></ul>"
+      },
+      {
+        "major": "视觉传达设计",
+        "degree": "本科",
+        "school": "中国美术学院",
+        "endDate": "2015-06",
+        "startDate": "2011-09",
+        "description": "<ul><li>系统学习<p><strong>平面设计、字体设计、插画、摄影、网页设计基础</strong></p>等专业知识。</li><li>多次获得<p><strong>“专业奖学金”</strong></p>，成绩名列前茅。</li><li>担任学院设计协会核心成员，组织并参与<p><strong>3场</strong></p>校内外设计交流活动。</li><li>毕业设计作品<p><strong>“传统文化新媒体传播视觉研究”</strong></p>获得高度评价。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级视觉设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-08",
+        "description": "<ul><li>主导负责<strong>抖音电商</strong>核心业务线的视觉设计工作，包括产品UI、运营活动、品牌营销等，确保设计与品牌调性高度一致。</li><li>参与<strong>多款新功能模块</strong>的UI/UX设计迭代，通过用户测试和数据分析，将用户满意度提升了<strong>15%</strong>，显著优化了用户体验。</li><li>独立完成<strong>3个大型营销Campaign</strong>的视觉创意及落地执行，其中“好物推荐节”活动页面点击率提升<strong>20%</strong>，转化率提升<strong>10%</strong>，为GMV增长贡献超<strong>千万</strong>。</li><li>建立并维护<strong>设计系统组件库</strong>，规范UI元素，提升团队设计效率<strong>25%</strong>，确保跨平台视觉一致性。</li><li>与产品经理、研发团队紧密协作，确保设计方案的有效落地和技术可行性，成功上线<strong>10+</strong>核心功能。</li><li>通过持续的用户反馈和竞品分析，提出创新视觉解决方案，有效提升产品在市场中的竞争力。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "视觉设计师",
+        "endDate": "2021-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>微信支付</strong>产品线的日常视觉维护与优化，包括H5页面、小程序界面及推广物料设计。</li><li>参与<strong>“支付分”</strong>功能的视觉设计，从概念到上线全程参与，确保用户界面的直观性和易用性，上线后用户增长<strong>300万+</strong>。</li><li>协同产品和运营团队，为<strong>50+</strong>线上活动提供视觉支持，设计效果图被集团评为“<strong>优秀设计案例</strong>”。</li><li>根据用户反馈和数据分析，对现有界面进行改版优化，提升用户活跃度<strong>8%</strong>，降低跳出率<strong>5%</strong>。</li><li>积极参与团队内部设计分享，协助新设计师快速融入项目，提升团队整体设计水平。</li></ul>",
+        "organization": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Adobe Certified Expert (ACE) - Photoshop",
+        "issuer": "Adobe",
+        "description": "证明在Adobe Photoshop软件应用方面达到专业级水平。"
+      },
+      {
+        "date": "2020-08",
+        "name": "用户体验设计（UXD）专业认证",
+        "issuer": "IXDC国际体验设计协会",
+        "description": "通过国际体验设计协会认证，具备扎实的用户体验设计理论和实践能力。"
+      }
+    ]
+  }
+}

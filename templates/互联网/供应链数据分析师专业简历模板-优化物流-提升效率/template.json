@@ -1,0 +1,146 @@
+{
+  "id": "631",
+  "title": "供应链数据分析师专业简历模板：优化物流，提升效率",
+  "description": "此模板专为供应链数据分析师设计，突出候选人在数据分析、供应链管理、物流优化及决策支持方面的核心能力。模板布局清晰，强调量化成果，助力求职者在竞争激烈的市场中脱颖而出。适用于希望通过数据洞察，优化供应链流程，降低成本，提升效率的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-gong-ying-lian-shu-ju-fen-xi-shi-jian-li-mo-ban-preview.jpg",
+  "category": "数据分析类",
+  "features": [
+    "数据驱动型排版，突出量化成果",
+    "专业技能模块，强化数据分析工具掌握能力",
+    "项目经验重点展示，体现供应链优化实践",
+    "简洁专业的设计风格，提升可读性",
+    "自定义模块，灵活适应不同经验水平"
+  ],
+  "tags": [
+    "互联网",
+    "数据分析师",
+    "制造业",
+    "数据分析师"
+  ],
+  "primaryTag": "互联网",
+  "position": "供应链数据分析师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/631.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "某知名电商平台",
+        "description": "表彰在供应链需求预测和库存优化项目中的突出贡献"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在校期间的学术成就和综合表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas, NumPy, SciPy)",
+          "R",
+          "Excel"
+        ],
+        "category": "数据分析工具"
+      },
+      {
+        "items": [
+          "Tableau",
+          "Power BI",
+          "Matplotlib",
+          "Seaborn"
+        ],
+        "category": "数据可视化"
+      },
+      {
+        "items": [
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch",
+          "预测模型",
+          "优化算法"
+        ],
+        "category": "机器学习与建模"
+      },
+      {
+        "items": [
+          "需求预测",
+          "库存优化",
+          "物流管理",
+          "采购管理",
+          "S&OP"
+        ],
+        "category": "供应链管理"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      }
+    ],
+    "summary": "资深供应链数据分析师，拥有X年供应链优化与数据驱动决策经验。精通数据建模、预测分析及可视化工具，擅长通过数据洞察提升供应链效率、降低成本并优化库存管理。曾成功主导多个大型供应链数据项目，实现显著的业务增长和成本节约。致力于利用数据科学赋能供应链，驱动业务创新与持续发展。",
+    "education": [
+      {
+        "major": "工业工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修供应链管理、生产运作管理、运筹学、数据分析与优化</li><li>毕业论文《基于机器学习的供应链需求预测模型研究》荣获优秀硕士论文</li><li>通过多项课程项目实践，深入理解供应链各环节的数据流与优化机会</li></ul>"
+      },
+      {
+        "major": "物流工程",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>核心课程包括物流系统规划与设计、仓储管理、运输管理、供应链金融</li><li>多次参与校级物流竞赛并获奖，培养了扎实的理论基础和实践能力</li><li>担任班级学习委员，协助组织多场专业讲座与实践活动</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级供应链数据分析师",
+        "endDate": "2024-07",
+        "startDate": "2023-01",
+        "description": "<ul><li>主导构建并优化<strong>供应链需求预测模型</strong>，利用机器学习算法（如XGBoost, Prophet）将预测准确率提升了<strong>15%</strong>，有效降低了库存积压成本<strong>8%</strong></li><li>负责设计和实施<strong>库存优化策略</strong>，通过引入动态安全库存和智能补货算法，使滞销库存周转率提升了<strong>20%</strong>，并减少了缺货率<strong>10%</strong></li><li>开发并维护<strong>供应链数据仪表盘</strong>（使用Tableau/Power BI），为管理层提供实时库存、物流成本、供应商绩效等关键指标，辅助决策效率提升<strong>25%</strong></li><li>分析并识别<strong>物流成本优化</strong>机会，通过路线优化和承运商绩效评估，成功降低年度运输成本<strong>5%</strong>（约<strong>500万元</strong>）</li><li>与业务团队紧密合作，将数据分析结果转化为可执行的业务建议，支持新产品上市和促销活动的供应链规划，确保及时履约率达到<strong>99%</strong></li></ul>",
+        "organization": "某知名电商平台"
+      },
+      {
+        "type": "work",
+        "title": "供应链分析师",
+        "endDate": "2022-12",
+        "startDate": "2021-07",
+        "description": "<ul><li>参与<strong>供应链数据整合</strong>与清洗工作，利用SQL和Python处理大规模异构数据，为数据分析提供高质量的数据基础</li><li>协助建立<strong>供应商绩效评估体系</strong>，通过数据分析识别高风险供应商，优化采购流程，提升供应商交货准时率<strong>12%</strong></li><li>进行<strong>生产计划与排程优化</strong>，利用线性规划模型提升生产线效率<strong>7%</strong>，减少了生产周期<strong>3天</strong></li><li>定期撰写<strong>供应链运营报告</strong>，对关键指标进行跟踪和分析，为部门领导提供数据支持，推动流程改进和效率提升</li><li>参与<strong>物流网络规划</strong>项目，通过地理信息系统（GIS）分析，优化配送中心布局，预计每年可节省物流成本<strong>3%</strong></li></ul>",
+        "organization": "某大型制造企业"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "CPIM (Certified in Production and Inventory Management)",
+        "issuer": "APICS",
+        "description": "国际生产与库存管理认证"
+      },
+      {
+        "date": "2021-11",
+        "name": "Microsoft Certified: Data Analyst Associate",
+        "issuer": "Microsoft",
+        "description": "证明在数据分析、数据建模和可视化方面的技能"
+      }
+    ]
+  }
+}

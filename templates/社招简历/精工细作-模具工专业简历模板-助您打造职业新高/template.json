@@ -1,0 +1,113 @@
+{
+  "id": "3271",
+  "title": "精工细作：模具工专业简历模板，助您打造职业新高",
+  "description": "本模板专为模具工量身定制，突出您的专业技能、项目经验和质量意识。简洁明了的布局，重点展现模具设计、制造、维修及缺陷分析能力，助您在制造业领域脱颖而出，获得理想职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-mo-ju-gong-zhuan-ye-jian-li-mo-ban-preview.jpg",
+  "category": "制造业",
+  "features": [
+    "突出专业技能与工具掌握",
+    "强化项目经验与成果展示",
+    "强调质量控制与问题解决能力",
+    "简洁布局，信息一目了然",
+    "适配各类模具工岗位需求"
+  ],
+  "tags": [
+    "传统手艺类",
+    "机械类",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "模具工",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3271.html",
+  "sampleResumeData": {
+    "awards": [],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "注塑模具",
+          "冲压模具",
+          "模具结构设计",
+          "公差配合"
+        ],
+        "category": "模具设计与制造"
+      },
+      {
+        "items": [
+          "数控铣床",
+          "磨床",
+          "电火花",
+          "线切割"
+        ],
+        "category": "精密加工"
+      },
+      {
+        "items": [
+          "UG NX",
+          "AutoCAD",
+          "Mastercam",
+          "SolidWorks"
+        ],
+        "category": "软件应用"
+      },
+      {
+        "items": [
+          "模具维修",
+          "工艺优化",
+          "质量控制",
+          "测量分析"
+        ],
+        "category": "故障诊断与维护"
+      }
+    ],
+    "summary": "资深模具技师，拥有超过<strong>5年</strong>的精密模具设计、制造与维护经验，精通各类模具加工工艺和设备操作。擅长解决模具生产过程中的复杂技术难题，通过工艺优化和创新，有效提升生产效率和产品质量。寻求在模具制造领域持续深耕，为企业带来卓越的生产效益和技术突破。",
+    "education": [
+      {
+        "major": "模具设计与制造",
+        "degree": "专科",
+        "school": "上海工程技术大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>系统学习模具CAD/CAM技术、模具结构、材料与热处理等专业知识。</li><li>参与完成<strong>“塑料注射模具设计与制造”</strong>毕业设计项目，获得优秀评价。</li><li>掌握UG、AutoCAD等模具设计软件的应用。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "模具技师",
+        "endDate": "2023-08",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责精密注塑模具的日常维护、保养与故障排除，确保生产线稳定运行，将模具故障停机时间降低<strong>15%</strong>。</li><li>根据产品设计图纸，独立完成模具零件的加工、装配与调试，确保模具精度符合要求，公差控制在<strong>±0.02mm</strong>以内。</li><li>参与模具的改进与优化，提出多项创新性建议，成功将模具使用寿命延长<strong>20%</strong>，并减少了<strong>10%</strong>的废品率。</li><li>熟练操作数控铣床、磨床、电火花机、线切割机等多种精密加工设备，并进行程序编写与调试。</li><li>进行模具试模及产品尺寸检测，分析并解决试模过程中出现的各种问题，如飞边、欠注、变形等，确保产品质量达到设计标准。</li><li>负责新模具的验收与导入，编制模具操作规程和维护手册，培训新员工模具操作技能。</li></ul>",
+        "organization": "精密模具制造有限公司"
+      },
+      {
+        "type": "project",
+        "title": "汽车零部件模具优化项目",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对某款汽车内饰件注塑模具，在生产过程中出现周期长、产品尺寸不稳定等问题，急需进行模具优化。</li><li><strong>个人角色：</strong>核心模具技师，负责模具结构分析、改进方案实施及效果验证。</li><li><strong>项目执行：</strong><ul><li>深入分析模具冷却系统和浇注系统，设计并实施优化方案，包括增加冷却水路、改进浇口形式等。</li><li>与设计团队协作，对模具型腔进行局部修正，优化拔模斜度，解决产品脱模困难问题。</li><li>通过多次试模和数据分析，最终确定最佳生产参数。</li></ul></li><li><strong>项目成果：</strong>成功将该模具的注塑周期缩短了<strong>12%</strong>，产品尺寸合格率从<strong>90%</strong>提升至<strong>98%</strong>，为公司节约了<strong>XX万元</strong>的生产成本。</li></ul>",
+        "organization": "精密模具制造有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-11",
+        "name": "高级模具技师职业资格证书",
+        "issuer": "人力资源和社会保障部"
+      },
+      {
+        "date": "2019-08",
+        "name": "UG NX高级应用工程师认证",
+        "issuer": "西门子工业软件"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "2059",
+  "title": "深度学习驱动：计算机视觉工程师专业简历模板（CV方向）",
+  "description": "此模板专为计算机视觉（CV）领域的工程师量身定制，突出深度学习、图像处理和算法优化能力。版面简洁大气，信息排布逻辑清晰，能有效展示项目经验、技术栈与研究成果，助力您在AI和计算机视觉领域脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-jisuanji-shijue-gongchengshi-jianli-muban-cv-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出深度学习框架与算法应用",
+    "清晰展示项目成果与贡献",
+    "优化排版，强调技术栈与专业技能",
+    "适用于多种经验水平的计算机视觉职位",
+    "可定制化模块，灵活适应个人背景"
+  ],
+  "tags": [
+    "AI人工智能",
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "计算机视觉工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2059.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动突出贡献奖",
+        "issuer": "字节跳动",
+        "description": "表彰在短视频内容理解算法优化项目中做出的卓越贡献，显著提升了模型性能和业务效率。"
+      },
+      {
+        "date": "2021-06",
+        "title": "清华大学优秀毕业生",
+        "issuer": "清华大学",
+        "description": "在学业、科研和综合素质方面表现突出，获得学校最高荣誉。"
+      },
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "基于学业成绩和科研表现，获得国家级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "Keras",
+          "MXNet"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "YOLO",
+          "Faster R-CNN",
+          "Mask R-CNN",
+          "U-Net",
+          "GAN",
+          "图像识别",
+          "目标检测",
+          "图像分割",
+          "图像处理",
+          "OpenCV"
+        ],
+        "category": "计算机视觉"
+      },
+      {
+        "items": [
+          "Python",
+          "C++",
+          "CUDA"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Scikit-learn",
+          "XGBoost",
+          "数据清洗",
+          "特征工程",
+          "模型评估"
+        ],
+        "category": "机器学习"
+      },
+      {
+        "items": [
+          "Docker",
+          "Kubernetes",
+          "Git",
+          "Jupyter",
+          "Linux"
+        ],
+        "category": "部署与工具"
+      },
+      {
+        "items": [
+          "AWS",
+          "阿里云",
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "云平台与数据库"
+      }
+    ],
+    "summary": "资深计算机视觉工程师，在图像识别、目标检测和深度学习领域拥有<strong>5年</strong>以上研发经验。精通<strong>PyTorch</strong>、<strong>TensorFlow</strong>等深度学习框架，具备从模型设计、训练到部署的全栈能力。主导并优化多项视觉AI项目，成功将模型性能提升<strong>20%</strong>以上，有效推动业务增长和效率提升。致力于将前沿AI技术应用于实际场景，解决复杂视觉问题。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>计算机视觉</strong>、模式识别、数字图像处理、算法设计与分析</li><li>参与导师多项科研项目，重点研究<strong>生成对抗网络（GAN）</strong>在图像生成领域的应用</li><li>毕业论文：《基于深度学习的图像风格迁移研究》</li></ul>"
+      },
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>获得<strong>连续三年</strong>校级奖学金，荣获“优秀毕业生”称号</li><li>积极参与ACM程序设计竞赛，荣获区域赛<strong>二等奖</strong></li><li>完成多个课程设计项目，包括基于<strong>OpenCV</strong>的图像处理系统、手写数字识别系统等</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级计算机视觉工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导短视频内容理解团队的<strong>计算机视觉</strong>算法研发，负责视频分类、标签识别、行为分析等核心功能，支持日活用户<strong>数亿级别</strong>的产品线</li><li>优化并迭代现有<strong>目标检测（YOLO、Faster R-CNN）</strong>和<strong>图像分割（Mask R-CNN）</strong>模型，通过引入多尺度训练和知识蒸馏技术，使模型推理速度提升<strong>15%</strong>，准确率提升<strong>3%</strong></li><li>负责构建和维护大规模图像/视频数据集，设计高效的数据标注策略和质量控制流程，确保数据质量满足模型训练需求，数据标注效率提升<strong>20%</strong></li><li>带领<strong>3人</strong>团队攻克视频异常行为检测难题，开发基于<strong>时空图卷积网络（ST-GCN）</strong>的解决方案，成功将误报率降低<strong>10%</strong>，提升内容审核效率</li><li>参与自研<strong>深度学习</strong>框架的开发与维护，贡献核心算子和优化策略，提升框架性能和易用性</li><li>撰写并发表<strong>2篇</strong>顶会论文（CVPR/ICCV），积极参与学术交流</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能安防监控系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>基于<strong>YOLOv7</strong>和<strong>DeepSORT</strong>算法，开发一套实时<strong>目标检测</strong>与<strong>多目标跟踪</strong>的智能安防监控系统</li><li>利用<strong>OpenCV</strong>进行视频流处理和图像预处理，实现对监控区域内的行人、车辆等目标的精准识别和轨迹跟踪</li><li>集成异常行为识别模块（如徘徊、闯入），通过<strong>PyTorch</strong>实现轻量级行为分类模型，报警准确率达到<strong>92%</strong></li><li>后端采用<strong>Flask</strong>框架，前端使用<strong>Vue.js</strong>展示实时监控画面和报警信息，系统响应时间控制在<strong>200ms</strong>以内</li><li>通过该项目，深入理解了<strong>计算机视觉</strong>在实际应用中的挑战和优化策略，提升了系统集成和部署能力</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "医疗影像辅助诊断系统",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>针对肺部CT影像，开发基于<strong>U-Net</strong>和<strong>Attention U-Net</strong>的肺结节自动分割模型，提高诊断效率和准确性</li><li>收集并标注<strong>500例</strong>CT影像数据集，进行数据增强和平衡处理，确保模型泛化能力</li><li>模型在独立测试集上的<strong>Dice系数</strong>达到<strong>0.88</strong>，相较于传统方法提升<strong>10%</strong>，显著减轻医生阅片负担</li><li>利用<strong>PyTorch Lightning</strong>进行模型训练和实验管理，实现了高效的迭代和参数调优</li><li>通过该项目，掌握了<strong>医学图像处理</strong>的特点和深度学习在医疗领域的应用潜力，并提升了模型优化和评估能力</li></ul>",
+        "organization": "硕士毕业设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "深度学习工程师认证",
+        "issuer": "NVIDIA DLI",
+        "description": "NVIDIA深度学习学院颁发的专业认证，涵盖深度学习基础、模型训练与部署。"
+      },
+      {
+        "date": "2019-07",
+        "name": "Python数据分析与机器学习",
+        "issuer": "Coursera",
+        "description": "完成Python数据分析、机器学习算法及实践课程，掌握Pandas、Scikit-learn等工具。"
+      }
+    ]
+  }
+}

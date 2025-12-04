@@ -1,0 +1,165 @@
+{
+  "id": "1116",
+  "title": "游戏音频程序员简历模板：打造你的声音代码世界",
+  "description": "本简历模板专为游戏行业音频程序员量身定制，突出你在音频编程、游戏引擎集成、声音设计与优化等方面的专业技能。模板设计简洁专业，强调项目经验和技术栈，助你精准匹配游戏大厂或独立工作室的招聘需求，让你的简历在众多候选人中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-youxi-yinxiao-chengxuyuan-jianli-muban-preview.jpg",
+  "category": "程序员简历",
+  "features": [
+    "专业技能突出：强化音频编程、DSP、游戏引擎音频集成等核心技能展示",
+    "项目经验导向：引导用户清晰罗列游戏项目中的音频开发职责与成就",
+    "技术栈模块化：方便展示熟练掌握的编程语言、音频中间件和工具",
+    "针对性关键词优化：融入游戏音频行业常用术语，提升简历匹配度",
+    "简洁专业设计：确保简历内容清晰易读，符合游戏行业审美"
+  ],
+  "tags": [
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "跳槽简历",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏音频程序员",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1116.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "腾讯互娱年度优秀员工",
+        "issuer": "腾讯互娱",
+        "description": "表彰在《王者荣耀》音频系统优化项目中的突出贡献。"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "基于学业成绩、科研成果和综合表现评定。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "上海交通大学",
+        "description": "基于优异的学业成绩获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Wwise",
+          "FMOD Studio",
+          "Unity Audio"
+        ],
+        "category": "音频中间件"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity 3D",
+          "自研引擎"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "数字信号处理(DSP)",
+          "3D空间音效",
+          "混音",
+          "音频优化",
+          "音频调试"
+        ],
+        "category": "音频技术"
+      },
+      {
+        "items": [
+          "Windows Audio API",
+          "DirectSound",
+          "OpenAL",
+          "Core Audio"
+        ],
+        "category": "操作系统/API"
+      },
+      {
+        "items": [
+          "Git",
+          "Perforce"
+        ],
+        "category": "版本控制"
+      }
+    ],
+    "summary": "资深游戏音频程序员，精通音频引擎开发与优化，具备深厚的C++编程功底和多平台音频系统集成经验。熟练运用Wwise、FMOD等专业音频中间件，擅长解决复杂音频技术挑战，致力于通过技术创新提升游戏音效表现力，为玩家带来沉浸式听觉体验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：高级数据结构、算法分析、计算机图形学、数字信号处理、音频处理与合成</li><li>参与校级科研项目“基于深度学习的音乐风格迁移”，负责音频特征提取与算法优化，项目成果在<strong>CCF A类会议</strong>发表论文<strong>1篇</strong></li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>一等学业奖学金</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "浙江大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：C++程序设计、操作系统、计算机网络、游戏开发导论</li><li>参与“<strong>智能音乐推荐系统</strong>”项目，负责后端算法实现与数据处理，系统精准度提升<strong>15%</strong></li><li>荣获<strong>校级优秀学生干部</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏音频程序员",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>自研游戏引擎</strong>的音频模块设计与开发，支持多线程音频渲染和<strong>高并发音源管理</strong>，将音频延迟降低至<strong>15ms以内</strong>，显著提升游戏音效实时性。</li><li>主导开发<strong>《王者荣耀》</strong>新英雄及新模式的音频系统集成，包括语音系统、环境音效、技能音效的<strong>动态加载与混合</strong>，确保上线版本音频表现无卡顿，用户反馈好评率提升<strong>20%</strong>。</li><li>优化音频内存占用和CPU消耗，通过LOD（Level of Detail）音频技术和<strong>资源流式加载</strong>，将单局游戏音频内存占用降低<strong>30%</strong>，CPU占用峰值降低<strong>10%</strong>。</li><li>与音频设计师紧密合作，实现复杂音效逻辑和交互，如<strong>基于物理的声学模拟</strong>和<strong>实时混响系统</strong>，提升游戏世界沉浸感。</li><li>负责<strong>音频性能分析工具</strong>的开发与维护，精确定位音频瓶颈，并提供优化方案，帮助团队效率提升<strong>15%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "project",
+        "title": "自研音频渲染器开发",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并实现基于<strong>C++</strong>和<strong>DirectSound/OpenAL</strong>的轻量级音频渲染器。</li><li>支持<strong>多声道混合</strong>、<strong>实时音高/音量调节</strong>、<strong>3D空间音效</strong>等核心功能。</li><li>实现了<strong>音频数据流式处理</strong>和<strong>异步加载</strong>，有效降低内存峰值和加载延迟。</li><li>设计并实现了可扩展的<strong>效果链系统</strong>，支持外挂VST插件，提升音频可玩性。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于物理的声学模拟原型",
+        "endDate": "2022-09",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心开发成员，探索基于<strong>几何声学</strong>和<strong>波动声学</strong>的实时声学模拟。</li><li>利用<strong>光线追踪</strong>技术模拟声波传播路径，实现遮挡、反射、混响等物理声学效果。</li><li>成功将原型集成至现有游戏引擎，演示效果获得团队高度认可，为后续产品开发提供技术储备。</li><li>优化算法性能，将单帧计算时间控制在<strong>2ms以内</strong>，确保实时模拟的流畅性。</li></ul>",
+        "organization": "腾讯互娱 (内部创新项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "Wwise认证专家",
+        "issuer": "Audiokinetic",
+        "description": "熟练掌握Wwise音频中间件的高级功能与优化技巧。"
+      },
+      {
+        "date": "2021-11",
+        "name": "FMOD Studio认证",
+        "issuer": "Firelight Technologies",
+        "description": "熟悉FMOD Studio的工作流程与集成方法。"
+      }
+    ]
+  }
+}

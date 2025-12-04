@@ -1,0 +1,150 @@
+{
+  "id": "1173",
+  "title": "游戏副策划精英简历模板：助你斩获心仪Offer",
+  "description": "本模板专为游戏副策划职位设计，深度契合游戏行业招聘需求。版面布局清晰，突出项目经验和策划能力，帮助求职者高效展现游戏理解、系统设计及团队协作能力，助力你在众多候选人中脱颖而出，成功进入心仪的游戏公司。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-youxi-fu-cehua-jingying-jianli-muban-zhu-ni-zhanhuo-xinyi-offer-preview.jpg",
+  "category": "职位定制",
+  "features": [
+    "专业游戏行业词汇优化",
+    "项目经验模块突出设计",
+    "策划能力量化展示",
+    "适应不同经验层级",
+    "简洁专业的设计风格"
+  ],
+  "tags": [
+    "产品经理",
+    "游戏行业",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏副策划",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1173.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-10",
+        "title": "国家励志奖学金",
+        "issuer": "教育部",
+        "description": "连续三年获得，表彰在学业和综合表现上的优异成就。"
+      },
+      {
+        "date": "2024-06",
+        "title": "上海交通大学“优秀毕业生”",
+        "issuer": "上海交通大学",
+        "description": "授予在校期间学习成绩优异、综合素质突出、对学校有显著贡献的毕业生。"
+      },
+      {
+        "date": "2023-05",
+        "title": "全国大学生游戏设计大赛 一等奖",
+        "issuer": "中国大学生计算机设计大赛组委会",
+        "description": "凭借独立游戏《次元裂隙》获得最高荣誉，作品在创新性、可玩性和技术实现方面获得高度评价。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "系统设计",
+          "数值平衡",
+          "关卡设计",
+          "文案创作",
+          "用户心理"
+        ],
+        "category": "游戏策划"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "原型开发"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "Excel",
+          "SQL",
+          "用户行为分析",
+          "数据报告"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "GDD撰写",
+          "Scrum",
+          "团队协作",
+          "版本迭代"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Visio",
+          "XMind",
+          "Figma"
+        ],
+        "category": "设计工具"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏副策划，我具备扎实的游戏理论知识和丰富的项目实践经验。擅长游戏系统设计、关卡设计和数据分析，对玩家心理有深刻理解。我致力于通过创新和精细化设计，为玩家带来极致的游戏体验，并有效提升产品数据表现。期待在充满活力的团队中，将我的创意与执行力转化为实际成果。",
+    "education": [
+      {
+        "major": "数字媒体技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：游戏设计原理、游戏编程、人机交互、数字图像处理、计算机图形学、游戏项目管理。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并连续三年获得<strong>“国家励志奖学金”</strong>。</li><li>积极参与校级游戏开发社团，担任核心成员，负责多款独立游戏的策划与原型开发。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "游戏策划实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>深度参与<strong>《原神》</strong>新版本活动策划，负责活动玩法的<strong>概念设计</strong>、<strong>数值平衡</strong>与<strong>关卡搭建</strong>。</li><li>协助主策划进行<strong>用户数据分析</strong>，识别玩家痛点，提出优化方案，促使活动参与率提升<strong>15%</strong>。</li><li>负责撰写<strong>详细设计文档（GDD）</strong>，包括核心玩法、系统模块、美术资源需求等，确保开发团队高效协作。</li><li>参与竞品分析，针对<strong>开放世界</strong>、<strong>PVE</strong>玩法进行深入研究，提交<strong>3份</strong>竞品分析报告，为团队决策提供参考。</li><li>协同UI/UX团队优化新手引导流程，使新用户次日留存率提高<strong>8%</strong>。</li></ul>",
+        "organization": "米哈游"
+      },
+      {
+        "type": "project",
+        "title": " Roguelike独立游戏《次元裂隙》",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li>担任<strong>核心策划</strong>，独立完成游戏核心玩法、系统、数值、关卡设计，并使用Unity引擎实现原型。</li><li>设计了<strong>50+</strong>独特技能、<strong>30+</strong>随机事件和<strong>10+</strong>敌人类型，确保每次游戏体验的独特性与挑战性。</li><li>通过<strong>A/B测试</strong>优化随机生成算法，使玩家平均单局游戏时长增加<strong>20%</strong>。</li><li>在<strong>TapTap</strong>平台发布试玩版，获得<strong>5000+</strong>下载量，用户评分达<strong>4.5/5.0</strong>，并收集到大量玩家反馈。</li><li>负责项目管理与版本迭代，定期进行玩家调研和数据分析，持续优化游戏体验。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "游戏开发社团 核心成员",
+        "endDate": "2023-06",
+        "startDate": "2021-03",
+        "description": "<ul><li>参与组织校内<strong>游戏设计大赛</strong>，负责赛制规划、选手指导与评审工作，成功举办<strong>2届</strong>赛事，吸引<strong>100+</strong>学生参与。</li><li>主导社团内部<strong>游戏项目孵化</strong>，为社员提供技术指导与策划咨询，成功孵化<strong>3个</strong>小型游戏原型。</li><li>组织<strong>5+场</strong>游戏行业分享会，邀请资深从业者进行交流，拓展社员视野。</li><li>负责社团媒体运营，通过微信公众号和B站发布游戏开发日志，累计粉丝增长<strong>30%</strong>。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "Unity中级开发工程师认证",
+        "issuer": "Unity Technologies",
+        "description": "熟练掌握Unity引擎核心功能及高级开发技巧。"
+      },
+      {
+        "date": "2022-08",
+        "name": "游戏数据分析师认证",
+        "issuer": "中国游戏产业研究院",
+        "description": "具备游戏数据收集、清洗、分析及报告能力，能基于数据驱动决策。"
+      }
+    ]
+  }
+}

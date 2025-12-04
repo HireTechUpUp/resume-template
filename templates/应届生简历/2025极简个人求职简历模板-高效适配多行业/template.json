@@ -1,0 +1,154 @@
+{
+  "id": "272",
+  "title": "2025极简个人求职简历模板-高效适配多行业",
+  "description": "本模板专为2025年求职者设计，采用极简主义风格，排版清晰，重点突出，旨在帮助求职者快速制作一份专业且具有吸引力的简历。无论您是应届生、职场新人，还是有一定工作经验的专业人士，本模板都能助您高效展示个人能力与优势，提升面试成功率。支持多行业通用，可灵活调整，适配各类职位需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-22-showcase-2025-jijian-geren-qiuzhi-jianli-muban-preview.jpg",
+  "category": "通用模板",
+  "features": [
+    "极简设计，突出重点",
+    "模块化布局，易于修改",
+    "多种配色方案可选",
+    "适配打印与在线投递",
+    "支持个性化内容定制"
+  ],
+  "tags": [
+    "应届生简历",
+    "转行简历",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "个人",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/272.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "校级优秀学生奖学金",
+        "issuer": "清华大学",
+        "description": "奖励在学业成绩和综合表现方面突出的学生"
+      },
+      {
+        "date": "2023-11",
+        "title": "ACM/ICPC区域赛二等奖",
+        "issuer": "ACM国际大学生程序设计竞赛组委会",
+        "description": "在区域赛中取得优异成绩，展现卓越的算法和编程能力"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React.js",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Express",
+          "RESTful API",
+          "Spring Boot"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MongoDB",
+          "MySQL",
+          "Redis"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "AWS",
+          "Nginx"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "算法设计",
+          "数据结构",
+          "问题解决",
+          "性能优化"
+        ],
+        "category": "算法与数据结构"
+      }
+    ],
+    "summary": "作为一名具有扎实技术基础和快速学习能力的学生，我渴望将所学知识应用于实际项目。在校期间，积极参与多项前端和后端开发项目，熟悉<strong>JavaScript</strong>、<strong>Python</strong>等编程语言，掌握<strong>React</strong>、<strong>Node.js</strong>等主流框架。具备良好的团队协作和问题解决能力，期待在创新型企业中贡献力量，实现个人价值与职业发展。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "清华大学",
+        "endDate": "2025-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程包括<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>等核心课程。</li><li>在校期间积极参与各项学术研讨和技术实践，对<strong>人工智能</strong>、<strong>大数据</strong>等前沿技术保持高度关注。</li><li>连续<strong>两年</strong>获得<strong>校级优秀学生奖学金</strong>，GPA排名前<strong>10%</strong>。</li><li>参与<strong>“智能推荐系统”</strong>科研项目，负责数据预处理和模型优化，提升推荐准确率<strong>15%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "基于React和Node.js的在线学习平台开发",
+        "endDate": "2024-06",
+        "startDate": "2024-03",
+        "description": "<ul><li><strong>项目背景</strong>：独立设计并实现一个支持课程管理、用户认证、视频播放、在线测验等功能的在线学习平台，旨在实践全栈开发技能。</li><li><strong>个人角色</strong>：项目负责人，负责从需求分析、系统设计到前端、后端开发及部署的全流程。</li><li><strong>技术栈</strong>：前端采用<strong>React.js</strong>、<strong>Redux</strong>、<strong>Ant Design</strong>，后端使用<strong>Node.js</strong>、<strong>Express</strong>，数据库为<strong>MongoDB</strong>，部署于<strong>AWS EC2</strong>。</li><li><strong>核心贡献</strong>：<ul><li>独立完成用户认证模块（注册、登录、权限管理），确保系统安全性。</li><li>设计并实现响应式前端界面，优化用户体验，兼容多设备访问。</li><li>开发课程管理后台，支持课程CRUD操作，提高教师内容管理效率<strong>30%</strong>。</li><li>通过性能优化，将页面加载速度提升<strong>20%</strong>，用户并发访问支持量达到<strong>500人/秒</strong>。</li></ul></li><li><strong>项目价值</strong>：深入理解全栈开发流程，掌握前后端协作及系统部署能力，提升问题解决能力和代码质量。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部成员",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责学生会官方网站的日常维护与功能迭代，确保网站稳定运行，用户访问量提升<strong>15%</strong>。</li><li>参与开发学生会活动报名系统，优化报名流程，将活动报名效率提升<strong>20%</strong>。</li><li>协助组织<strong>“编程之夜”</strong>等技术分享活动，吸引超过<strong>100名</strong>学生参与，促进技术交流氛围。</li><li>通过团队协作，提升了项目管理和沟通协调能力，确保各项任务按时高质量完成。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "算法竞赛小组核心成员",
+        "endDate": "2024-03",
+        "startDate": "2022-03",
+        "description": "<ul><li>系统学习并实践<strong>数据结构</strong>和<strong>算法</strong>（如动态规划、图论、字符串算法等），提升解决复杂问题的能力。</li><li>每周参与至少<strong>3次</strong>线上编程训练和<strong>1次</strong>线下模拟竞赛，累计解决超过<strong>300道</strong>算法题目。</li><li>在<strong>ACM/ICPC区域赛</strong>中，作为团队核心成员，成功解决<strong>3道</strong>难题，团队获得<strong>二等奖</strong>。</li><li>通过高强度训练，极大地提升了编程速度、代码质量和逻辑思维能力。</li></ul>",
+        "organization": "清华大学ACM/ICPC集训队"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-06",
+        "name": "大学英语六级证书",
+        "issuer": "教育部考试中心",
+        "description": "CET-6，成绩580分"
+      },
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级证书",
+        "issuer": "教育部考试中心",
+        "description": "C语言程序设计"
+      }
+    ]
+  }
+}

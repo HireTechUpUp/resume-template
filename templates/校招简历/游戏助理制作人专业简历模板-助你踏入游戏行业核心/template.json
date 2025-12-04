@@ -1,0 +1,155 @@
+{
+  "id": "1167",
+  "title": "游戏助理制作人专业简历模板：助你踏入游戏行业核心",
+  "description": "此模板专为有志于成为游戏助理制作人的求职者量身定制。版面设计简洁专业，重点突出项目管理、团队协作和游戏开发流程理解能力。内容结构清晰，便于招聘经理快速捕捉核心亮点。适用于具备一定游戏项目经验或相关专业背景，渴望在游戏行业深耕发展的候选人。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-8-showcase-youxi-zhuli-zhizuo-ren-zhuanye-jianli-muban-preview.jpg",
+  "category": "游戏行业",
+  "features": [
+    "突出项目管理与协调能力",
+    "强化游戏开发流程理解展示",
+    "简洁专业的设计风格",
+    "适配游戏行业招聘偏好",
+    "易于定制和内容填充"
+  ],
+  "tags": [
+    "1-3年经验",
+    "游戏行业",
+    "项目经理",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "游戏助理制作人",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1167.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学业、科研和社会实践中表现突出的毕业生。"
+      },
+      {
+        "date": "2023-09",
+        "title": "学业优秀奖学金",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩优异，连续两年获得此项奖学金。"
+      },
+      {
+        "date": "2023-01",
+        "title": "校内游戏设计比赛“最佳创意奖”",
+        "issuer": "上海交通大学",
+        "description": "表彰独立游戏项目《迷失之境》在创新性和设计理念上的突出表现。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "项目管理",
+          "产品设计",
+          "数据分析",
+          "市场调研",
+          "风险控制"
+        ],
+        "category": "游戏制作与管理"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "Figma",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "游戏引擎与工具"
+      },
+      {
+        "items": [
+          "C#",
+          "Python",
+          "SQL",
+          "Git",
+          "数据结构"
+        ],
+        "category": "编程语言与技术"
+      },
+      {
+        "items": [
+          "跨部门沟通",
+          "团队协作",
+          "问题解决",
+          "创新思维",
+          "用户体验"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名充满激情的游戏助理制作人，我具备扎实的市场分析、项目协调和数据驱动优化能力。我曾成功协助推动多款游戏项目的开发与上线，管理关键产品里程碑，并通过精细化运营策略，显著提升用户活跃度和营收。我热衷于将创新理念转化为实际产品，致力于在快速变化的游戏行业中不断学习和突破，为团队带来卓越价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：游戏设计原理、人机交互、数据结构与算法、软件工程、人工智能</li><li>参与多项游戏相关课程项目，深入理解游戏开发全流程及技术栈</li><li>荣获<strong>校级优秀毕业生</strong>称号，并获得<strong>两次学业优秀奖学金</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：C++编程、Java编程、操作系统、数据库原理、计算机网络</li><li>积极参与ACM程序设计竞赛，提升算法与编程能力</li><li>担任班级学习委员，协助组织多场学习交流活动</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "助理制作人实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>新游项目《星辰纪元》</strong>的开发与上线前准备工作，协助制作人进行<strong>跨部门沟通与协调</strong>，确保项目按计划推进。</li><li>负责<strong>竞品分析</strong>与<strong>市场调研</strong>，撰写了<strong>5份</strong>详细分析报告，为产品定位和功能迭代提供了有价值的参考，部分建议被采纳并应用于产品优化。</li><li>协助制定<strong>用户反馈收集及分析机制</strong>，整理并分类超过<strong>1000条</strong>用户反馈，推动优化了<strong>3个</strong>核心玩法系统，显著提升了用户体验满意度。</li><li>参与游戏内<strong>数值平衡性调整</strong>和<strong>系统设计优化</strong>，通过数据分析与模拟，协助将核心付费转化率提升了<strong>约8%</strong>。</li><li>协助制作人进行<strong>项目管理</strong>与<strong>风险评估</strong>，定期更新项目进度，识别并预警潜在风险，确保项目关键里程碑顺利达成。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏《迷失之境》开发",
+        "endDate": "2023-01",
+        "startDate": "2022-08",
+        "description": "<ul><li>作为核心成员，主导<strong>独立游戏《迷失之境》</strong>从概念到原型的全过程开发，负责<strong>游戏设计、剧情编写、关卡设计</strong>与<strong>部分Unity引擎实现</strong>。</li><li>在<strong>3个月</strong>内完成游戏核心玩法DEMO，实现了独特的<strong>解谜与探索机制</strong>，并在校内游戏设计比赛中获得<strong>“最佳创意奖”</strong>。</li><li>利用<strong>Unity3D</strong>进行场景搭建、角色动画整合及UI设计，优化资源加载，确保游戏流畅运行，在测试中帧率稳定在<strong>60FPS以上</strong>。</li><li>组织并引导<strong>50+名</strong>内测玩家进行游戏测试，收集并分析反馈数据，迭代优化了<strong>3个</strong>核心系统，使得玩家留存率提高了<strong>15%</strong>。</li><li>独立撰写游戏设计文档（GDD）与项目计划书，清晰定义游戏核心目标、特色玩法和开发路线图。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "游戏开发社团 社长",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>成功组织并策划了<strong>10+场</strong>游戏开发讲座与工作坊，邀请行业专家分享经验，惠及<strong>300+名</strong>学生。</li><li>负责社团日常运营与团队管理，指导并孵化了<strong>5个</strong>学生独立游戏项目，其中<strong>2个项目</strong>在校级比赛中获奖。</li><li>搭建社团内部知识分享平台，促进成员间技术交流，提升社团整体开发水平。</li><li>成功争取到<strong>2万元</strong>校级社团活动经费，保障了社团活动的顺利开展。</li></ul>",
+        "organization": "上海交通大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-07",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "掌握项目管理核心知识体系与实践方法。"
+      },
+      {
+        "date": "2022-11",
+        "name": "Unity中级开发工程师认证",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity引擎开发方面的熟练技能。"
+      }
+    ]
+  }
+}

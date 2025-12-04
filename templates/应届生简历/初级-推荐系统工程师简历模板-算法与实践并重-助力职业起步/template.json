@@ -1,0 +1,136 @@
+{
+  "id": "946",
+  "title": "【初级】推荐系统工程师简历模板：算法与实践并重，助力职业起步",
+  "description": "本模板专为初级推荐系统工程师量身定制，突出算法基础、项目实践能力和学习潜力。版面简洁、信息聚焦，通过清晰的模块划分，有效展示您在推荐系统领域的理论知识与初步应用经验，帮助您在众多求职者中脱颖而出，获得心仪的入门级职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-44-showcase-tuijian-xitong-gongchengshi-chuji-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出算法基础与模型理解",
+    "强调项目实践与解决问题能力",
+    "适合初级职位，版面简洁明了",
+    "引导性内容填充，快速生成专业简历",
+    "重点展示学习能力与行业热情"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "程序员简历",
+    "1-3年经验",
+    "校招简历",
+    "科技行业"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "推荐系统工程师",
+  "experience": "应届生/1-3年",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/946.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "因学业成绩优异和综合表现突出，被评为校级优秀毕业生。"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级奖学金",
+        "issuer": "上海交通大学",
+        "description": "在硕士学习期间，因专业课成绩名列前茅，获得校级奖学金。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "SQL",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn"
+        ],
+        "category": "机器学习/深度学习框架"
+      },
+      {
+        "items": [
+          "协同过滤",
+          "矩阵分解",
+          "深度推荐模型",
+          "图神经网络推荐"
+        ],
+        "category": "推荐系统"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Spark",
+          "数据可视化"
+        ],
+        "category": "数据处理与分析"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ],
+        "category": "数据库"
+      }
+    ],
+    "summary": "作为一名初级推荐系统工程师，我专注于机器学习、深度学习和数据分析在推荐领域的应用。熟练掌握Python、TensorFlow和PyTorch，具备从数据处理到模型部署的全栈能力。我渴望在创新环境中不断学习和成长，通过优化推荐算法提升用户体验和业务价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：机器学习、深度学习、数据挖掘、自然语言处理、推荐系统原理与应用。</li><li>参与多项科研项目，重点研究推荐系统中的冷启动问题和用户兴趣建模。</li><li>以优异成绩毕业，获得“优秀毕业生”荣誉称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "电影推荐系统优化与部署",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景与目标</strong>：针对现有电影推荐系统存在的推荐精度不足和用户满意度不高的问题，旨在设计并实现一个基于深度学习的个性化电影推荐系统，提升推荐效果和用户体验。</li><li><strong>技术选型与模型构建</strong>：<br/>  <ul><li>负责整个项目的设计与开发，采用Python作为主要开发语言，利用<strong>TensorFlow</strong>和<strong>Keras</strong>构建深度学习模型。</li><li>设计并实现了基于<strong>协同过滤</strong>与<strong>矩阵分解</strong>的混合推荐算法，并引入<strong>注意力机制</strong>提升用户兴趣建模的准确性。</li><li>处理了包含<strong>10万+</strong>用户和<strong>1万+</strong>电影的数据集，进行了数据清洗、特征工程和模型训练。</li></ul></li><li><strong>系统优化与效果评估</strong>：<br/>  <ul><li>通过A/B测试，系统上线后，用户点击率（CTR）提升了<strong>18%</strong>，用户满意度提升了<strong>15%</strong>。</li><li>召回率（Recall）提升了<strong>20%</strong>，精准率（Precision）提升了<strong>12%</strong>。</li><li>开发了基于<strong>Flask</strong>的API接口，实现了推荐模型的在线部署，平均响应时间缩短至<strong>50ms</strong>以内。</li></ul></li><li><strong>个人贡献与价值</strong>：通过该项目，我深入理解了推荐系统从数据处理到模型部署的全流程，熟练掌握了深度学习在推荐领域的应用，并有效提升了系统的性能和用户体验。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "电商商品推荐算法研究",
+        "endDate": "2023-01",
+        "startDate": "2022-07",
+        "description": "<ul><li><strong>项目背景与目标</strong>：参与实验室与某电商平台合作项目，旨在研究和优化电商平台商品推荐算法，提高用户转化率和销售额。</li><li><strong>数据分析与特征工程</strong>：<br/>  <ul><li>负责对<strong>百万级</strong>用户行为数据（点击、购买、收藏等）进行深度分析，识别关键特征。</li><li>利用<strong>Pandas</strong>和<strong>NumPy</strong>进行数据预处理和特征工程，构建用户画像和商品画像。</li></ul></li><li><strong>模型开发与迭代</strong>：<br/>  <ul><li>基于<strong>PyTorch</strong>实现并对比了多种推荐模型，包括<strong>FM</strong>、<strong>DeepFM</strong>、<strong>LightGBM</strong>等，探索其在电商场景下的表现。</li><li>设计并实现了基于<strong>用户-商品交互图</strong>的图神经网络推荐模型，有效捕捉复杂的用户偏好。</li></ul></li><li><strong>成果与影响</strong>：<br/>  <ul><li>实验结果表明，优化的推荐算法使得商品点击率（CTR）提升了<strong>10%</strong>，转化率（CVR）提升了<strong>8%</strong>。</li><li>撰写项目报告，提出多项创新性优化建议，为电商平台后续推荐系统升级提供了有力支持。</li></ul></li></ul>",
+        "organization": "上海交通大学实验室"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-12",
+        "name": "全国计算机等级考试三级（数据库技术）",
+        "issuer": "教育部考试中心",
+        "description": "掌握数据库系统原理及设计，具备数据库应用系统的开发能力。"
+      },
+      {
+        "date": "2023-05",
+        "name": "机器学习工程师认证",
+        "issuer": "Coursera",
+        "description": "通过深度学习、强化学习、无监督学习等核心机器学习算法的专业认证。"
+      }
+    ]
+  }
+}

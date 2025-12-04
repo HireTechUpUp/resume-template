@@ -1,0 +1,138 @@
+{
+  "id": "1075",
+  "title": "游戏3D场景设计师精选简历模板：打造沉浸式视觉体验",
+  "description": "此模板专为游戏3D场景设计师量身定制，突出您的美术功底、建模技能及项目经验。设计风格专业且富有创意，能有效展示您在游戏场景构建、氛围营造和视觉优化方面的能力，助您在竞争激烈的游戏行业中脱颖而出。适用于有志于在游戏公司担任3D场景设计师的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-youxi-3d-changjing-shejishi-jingxuan-jianli-muban-preview.jpg",
+  "category": "设计师",
+  "features": [
+    "突出作品集和项目经验模块",
+    "强化3D软件技能展示区",
+    "视觉化能力图表，直观呈现专业技能",
+    "适配游戏行业审美，专业且具艺术感",
+    "易于个性化编辑，快速适配不同公司需求"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "游戏3D场景设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1075.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-06",
+        "title": "优秀毕业设计",
+        "issuer": "中国传媒大学",
+        "description": "凭借毕业设计《迷失之境》中的出色场景艺术表现，荣获校级优秀毕业设计称号。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "3ds Max",
+          "ZBrush",
+          "Maya",
+          "Blender"
+        ],
+        "category": "3D软件"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "Photoshop",
+          "PBR流程"
+        ],
+        "category": "纹理绘制与材质"
+      },
+      {
+        "items": [
+          "Unreal Engine (UE4/UE5)",
+          "Unity3D",
+          "LOD优化",
+          "光照烘焙"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "场景概念设计",
+          "色彩与构图",
+          "解剖学",
+          "光影艺术"
+        ],
+        "category": "美术基础"
+      },
+      {
+        "items": [
+          "Jira",
+          "Confluence",
+          "版本控制(Perforce/Git)",
+          "团队协作"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "资深游戏3D场景设计师，在游戏美术领域拥有<strong>5年</strong>以上经验，精通场景建模、贴图绘制、PBR材质制作与引擎集成。擅长运用<strong>3ds Max、ZBrush、Substance Painter</strong>等工具，主导或参与多款知名游戏场景设计，致力于通过精湛的艺术表现和技术实现，打造沉浸式游戏世界，提升玩家体验。具备优秀的团队协作能力和问题解决能力。",
+    "education": [
+      {
+        "major": "动画（游戏艺术方向）",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修游戏场景设计、角色建模、动画原理、游戏引擎应用等课程。</li><li>深入学习<strong>数字雕刻、次世代材质制作</strong>及<strong>PBR渲染流程</strong>。</li><li>参与多个校内游戏项目，包括独立游戏《迷失之境》的场景概念设计与模型制作。</li><li>荣获<strong>“优秀毕业设计”</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级3D场景设计师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>旗舰级MMORPG项目《幻世之光》</strong>的核心场景设计与制作，包括概念图还原、高精度模型构建、PBR材质绘制及引擎内场景搭建。</li><li>主导团队完成多个大型地图区域的迭代优化，使场景加载效率提升<strong>15%</strong>，视觉表现力提升<strong>20%</strong>。</li><li>与<strong>技术美术</strong>团队紧密协作，优化场景资源，确保在不同平台上的性能表现，将内存占用降低<strong>10%</strong>。</li><li>指导初级设计师，并建立一套<strong>场景资产复用标准流程</strong>，提升团队整体工作效率<strong>25%</strong>。</li><li>针对特定场景进行<strong>光照与氛围渲染</strong>，通过后期处理及粒子特效，大幅增强游戏沉浸感。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "3D场景设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>大型古风武侠MMO项目《九州风云录》</strong>的场景美术制作，负责多个副本及野外场景的建模、UV拆分、贴图绘制。</li><li>独立完成<strong>50+</strong>个场景道具和建筑资产的设计与制作，确保美术风格与项目整体调性一致。</li><li>与<strong>关卡设计师</strong>紧密配合，根据玩法需求调整场景布局和细节，优化玩家探索路径。</li><li>学习并应用<strong>PBR材质流程</strong>，提升场景真实感，获得内部评测<strong>85%</strong>以上的好评。</li><li>积极参与团队内部技术分享，协助团队引入<strong>Substance Designer</strong>自动化材质生成流程。</li></ul>",
+        "organization": "网易雷火工作室"
+      },
+      {
+        "type": "project",
+        "title": "个人次世代场景项目：废弃研究所",
+        "endDate": "2023-03",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立完成一个<strong>废弃研究所</strong>主题的次世代场景制作，涵盖概念设计、高低模制作、烘焙、PBR材质绘制及<strong>虚幻引擎5</strong>集成。</li><li>运用<strong>ZBrush</strong>进行高模雕刻，<strong>Substance Painter</strong>进行材质制作，实现细节丰富的破损和锈蚀效果。</li><li>精细化<strong>光照设置</strong>和<strong>后期处理</strong>，营造出阴森、压抑的氛围，场景最终渲染效果逼真，获得业内同行高度认可。</li><li>项目资产数量达到<strong>100+</strong>，并实现内存优化，确保在主流配置下稳定运行。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-08",
+        "name": "Adobe Certified Professional (ACP)",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Photoshop、Illustrator等Adobe创意工具。"
+      },
+      {
+        "date": "2020-12",
+        "name": "游戏引擎高级应用证书",
+        "issuer": "Unity官方认证",
+        "description": "验证在Unity引擎高级应用，包括渲染管线、优化和Shader编程方面的专业技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "1076",
+  "title": "游戏绑定师简历模板：助您锁定高薪职位，展现技术实力",
+  "description": "这份专业的游戏绑定师简历模板专为寻求在游戏行业发展的绑定师设计。模板结构清晰，重点突出您的技术能力、项目经验和对游戏角色骨骼绑定、动画系统优化的深入理解。适用于希望在游戏开发公司、动画工作室或VR/AR领域担任绑定师职位的求职者。助力您在众多候选人中脱颖而出，获得心仪的面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-31-showcase-youxi-bangdingshi-jianli-muban-preview.jpg",
+  "category": "行业定制",
+  "features": [
+    "突出技术专长：强化绑定、蒙皮、权重绘制等核心技能展示",
+    "项目经验优化：清晰呈现参与游戏项目的角色绑定与动画制作经历",
+    "工具技能列表：快速展示熟练掌握的Maya、3ds Max、ZBrush等软件",
+    "作品集链接便捷：预留作品集展示入口，直观呈现成果",
+    "适应游戏行业审美：设计风格专业且符合游戏公司招聘偏好"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "游戏绑定师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1076.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-06",
+        "title": "校级优秀毕业设计",
+        "issuer": "中国传媒大学",
+        "description": "凭借毕业设计动画短片《遗迹探险》中的出色绑定工作和团队贡献获得"
+      },
+      {
+        "date": "2023-12",
+        "title": "腾讯互娱年度技术创新奖",
+        "issuer": "腾讯互娱",
+        "description": "因主导开发绑定流程优化工具，显著提升项目效率而获得"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "3ds Max",
+          "ZBrush",
+          "Substance Painter"
+        ],
+        "category": "三维软件"
+      },
+      {
+        "items": [
+          "骨骼搭建",
+          "权重绘制",
+          "IK/FK",
+          "肌肉系统",
+          "面部绑定",
+          "布料解算"
+        ],
+        "category": "绑定技术"
+      },
+      {
+        "items": [
+          "Python",
+          "MEL"
+        ],
+        "category": "脚本语言"
+      },
+      {
+        "items": [
+          "Unreal Engine (UE4/UE5)",
+          "Unity"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "运动规律",
+          "解剖学",
+          "生物力学"
+        ],
+        "category": "动画原理"
+      }
+    ],
+    "summary": "资深游戏绑定师，精通Maya、3ds Max等主流三维软件，熟练掌握骨骼绑定、权重绘制、控制器设置及动画系统整合。具备扎实的解剖学和运动规律知识，擅长处理复杂角色绑定，实现高质量的动画效果。拥有丰富的项目经验，注重与动画师和程序团队的协作，致力于提升角色表现力和项目效率。",
+    "education": [
+      {
+        "major": "动画",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程包括三维动画原理、角色设计、动画运动规律、数字雕塑、高级绑定技术等，为游戏绑定打下坚实理论基础。</li><li>深入研究了人体解剖学和生物力学，为角色绑定提供了精准的结构理解。</li><li>参与多个校内动画项目，负责角色绑定和动画预设，积累了团队协作和项目实践经验。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级游戏绑定师",
+        "endDate": "2024-06",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责多款<strong>AAA级</strong>手游和端游项目的角色、生物、载具绑定工作，包括骨骼搭建、权重绘制、高级控制器创建及动画系统集成。</li><li>主导开发和优化绑定工具及流程，将绑定效率提升了<strong>25%</strong>，显著缩短了角色生产周期。</li><li>与动画师紧密协作，根据动画需求定制绑定方案，确保角色在各种复杂动作下的形变自然、流畅，减少动画师二次调整时间达<strong>20%</strong>。</li><li>独立解决项目中的技术难题，如高精度模型形变、布料解算绑定等，确保了<strong>30+</strong>个核心角色的高质量交付。</li><li>参与制定绑定规范和标准，为团队提供技术指导和培训，提升了团队整体绑定水平。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "游戏绑定师",
+        "endDate": "2022-02",
+        "startDate": "2020-08",
+        "description": "<ul><li>参与多款<strong>MMORPG</strong>和<strong>ARPG</strong>游戏的<strong>角色绑定</strong>工作，包括骨骼结构设计、蒙皮权重绘制和控制器搭建。</li><li>熟练运用<strong>Maya</strong>和<strong>3ds Max</strong>进行角色绑定，并根据项目需求进行<strong>Python脚本</strong>开发，优化重复性工作，提升效率约<strong>15%</strong>。</li><li>负责调试角色绑定中的形变问题，确保动画师能够高效制作高质量动画，累计修复<strong>50+</strong>个角色形变Bug。</li><li>协助动画团队处理角色动画中的技术问题，提供绑定层面的解决方案，支持<strong>3个</strong>大型DLC的角色内容更新。</li><li>积极学习新的绑定技术和行业趋势，将其应用于项目中，提升了个人技术能力和项目表现力。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "自研游戏项目《星辰守卫者》绑定模块",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立负责一款<strong>UE5</strong>引擎下的写实风格ARPG游戏demo中所有角色（<strong>5个</strong>主要角色，<strong>10个</strong>敌人）的绑定工作。</li><li>从零开始设计并搭建了完整的<strong>骨骼系统</strong>和<strong>控制器层级</strong>，实现了IK/FK混合控制、肌肉系统模拟、面部表情绑定等高级功能。</li><li>通过自定义Python工具，实现了批量权重镜像和修正功能，将绑定效率提升了<strong>30%</strong>。</li><li>与动画师紧密协作，确保绑定结构符合动画需求，并针对动画反馈进行快速迭代和优化，最终实现了流畅且富有表现力的角色动画。</li><li>成功解决了复杂服装和毛发解算与角色骨骼绑定的融合问题，确保了最终渲染效果的真实感。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "毕业设计：动画短片《遗迹探险》",
+        "endDate": "2020-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>担任动画短片的核心绑定师，负责片中所有角色（<strong>3个</strong>主角，<strong>5个</strong>配角）和道具的绑定工作。</li><li>运用Maya设计并实现了复杂的骨骼绑定，包括多肢体结构、高级形变控制器以及简单的布料绑定。</li><li>通过对角色骨骼和控制器进行优化，使动画师在制作复杂动作时效率提升了<strong>20%</strong>。</li><li>与动画组、模型组紧密协作，确保绑定与模型、动画流程无缝衔接，最终短片荣获校级优秀毕业设计奖。</li></ul>",
+        "organization": "中国传媒大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": "证明在Maya软件操作和高级功能应用方面的专业能力"
+      }
+    ]
+  }
+}

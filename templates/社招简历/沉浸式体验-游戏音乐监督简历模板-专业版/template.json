@@ -1,0 +1,138 @@
+{
+  "id": "1193",
+  "title": "沉浸式体验：游戏音乐监督简历模板（专业版）",
+  "description": "本模板专为游戏音乐监督、音效设计师等专业人士设计。版面布局专业，突出您的音乐创作、项目管理和团队协作能力。通过清晰的项目经验展示和作品链接，帮助您在竞争激烈的游戏行业中脱颖而出，获得心仪的职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-youxi-yinyue-jiandu-jianli-muban-preview.jpg",
+  "category": "艺术/设计类",
+  "features": [
+    "专业音乐作品展示区域，支持链接嵌入",
+    "清晰的项目经验模块，突出音乐监督职责",
+    "技能专长细分，涵盖音乐制作、音效设计、音频工程等",
+    "简洁大气的设计风格，符合创意行业审美",
+    "强调团队协作与沟通能力"
+  ],
+  "tags": [
+    "技术开发",
+    "设计师简历",
+    "3-5年经验",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏音乐监督",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1193.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工奖",
+        "issuer": "腾讯互娱",
+        "description": "表彰在《王者荣耀》项目音乐制作中的杰出贡献"
+      },
+      {
+        "date": "2017-12",
+        "title": "游戏行业最佳音乐奖",
+        "issuer": "中国游戏产业年会",
+        "description": "参与制作的《阴阳师》荣获年度最佳游戏音乐奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@up.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Pro Tools",
+          "Logic Pro X",
+          "Cubase",
+          "Ableton Live"
+        ],
+        "category": "音频制作软件"
+      },
+      {
+        "items": [
+          "Wwise",
+          "FMOD Studio",
+          "Unity Audio",
+          "Unreal Audio Engine"
+        ],
+        "category": "游戏音频中间件"
+      },
+      {
+        "items": [
+          "配器",
+          "混音",
+          "母带",
+          "作曲",
+          "编曲"
+        ],
+        "category": "音乐理论与制作"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨文化沟通"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "Python",
+          "C#",
+          "Lua"
+        ],
+        "category": "编程与脚本"
+      }
+    ],
+    "summary": "资深游戏音乐监督，拥有8年以上游戏音频制作与项目管理经验，精通从概念设计到最终落地的全流程音乐制作，擅长跨文化团队协作与资源整合。成功主导多款S级游戏音乐制作，有效提升用户沉浸感和游戏体验，实现音乐与游戏内容的完美融合。",
+    "education": [
+      {
+        "major": "音乐制作与录音艺术",
+        "degree": "硕士",
+        "school": "上海音乐学院",
+        "endDate": "2015-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修音乐制作、录音工程、声学原理、配器法、电影音乐创作等课程</li><li>深入研究游戏音频设计原理及交互式音乐实现技术</li><li>毕业设计《交互式游戏音乐系统设计与实践》获得优秀论文奖</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "音乐监督",
+        "endDate": "2024-06",
+        "startDate": "2018-03",
+        "description": "<ul><li>负责多款S级移动游戏及PC游戏的音乐监督工作，包括<strong>《王者荣耀》</strong>、<strong>《和平精英》</strong>等核心产品，管理外部作曲家、音效设计师及录音团队，确保音乐风格与游戏世界观高度契合。</li><li>主导并完成了<strong>《王者荣耀》</strong>新赛季主题曲的制作，该主题曲上线后在各大音乐平台播放量突破<strong>5000万</strong>，有效提升玩家社区活跃度及游戏话题性。</li><li>优化游戏内音乐动态切换系统，通过A/B测试使玩家在不同游戏情境下的音乐满意度提升<strong>15%</strong>，显著增强游戏沉浸感。</li><li>建立并维护全球优秀音乐资源库，与超过<strong>20家</strong>国际知名音乐工作室及作曲家保持长期合作，确保项目音乐质量始终处于行业领先水平。</li><li>管理<strong>5-8人</strong>的内部音频团队，提供专业指导和技术支持，提升团队整体制作效率<strong>20%</strong>。</li></ul>",
+        "organization": "腾讯互娱"
+      },
+      {
+        "type": "work",
+        "title": "高级音频设计师",
+        "endDate": "2018-02",
+        "startDate": "2015-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>、<strong>《梦幻西游》</strong>等旗舰游戏的音乐及音效设计，负责游戏内核心场景、角色主题曲及战斗音乐的创作与制作。</li><li>独立完成<strong>《阴阳师》</strong>资料片主题曲的编曲与混音工作，该资料片上线后，游戏用户留存率提升<strong>8%</strong>。</li><li>与策划、美术团队紧密协作，将音频设计融入游戏早期开发阶段，有效减少后期返工率<strong>10%</strong>。</li><li>负责音频素材库的建设与管理，规范音频资产命名与存储，提高团队协作效率。</li><li>研究并引入新的音频技术和工具，如Wwise、FMOD等，提升音频制作质量和效率。</li></ul>",
+        "organization": "网易游戏"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2016-03",
+        "name": "Pro Tools Expert认证",
+        "issuer": "Avid",
+        "description": "熟练掌握Pro Tools高级操作及混音技巧"
+      },
+      {
+        "date": "2017-08",
+        "name": "Wwise认证",
+        "issuer": "Audiokinetic",
+        "description": "精通Wwise在游戏音频中的集成与应用"
+      }
+    ]
+  }
+}

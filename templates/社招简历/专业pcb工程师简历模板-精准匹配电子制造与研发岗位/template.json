@@ -1,0 +1,145 @@
+{
+  "id": "3296",
+  "title": "专业PCB工程师简历模板：精准匹配电子制造与研发岗位",
+  "description": "本模板专为PCB工程师量身定制，突出电路设计、仿真、制版及故障排除能力。结构清晰，内容专业，旨在帮助求职者快速展示其在电子工程领域的深厚专业知识和项目经验，适用于电子制造、研发、通信等行业的PCB设计、硬件工程师等职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-15-showcase-pcb-gongchengshi-jianli-muban-dianzi-zhizao-yanfa-preview.jpg",
+  "category": "工程技术类",
+  "features": [
+    "突出专业技能与项目经验",
+    "强化电路设计与仿真能力展现",
+    "优化项目成果量化表达",
+    "适配电子制造与研发行业技术岗"
+  ],
+  "tags": [
+    "电子信息类",
+    "技术开发",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "PCB工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3296.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "华为技术有限公司",
+        "description": "表彰在<strong>5G基站</strong>核心板卡设计中做出的突出贡献，成功克服多项技术难题，保障项目按时高质量交付。"
+      },
+      {
+        "date": "2020-09",
+        "title": "技术创新奖",
+        "issuer": "中兴通讯股份有限公司",
+        "description": "奖励在通信设备<strong>PCB</strong>设计中引入新工艺和优化设计流程，显著提升产品性能和生产效率。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Altium Designer",
+          "Cadence Allegro",
+          "PADS",
+          "OrCAD"
+        ],
+        "category": "PCB设计工具"
+      },
+      {
+        "items": [
+          "ADS",
+          "HyperLynx",
+          "Sigrity",
+          "ANSYS SIwave"
+        ],
+        "category": "仿真与分析"
+      },
+      {
+        "items": [
+          "高速数字电路",
+          "射频电路",
+          "电源完整性",
+          "信号完整性",
+          "EMC/EMI",
+          "DFM/DFT",
+          "IPC标准"
+        ],
+        "category": "设计与标准"
+      },
+      {
+        "items": [
+          "Python (自动化脚本)",
+          "VBA"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "原理图设计",
+          "元器件选型",
+          "BOM管理",
+          "样机调试"
+        ],
+        "category": "硬件开发"
+      }
+    ],
+    "summary": "资深PCB工程师，具备<strong>5年</strong>以上PCB设计、开发与优化经验，精通高速数字电路、射频电路及电源电路的PCB布局布线。熟练运用<strong>Altium Designer</strong>、<strong>Cadence Allegro</strong>等主流设计工具，擅长解决复杂EMC/EMI问题，确保产品性能和可靠性。致力于通过精益设计，实现产品快速迭代与成本优化，助力企业技术创新与市场竞争力提升。",
+    "education": [
+      {
+        "major": "电子科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：电路原理、模拟电子技术、数字电子技术、电磁场与电磁波、信号与系统、微电子学、半导体物理等。</li><li>参与“高速信号完整性分析与优化”科研项目，通过仿真与实验验证，优化了<strong>DDR4</strong>接口的信号传输质量，降低了<strong>20%</strong>的误码率。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“研究生学业一等奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "电子信息工程",
+        "degree": "本科",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：电路分析、数字逻辑、通信原理、高频电子线路、嵌入式系统等。</li><li>完成毕业设计“基于<strong>STM32</strong>的智能家居控制系统”，负责硬件电路设计与<strong>PCB</strong>布局，实现了多传感器数据采集与无线通信功能。</li><li>连续<strong>三年</strong>获得<strong>“校级优秀学生”</strong>荣誉。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级PCB工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>5G基站</strong>核心板卡的<strong>PCB</strong>设计与优化，包括高速数字信号、射频电路及电源完整性设计，成功支持<strong>3个</strong>新产品系列的量产。</li><li>主导复杂多层板（<strong>16-24层</strong>）的叠层设计、阻抗控制和<strong>EMC/EMI</strong>优化，通过严格的仿真分析，将产品的<strong>EMC</strong>测试一次通过率提升至<strong>95%</strong>以上。</li><li>与硬件、结构、生产团队紧密协作，优化可制造性设计（<strong>DFM</strong>）和可测试性设计（<strong>DFT</strong>），将生产良率提升<strong>8%</strong>，并缩短制造周期<strong>15%</strong>。</li><li>引入先进的<strong>3D封装技术</strong>和<strong>盲埋孔</strong>工艺，成功解决高密度互联挑战，使板卡尺寸缩小<strong>10%</strong>，同时提升散热性能。</li><li>参与制定<strong>PCB</strong>设计规范和流程，并对初级工程师进行培训，提升团队整体设计水平。</li></ul>",
+        "organization": "华为技术有限公司"
+      },
+      {
+        "type": "work",
+        "title": "PCB设计工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责通信设备板卡的<strong>PCB</strong>设计，包括原理图审查、元器件选型、封装库建立以及<strong>PCB</strong>板级布局布线。</li><li>独立完成<strong>8层</strong>及以下板卡设计，确保信号完整性（<strong>SI</strong>）和电源完整性（<strong>PI</strong>），所设计产品一次投板成功率达到<strong>90%</strong>。</li><li>参与高速接口（如<strong>PCIe Gen3/4</strong>、<strong>DDR4</strong>）的信号仿真与优化，有效抑制反射和串扰，保障数据传输的稳定性。</li><li>协助解决研发和生产过程中遇到的<strong>PCB</strong>相关问题，提出改进方案，累计解决<strong>20+</strong>项技术难题。</li><li>熟悉<strong>IPC</strong>标准和相关行业规范，确保设计符合国际质量要求。</li></ul>",
+        "organization": "中兴通讯股份有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2020-03",
+        "name": "IPC CID (Certified Interconnect Designer) 认证",
+        "issuer": "IPC",
+        "description": "获得国际电子工业联接协会认证的设计师资格，证明具备扎实的<strong>PCB</strong>设计理论知识和实践能力。"
+      },
+      {
+        "date": "2022-06",
+        "name": "高级信号完整性分析工程师认证",
+        "issuer": "中国电子学会",
+        "description": "通过专业培训和考核，掌握高速电路信号完整性分析与优化技术。"
+      }
+    ]
+  }
+}

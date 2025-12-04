@@ -1,0 +1,160 @@
+{
+  "id": "3142",
+  "title": "从零到一：学习体验设计师高分简历模板，助你解锁教育科技新机遇",
+  "description": "本模板专为志在学习体验设计（Learning Experience Design）领域的求职者精心打造。针对这一新兴且冷门的岗位，模板结构清晰，突出学习科学、教育技术和用户体验设计等多学科交叉能力，通过项目案例展示您的设计思维和落地能力。无论您是跨界转型者、教育背景人士，还是UX/UI设计师寻求新发展，本模板都能助您脱颖而出，抓住教育科技行业的新机遇。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-xue-xi-ti-yan-she-ji-shi-gao-fen-jian-li-mo-ban-preview.jpg",
+  "category": "冷门岗位",
+  "features": [
+    "突出跨学科能力：融合教育学、心理学、设计学要素",
+    "项目案例导向：强调学习解决方案的设计与落地",
+    "适配新兴岗位：精准匹配学习体验设计师独特要求",
+    "专业视觉呈现：简洁大气，提升简历专业度",
+    "易于个性化定制：灵活调整内容，彰显个人特色"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "医疗行业",
+    "制造业",
+    "新媒体"
+  ],
+  "primaryTag": "制造业",
+  "position": "学习体验设计师",
+  "experience": "不限",
+  "industry": "教育科技",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3142.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "北京师范大学",
+        "description": "表彰在学业成绩、科研能力和社会实践等方面的突出表现。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "教育部",
+        "description": "授予学业成绩和综合表现优异的硕士研究生。"
+      },
+      {
+        "date": "2021-03",
+        "title": "全国教育技术创新大赛二等奖",
+        "issuer": "中国教育技术协会",
+        "description": "表彰在AI赋能个性化学习系统研发项目中的创新性和实践价值。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "教学系统设计 (ISD)",
+          "学习科学",
+          "教育心理学",
+          "ADDIE模型"
+        ],
+        "category": "学习设计与理论"
+      },
+      {
+        "items": [
+          "用户调研",
+          "竞品分析",
+          "原型设计",
+          "可用性测试"
+        ],
+        "category": "用户研究与体验"
+      },
+      {
+        "items": [
+          "A/B测试",
+          "数据可视化",
+          "SQL",
+          "Python (基础)"
+        ],
+        "category": "数据分析与优化"
+      },
+      {
+        "items": [
+          "Figma",
+          "Sketch",
+          "Axure RP",
+          "AI辅助设计工具"
+        ],
+        "category": "工具与技术"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "跨部门协作",
+          "需求管理",
+          "沟通协调"
+        ],
+        "category": "项目管理与协作"
+      }
+    ],
+    "summary": "作为一名资深学习体验设计师，我专注于将教育学理论与前沿技术相结合，通过系统化设计和迭代优化，打造引人入胜且高效的学习产品。我具备从需求分析到课程开发、效果评估的全链路经验，擅长运用数据驱动决策，以卓越的用户体验和显著的学习成效赋能个人和组织发展。",
+    "education": [
+      {
+        "major": "教育技术学",
+        "degree": "硕士",
+        "school": "北京师范大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>学习科学</strong>、<strong>教学系统设计</strong>、<strong>教育心理学</strong>、<strong>人机交互</strong>、<strong>多媒体技术</strong>。</li><li>荣获“<strong>优秀毕业生</strong>”称号，并获得“<strong>国家奖学金</strong>”一次。</li><li>参与多项<strong>国家级科研项目</strong>，发表学术论文<strong>2篇</strong>，其中一篇被<strong>EI收录</strong>。</li></ul>"
+      },
+      {
+        "major": "教育技术学",
+        "degree": "本科",
+        "school": "华中师范大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：<strong>教育传播学</strong>、<strong>信息技术与课程整合</strong>、<strong>远程教育原理</strong>。</li><li>连续<strong>三年</strong>获得“<strong>校级优秀学生干部</strong>”荣誉。</li><li>参与校级<strong>创新创业项目</strong>，设计并开发了一款<strong>面向中学生的学习辅助App</strong>原型。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "学习体验设计师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，负责<strong>教育产品线</strong>的<strong>学习体验设计与优化</strong>，面对用户增长瓶颈挑战，通过系统性设计提升用户留存和活跃度。</li><li>主导设计并落地了<strong>3个大型在线学习课程项目</strong>，涵盖编程、设计和数据分析领域，平均用户完成率提升<strong>25%</strong>，用户满意度评分达到<strong>4.8/5.0</strong>。</li><li>运用<strong>学习科学理论</strong>和<strong>人机交互原则</strong>，优化课程内容呈现形式、交互流程和学习路径，使学习效率平均提高<strong>15%</strong>。</li><li>引入<strong>A/B测试</strong>和<strong>数据分析</strong>方法，对学习模块进行持续迭代优化，通过数据驱动决策，成功将用户次日留存率提升<strong>10%</strong>。</li><li>与产品经理、研发、内容团队紧密协作，确保设计方案的有效实施和技术实现，撰写了<strong>超过100份</strong>详细的<strong>设计文档和原型</strong>。</li><li>探索并应用<strong>AI技术</strong>在个性化学习路径推荐和智能辅导中的应用，为<strong>5万+用户</strong>提供了定制化学习体验。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "AI赋能个性化学习系统研发",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对传统在线教育普遍存在的“一刀切”问题，旨在利用AI技术构建个性化学习路径推荐系统。</li><li><strong>个人角色：</strong>核心学习体验设计师，负责用户需求分析、学习路径算法设计与原型构建。</li><li><strong>项目价值：</strong>提升学习效率和用户满意度，为未来教育产品提供技术支撑。</li><li><strong>项目执行：</strong><ul><li>主导用户调研，收集<strong>200+</strong>份问卷和<strong>30+</strong>深度访谈，精准识别用户痛点和学习习惯。</li><li>结合<strong>学习风格理论</strong>和<strong>知识图谱技术</strong>，设计了多维度个性化学习路径推荐算法，并在原型系统中实现了动态调整。</li><li>参与后端数据模型构建，确保学习行为数据的有效采集和分析，为算法优化提供数据支撑。</li><li>与开发团队紧密协作，完成了系统前端交互界面的设计与优化，确保用户体验的流畅性。</li></ul></li><li><strong>项目成果：</strong><ul><li>系统原型测试结果显示，用户平均学习效率提升<strong>18%</strong>，学习满意度提升<strong>22%</strong>。</li><li>项目成果在“<strong>全国教育技术创新大赛</strong>”中荣获<strong>二等奖</strong>。</li><li>相关研究成果被发表于<strong>核心期刊</strong>，为后续研究奠定了基础。</li></ul></li></ul>",
+        "organization": "北京师范大学（校级重点项目）"
+      },
+      {
+        "type": "internship",
+        "title": "教学设计师实习生",
+        "endDate": "2019-10",
+        "startDate": "2019-07",
+        "description": "<ul><li>协助资深教学设计师进行<strong>K12阶段在线课程</strong>的<strong>教学内容开发与优化</strong>。</li><li>参与了<strong>5门核心学科课程</strong>的课件制作和教案撰写，确保内容符合教学大纲和学习目标。</li><li>负责收集用户反馈和学习数据，整理分析后提交报告，为课程迭代提供依据，帮助课程提升用户活跃度<strong>5%</strong>。</li><li>熟悉了<strong>在线教育产品开发流程</strong>，掌握了<strong>ADDIE模型</strong>在实际项目中的应用。</li></ul>",
+        "organization": "好未来教育集团"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": "证明具备专业的项目管理知识和技能。"
+      },
+      {
+        "date": "2022-08",
+        "name": "用户体验设计师（UXD）认证",
+        "issuer": "国际可用性与用户体验专业协会 (UXPA)",
+        "description": "证明在用户体验设计领域的专业能力。"
+      }
+    ]
+  }
+}

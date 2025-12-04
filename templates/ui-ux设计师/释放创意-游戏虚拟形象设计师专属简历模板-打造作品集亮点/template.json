@@ -1,0 +1,144 @@
+{
+  "id": "1356",
+  "title": "释放创意：游戏虚拟形象设计师专属简历模板，打造作品集亮点！",
+  "description": "本模板专为游戏虚拟形象设计师量身定制，简洁大气的设计风格突出您的艺术品味和专业技能。通过清晰的作品集展示区域和项目经验模块，帮助您有效呈现从概念设计到最终实现的全流程能力。无论是初入行业的新秀还是经验丰富的资深设计师，都能通过此模板，在众多应聘者中脱颖而出，直击HR与面试官的眼球。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-10-showcase-youxi-xunihua-xiangshejishi-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "艺术感与专业性并存的设计风格",
+    "突出作品集的视觉展示区域",
+    "量身定制的项目经验描述模块",
+    "清晰展现创意理念与技术实现能力",
+    "适应不同经验层级的灵活布局"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "游戏行业"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "游戏虚拟形象设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1356.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀设计奖",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《王者荣耀》新英雄设计中，对角色艺术表现和技术实现方面做出的突出贡献。"
+      },
+      {
+        "date": "2019-06",
+        "title": "中国传媒大学优秀毕业设计奖",
+        "issuer": "中国传媒大学",
+        "description": "毕业设计项目《古风奇谭》在角色与场景设计方面的创新性和艺术性获得认可。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Maya",
+          "ZBrush",
+          "Blender",
+          "3ds Max"
+        ],
+        "category": "三维建模与雕刻"
+      },
+      {
+        "items": [
+          "Substance Painter",
+          "Substance Designer",
+          "Marmoset Toolbag",
+          "PBR流程"
+        ],
+        "category": "纹理与材质"
+      },
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine 4/5",
+          "实时渲染",
+          "Shader编写"
+        ],
+        "category": "游戏引擎与渲染"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Procreate",
+          "角色设计",
+          "视觉传达"
+        ],
+        "category": "概念设计与绘画"
+      },
+      {
+        "items": [
+          "骨骼绑定",
+          "权重绘制",
+          "动画原理",
+          "面部表情系统"
+        ],
+        "category": "动画与绑定"
+      }
+    ],
+    "summary": "资深游戏虚拟形象设计师，在角色概念设计、3D建模与材质渲染、动画绑定及引擎整合方面拥有<strong>5年</strong>以上经验。精通<strong>主流三维设计软件</strong>，擅长将艺术创意与技术实现完美结合，为游戏产品打造独特且富有生命力的虚拟形象。曾主导或参与多款<strong>千万级用户</strong>游戏的角色设计，有效提升游戏<strong>视觉表现</strong>和<strong>用户沉浸感</strong>。",
+    "education": [
+      {
+        "major": "动画（游戏艺术方向）",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：<strong>游戏角色设计</strong>、<strong>3D建模</strong>、<strong>游戏引擎应用</strong>、<strong>动画原理</strong>、<strong>数字雕刻</strong>、<strong>视觉传达设计</strong>。</li><li>毕业设计项目：《古风奇谭》角色与场景设计，获得<strong>优秀毕业设计奖</strong>。</li><li>积极参与校内游戏开发社团，负责多个独立游戏项目的角色概念与模型制作。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级虚拟形象设计师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导<strong>《王者荣耀》</strong>新英雄及皮肤的虚拟形象设计与制作，从概念草图到高精度模型、材质、骨骼绑定及动画优化，确保角色在游戏内外的<strong>视觉一致性</strong>和<strong>表现力</strong>。</li><li>负责<strong>《和平精英》</strong>虚拟形象迭代与优化，通过<strong>PBR材质</strong>和<strong>次世代渲染技术</strong>提升角色质感，使DAU增长<strong>5%</strong>，玩家满意度提升<strong>8%</strong>。</li><li>与策划、原画、程序团队紧密协作，将设计理念转化为可执行的<strong>三维资产</strong>，并优化<strong>渲染管线</strong>，将角色加载时间缩短<strong>10%</strong>。</li><li>引入<strong>程序化建模工具</strong>和<strong>AI辅助设计流程</strong>，将角色原型设计周期缩短<strong>15%</strong>，提升工作效率。</li><li>参与制定虚拟形象设计规范和资产管理流程，确保团队设计产出的<strong>高品质</strong>和<strong>一致性</strong>。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "游戏角色设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>《阴阳师》</strong>系列新式神和皮肤的角色设计，完成从概念设计到<strong>高模、低模、UV、贴图绘制</strong>的全流程制作，累计上线<strong>20+</strong>个新角色。</li><li>负责角色表情系统与动作捕捉数据处理，优化角色面部动画，提升<strong>角色情感表达</strong>。</li><li>与引擎工程师合作，解决角色在<strong>Unity引擎</strong>中的渲染兼容性问题，确保跨平台表现一致。</li><li>通过用户反馈和数据分析，对现有角色模型进行优化，提升<strong>游戏性能</strong>的同时保持<strong>视觉质量</strong>，获得玩家<strong>90%</strong>以上好评。</li><li>独立完成多个<strong>宣传片</strong>中的角色高精度渲染，为市场推广提供高品质素材。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "独立游戏项目：古风奇谭（个人毕业设计）",
+        "endDate": "2019-05",
+        "startDate": "2018-09",
+        "description": "<ul><li>项目背景：一款以中国传统神话为背景的<strong>ARPG游戏</strong>，旨在探索传统文化与现代游戏艺术的结合。</li><li>个人角色：<strong>主设计师</strong>，负责所有核心角色及部分场景的虚拟形象设计与制作。</li><li>项目执行：<br>  - 概念设计：绘制<strong>20+</strong>个角色概念草图，确定美术风格。<br>  - 建模与雕刻：使用<strong>ZBrush</strong>完成高精度模型雕刻，<strong>Maya</strong>进行拓扑与低模制作。<br>  - 材质与渲染：运用<strong>Substance Painter</strong>制作PBR材质，在<strong>Unreal Engine 4</strong>中进行实时渲染。<br>  - 动画绑定：为核心角色进行骨骼绑定与权重绘制，支持基础动作系统。</li><li>项目成果：<br>  - 成功完成<strong>5个</strong>核心角色及<strong>3个</strong>BOSS角色的完整设计与制作，获得导师高度评价。<br>  - 毕业设计获得<strong>学院优秀作品奖</strong>，并在校内展览中引起广泛关注。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-03",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": "证明熟练掌握Autodesk Maya的核心功能和高级应用。"
+      },
+      {
+        "date": "2018-07",
+        "name": "Adobe Photoshop 专家认证",
+        "issuer": "Adobe",
+        "description": "证明在图像处理和概念设计方面的专业能力。"
+      }
+    ]
+  }
+}

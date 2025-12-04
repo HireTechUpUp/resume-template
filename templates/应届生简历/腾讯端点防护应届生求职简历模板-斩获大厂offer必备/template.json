@@ -1,0 +1,164 @@
+{
+  "id": "2968",
+  "title": "腾讯端点防护应届生求职简历模板：斩获大厂Offer必备",
+  "description": "本模板专为腾讯端点防护岗位的应届毕业生精心设计，聚焦技术能力与项目经验的展现。结构清晰，内容突出，旨在帮助应届生快速构建一份专业且具有竞争力的简历，助力你成功斩获腾讯等一线大厂的Offer。模板强调实习经历、校园项目和技术栈的深度呈现，完美适配求职腾讯安全类岗位的应届生需求。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-40-showcase-tengxun-duandian-fanghu-yingjiesheng-jianli-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对腾讯岗位量身定制，突出安全技术关键词",
+    "应届生项目经验模块优化，强化实践能力展示",
+    "排版简洁大气，符合大厂审美标准",
+    "强调技术栈与专业技能的清晰罗列",
+    "提供简历撰写指导，助力内容优化"
+  ],
+  "tags": [
+    "应届生简历",
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "腾讯端点防护",
+  "experience": "应届生",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2968.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2024-06",
+        "title": "校级优秀毕业生",
+        "issuer": "华中科技大学"
+      },
+      {
+        "date": "2023-06",
+        "title": "国家级创新创业训练计划项目 优秀结题",
+        "issuer": "教育部"
+      },
+      {
+        "date": "2021-09 - 2023-09",
+        "title": "校级奖学金（连续三年）",
+        "issuer": "华中科技大学"
+      },
+      {
+        "date": "2022-11",
+        "title": "“蓝帽杯”全国大学生网络安全技能大赛 三等奖",
+        "issuer": "中国网络空间安全协会"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "深圳市"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "C++",
+          "Java",
+          "Shell Script"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Windows/Linux安全",
+          "Web安全",
+          "漏洞分析与利用",
+          "恶意代码分析",
+          "渗透测试"
+        ],
+        "category": "网络安全"
+      },
+      {
+        "items": [
+          "Wireshark",
+          "Burp Suite",
+          "Metasploit",
+          "IDA Pro",
+          "Ghidra",
+          "Nmap"
+        ],
+        "category": "安全工具"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows Server",
+          "TCP/IP协议",
+          "网络架构",
+          "防火墙"
+        ],
+        "category": "操作系统与网络"
+      },
+      {
+        "items": [
+          "Pandas",
+          "Numpy",
+          "Scikit-learn",
+          "数据可视化"
+        ],
+        "category": "数据分析与机器学习"
+      }
+    ],
+    "summary": "作为一名对腾讯端点防护技术充满热情的应届毕业生，我具备扎实的计算机科学基础和网络安全知识。在校期间，我积极参与多个网络安全项目，熟练掌握Python、C++等编程语言与主流安全工具。我渴望加入腾讯端点防护团队，贡献我的技术能力与创新思维，为构建安全的网络环境贡献力量。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程包括：<strong>数据结构与算法</strong>、<strong>计算机网络</strong>、<strong>操作系统</strong>、<strong>网络安全基础</strong>、<strong>密码学</strong>、<strong>信息安全体系结构</strong>等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA排名位于专业前<strong>10%</strong>。</li><li>积极参与学术研究与项目实践，发表<strong>1</strong>篇安全领域学术论文于国内核心期刊。</li><li>荣获“<strong>优秀毕业生</strong>”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "网络安全实习生",
+        "endDate": "2023-12",
+        "startDate": "2023-07",
+        "description": "<ul><li>参与<strong>核心安全产品</strong>的研发与测试工作，协助团队进行漏洞分析与验证，累计发现并协助修复<strong>10余个高危漏洞</strong>。</li><li>负责自动化脚本开发，使用<strong>Python</strong>编写工具实现安全扫描效率提升<strong>20%</strong>，有效减少人工检测时间。</li><li>协助进行安全事件响应与分析，参与<strong>3次</strong>大型网络攻击应急处置，提供初步分析报告与解决方案。</li><li>熟悉<strong>SIEM</strong>系统与<strong>EDR</strong>产品原理，协助优化告警规则，将误报率降低<strong>15%</strong>。</li></ul>",
+        "organization": "奇安信科技集团股份有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的恶意代码检测系统",
+        "endDate": "2023-06",
+        "startDate": "2022-09",
+        "description": "<ul><li>项目负责人，主导设计并开发了一套基于<strong>机器学习</strong>（SVM、决策树）的恶意代码检测系统，旨在提高对未知威胁的识别能力。</li><li>负责数据预处理、特征工程和模型训练，收集并分析了超过<strong>5000个</strong>恶意样本和<strong>10000个</strong>良性样本。</li><li>通过交叉验证和调优，系统检测准确率达到<strong>95%</strong>，误报率控制在<strong>2%</strong>以内。</li><li>撰写项目报告并成功申请<strong>国家级创新创业训练计划项目</strong>，获得<strong>优秀结题</strong>。</li></ul>",
+        "organization": "校级科研项目"
+      },
+      {
+        "type": "project",
+        "title": "Web漏洞扫描与利用工具开发",
+        "endDate": "2022-07",
+        "startDate": "2022-03",
+        "description": "<ul><li>独立开发一款<strong>Web漏洞扫描工具</strong>，支持SQL注入、XSS、文件上传等常见漏洞的检测。</li><li>利用<strong>Python Requests</strong>库和<strong>BeautifulSoup</strong>进行Web页面解析和交互，实现了自动化爬取与Payload注入。</li><li>在测试环境中成功发现并验证了<strong>5种</strong>以上常见Web漏洞，提升了个人在渗透测试领域的实战能力。</li><li>通过该项目加深了对<strong>OWASP Top 10</strong>漏洞的理解与防御机制的学习。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "网络安全协会骨干成员",
+        "endDate": "2023-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>积极参与并组织校内网络安全技术交流会<strong>10余场</strong>，提升了同学们的安全意识和技术水平。</li><li>负责协会技术分享，讲解<strong>CTF解题技巧</strong>和<strong>常见漏洞原理</strong>，累计培训<strong>100余名</strong>对网络安全感兴趣的同学。</li><li>协助指导新生进行网络安全入门实践，帮助他们快速掌握基础安全技能。</li></ul>",
+        "organization": "华中科技大学"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-03",
+        "name": "CISP-PTE（注册信息安全专业人员-渗透测试工程师）",
+        "issuer": "中国信息安全测评中心"
+      },
+      {
+        "date": "2022-06",
+        "name": "英语六级",
+        "issuer": "教育部考试中心"
+      }
+    ]
+  }
+}

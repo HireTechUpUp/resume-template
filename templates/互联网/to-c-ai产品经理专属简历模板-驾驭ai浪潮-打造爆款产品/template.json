@@ -1,0 +1,133 @@
+{
+  "id": "1511",
+  "title": "To C AI产品经理专属简历模板：驾驭AI浪潮，打造爆款产品",
+  "description": "本模板专为To C AI产品经理量身定制，突出你在人工智能产品规划、用户体验设计和市场推广方面的核心竞争力。通过结构化展示你的AI项目经验、数据驱动决策能力和跨职能协作成果，帮助你快速获得顶尖科技公司的青睐。模板设计简洁现代，信息层级清晰，确保招聘经理一眼捕捉到你的亮点。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-35-showcase-to-c-ai-chanpin-jingli-zhuan-shu-jian-li-muban-preview.jpg",
+  "category": "AI产品经理",
+  "features": [
+    "AI项目经验模块：突出机器学习、自然语言处理等AI技术应用成果",
+    "用户增长与数据分析：强调数据驱动的产品迭代和增长策略",
+    "商业敏感度展示：体现对市场趋势和用户需求的深刻洞察",
+    "To C产品案例聚焦：重点展示用户侧产品的成功经验",
+    "跨职能协作能力：体现与研发、设计、运营团队的有效沟通与合作"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "互联网",
+    "产品经理简历",
+    "1-3年经验"
+  ],
+  "primaryTag": "互联网",
+  "position": "AI产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1511.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在AI产品创新和用户增长方面的突出贡献。"
+      },
+      {
+        "date": "2019-12",
+        "title": "产品创新奖",
+        "issuer": "腾讯",
+        "description": "因在智能助手项目中引入多模态交互功能而获奖。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "To C产品设计",
+          "AI产品规划",
+          "用户需求分析",
+          "竞品分析",
+          "数据驱动决策"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "大语言模型（LLM）",
+          "推荐算法",
+          "自然语言处理（NLP）",
+          "语音识别（ASR）",
+          "图像识别"
+        ],
+        "category": "AI技术应用"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "JIRA",
+          "Confluence",
+          "跨团队协作",
+          "产品生命周期管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python (Pandas)",
+          "Google Analytics",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      }
+    ],
+    "summary": "资深AI产品经理，专注于To C领域，具备5年以上从0到1构建和优化AI产品的经验。擅长用户需求挖掘、AI技术应用转化、数据驱动决策及跨团队协作。主导过多款亿级用户产品的智能化升级，通过A/B测试验证，实现用户活跃度提升和商业价值增长。致力于将前沿AI技术转化为用户价值，赋能产品创新和业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-07",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、自然语言处理等课程，奠定坚实技术基础。</li><li>参与多项国家级科研项目，在核心期刊发表<strong>2篇</strong>相关论文。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“国家奖学金”</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级AI产品经理",
+        "endDate": "2024-05",
+        "startDate": "2020-08",
+        "description": "<ul><li>深度参与字节跳动亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，主导并落地<strong>3款</strong>基于<strong>推荐算法</strong>和<strong>内容生成AI</strong>的功能模块。</li><li>负责从需求分析到产品上线全生命周期管理，通过<strong>A/B测试</strong>和数据驱动迭代，使核心功能的用户点击率平均提升<strong>15%</strong>，日活跃用户增长<strong>5%</strong>，有效提升用户留存。</li><li>与算法、研发团队紧密协作，将前沿的<strong>大语言模型（LLM）</strong>技术应用于内容创作辅助，提升用户创作效率<strong>20%</strong>，UGC内容量增长<strong>10%</strong>。</li><li>独立负责AI产品线的商业化探索，设计并上线<strong>个性化广告推荐系统</strong>，为公司带来额外<strong>千万级</strong>营收。</li><li>沉淀并推广<strong>AI产品设计方法论</strong>，成功孵化<strong>2个</strong>内部创新项目，并指导初级产品经理成长。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "AI产品经理",
+        "endDate": "2020-07",
+        "startDate": "2018-07",
+        "description": "<ul><li>作为核心成员参与腾讯某社交产品的<strong>智能助手</strong>功能设计与迭代，负责<strong>语音识别（ASR）</strong>和<strong>自然语言理解（NLU）</strong>模块的需求梳理与产品定义，服务用户超<strong>8000万</strong>。</li><li>通过用户调研和数据分析，识别用户痛点和需求，优化智能助手交互流程，将用户满意度从<strong>75%</strong>提升至<strong>88%</strong>。</li><li>协调跨职能团队，包括算法工程师、UI/UX设计师、后端开发，确保产品按时高质量交付，迭代周期缩短<strong>15%</strong>。</li><li>参与设计并实现<strong>多模态交互</strong>功能，通过引入图像识别技术，拓宽智能助手应用场景，日均调用量增长<strong>30%</strong>。</li><li>撰写详细的产品需求文档（PRD）和用户故事，进行原型设计和用户测试，确保产品符合用户预期。</li></ul>",
+        "organization": "腾讯"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "产品经理国际资格认证（NPDP）",
+        "issuer": "产品开发与管理协会（PDMA）",
+        "description": "掌握产品管理知识体系，提升产品全生命周期管理能力。"
+      },
+      {
+        "date": "2017-08",
+        "name": "机器学习工程师认证",
+        "issuer": "Google",
+        "description": "深入理解机器学习原理、算法与应用，具备模型部署能力。"
+      }
+    ]
+  }
+}

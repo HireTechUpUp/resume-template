@@ -1,0 +1,165 @@
+{
+  "id": "3021",
+  "title": "【稀缺岗位】道德黑客简历模板：网络安全精英的攻防艺术",
+  "description": "专为道德黑客（Ethical Hacker）和渗透测试专家设计的专业简历模板。本模板突出展示网络安全领域的专业技能、项目经验和安全认证，助您在竞争激烈的网络安全行业中脱颖而出。结构清晰，内容聚焦，完美呈现您的攻防能力和对信息安全的深刻理解，是您获取理想岗位的得力助手。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-daode-heike-jianli-muban-wangluo-anquan-jingying-preview.jpg",
+  "category": "信息安全",
+  "features": [
+    "突出安全认证与专业技能",
+    "强化项目经验与渗透测试成果展示",
+    "专为稀缺网络安全岗位优化",
+    "简洁专业，彰显技术实力"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "制造业",
+    "转行简历",
+    "新媒体"
+  ],
+  "primaryTag": "转行简历",
+  "position": "道德黑客",
+  "experience": "不限",
+  "industry": "信息安全 / 互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/3021.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间学业成绩优异、综合素质突出、社会实践积极的毕业生。"
+      },
+      {
+        "date": "2017-09",
+        "title": "学习优秀奖学金",
+        "issuer": "北京邮电大学",
+        "description": "连续三年获得，表彰学业成绩排名专业前<strong>5%</strong>的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Metasploit",
+          "Burp Suite",
+          "Nmap",
+          "Wireshark",
+          "SQLMap",
+          "DirBuster"
+        ],
+        "category": "渗透测试工具"
+      },
+      {
+        "items": [
+          "Python",
+          "Go",
+          "Java",
+          "Shell Scripting"
+        ],
+        "category": "编程语言与脚本"
+      },
+      {
+        "items": [
+          "Web安全",
+          "漏洞挖掘",
+          "逆向工程",
+          "二进制安全",
+          "应急响应",
+          "红蓝对抗"
+        ],
+        "category": "安全攻防技术"
+      },
+      {
+        "items": [
+          "Linux",
+          "Windows",
+          "TCP/IP",
+          "网络协议分析",
+          "安全架构"
+        ],
+        "category": "操作系统与网络"
+      },
+      {
+        "items": [
+          "威胁建模",
+          "安全审计",
+          "风险评估",
+          "安全合规"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深<strong>道德黑客</strong>，具备<strong>5年</strong>以上网络安全攻防实战经验，精通渗透测试、漏洞挖掘与安全审计，擅长利用高级技术发现并修复系统安全缺陷。曾主导多个大型企业安全项目，有效提升系统安全防护能力，降低<strong>XX%</strong>潜在风险。致力于通过主动防御策略，构建坚不可摧的网络安全防线。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：网络空间安全、密码学、操作系统安全、逆向工程、Web安全、二进制安全</li><li>参与“国家网络安全重点研发计划”子项目，负责<strong>区块链安全</strong>方向研究，发表核心期刊论文<strong>1篇</strong></li><li>荣获<strong>“校级优秀毕业生”</strong>称号</li></ul>"
+      },
+      {
+        "major": "信息安全",
+        "degree": "学士",
+        "school": "北京邮电大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：信息安全导论、网络攻防技术、数据结构与算法、计算机网络</li><li>连续<strong>三年</strong>获得<strong>“学习优秀奖学金”</strong></li><li>担任<strong>信息安全协会</strong>核心成员，组织<strong>XX场</strong>网络安全技术分享会</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级安全工程师 (道德黑客)",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责公司核心业务系统（如<strong>TikTok、抖音</strong>）的<strong>渗透测试</strong>与安全评估，识别并报告了<strong>超过50个高危漏洞</strong>，其中包含<strong>3个0day漏洞</strong>，有效避免了潜在的经济损失<strong>超过XX万元</strong>。</li><li>主导构建并优化企业级<strong>漏洞扫描平台</strong>，提升扫描效率<strong>40%</strong>，将漏洞发现周期从<strong>3天缩短至1天</strong>。</li><li>设计并实施<strong>红蓝对抗演练</strong>，模拟真实攻击场景，发现并协助修复了<strong>100+</strong>安全配置缺陷，将内部系统安全基线提升<strong>2个等级</strong>。</li><li>针对<strong>Web应用、移动App、API接口</strong>进行深度安全审计，提出并落地<strong>20+项</strong>安全加固建议，使相关业务系统的安全防护能力提升<strong>30%</strong>。</li><li>参与应急响应团队，处理<strong>5起</strong>重大安全事件，将事件平均响应时间缩短<strong>15%</strong>，将平均恢复时间缩短<strong>20%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "internship",
+        "title": "安全研究员 (实习)",
+        "endDate": "2020-10",
+        "startDate": "2020-04",
+        "description": "<ul><li>协助团队进行<strong>Web应用漏洞挖掘</strong>，发现并提交了<strong>10余个中危漏洞</strong>，获得公司内部“安全之星”称号。</li><li>参与<strong>威胁情报分析</strong>，对新型攻击手法进行跟踪研究，撰写分析报告<strong>5篇</strong>，为产品安全策略提供数据支撑。</li><li>学习并应用<strong>Metasploit、Burp Suite</strong>等主流渗透测试工具，辅助完成渗透测试任务。</li></ul>",
+        "organization": "奇安信科技集团股份有限公司"
+      },
+      {
+        "type": "project",
+        "title": "自动化漏洞扫描与管理系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li>独立设计并开发了一套基于<strong>Python</strong>的自动化漏洞扫描与管理系统，集成<strong>Nmap、SQLMap、XSSer</strong>等工具，实现对Web应用的自动化安全评估。</li><li>系统具备漏洞优先级排序、报告生成、邮件通知功能，支持<strong>多用户</strong>管理，提升了漏洞处理效率<strong>25%</strong>。</li><li>通过该系统，成功发现并修复了个人博客和<strong>3个开源项目</strong>中的潜在安全风险。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "基于机器学习的恶意代码检测系统",
+        "endDate": "2020-01",
+        "startDate": "2019-09",
+        "description": "<ul><li>作为核心成员，利用<strong>Python</strong>和<strong>TensorFlow</strong>开发了基于<strong>机器学习</strong>的恶意代码检测系统。</li><li>通过提取文件特征并训练<strong>SVM、随机森林</strong>等模型，实现了对未知恶意代码的有效识别，准确率达到<strong>92%</strong>。</li><li>在课程项目中获得<strong>“优秀设计”</strong>评价，并被推荐至学院展示。</li></ul>",
+        "organization": "课程设计"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "OSCP (Offensive Security Certified Professional)",
+        "issuer": "Offensive Security",
+        "description": "全球公认的实践型渗透测试认证，证明具备实际渗透测试能力。"
+      },
+      {
+        "date": "2021-12",
+        "name": "CISP (注册信息安全专业人员)",
+        "issuer": "中国信息安全测评中心",
+        "description": "国家级信息安全专业资质认证。"
+      }
+    ]
+  }
+}

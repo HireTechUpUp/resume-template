@@ -1,0 +1,91 @@
+{
+  "id": "432",
+  "title": "专业化妆师简历模板：打造闪耀职场形象，突出艺术与技能",
+  "description": "此专业化妆师简历模板专为寻求在时尚、影视、舞台或个人定制服务领域发展的化妆师设计。模板注重突出化妆师的艺术审美、专业技能、项目经验和作品集链接，帮助您在众多求职者中脱颖而出。结构清晰，内容模块化，方便展示您的多样化化妆风格和客户服务能力。适用于有一定经验的化妆师，也适合新锐化妆师通过作品集展现潜力。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-17-showcase-zhuanye-huazhuangshi-jianli-muban-yishu-jineng-preview.jpg",
+  "category": "艺术设计类",
+  "features": [
+    "突出作品集链接与视觉展示区域",
+    "专业技能与擅长风格模块化展示",
+    "客户服务与项目经验重点呈现",
+    "简洁设计，彰显艺术品味",
+    "易于定制，快速更新个人信息"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "广告传媒",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "化妆师",
+  "experience": "不限",
+  "industry": "时尚/艺术/娱乐",
+  "sourceUrl": "https://upcv.tech/jianlimoban/432.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工",
+        "issuer": "某互联网公司",
+        "description": "因工作表现出色获得年度优秀员工称号"
+      }
+    ],
+    "basics": {
+      "name": "UP简历",
+      "email": "example@mail.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "具有3年软件开发经验的工程师，熟练掌握前端和后端技术栈，有丰富的项目开发经验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "主修计算机科学与技术专业，掌握扎实的计算机基础知识和编程技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "前端工程师",
+        "endDate": "至今",
+        "startDate": "2022-07",
+        "description": "负责公司核心产品的前端开发，使用React技术栈完成多个重要功能模块。",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "CCNA网络工程师认证",
+        "issuer": "Cisco",
+        "description": "通过思科网络工程师认证考试"
+      }
+    ]
+  }
+}

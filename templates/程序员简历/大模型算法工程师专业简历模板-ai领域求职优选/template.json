@@ -1,0 +1,138 @@
+{
+  "id": "2316",
+  "title": "大模型算法工程师专业简历模板：AI领域求职优选",
+  "description": "本模板专为大模型算法工程师量身定制，突出AI、机器学习和深度学习项目经验，强调算法优化、模型训练与部署能力。结构清晰，内容专业，助您在激烈的AI人才竞争中脱颖而出，获得心仪的大厂offer。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-20-showcase-da-mo-xing-suan-fa-gong-cheng-shi-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "AI/大模型项目经验突出展示模块",
+    "算法与技术栈详细罗列区",
+    "量化成果与数据支撑强调",
+    "适配科技大厂与AI独角兽风格",
+    "易于定制与内容填充"
+  ],
+  "tags": [
+    "AI人工智能",
+    "人工智能类",
+    "提示词工程师",
+    "AI助手开发",
+    "程序员简历"
+  ],
+  "primaryTag": "程序员简历",
+  "position": "大模型算法工程师",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2316.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-07",
+        "title": "优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业和综合素质方面表现突出的毕业生。"
+      },
+      {
+        "date": "2020-09",
+        "title": "一等学业奖学金",
+        "issuer": "清华大学",
+        "description": "基于学业成绩和科研表现，授予排名前<strong>5%</strong>的学生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "PyTorch",
+          "TensorFlow",
+          "JAX"
+        ],
+        "category": "深度学习框架"
+      },
+      {
+        "items": [
+          "Python",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "大模型预训练",
+          "微调",
+          "LLM",
+          "Transformer",
+          "Prompt Engineering"
+        ],
+        "category": "自然语言处理"
+      },
+      {
+        "items": [
+          "CUDA",
+          "TensorRT",
+          "ONNX Runtime",
+          "模型量化",
+          "模型蒸馏"
+        ],
+        "category": "模型优化与部署"
+      },
+      {
+        "items": [
+          "Pandas",
+          "NumPy",
+          "SQL"
+        ],
+        "category": "数据处理与分析"
+      }
+    ],
+    "summary": "资深大模型算法工程师，在深度学习、自然语言处理和大规模模型优化方面拥有扎实理论基础与丰富实践经验。擅长模型设计、训练、部署及性能调优，致力于通过前沿AI技术推动产品创新。具备出色的问题解决能力和团队协作精神，期望在挑战性环境中持续学习与成长，为企业提供高效智能的解决方案。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2022-07",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：深度学习、自然语言处理、机器学习、数据结构与算法、计算机视觉。</li><li>硕士论文：基于Transformer架构的大规模语言模型推理优化研究。</li><li>荣获<strong>“优秀毕业生”</strong>称号及<strong>“一等学业奖学金”</strong>。</li><li>参与多项国家级科研项目，在<strong>核心期刊发表论文2篇</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "大模型算法工程师",
+        "endDate": "2024-05",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责<strong>文心一言大模型</strong>的预训练和微调优化，通过引入混合精度训练和动态批处理技术，将模型训练效率提升了<strong>20%</strong>，同时保持了模型精度。</li><li>主导开发并优化了多模态大模型的数据增强策略，使模型在图像-文本跨模态理解任务上的<strong>F1分数提高了1.5个百分点</strong>，显著增强了模型泛化能力。</li><li>参与设计并实现了大模型推理服务化部署方案，利用TensorRT和ONNX Runtime进行模型加速，成功将单次推理延迟降低了<strong>30%</strong>，日均服务请求处理能力提升至<strong>百万级别</strong>。</li><li>负责基于大模型的知识图谱构建与应用，通过迭代优化实体识别和关系抽取算法，使知识图谱的准确率达到<strong>92%</strong>，支持了智能问答系统对复杂问题的理解和回答。</li><li>与产品团队紧密协作，将大模型能力赋能于实际业务场景，成功上线智能写作助手功能，上线后用户满意度提升<strong>15%</strong>，日活用户增长<strong>10%</strong>。</li></ul>",
+        "organization": "百度（北京）科技有限公司"
+      },
+      {
+        "type": "project",
+        "title": "基于多任务学习的通用情感分析模型",
+        "endDate": "2021-12",
+        "startDate": "2021-03",
+        "description": "<ul><li><strong>项目背景：</strong>针对不同领域情感分析模型泛化能力差的问题，探索构建一个能适应多种语境的通用模型。</li><li><strong>个人职责：</strong>负责模型架构设计、数据集构建、训练与评估。</li><li><strong>核心技术：</strong>采用多任务学习框架，结合Transformer编码器预训练模型（BERT），在共享特征表示层上训练情感分类、情绪识别和观点抽取等多个相关任务。</li><li><strong>项目成果：</strong>模型在<strong>5个不同领域</strong>的公开数据集上进行测试，平均情感分类准确率达到<strong>88.5%</strong>，相较于单一任务模型提升了<strong>3-5个百分点</strong>，证明了多任务学习在增强模型泛化性方面的有效性。</li></ul>",
+        "organization": "个人研究项目"
+      },
+      {
+        "type": "project",
+        "title": "面向低资源语言的机器翻译系统",
+        "endDate": "2021-06",
+        "startDate": "2020-09",
+        "description": "<ul><li><strong>项目背景：</strong>解决传统机器翻译在低资源语言对上性能不佳的问题。</li><li><strong>个人职责：</strong>负责数据增强、模型选择与优化，并参与系统部署。</li><li><strong>核心技术：</strong>采用知识蒸馏和半监督学习方法，结合Transformer模型，利用大规模单语数据和少量双语数据进行训练。</li><li><strong>项目成果：</strong>针对某低资源语言对，系统在BLEU分数上取得了<strong>2.8分的提升</strong>，显著优于基线模型，为后续相关研究奠定了基础。</li></ul>",
+        "organization": "校级科研项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2018-12",
+        "name": "国家计算机等级考试三级",
+        "issuer": "教育部考试中心",
+        "description": "获得计算机应用技术领域专业技能认证。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "318",
+  "title": "【应届生实习】大学应届生实习简历模板：快速斩获大厂Offer",
+  "description": "本模板专为大学应届生设计，尤其适用于寻求实习机会的毕业生。模板结构清晰，突出教育背景、实习经历和项目成果，帮助应届生快速构建专业形象，有效展示潜力，提升面试成功率。简洁大方的设计风格，让你的简历在众多竞争者中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-9-showcase-daxue-yingjiesheng-shixi-jianli-moban-preview.jpg",
+  "category": "应届生",
+  "features": [
+    "突出教育背景和学术成就",
+    "强化项目经验和实践能力展示",
+    "简洁设计，快速抓住HR眼球",
+    "预留实习经历重点描述区域",
+    "适配多种实习岗位申请"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "工学类",
+    "校招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学应届生",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/318.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-06",
+        "title": "校级优秀学生干部",
+        "issuer": "上海交通大学",
+        "description": "表彰在学生工作中的突出贡献和领导力。"
+      },
+      {
+        "date": "2021-09, 2022-09, 2023-09",
+        "title": "校级奖学金（连续三年）",
+        "issuer": "上海交通大学",
+        "description": "表彰学业成绩优异，综合素质突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML5",
+          "CSS3",
+          "Vue.js",
+          "React.js",
+          "Element UI"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "MySQL"
+        ],
+        "category": "后端与数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "VS Code",
+          "Webpack",
+          "Figma"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "问题解决",
+          "团队协作",
+          "快速学习",
+          "沟通表达"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名充满激情和求知欲的应届毕业生，我具备扎实的计算机科学基础知识，尤其在前端开发和数据结构领域有深入学习。积极参与多项校内外项目，积累了独立思考、问题解决和团队协作能力。渴望加入充满活力的团队，将所学知识付诸实践，并通过持续学习和创新，为公司带来实际价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "学士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：数据结构与算法、计算机网络、操作系统、软件工程、数据库原理、<strong>Web前端开发</strong>、<strong>机器学习</strong>等。</li><li>连续三年获得<strong>校级奖学金</strong>，GPA专业排名前<strong>10%</strong>。</li><li>参与“<strong>智能交通系统优化</strong>”项目，负责前端界面开发和数据可视化，提升系统易用性<strong>20%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能校园导航系统",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li><strong>项目背景</strong>：针对校园内部路径复杂，师生难以快速定位的问题，设计并开发一款基于Web的智能导航系统。</li><li><strong>个人角色</strong>：项目负责人兼核心开发人员，主导系统架构设计、前端界面开发和后端API接口联调。</li><li><strong>技术栈</strong>：<strong>Vue.js</strong>, <strong>Element UI</strong>, <strong>Node.js</strong> (Express), <strong>MongoDB</strong>, <strong>Baidu Map API</strong>。</li><li><strong>项目成果</strong>：<ul><li>设计并实现了用户友好的<strong>地图展示</strong>、<strong>路径规划</strong>和<strong>地点搜索</strong>功能，支持多模式导航。</li><li>系统上线后，在校内测试用户中获得<strong>90%</strong>以上的好评，日均活跃用户达<strong>200+</strong>人次。</li><li>通过优化<strong>数据加载策略</strong>和<strong>渲染性能</strong>，响应速度提升了<strong>30%</strong>，为师生提供了高效便捷的导航服务。</li></ul></li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "技术部干事",
+        "endDate": "2022-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责校学生会官方网站的日常维护与内容更新，确保网站稳定运行，累计发布活动信息<strong>50+</strong>条。</li><li>参与组织并技术支持<strong>3场</strong>校级大型活动，包括“校园编程大赛”，协助搭建线上报名与评测系统，成功服务<strong>300+</strong>名参赛者。</li><li>协助开发并优化学生会内部管理系统，提升信息流转效率<strong>15%</strong>，减少人工操作错误。</li><li>通过团队协作，锻炼了<strong>沟通协调能力</strong>和<strong>项目执行能力</strong>，为团队目标的实现贡献力量。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "在线编程学习平台志愿者",
+        "endDate": "2022-09",
+        "startDate": "2022-07",
+        "description": "<ul><li>作为线上辅导员，为<strong>50+</strong>名初学者提供Python编程答疑和代码审查服务，帮助他们理解编程概念。</li><li>参与平台教程内容的校对和优化，修正了<strong>10+</strong>处技术错误和表达不清晰的地方，提升了教程质量。</li><li>积极参与线上社区讨论，分享学习经验，促进了社区活跃度。</li></ul>",
+        "organization": "CodeLab公益组织"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级（Python）",
+        "issuer": "教育部考试中心",
+        "description": "证明具备Python语言程序设计的基本能力。"
+      },
+      {
+        "date": "2023-11",
+        "name": "软件设计师（中级）",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "证明具备软件设计、开发和管理的能力。"
+      }
+    ]
+  }
+}

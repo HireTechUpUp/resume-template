@@ -1,0 +1,159 @@
+{
+  "id": "907",
+  "title": "AIGC元宇宙场景搭建师简历模板：未来已来，塑造虚拟世界新可能",
+  "description": "本模板专为元宇宙场景搭建师（AIGC方向）精心设计，融合前沿AIGC技术与元宇宙应用场景，突出您在虚拟空间构建、数字资产创作及AI辅助设计方面的专业能力。模板结构清晰，强调项目经验和技术成果，助您在快速发展的元宇宙领域脱颖而出，抓住未来机遇。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-aigc-yuan-yu-zhou-chang-jing-da-jian-shi-jian-li-mo-ban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AIGC技术应用，彰显前瞻性",
+    "强化项目成果展示，量化业绩",
+    "适配元宇宙行业，专业性强",
+    "简洁现代设计，适配新兴科技岗位",
+    "快速编辑，高效展现核心竞争力"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AIGC内容创作",
+    "提示词工程师",
+    "AIGC创作者",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "元宇宙场景搭建师 (AIGC方向)",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/907.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-08",
+        "title": "全国大学生计算机设计大赛",
+        "issuer": "教育部高等学校计算机类专业教学指导委员会",
+        "description": "获得数字媒体设计与开发类<strong>一等奖</strong>"
+      },
+      {
+        "date": "2021-06",
+        "title": "校级优秀毕业生",
+        "issuer": "北京邮电大学",
+        "description": "表彰在学业成绩、社会实践和综合素质方面的突出表现"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-0000-0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "Blender",
+          "ZBrush",
+          "Substance Painter",
+          "Arnold Renderer",
+          "V-Ray"
+        ],
+        "category": "三维建模与渲染"
+      },
+      {
+        "items": [
+          "Unreal Engine 5",
+          "Unity 3D",
+          "Roblox Studio",
+          "Decentraland SDK"
+        ],
+        "category": "游戏引擎与元宇宙平台"
+      },
+      {
+        "items": [
+          "Midjourney",
+          "Stable Diffusion",
+          "RunwayML",
+          "NeRF",
+          "GAN",
+          "Diffusion Models"
+        ],
+        "category": "AIGC工具与技术"
+      },
+      {
+        "items": [
+          "Python",
+          "C#",
+          "HLSL/GLSL",
+          "Shell Scripting"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "Figma",
+          "空间设计",
+          "交互原型"
+        ],
+        "category": "设计与原型"
+      }
+    ],
+    "summary": "资深元宇宙场景搭建专家，专注于AIGC技术与3D内容创作的融合应用。精通主流三维建模与渲染软件，具备将创意概念转化为沉浸式数字环境的卓越能力。在虚拟现实、游戏开发及数字孪生领域拥有丰富的项目经验，致力于通过创新技术提升用户体验和视觉效果。期待在充满挑战的元宇宙赛道中，贡献专业技能与前瞻视野，驱动业务增长和技术突破。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "北京航空航天大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：计算机图形学、虚拟现实技术、人工智能、数字图像处理、三维建模与动画</li><li>参与多项校级科研项目，探索AIGC在数字内容生成领域的应用，发表学术论文<strong>1</strong>篇</li><li>荣获“优秀硕士毕业生”称号，并在校内创新创业大赛中获得<strong>二等奖</strong></li></ul>"
+      },
+      {
+        "major": "数字媒体技术",
+        "degree": "学士",
+        "school": "北京邮电大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修课程：三维动画原理与应用、游戏设计基础、人机交互、多媒体技术、数据结构</li><li>在校期间积极参与各类实践项目，熟练掌握<strong>Autodesk Maya</strong>、<strong>Blender</strong>等建模工具</li><li>获得“校级优秀学生干部”荣誉，并连续<strong>三年</strong>获得校级奖学金</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级元宇宙场景设计师",
+        "endDate": "至今",
+        "startDate": "2024-07",
+        "description": "<ul><li>负责公司元宇宙平台的核心场景设计与搭建工作，利用<strong>AIGC工具</strong>（如Midjourney、Stable Diffusion等）辅助概念生成与风格探索，提升设计效率<strong>30%</strong>以上。</li><li>主导开发并优化适用于VR/AR环境的高精度<strong>3D模型</strong>和<strong>场景资产</strong>，确保在复杂交互下渲染性能稳定，将优化后的场景加载时间缩短<strong>15%</strong>。</li><li>深度参与自研<strong>元宇宙编辑器</strong>的功能迭代与工作流优化，协同研发团队实现场景搭建自动化与智能化，提升团队整体工作效率<strong>20%</strong>。</li><li>与产品、技术团队紧密协作，将用户体验设计理念融入场景布局与交互元素设计，成功上线<strong>3</strong>个大型沉浸式虚拟活动场景，累计吸引超过<strong>50万</strong>用户参与。</li><li>探索并引入前沿的<strong>实时渲染技术</strong>（如Lumen, Nanite），提升场景视觉表现力和沉浸感，使光照和材质表现达到行业领先水平。</li></ul>",
+        "organization": "幻境科技（北京）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "AIGC驱动的虚拟城市场景生成系统",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>背景：针对传统虚拟城市场景搭建耗时耗力的问题，探索AIGC技术在城市级场景快速生成中的应用。</li><li>个人角色：项目负责人兼核心算法开发者。</li><li>项目价值：实现了一套基于<strong>GAN</strong>（生成对抗网络）和<strong>Diffusion Model</strong>的虚拟城市场景自动生成系统，能够根据用户输入的少量参数（如城市风格、建筑密度）快速生成多样化的<strong>3D城市模型</strong>。</li><li>项目执行：<br/>- 收集并整理大规模城市建筑数据集，对数据进行清洗和预处理，构建训练所需的<strong>高质量数据集</strong>。<br/>- 设计并实现基于<strong>PyTorch</strong>的深度学习模型架构，优化训练策略，使模型在<strong>20小时</strong>内可生成一座中等规模的城市。<br/>- 集成<strong>Unity 3D</strong>引擎，开发可视化界面，允许用户实时调整生成参数并预览效果，提升用户满意度<strong>25%</strong>。<br/>- 评估系统生成场景的真实感与多样性，通过用户测试验证其可用性，平均生成时间缩短<strong>90%</strong>，模型复杂度降低<strong>30%</strong>。</li><li>项目成果：系统可生成<strong>1平方公里</strong>内的虚拟城市场景，包含建筑、道路、植被等元素，为元宇宙应用提供了高效的场景生成解决方案。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "3D美术实习生",
+        "endDate": "2022-12",
+        "startDate": "2022-07",
+        "description": "<ul><li>协助资深美术师进行游戏场景的<strong>3D模型</strong>制作、贴图绘制和材质调整，熟练运用<strong>Substance Painter</strong>进行PBR材质创作，提升贴图精度<strong>15%</strong>。</li><li>参与游戏内<strong>地形地貌</strong>的构建与优化，使用<strong>World Machine</strong>生成真实感地形，并进行LOD（Level of Detail）优化，降低模型面数<strong>20%</strong>。</li><li>负责场景内道具的<strong>UV拆分</strong>与<strong>烘焙</strong>工作，确保模型在游戏引擎中渲染效果良好，减少渲染错误<strong>10%</strong>。</li><li>学习并实践游戏引擎（<strong>Unreal Engine 5</strong>）的基础操作，包括场景搭建、灯光配置和后期效果调整，协助完成<strong>2</strong>个游戏关卡的初步搭建。</li><li>积极参与团队讨论，提供创意建议，协助完成项目迭代中美术资源的更新与版本管理。</li></ul>",
+        "organization": "乐动互娱（上海）有限公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": "证明在Autodesk Maya软件操作和应用方面的专业能力"
+      },
+      {
+        "date": "2022-09",
+        "name": "Unity Certified Associate: Artist",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity引擎中进行艺术资产创建和场景搭建的基本技能"
+      }
+    ]
+  }
+}

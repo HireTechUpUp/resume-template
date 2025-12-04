@@ -1,0 +1,161 @@
+{
+  "id": "1194",
+  "title": "游戏技术音频设计师：打造沉浸式音效体验的专业简历模板",
+  "description": "本模板专为游戏行业的技术音频设计师精心打造，突出音效设计、音频引擎集成、跨部门协作等核心技能。采用现代简约风格，注重项目经验和技术能力的清晰呈现，帮助求职者快速吸引游戏公司和工作室的目光，展示在音频技术领域的专业深度和创新能力，适用于寻求在游戏行业发展音频设计职业的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-16-showcase-youxi-jishu-yinpin-shejishi-jianli-muban-preview.jpg",
+  "category": "设计类",
+  "features": [
+    "突出音频技术与设计融合的专业布局",
+    "强化项目经验和成果展示模块",
+    "专为游戏行业定制的关键词优化",
+    "简洁明了，易于阅读和HR筛选",
+    "适配多种音频工具和引擎技能展示"
+  ],
+  "tags": [
+    "UI/UX设计师",
+    "设计师简历",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "UI/UX设计师",
+  "position": "游戏技术音频设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1194.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "腾讯游戏年度优秀员工",
+        "issuer": "腾讯游戏",
+        "description": "表彰在《星辰遗迹》项目音频系统开发中的突出贡献。"
+      },
+      {
+        "date": "2020-12",
+        "title": "网易游戏技术创新奖",
+        "issuer": "网易游戏",
+        "description": "奖励在VR游戏音频技术预研与实践中的创新成果。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaoyu@example.com",
+      "phone": "138-0000-0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity",
+          "Unreal Engine",
+          "Wwise",
+          "FMOD Studio"
+        ],
+        "category": "游戏引擎与中间件"
+      },
+      {
+        "items": [
+          "Pro Tools",
+          "Reaper",
+          "Ableton Live",
+          "Audition"
+        ],
+        "category": "音频制作软件"
+      },
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Blueprints",
+          "Python"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "空间音频",
+          "动态混音",
+          "数字信号处理",
+          "程序化音频"
+        ],
+        "category": "音频技术"
+      },
+      {
+        "items": [
+          "Windows",
+          "macOS",
+          "Perforce",
+          "Git"
+        ],
+        "category": "操作系统与版本控制"
+      }
+    ],
+    "summary": "资深游戏技术音频设计师，拥有<strong>5年</strong>以上游戏音频设计与技术实现经验。精通Wwise、FMOD等音频中间件，擅长Unity/Unreal Engine游戏引擎集成与音频系统开发。具备从概念设计到最终上线全流程音频解决方案能力，致力于通过创新音频技术提升玩家沉浸式体验。<strong>成功主导多款AAA级游戏音频系统设计与优化，平均提升音效品质<strong>20%</strong>并显著优化性能<strong>15%</strong>。</strong>",
+    "education": [
+      {
+        "major": "音乐工程",
+        "degree": "硕士",
+        "school": "上海音乐学院",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修数字音频技术、游戏音频设计、声学与电声学、录音艺术等课程。</li><li>深入研究交互式音频系统设计与实现，掌握多种音频处理算法。</li><li>参与多个校级科研项目，探索虚拟现实（VR）与增强现实（AR）中的音频应用。</li><li>荣获<strong>优秀毕业生</strong>称号，并获得<strong>国家奖学金</strong>。</li></ul>"
+      },
+      {
+        "major": "录音艺术",
+        "degree": "学士",
+        "school": "中国传媒大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>系统学习声音理论、录音技术、混音与母带处理，奠定扎实音频基础。</li><li>积极参与校园广播剧、影视后期制作等实践项目，积累丰富实践经验。</li><li>毕业设计项目《交互式游戏音效设计研究》获得<strong>优秀论文奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级技术音频设计师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责<strong>多款AAA级大型MMORPG游戏</strong>的音频系统架构设计与技术实现，<strong>覆盖超过500万日活跃用户</strong>。</li><li>主导音频中间件<strong>Wwise</strong>与<strong>Unreal Engine 5</strong>的深度集成与优化，开发<strong>自定义音频插件</strong>，<strong>将音频性能开销降低15%</strong>。</li><li>设计并实现复杂交互式音乐系统、环境声系统和动态混音系统，提升游戏沉浸感，<strong>用户反馈中音频体验满意度提升10%</strong>。</li><li>与程序团队紧密协作，制定并落地音频技术规范，解决运行时音频BUG<strong>超过100个</strong>，确保项目高质量交付。</li><li>指导初级音频设计师，分享技术经验与最佳实践，提升团队整体技术水平。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "work",
+        "title": "技术音频设计师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与<strong>多款移动端和PC端游戏</strong>的音频内容制作与技术集成，包括音效设计、音乐编辑和语音处理。</li><li>熟练运用<strong>FMOD Studio</strong>与<strong>Unity引擎</strong>进行音频事件和参数的配置与调试，确保音效与游戏行为的精准同步。</li><li>负责音频资源优化，通过<strong>LOD（细节层次）</strong>和<strong>流式加载</strong>等技术，<strong>将音频内存占用降低20%</strong>。</li><li>协助程序团队进行音频相关BUG的定位与修复，确保音频系统稳定运行。</li><li>参与音频新技术的预研，包括<strong>空间音频</strong>和<strong>程序化生成音效</strong>，为未来项目储备技术。</li></ul>",
+        "organization": "网易游戏"
+      },
+      {
+        "type": "project",
+        "title": "开放世界RPG游戏《星辰遗迹》音频系统开发",
+        "endDate": "2023-08",
+        "startDate": "2022-03",
+        "description": "<ul><li>作为核心技术音频设计师，负责从零构建游戏的<strong>动态音频系统</strong>，包括环境音、战斗音效、UI音效和交互式音乐。</li><li>设计并实现了基于<strong>区域和状态转换</strong>的自适应音乐系统，根据玩家行为和游戏进度动态调整音乐，<strong>极大提升了叙事代入感</strong>。</li><li>开发了<strong>程序化足迹音效系统</strong>，根据地面材质和角色状态实时生成音效，<strong>节省了30%的手动音效制作时间</strong>。</li><li>优化音频渲染管线，利用<strong>异步加载和多线程处理</strong>，确保复杂场景下音频无卡顿，<strong>峰值音频CPU占用控制在3%以内</strong>。</li><li>主导音频性能测试，发现并解决了<strong>15+个</strong>高优先级性能瓶颈，确保游戏在各类设备上流畅运行。</li></ul>",
+        "organization": "腾讯游戏"
+      },
+      {
+        "type": "project",
+        "title": "VR益智游戏《迷失空间》音频设计与实现",
+        "endDate": "2021-01",
+        "startDate": "2020-05",
+        "description": "<ul><li>负责<strong>VR环境下</strong>的<strong>3D空间音频设计与实现</strong>，利用<strong>HRTF技术</strong>增强玩家的方位感和沉浸感。</li><li>使用<strong>FMOD Studio</strong>和<strong>Unity XR插件</strong>，实现音源的精确空间定位和多普勒效应模拟。</li><li>设计并实现了基于玩家视线和交互行为的<strong>动态混音系统</strong>，确保关键音效的突出性。</li><li>与关卡设计师紧密合作，将音频元素融入谜题设计，通过声音引导玩家，<strong>提高了用户解谜效率10%</strong>。</li><li>项目上线后，用户对音频体验反馈积极，<strong>在应用商店获得4.8/5星好评</strong>。</li></ul>",
+        "organization": "网易游戏（内部孵化项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-09",
+        "name": "Wwise专业认证 (Wwise Certified Professional)",
+        "issuer": "Audiokinetic",
+        "description": "证明在Wwise音频中间件的高级使用、集成与优化方面的专业能力。"
+      },
+      {
+        "date": "2018-07",
+        "name": "FMOD Studio认证 (FMOD Studio Certified)",
+        "issuer": "Firelight Technologies",
+        "description": "证明在FMOD Studio音频中间件设计与实现方面的专业知识。"
+      }
+    ]
+  }
+}

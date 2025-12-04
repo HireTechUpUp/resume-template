@@ -1,0 +1,145 @@
+{
+  "id": "452",
+  "title": "专业施工员简历模板：助您轻松斩获建筑工程Offer",
+  "description": "本施工员简历模板专为建筑工程领域人才设计，简洁大气，突出项目经验与专业技能。模板结构清晰，重点展示施工管理、质量控制、安全生产等核心能力，助您在众多求职者中脱颖而出，轻松获得心仪的施工员职位。适用于应届毕业生、1-3年经验及3-5年经验的施工员。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-shigongyuan-zhuanye-jianli-muban-preview.jpg",
+  "category": "建筑工程类",
+  "features": [
+    "突出项目经验与成果",
+    "清晰展示专业技能与证书",
+    "优化排版，阅读体验佳",
+    "可自定义模块，灵活适配需求",
+    "专业术语精炼，彰显行业洞察"
+  ],
+  "tags": [
+    "应届生简历",
+    "土木类",
+    "房地产",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "施工员",
+  "experience": "不限",
+  "industry": "建筑工程",
+  "sourceUrl": "https://upcv.tech/jianlimoban/452.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "中国建筑第八工程局有限公司",
+        "description": "表彰在项目管理和质量控制方面的突出贡献"
+      },
+      {
+        "date": "2020-05",
+        "title": "校级工程项目竞赛二等奖",
+        "issuer": "清华大学",
+        "description": "在“智能建造与BIM技术应用”竞赛中表现优异"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "施工进度控制",
+          "质量安全管理",
+          "成本控制",
+          "现场协调"
+        ],
+        "category": "施工管理"
+      },
+      {
+        "items": [
+          "识图审图",
+          "工程测量",
+          "施工方案编制",
+          "隐蔽工程验收"
+        ],
+        "category": "技术能力"
+      },
+      {
+        "items": [
+          "AutoCAD",
+          "Revit",
+          "Navisworks",
+          "Project"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "GB 50300-2013",
+          "JGJ 46-2006",
+          "施工质量验收规范"
+        ],
+        "category": "行业规范"
+      },
+      {
+        "items": [
+          "风险管理",
+          "合同管理",
+          "团队协作",
+          "问题解决"
+        ],
+        "category": "项目管理"
+      }
+    ],
+    "summary": "作为一名经验丰富的施工员，我精通施工管理、质量控制和安全生产，在多项大型工程项目中展现出卓越的组织协调能力和问题解决能力。我致力于通过精细化管理和技术创新，确保项目高效推进并达到卓越的工程质量标准，为企业创造显著价值。",
+    "education": [
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "清华大学",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修结构力学、工程测量、建筑施工技术、项目管理等核心课程，成绩优异。</li><li>参与“智能建造与BIM技术应用”研究项目，掌握前沿施工管理工具。</li><li>荣获“优秀毕业生”称号，并在校级工程项目竞赛中获得<strong>二等奖</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级施工员",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>负责大型商业综合体项目（总建筑面积<strong>15万平方米</strong>）的现场施工管理，确保工程进度、质量、成本和安全符合要求。</li><li>根据施工图纸和规范，编制详细施工方案和作业指导书，指导班组进行作业，确保施工过程规范化。</li><li>严格执行质量控制标准，每日巡查施工现场，及时发现并纠正不符合项，将工程返工率降低<strong>10%</strong>。</li><li>协调各专业施工队伍，解决现场技术难题，优化施工流程，提前<strong>5天</strong>完成主体结构封顶任务。</li><li>管理施工现场安全，定期组织安全检查和培训，确保项目安全事故率为<strong>零</strong>。</li><li>负责材料进场验收、计量及消耗控制，有效节约材料成本<strong>3%</strong>。</li><li>独立处理现场签证和变更，及时上报并协调解决，确保项目顺利进行。</li></ul>",
+        "organization": "中国建筑第八工程局有限公司"
+      },
+      {
+        "type": "work",
+        "title": "施工员",
+        "endDate": "2022-02",
+        "startDate": "2020-07",
+        "description": "<ul><li>参与城市轨道交通项目（总投资<strong>30亿元</strong>）的初期施工，主要负责土方开挖、基坑支护及地下结构施工。</li><li>协助项目经理进行施工进度计划的编制与跟踪，确保关键节点按时完成。</li><li>负责现场劳务管理，协调<strong>50余名</strong>工人，提高施工效率<strong>8%</strong>。</li><li>进行工程量核算与成本控制，协助采购部门优化材料供应商，降低采购成本<strong>1.5%</strong>。</li><li>参与质量验收工作，对混凝土浇筑、钢筋绑扎等关键工序进行旁站监督，确保施工质量符合设计要求。</li><li>定期进行施工日志记录和资料整理，为项目竣工验收提供完整依据。</li><li>熟悉并执行国家及行业相关施工规范和质量标准。</li></ul>",
+        "organization": "中铁建设集团有限公司"
+      },
+      {
+        "type": "project",
+        "title": "BIM技术在大型公共建筑项目中的应用研究",
+        "endDate": "2019-08",
+        "startDate": "2019-03",
+        "description": "<ul><li>作为核心成员，参与基于BIM技术对某大型公共建筑进行施工模拟与优化分析。</li><li>负责利用<strong>Revit</strong>和<strong>Navisworks</strong>软件进行模型集成、碰撞检测，识别并解决了<strong>20余处</strong>设计冲突，有效避免后期返工。</li><li>模拟施工进度，优化施工工序，将潜在工期延误风险降低<strong>15%</strong>。</li><li>编制BIM应用报告，提出了基于BIM的施工管理优化建议，获得课程<strong>A级</strong>评价。</li></ul>",
+        "organization": "清华大学（课程项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-08",
+        "name": "二级建造师（建筑工程）",
+        "issuer": "国家住房和城乡建设部",
+        "description": "具备国家认可的建筑工程项目管理能力"
+      },
+      {
+        "date": "2019-11",
+        "name": "BIM工程师证书",
+        "issuer": "中国图学学会",
+        "description": "掌握BIM软件操作和应用能力"
+      }
+    ]
+  }
+}

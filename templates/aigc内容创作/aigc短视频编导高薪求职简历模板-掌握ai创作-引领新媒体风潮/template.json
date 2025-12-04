@@ -1,0 +1,155 @@
+{
+  "id": "902",
+  "title": "AIGC短视频编导高薪求职简历模板：掌握AI创作，引领新媒体风潮",
+  "description": "本模板专为AIGC短视频编导设计，深度融合AI技术与内容创作，突出您在智能脚本生成、AI素材运用、高效视频制作等方面的核心竞争力。版面设计简洁专业，强调项目经验与作品展示，助您在竞争激烈的新媒体行业脱颖而出，获得高薪Offer。适用于渴望将AI技能应用于短视频内容创作的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-3-showcase-aigc-duanshipin-biandao-jianli-muban-preview.jpg",
+  "category": "AIGC",
+  "features": [
+    "AI技能突出展示模块",
+    "高效项目经验呈现方式",
+    "作品集二维码/链接便捷入口",
+    "新媒体行业定制化排版",
+    "强调数据驱动的成果描述"
+  ],
+  "tags": [
+    "AIGC内容创作",
+    "提示词工程师",
+    "AIGC创作者",
+    "1-3年经验",
+    "新媒体"
+  ],
+  "primaryTag": "AIGC内容创作",
+  "position": "AIGC短视频编导",
+  "experience": "不限",
+  "industry": "AIGC内容创作",
+  "sourceUrl": "https://upcv.tech/jianlimoban/902.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-10",
+        "title": "国家奖学金",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学业成绩和综合素质方面的突出表现"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级优秀学生干部",
+        "issuer": "中国传媒大学",
+        "description": "表彰在学生会工作中的领导力和贡献"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "ChatGPT",
+          "Midjourney",
+          "Stable Diffusion",
+          "RunwayML",
+          "Sora"
+        ],
+        "category": "AIGC工具"
+      },
+      {
+        "items": [
+          "短视频编导",
+          "脚本创作",
+          "镜头语言",
+          "后期剪辑",
+          "DaVinci Resolve"
+        ],
+        "category": "视频制作"
+      },
+      {
+        "items": [
+          "用户增长",
+          "数据分析",
+          "社媒营销",
+          "内容策划",
+          "SEO"
+        ],
+        "category": "内容运营"
+      },
+      {
+        "items": [
+          "Adobe Premiere Pro",
+          "Adobe After Effects",
+          "Photoshop",
+          "Figma"
+        ],
+        "category": "软件技能"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英语 (流利)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "资深AIGC短视频编导，具备深厚的创意策划、内容制作及团队协作能力。精通AIGC工具应用于视频脚本创作、镜头设计与后期剪辑，擅长将复杂概念转化为引人入胜的视觉故事。在短视频领域积累了丰富的实战经验，主导并参与多项成功项目，实现了显著的用户增长和品牌影响力提升。期待运用前沿技术和创新思维，为团队带来卓越的AIGC短视频解决方案。",
+    "education": [
+      {
+        "major": "广播电视编导",
+        "degree": "硕士",
+        "school": "中国传媒大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程包括《影视编导理论与实践》、《新媒体内容创作》、《AIGC与数字媒体艺术》、《传播学研究方法》。</li><li>深入研究短视频内容生态与用户行为，完成毕业论文《AIGC技术在短视频内容生产中的应用与挑战》。</li><li>积极参与校级创新项目，掌握了从创意到落地的全流程制作技能。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "短视频编导",
+        "endDate": "2024-10",
+        "startDate": "2024-07",
+        "description": "<ul><li>深度参与<strong>字节跳动</strong>亿级日活核心产品的用户增长优化项目，面对用户增长瓶颈挑战，负责短视频内容的创意策划、脚本撰写及后期指导。</li><li>引入<strong>AIGC工具</strong>辅助脚本创作与镜头设计，将内容生产效率提升了<strong>30%</strong>，实现了<strong>15%</strong>的用户互动率提升。</li><li>主导制作系列<strong>AIGC科普短视频</strong>，单条最高播放量突破<strong>500万</strong>，有效提升了用户对新技术的认知和兴趣。</li><li>与运营团队紧密协作，根据数据反馈快速迭代内容策略，成功将用户次日留存率提升了<strong>8%</strong>。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "AIGC驱动的短视频内容创作实践",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>独立策划并执行<strong>AIGC驱动的短视频内容创作实践</strong>项目，旨在探索人工智能在视频内容生产中的潜力。</li><li>利用<strong>ChatGPT</strong>生成创意脚本大纲，运用<strong>Midjourney</strong>和<strong>Stable Diffusion</strong>进行视觉风格探索及静态图像生成，并结合<strong>RunwayML</strong>进行短视频生成与风格迁移。</li><li>项目产出<strong>10余条</strong>高质量短视频作品，其中<strong>3条</strong>在社交媒体平台获得过万播放量，验证了AIGC在提升内容生产效率和创意多样性方面的巨大价值。</li><li>通过实践掌握了多种<strong>AIGC工具</strong>的集成应用，并形成了一套标准化的<strong>AIGC短视频</strong>制作流程。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "internship",
+        "title": "内容运营实习生",
+        "endDate": "2022-12",
+        "startDate": "2022-06",
+        "description": "<ul><li>协助团队进行<strong>快手</strong>平台短视频内容的数据分析与用户行为研究，撰写分析报告<strong>10余份</strong>。</li><li>参与短视频选题策划与素材收集，协助编导完成脚本初稿撰写和后期剪辑。</li><li>负责日常内容更新与维护，确保内容按时上线，并协助处理用户反馈。</li><li>通过对热门内容的学习和模仿，个人制作的<strong>3条</strong>短视频作品在平台获得<strong>超过10万次</strong>曝光。</li></ul>",
+        "organization": "快手"
+      },
+      {
+        "type": "organization",
+        "title": "新媒体中心部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责学生会官方新媒体平台的日常内容运营与管理，包括微信公众号、微博、B站等。</li><li>策划并执行<strong>20余场</strong>线上线下活动宣传，有效提升了学生会活动的参与度和影响力。</li><li>组建并管理<strong>10人</strong>的内容创作团队，培训团队成员掌握基础的视频剪辑和图文排版技能。</li><li>主导制作系列校园文化短视频，总播放量突破<strong>50万</strong>，其中一条视频被校方官媒转载。</li></ul>",
+        "organization": "中国传媒大学学生会"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-05",
+        "name": "Adobe Premiere Pro 国际认证",
+        "issuer": "Adobe",
+        "description": "证明熟练掌握Premiere Pro进行视频剪辑与后期制作的能力"
+      },
+      {
+        "date": "2022-08",
+        "name": "内容营销高级证书",
+        "issuer": "中国互联网协会",
+        "description": "证明在内容营销策略制定与执行方面的专业知识"
+      }
+    ]
+  }
+}

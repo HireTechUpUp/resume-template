@@ -1,0 +1,154 @@
+{
+  "id": "2983",
+  "title": "调配感官盛宴：味觉设计师专属简历模板，精准呈现你的嗅觉与味觉魔法",
+  "description": "这款味觉设计师专属简历模板，专为从事风味研发、调配与应用领域的专业人士设计。模板布局清晰，突出展示味觉设计师在嗅觉、味觉分析、风味化合物知识、创新能力及产品开发经验等方面的核心竞争力。无论是食品、饮料、香精香料还是医药行业，都能助力你精准呈现独特的感官专业技能，让你的简历在众多求职者中脱颖而出，直击招聘官的眼球。特别强化了对冷门岗位专业性的体现，助你把握小众领域的职业机遇。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-42-showcase-weijue-shejishi-zhuan%20Shu-jianli-muban-lengmen-gangwei-preview.jpg",
+  "category": "专业技能型",
+  "features": [
+    "专业技能模块：突出嗅觉/味觉分析、风味化合物知识",
+    "项目经验强化：着重展示产品开发与风味调配案例",
+    "创新能力呈现：预留空间体现新风味研发与应用成果",
+    "定制化色彩搭配：可根据行业特色调整视觉风格",
+    "冷门岗位适配：深度挖掘并展现小众专业优势"
+  ],
+  "tags": [
+    "咨询行业",
+    "销售经理",
+    "1-3年经验",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "味觉设计师 (Flavorist/Flavor Chemist)",
+  "experience": "不限",
+  "industry": "食品饮料, 香精香料, 生物科技",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2983.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2022-09",
+        "title": "学业优秀奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续两年获得，表彰在学业上的卓越表现"
+      },
+      {
+        "date": "2024-06",
+        "title": "“优秀毕业论文”称号",
+        "issuer": "上海交通大学",
+        "description": "硕士毕业论文获得学校评定的优秀等级"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "风味调配",
+          "香精香料",
+          "感官评价",
+          "风味轮廓分析",
+          "风味创新"
+        ],
+        "category": "风味科学与应用"
+      },
+      {
+        "items": [
+          "GC-MS",
+          "HPLC",
+          "SPME",
+          "色谱分析",
+          "质谱分析"
+        ],
+        "category": "分析化学"
+      },
+      {
+        "items": [
+          "食品化学",
+          "食品加工",
+          "食品安全",
+          "食品营养",
+          "发酵工程"
+        ],
+        "category": "食品科学"
+      },
+      {
+        "items": [
+          "Microsoft Office",
+          "Origin",
+          "ChemDraw",
+          "统计软件"
+        ],
+        "category": "软件与工具"
+      },
+      {
+        "items": [
+          "中文（母语）",
+          "英语（流利）"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "作为一名味觉设计师，我专注于食品、饮料和香精香料领域的创新与应用。我具备扎实的化学、生物学背景，精通风味化合物的分析、调配与优化，擅长将科学原理与市场趋势相结合，开发出符合消费者偏好且具有商业价值的独特风味解决方案。我致力于通过精湛的感官分析和配方设计能力，提升产品竞争力，满足多样化的市场需求。",
+    "education": [
+      {
+        "major": "食品科学与工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修食品化学、食品微生物学、食品营养学、食品感官分析等课程，深入研究风味物质的形成与转化机制。</li><li>参与多项校企合作项目，研究新型食品添加剂及天然风味提取技术，掌握了从理论到实践的全链条研发流程。</li><li>荣获<strong>“优秀毕业论文”</strong>称号，并连续两年获得<strong>“学业优秀奖学金”</strong>，综合成绩排名专业前<strong>5%</strong>。</li></ul>"
+      },
+      {
+        "major": "应用化学",
+        "degree": "学士",
+        "school": "华东理工大学",
+        "endDate": "2021-06",
+        "startDate": "2017-09",
+        "description": "<ul><li>系统学习有机化学、分析化学、物理化学等基础课程，为风味化学研究奠定坚实基础。</li><li>参与实验室科研项目，掌握<strong>气相色谱-质谱联用（GC-MS）</strong>、<strong>高效液相色谱（HPLC）</strong>等分析仪器的操作与数据解析。</li><li>在校期间积极参与科研实践，积累了丰富的基础实验经验和问题解决能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "风味应用研究员（实习）",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>协助资深<strong>味觉设计师</strong>进行<strong>风味化合物</strong>的筛选、评估与调配，参与了<strong>XX款</strong>新产品的风味开发，其中<strong>3款</strong>成功推向市场。</li><li>负责<strong>感官评价</strong>测试的组织与数据分析，通过精确的感官描述，为产品风味改进提供量化依据，使产品接受度提升<strong>10%</strong>。</li><li>独立完成<strong>XX种</strong>天然提取物的风味轮廓分析，并建立了内部风味数据库，提升了团队研发效率<strong>15%</strong>。</li><li>熟练运用实验室分析仪器，如GC-MS和HPLC，进行<strong>风味物质</strong>的定性定量分析，确保风味配方的稳定性和安全性。</li></ul>",
+        "organization": "国际知名香精香料公司"
+      },
+      {
+        "type": "project",
+        "title": "基于微生物发酵的天然风味物质开发",
+        "endDate": "2023-02",
+        "startDate": "2022-09",
+        "description": "<ul><li>负责项目总体设计与实验方案制定，旨在通过微生物发酵技术生产新型天然<strong>风味化合物</strong>，以替代传统化学合成<strong>香精</strong>。</li><li>筛选并优化了<strong>5种</strong>具有潜力的微生物菌株，成功实现目标风味物质的<strong>高效生物合成</strong>，产率提升<strong>20%</strong>。</li><li>利用<strong>固相微萃取-气相色谱-质谱联用（SPME-GC-MS）</strong>技术，对发酵产物进行<strong>风味轮廓</strong>分析，精准识别关键风味成分，为后续应用提供数据支持。</li><li>研究成果发表于<strong>核心期刊</strong>，并为后续研究提供了新的思路，展示了在生物技术与风味科学交叉领域的创新能力。</li></ul>",
+        "organization": "上海交通大学（校内项目）"
+      },
+      {
+        "type": "extracurricular",
+        "title": "食品创新大赛",
+        "endDate": "2020-11",
+        "startDate": "2020-05",
+        "description": "<ul><li>作为核心成员，负责<strong>新产品</strong>的风味设计与配方优化，成功开发出<strong>XX款</strong>低糖低脂健康饮品。</li><li>通过市场调研与消费者反馈，调整产品<strong>风味配方</strong>，使产品在盲测中获得<strong>85%</strong>以上的好评率。</li><li>项目最终获得<strong>全国二等奖</strong>，体现了将专业知识应用于实际产品开发的综合能力。</li></ul>",
+        "organization": "全国大学生食品创新大赛"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "食品安全管理体系（HACCP）认证",
+        "issuer": "中国合格评定国家认可委员会",
+        "description": "掌握食品生产过程中的风险识别与控制能力"
+      },
+      {
+        "date": "2022-07",
+        "name": "高级感官评价师认证",
+        "issuer": "国际感官科学学会",
+        "description": "具备专业的感官分析与评价能力"
+      }
+    ]
+  }
+}

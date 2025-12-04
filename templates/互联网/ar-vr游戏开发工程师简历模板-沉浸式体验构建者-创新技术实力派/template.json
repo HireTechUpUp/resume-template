@@ -1,0 +1,148 @@
+{
+  "id": "1142",
+  "title": "AR/VR游戏开发工程师简历模板：沉浸式体验构建者，创新技术实力派",
+  "description": "本模板专为AR/VR游戏开发工程师量身定制，突出展示候选人在虚拟现实、增强现实、游戏引擎开发、3D建模与渲染等方面的核心技术能力与项目经验。版面设计现代感强，旨在帮助AR/VR技术人才快速吸引招聘官注意，精准匹配前沿科技公司职位。适用于希望在元宇宙、沉浸式娱乐、虚拟仿真等领域发展的专业人士。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-23-showcase-ar-vr-youxi-kaifa-gongchengshi-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出项目经验与技术栈：专门区域展示VR/AR项目成果及相关技术栈",
+    "视觉冲击力强：设计风格符合科技与游戏行业审美，彰显创新能力",
+    "技能量化展示：引导用户量化描述技能熟练度与应用场景",
+    "适配前沿职位：内容结构贴合AR/VR领域招聘需求",
+    "多模块灵活组合：支持自定义调整模块顺序，突出个人优势"
+  ],
+  "tags": [
+    "互联网",
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "科技行业"
+  ],
+  "primaryTag": "互联网",
+  "position": "AR/VR游戏开发工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1142.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰在学业和科研方面取得的卓越成就。"
+      },
+      {
+        "date": "2021-06",
+        "title": "优秀毕业生",
+        "issuer": "上海交通大学",
+        "description": "授予在学期间综合表现优异的毕业生。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 138-0013-8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Unity3D",
+          "Unreal Engine",
+          "C#",
+          "C++",
+          "ShaderLab"
+        ],
+        "category": "游戏引擎"
+      },
+      {
+        "items": [
+          "OpenXR",
+          "SteamVR",
+          "ARCore",
+          "ARKit",
+          "SLAM"
+        ],
+        "category": "AR/VR技术"
+      },
+      {
+        "items": [
+          "C++",
+          "C#",
+          "Python",
+          "Lua"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "3D图形学",
+          "PBR渲染",
+          "性能优化",
+          "VFX"
+        ],
+        "category": "图形学与渲染"
+      },
+      {
+        "items": [
+          "Git",
+          "SVN",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "版本控制与项目管理"
+      }
+    ],
+    "summary": "资深AR/VR游戏开发工程师，在游戏���擎（Unity3D, Unreal Engine）、3D图形学和XR交互技术方面拥有深厚造诣。精通C++/C#编程，具备从概念设计到产品落地的全栈开发能力。擅长解决复杂技术难题，致力于通过创新技术提升用户沉浸式体验。期待在AR/VR领域持续深耕，赋能未来娱乐与应用。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：<strong>计算机图形学</strong>、<strong>虚拟现实技术</strong>、<strong>人工智能</strong>、<strong>游戏设计与开发</strong>。</li><li>荣获<strong>优秀毕业生</strong>称号，并获得<strong>国家奖学金</strong>。</li><li>参与多项<strong>校级科研项目</strong>，专注于<strong>AR/VR渲染优化</strong>与<strong>交互算法</strong>研究。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "AR/VR游戏开发工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导并完成了<strong>两款AR/VR游戏的开发与上线</strong>，包括核心玩法设计、物理模拟、网络同步及性能优化等，成功将游戏<strong>帧率提升了30%</strong>，用户留存率提升了<strong>15%</strong>。</li><li>负责<strong>Unity3D</strong>引擎下基于<strong>C#</strong>的逻辑编写、<strong>Shader</strong>开发及<strong>性能分析与优化</strong>，成功将内存占用降低<strong>20%</strong>，提升了游戏流畅度。</li><li>深入参与<strong>OpenXR</strong>及<strong>SteamVR</strong>平台适配与优化，确保游戏在多XR设备上的兼容性与表现，支持了<strong>3+</strong>主流VR头显设备。</li><li>设计并实现了<strong>AR空间锚点识别与追踪系统</strong>，利用<strong>SLAM技术</strong>将虚拟内容精准叠加到真实世界，用户反馈准确度达<strong>95%</strong>以上。</li><li>与美术、策划团队紧密协作，将创意转化为可玩性高的游戏功能，按时交付<strong>10+</strong>核心迭代版本。</li><li>通过持续优化代码结构和开发流程，将<strong>新功能开发周期缩短了10%</strong>。</li></ul>",
+        "organization": "幻境科技（上海）有限公司"
+      },
+      {
+        "type": "project",
+        "title": "沉浸式VR教育平台开发",
+        "endDate": "2023-09",
+        "startDate": "2023-01",
+        "description": "<ul><li>项目背景：为解决传统教育模式缺乏互动性的痛点，旨在开发一个基于VR技术的沉浸式教育平台。</li><li>个人角色：核心VR开发工程师，负责平台<strong>核心交互模块</strong>与<strong>3D场景渲染</strong>。</li><li>项目执行：<br><ul><li>设计并实现了基于<strong>Unity XR Interaction Toolkit</strong>的自然手势交互系统，提升了用户学习效率<strong>25%</strong>。</li><li>优化了大数据量<strong>3D模型加载与渲染管线</strong>，将场景加载时间缩短了<strong>40%</strong>，确保流畅的用户体验。</li><li>运用<strong>C#</strong>编写教育内容脚本与逻辑，实现了<strong>10+</strong>种互动式实验模拟，如化学实验、物理演示等。</li><li>与教育内容专家紧密合作，确保技术实现与教学目标的完美结合。</li></ul></li><li>项目成果：平台成功应用于<strong>5所</strong>合作院校，用户满意度高达<strong>90%</strong>，并获得行业创新奖项。</li></ul>",
+        "organization": "幻境科技（内部孵化项目）"
+      },
+      {
+        "type": "project",
+        "title": "AR博物馆导览应用",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>项目背景：利用AR技术为博物馆参观者提供智能导览体验。</li><li>个人角色：项目负责人兼核心算法实现者。</li><li>项目执行：<br><ul><li>基于<strong>ARCore/ARKit</strong>开发了跨平台<strong>AR导览应用</strong>，实现了<strong>图像识别</strong>和<strong>空间定位</strong>功能。</li><li>设计并实现了<strong>3D模型与文字信息动态加载</strong>，根据用户位置自动展示展品介绍。</li><li>优化了<strong>AR追踪算法</strong>，将定位精度提升至厘米级，用户定位误差控制在<strong>2cm</strong>以内。</li><li>运用<strong>Unity3D</strong>进行场景搭建和交互逻辑编写。</li></ul></li><li>项目成果：该应用在校内博物馆试运行，用户参与度提升<strong>30%</strong>，获得<strong>校级优秀毕业设计</strong>。</li></ul>",
+        "organization": "上海交通大学（毕业设计项目）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "Unity Certified Programmer",
+        "issuer": "Unity Technologies",
+        "description": "证明在Unity开发方面的专业技能和知识。"
+      },
+      {
+        "date": "2020-07",
+        "name": "C++高级程序设计",
+        "issuer": "在线教育平台",
+        "description": "完成C++高级特性与算法优化课程学习。"
+      }
+    ]
+  }
+}

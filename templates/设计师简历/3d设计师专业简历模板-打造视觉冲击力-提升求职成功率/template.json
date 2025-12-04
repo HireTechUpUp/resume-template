@@ -1,0 +1,154 @@
+{
+  "id": "826",
+  "title": "3D设计师专业简历模板：打造视觉冲击力，提升求职成功率",
+  "description": "本3D设计师简历模板专为3D建模、动画、渲染等领域专业人士设计。模板布局现代，突出视觉作品展示区域，强调项目经验和技能专长，助您在众多求职者中脱颖而出，直击招聘官眼球。适用于游戏、影视、建筑、工业设计等行业的3D设计师。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-39-showcase-3d-shejishi-zhuanye-jianli-muban-preview.jpg",
+  "category": "设计师简历",
+  "features": [
+    "作品集重点展示区域，直观呈现设计实力",
+    "技能树模块，清晰罗列专业软件与技术",
+    "项目经验模块，突出设计流程与成果",
+    "现代感视觉设计，符合3D设计审美",
+    "内容结构清晰，易于HR快速锁定关键信息"
+  ],
+  "tags": [
+    "设计师简历",
+    "1-3年经验",
+    "3-5年经验",
+    "游戏行业"
+  ],
+  "primaryTag": "设计师简历",
+  "position": "3D设计师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/826.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-11",
+        "title": "全国大学生数字媒体艺术设计大赛优秀奖",
+        "issuer": "中国数字媒体艺术协会",
+        "description": "凭借3D动画短片《起源之光》获得奖项"
+      },
+      {
+        "date": "2020-06",
+        "title": "校级“优秀毕业设计”",
+        "issuer": "中央美术学院",
+        "description": "作品《未来都市》被评为校级优秀毕业设计"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Maya",
+          "ZBrush",
+          "Blender",
+          "Substance Painter",
+          "Substance Designer"
+        ],
+        "category": "三维软件"
+      },
+      {
+        "items": [
+          "Unreal Engine",
+          "Unity 3D",
+          "Marmoset Toolbag"
+        ],
+        "category": "实时引擎"
+      },
+      {
+        "items": [
+          "VFX",
+          "角色动画",
+          "骨骼绑定",
+          "粒子系统"
+        ],
+        "category": "视觉特效与动画"
+      },
+      {
+        "items": [
+          "Arnold Render",
+          "Redshift Render",
+          "Photoshop",
+          "After Effects"
+        ],
+        "category": "后期合成与渲染"
+      },
+      {
+        "items": [
+          "3D建模",
+          "PBR纹理",
+          "场景搭建",
+          "概念设计",
+          "低面建模"
+        ],
+        "category": "设计与制作"
+      }
+    ],
+    "summary": "资深3D设计师，拥有X年行业经验，精通三维建模、渲染、动画及后期合成。擅长运用多样化工具链（如Maya, ZBrush, Substance Painter, Unreal Engine）打造高质量视觉内容。在游戏、影视、广告等领域积累了丰富实践经验，致力于通过创新设计提升用户体验与产品价值。期待在3D设计领域持续探索与突破。",
+    "education": [
+      {
+        "major": "数字媒体艺术",
+        "degree": "学士",
+        "school": "中央美术学院",
+        "endDate": "2020-07",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：三维动画、游戏设计、视觉特效、交互设计、艺术史、色彩学等</li><li>荣获<strong>“优秀毕业设计”</strong>，作品《未来都市》在学院展中获得广泛好评</li><li>积极参与校内外艺术设计竞赛，多次获得奖项，提升了设计实践能力和团队协作能力</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级3D设计师",
+        "endDate": "2024-05",
+        "startDate": "2022-03",
+        "description": "<ul><li>主导多个影视级<strong>3D模型</strong>及场景的制作，包括角色、道具、环境建模、贴图绘制与材质设定，确保最终视觉效果符合导演要求，提升了项目整体视觉质量<strong>20%</strong></li><li>负责<strong>Unreal Engine</strong>中实时渲染流程优化，通过LOD、光照烘焙等技术手段，使特定场景的渲染效率提升<strong>15%</strong>，同时保持视觉保真度</li><li>与动画师、特效师紧密协作，参与复杂角色绑定与动画流程，优化<strong>3D动画</strong>表现力，缩短后期制作周期<strong>10%</strong></li><li>指导初级设计师进行模型拓扑优化、UV拆分等基础操作，提升团队整体设计水平</li><li>运用<strong>Substance Painter</strong>和<strong>ZBrush</strong>进行高精度模型细节雕刻与纹理绘制，为项目提供高质量的<strong>3D资产</strong></li></ul>",
+        "organization": "幻维数码科技有限公司"
+      },
+      {
+        "type": "work",
+        "title": "3D设计师",
+        "endDate": "2022-02",
+        "startDate": "2020-08",
+        "description": "<ul><li>参与多款移动游戏的<strong>3D角色</strong>、场景、道具的设计与制作，涵盖从概念设计到最终资产导入的全流程，支持了<strong>3款</strong>新游戏的成功上线</li><li>熟练运用<strong>Maya</strong>进行模型构建、UV展开、骨骼绑定及基础动画制作，确保游戏内资源包体优化，平均模型面数降低<strong>15%</strong></li><li>负责游戏内特效资源的制作与优化，通过粒子系统和材质节点实现多种视觉效果，提升游戏画面表现力，用户反馈满意度提升<strong>8%</strong></li><li>与程序团队紧密合作，解决游戏资源导出与引擎兼容性问题，确保美术资源高效集成</li><li>协助团队完成项目<strong>3D资产</strong>库的整理与维护，提高了团队协同效率<strong>25%</strong></li></ul>",
+        "organization": "乐动互娱科技有限公司"
+      },
+      {
+        "type": "project",
+        "title": "个人作品集：赛博朋克城市景观",
+        "endDate": "2023-11",
+        "startDate": "2023-08",
+        "description": "<ul><li>独立完成一套赛博朋克风格城市景观的<strong>3D设计</strong>与制作，包括概念草图、高精度建模、材质纹理、灯光渲染与后期合成</li><li>使用<strong>Blender</strong>进行场景搭建与模型细节雕刻，运用<strong>Substance Designer</strong>程序化生成复杂材质，显著提升了工作效率<strong>30%</strong></li><li>在<strong>Marmoset Toolbag</strong>中进行实时渲染，并通过后期合成软件（如<strong>Photoshop</strong>）对图像进行色彩校正和氛围营造，最终作品在Behance上获得<strong>500+</strong>赞</li><li>旨在提升个人在复杂场景设计、PBR材质流以及实时渲染方面的综合能力，丰富<strong>3D设计师</strong>作品集</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "extracurricular",
+        "title": "CG艺术社区活跃贡献者",
+        "endDate": "2024-05",
+        "startDate": "2021-01",
+        "description": "<ul><li>定期在<strong>CGWorld</strong>论坛分享3D设计经验、教程和个人作品，积极参与行业讨论</li><li>累计发布<strong>10+</strong>篇原创技术文章，获得<strong>1000+</strong>用户点赞与收藏，帮助新手设计师解决技术难题</li><li>组织并参与线上<strong>3D设计</strong>挑战赛，提升了个人在压力下的创作能力和时间管理能力</li></ul>",
+        "organization": "CGWorld论坛"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "Autodesk Maya 认证专家",
+        "issuer": "Autodesk",
+        "description": "证明在Maya三维建模、动画、渲染方面的专业技能"
+      },
+      {
+        "date": "2023-01",
+        "name": "Unreal Engine 虚幻引擎认证开发者",
+        "issuer": "Epic Games",
+        "description": "证明在Unreal Engine实时渲染、蓝图开发方面的专业能力"
+      }
+    ]
+  }
+}

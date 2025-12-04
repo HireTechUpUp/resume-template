@@ -1,0 +1,166 @@
+{
+  "id": "2033",
+  "title": "高效专业：.NET后端开发工程师简历模板（适用社招）",
+  "description": "本模板专为.NET后端开发工程师量身定制，简洁大气的设计风格，突出技术栈和项目经验。模块化布局，方便快速填写，助您在众多求职者中脱颖而出，获得心仪的面试机会。特别适合有一定工作经验的社招开发者。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-38-showcase-dot-net-houduan-kai-fa-gong-cheng-shi-jian-li-mo-ban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈与项目经验",
+    "模块化设计，排版清晰",
+    "专业配色，提升视觉效果",
+    "支持自定义内容区块",
+    "兼容多种简历解析系统"
+  ],
+  "tags": [
+    "互联网",
+    "程序员简历",
+    "社招简历",
+    "后端工程师"
+  ],
+  "primaryTag": "社招简历",
+  "position": ".NET后端开发工程师",
+  "experience": "社招",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2033.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "某知名互联网公司",
+        "description": "表彰在核心业务系统重构项目中做出的突出贡献，有效提升了系统性能和稳定性。"
+      },
+      {
+        "date": "2023-06",
+        "title": "技术创新奖",
+        "issuer": "某知名互联网公司",
+        "description": "因在引入新型分布式缓存策略方面取得显著成效，有效降低了数据库负载。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "+86 13800138000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C#",
+          "SQL",
+          "Python",
+          "JavaScript"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          ".NET Core",
+          "ASP.NET Core",
+          "Web API",
+          "Entity Framework Core",
+          "gRPC"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "SQL Server",
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Azure",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Jenkins",
+          "Git"
+        ],
+        "category": "云平台与DevOps"
+      },
+      {
+        "items": [
+          "微服务",
+          "领域驱动设计 (DDD)",
+          "高并发",
+          "分布式系统",
+          "设计模式"
+        ],
+        "category": "架构与设计"
+      },
+      {
+        "items": [
+          "RabbitMQ",
+          "Kafka",
+          "Elasticsearch",
+          "Swagger"
+        ],
+        "category": "其他"
+      }
+    ],
+    "summary": "资深.NET后端开发工程师，拥有丰富的系统架构设计与开发经验。专注于高并发、高性能分布式系统的构建与优化，精通C#、.NET Core、SQL Server等技术栈。具备卓越的问题解决能力和团队协作精神，致力于通过技术创新驱动业务增长，期望在挑战性环境中持续提升个人价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2022-06",
+        "startDate": "2019-09",
+        "description": "<ul><li>主修课程：高级软件工程、分布式系统、数据结构与算法、云计算、人工智能</li><li>参与实验室科研项目，深入研究<strong>高并发数据处理</strong>与<strong>微服务架构</strong></li><li>获得<strong>“优秀毕业生”</strong>称号</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "本科",
+        "school": "华中科技大学",
+        "endDate": "2019-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修课程：面向对象程序设计、数据库系统原理、操作系统、计算机网络、软件测试</li><li>连续三年获得<strong>“校级奖学金”</strong>，并荣获<strong>“优秀学生干部”</strong>称号</li><li>在校期间积极参与各类编程竞赛，多次获得省级奖项</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": ".NET后端开发工程师",
+        "endDate": "2024-07",
+        "startDate": "2022-07",
+        "description": "<ul><li>负责核心业务系统的<strong>后端架构设计与开发</strong>，采用.NET Core、微服务、领域驱动设计（DDD）等技术，确保系统的高可用性和可扩展性。</li><li>主导并完成了用户中心模块的重构，优化了<strong>认证授权流程</strong>，使<strong>并发处理能力提升了30%</strong>，响应时间缩短了<strong>20%</strong>。</li><li>参与设计与开发了高性能API网关，集成了<strong>限流、熔断、链路追踪</strong>等功能，有效保障了系统稳定性，支撑了<strong>日均千万级请求</strong>。</li><li>负责数据库性能优化，通过索引优化、慢查询分析及缓存策略（Redis）的引入，将<strong>数据库查询效率提升了40%</strong>，降低了服务器负载。</li><li>与前端、测试、运维团队紧密协作，参与需求评审、技术方案讨论，确保项目按期高质量交付，累计交付<strong>5个大型功能模块</strong>和<strong>30+个优化迭代</strong>。</li><li>引入并推广<strong>单元测试和集成测试</strong>，将核心模块的<strong>代码覆盖率提升至90%以上</strong>，显著减少了线上缺陷。</li></ul>",
+        "organization": "某知名互联网公司"
+      },
+      {
+        "type": "project",
+        "title": "分布式电商平台订单系统",
+        "endDate": "2023-06",
+        "startDate": "2023-01",
+        "description": "<ul><li><strong>项目背景：</strong>基于微服务架构实现一个高可用、可扩展的电商订单处理系统，旨在模拟真实电商场景并探索分布式技术栈。</li><li><strong>个人角色：</strong>核心开发与架构设计者。</li><li><strong>技术栈：</strong>.NET Core、RabbitMQ、SQL Server、Redis、Docker、Consul。</li><li><strong>项目执行：</strong><ul><li>设计并实现了订单服务、库存服务、支付服务等多个微服务，采用<strong>EventBus进行服务间通信</strong>，确保最终一致性。</li><li>引入<strong>CAP理论</strong>，通过消息队列实现异步处理和削峰填谷，在<strong>高并发场景下订单处理成功率达到99.9%</strong>。</li><li>实现了<strong>分布式事务（基于TCC）</strong>，确保订单创建与库存扣减的原子性，有效处理异常情况。</li><li>利用<strong>Docker容器化部署</strong>，并通过Consul进行服务注册与发现，提升了系统的部署效率和伸缩性。</li></ul></li><li><strong>项目成果：</strong>成功构建了一个具备高并发处理能力和良好扩展性的分布式订单系统，模拟了峰值<strong>每秒处理1000笔订单</strong>的场景，并保持系统稳定。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "project",
+        "title": "企业级OA系统重构（后端部分）",
+        "endDate": "2023-03",
+        "startDate": "2022-09",
+        "description": "<ul><li><strong>项目背景：</strong>对公司老旧OA系统的后端进行现代化重构，以提升系统性能、扩展性及维护性。</li><li><strong>个人角色：</strong>核心后端开发人员。</li><li><strong>技术栈：</strong>.NET 6、Entity Framework Core、RESTful API、Swagger、JWT。</li><li><strong>项目执行：</strong><ul><li>参与制定<strong>API接口规范</strong>和<strong>数据库设计方案</strong>，确保前后端分离和数据一致性。</li><li>负责<strong>权限管理模块</strong>和<strong>流程审批引擎</strong>的后端开发，采用职责链模式优化审批流程，将审批效率提升<strong>25%</strong>。</li><li>优化了数据查询性能，通过批量操作和预加载策略，使常用报表生成时间<strong>缩短了30%</strong>。</li><li>实现了<strong>日志记录与异常处理机制</strong>，提高了系统的可观测性和问题定位效率。</li></ul></li><li><strong>项目成果：</strong>成功上线重构后的OA后端系统，系统响应速度整体提升<strong>40%</strong>，用户体验显著改善，为后续功能迭代奠定了坚实基础。</li></ul>",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-08",
+        "name": "微软认证解决方案开发者 (MCSD): App Builder",
+        "issuer": "Microsoft",
+        "description": "证明在构建现代Web和移动应用程序方面的专业技能，包括使用.NET Core、Azure等技术。"
+      },
+      {
+        "date": "2023-03",
+        "name": "阿里云高级架构师认证",
+        "issuer": "阿里云",
+        "description": "掌握云计算架构设计、云原生应用开发和微服务部署等高级技能。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "1476",
+  "title": "CV产品经理简历模板：AI时代计算机视觉产品经理求职优选",
+  "description": "本CV产品经理简历模板专为计算机视觉（CV）领域的产品经理量身定制。模板设计简洁专业，突出AI、计算机视觉项目经验和产品落地能力，帮助候选人高效展示技术理解与商业洞察力，是AI人工智能、高科技行业产品经理求职的理想选择。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-37-showcase-cv-chanpin-jingli-jianli-muban-jisuanji-shijue-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出AI/CV项目经验模块",
+    "强调数据分析与决策能力",
+    "优化产品落地与市场洞察呈现",
+    "专业排版，适配高科技企业招聘需求",
+    "可灵活调整内容，适应不同经验级别"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "产品经理简历",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "AI人工智能",
+  "position": "产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1476.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "字节跳动年度优秀员工",
+        "issuer": "字节跳动",
+        "description": "表彰在AI产品创新和业务增长方面的突出贡献。"
+      },
+      {
+        "date": "2019-08",
+        "title": "腾讯AI Hackathon一等奖",
+        "issuer": "腾讯",
+        "description": "凭借基于图像识别的智能营销方案获得。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "需求分析",
+          "竞品分析",
+          "产品规划",
+          "PRD撰写",
+          "敏捷开发"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "图像识别",
+          "视频分析",
+          "NLP",
+          "机器学习",
+          "深度学习框架"
+        ],
+        "category": "AI/CV技术"
+      },
+      {
+        "items": [
+          "SQL",
+          "Python",
+          "数据可视化",
+          "A/B测试",
+          "用户行为分析"
+        ],
+        "category": "数据分析"
+      },
+      {
+        "items": [
+          "Scrum",
+          "Jira",
+          "Confluence",
+          "跨部门协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "Axure",
+          "Figma",
+          "Sketch",
+          "Mixpanel",
+          "Google Analytics"
+        ],
+        "category": "工具"
+      }
+    ],
+    "summary": "资深计算机视觉产品经理，具备5年AI产品全生命周期管理经验，专注于将前沿CV技术转化为商业价值。擅长市场分析、需求挖掘、产品规划与落地，在图像识别、视频分析、AI质检等领域拥有深厚积累。主导多项AI产品从0到1的孵化，实现用户增长和营收突破，致力于通过创新技术驱动业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2018-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>主修人工智能、机器学习、计算机视觉等核心课程</li><li>参与多项国家级科研项目，发表SCI论文<strong>1</strong>篇</li><li>荣获“优秀硕士毕业生”称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级产品经理",
+        "endDate": "2024-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责<strong>抖音电商</strong>AI视觉产品线，主导商品识别、场景理解、虚拟试穿等核心AI能力的规划与落地。通过引入<strong>多模态AI</strong>技术，提升商品识别准确率<strong>15%</strong>，优化用户购物体验。</li><li>牵头设计并上线<strong>AI智能质检系统</strong>，利用计算机视觉技术实现对商品瑕疵的自动化检测，将质检效率提升<strong>30%</strong>，降低人工成本<strong>20%</strong>，有效保障商品质量。</li><li>深入分析用户行为和业务数据，发现痛点并提出创新解决方案。主导<strong>“拍立淘”</strong>功能迭代，通过优化图像检索算法，使得商品识别成功率提升<strong>10%</strong>，日均使用次数增长<strong>25%</strong>。</li><li>与算法、研发团队紧密协作，推动AI模型训练、部署及优化，确保产品按时高质量交付。定期进行用户访谈和NPS调研，根据用户反馈持续迭代产品，NPS评分提升<strong>8</strong>个点。</li><li>撰写详细的产品需求文档（PRD）、用户故事和原型图，并进行有效的跨部门沟通和项目管理，成功交付<strong>3</strong>个大型AI项目，均提前或按期上线。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "work",
+        "title": "产品经理",
+        "endDate": "2020-06",
+        "startDate": "2018-07",
+        "description": "<ul><li>负责<strong>微信AI开放平台</strong>的图像识别API产品，包括OCR、人脸识别、物体识别等，累计服务外部开发者<strong>超过10万</strong>。</li><li>主导OCR文字识别功能的优化，通过引入深度学习模型，将识别准确率提升至<strong>98%</strong>以上，每月API调用量增长<strong>40%</strong>。</li><li>参与<strong>智慧零售</strong>AI解决方案的产品设计，将CV技术应用于客流分析、商品识别等场景，协助商户提升运营效率<strong>10%</strong>。</li><li>收集并整理用户反馈和市场需求，迭代产品功能，有效提升用户满意度，用户复购率达到<strong>85%</strong>。</li><li>撰写产品方案和技术接口文档，协助开发团队理解产品需求，确保产品功能符合业务目标。</li></ul>",
+        "organization": "腾讯"
+      },
+      {
+        "type": "project",
+        "title": "基于深度学习的图像风格迁移系统",
+        "endDate": "2017-10",
+        "startDate": "2017-03",
+        "description": "<ul><li>独立设计并开发一套基于<strong>TensorFlow</strong>和<strong>PyTorch</strong>的图像风格迁移系统，实现用户上传图片后，可选择不同艺术风格进行实时转换。</li><li>研究并实现了多种先进的风格迁移算法，包括Perceptual Losses for Real-Time Style Transfer and Super-Resolution，优化了图像生成质量和处理速度。</li><li>通过<strong>GPU并行计算</strong>优化，将单张图片处理时间从<strong>5秒</strong>缩短至<strong>1秒</strong>以内，提升用户体验。</li><li>搭建Web前端界面，方便用户进行交互，并部署至云服务器进行测试。</li></ul>",
+        "organization": "个人项目"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "PMP项目管理专业人士认证",
+        "issuer": "PMI",
+        "description": ""
+      },
+      {
+        "date": "2019-06",
+        "name": "阿里云大数据工程师认证",
+        "issuer": "阿里云",
+        "description": ""
+      }
+    ]
+  }
+}

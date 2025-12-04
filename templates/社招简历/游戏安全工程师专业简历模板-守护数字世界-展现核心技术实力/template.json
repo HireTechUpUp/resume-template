@@ -1,0 +1,92 @@
+{
+  "id": "1133",
+  "title": "游戏安全工程师专业简历模板：守护数字世界，展现核心技术实力",
+  "description": "本简历模板专为游戏安全工程师量身定制，突出展示您在游戏反外挂、漏洞分析、安全防护等方面的核心技术能力和项目经验。设计简洁专业，重点强调技术栈、实战成果和对游戏安全生态的理解，助您在竞争激烈的游戏行业中脱颖而出，获得心仪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-21-showcase-youxi-anquan-gongchengshi-zhuanye-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出技术栈和专业工具使用经验",
+    "强调项目成果和解决实际问题能力",
+    "优化排版，清晰展示安全防护体系构建经验",
+    "针对游戏行业特点，强化反外挂、反作弊经验呈现",
+    "专业术语运用，彰显行业深度"
+  ],
+  "tags": [
+    "计算机类",
+    "技术开发",
+    "程序员简历",
+    "游戏行业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "游戏安全工程师",
+  "experience": "不限",
+  "industry": "游戏行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1133.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工",
+        "issuer": "某互联网公司",
+        "description": "因工作表现出色获得年度优秀员工称号"
+      }
+    ],
+    "basics": {
+      "name": "UP简历",
+      "email": "example@mail.com",
+      "phone": "13800138000",
+      "location": "北京市"
+    },
+    "skills": [
+      {
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Java"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "React",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Webpack"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "具有3年软件开发经验的工程师，熟练掌握前端和后端技术栈，有丰富的项目开发经验。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京理工大学",
+        "endDate": "2022-06",
+        "startDate": "2018-09",
+        "description": "主修计算机科学与技术专业，掌握扎实的计算机基础知识和编程技能。"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "前端工程师",
+        "endDate": "至今",
+        "startDate": "2022-07",
+        "description": "负责公司核心产品的前端开发，使用React技术栈完成多个重要功能模块。",
+        "organization": "某互联网公司"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-06",
+        "name": "CCNA网络工程师认证",
+        "issuer": "Cisco",
+        "description": "通过思科网络工程师认证考试"
+      }
+    ]
+  }
+}

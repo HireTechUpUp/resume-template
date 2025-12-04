@@ -1,0 +1,136 @@
+{
+  "id": "302",
+  "title": "通用型专业简历模板",
+  "description": "本模板是一款高度通用且专业的简历模板，设计简洁大方，结构清晰，旨在帮助各类求职者高效展示个人能力和经验。适用于未明确目标职位或希望拥有一份多功能基础简历的用户，可根据实际需求进行灵活调整和填充。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-28-showcase-ben-ren-jian-li-tong-yong-zhuan-ye-muban-preview.jpg",
+  "category": "通用类",
+  "features": [
+    "排版简洁，信息一目了然",
+    "模块化设计，可自由增删调整",
+    "支持多种行业和职位类型",
+    "突出个人核心优势",
+    "适配多种导出格式"
+  ],
+  "tags": [
+    "应届生简历",
+    "转行简历",
+    "社招简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "不限",
+  "experience": "不限",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/302.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-09",
+        "title": "优秀学生奖学金",
+        "issuer": "上海交通大学",
+        "description": "连续三年获得，表彰在学业和综合表现上的优异成就。"
+      },
+      {
+        "date": "2022-09",
+        "title": "创新实践奖学金",
+        "issuer": "上海交通大学",
+        "description": "表彰在科研项目和创新实践方面的突出贡献。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Java",
+          "Python",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "Spring Boot",
+          "MyBatis",
+          "RESTful API",
+          "微服务"
+        ],
+        "category": "后端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Docker",
+          "Maven",
+          "Jira"
+        ],
+        "category": "开发工具"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Vue.js"
+        ],
+        "category": "前端技术"
+      }
+    ],
+    "summary": "作为一名具有扎实技术基础和丰富实践经验的专业人士，我专注于将创新理念转化为实际解决方案。我擅长跨职能协作，具备出色的问题解决能力和快速学习能力。在过去的项目中，我成功推动了多项关键业务指标的显著增长，并致力于持续优化用户体验和提升系统性能。我渴望在充满挑战和机遇的环境中，继续贡献我的专业知识和热情，与团队共同成长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2024-06",
+        "startDate": "2021-09",
+        "description": "<ul><li>主修课程：数据结构、算法分析、操作系统、计算机网络、数据库原理、人工智能、机器学习、软件工程、大数据技术。</li><li>连续三年获得“<strong>优秀学生奖学金</strong>”及“<strong>创新实践奖学金</strong>”，展现卓越学术能力。</li><li>积极参与学术研究，发表<strong>1篇核心期刊论文</strong>，深度探索前沿技术。</li><li>担任班级学习委员，组织学习小组，帮助同学进步，期末平均成绩提升<strong>10%</strong>。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "软件开发工程师实习生",
+        "endDate": "2023-09",
+        "startDate": "2023-03",
+        "description": "<ul><li>深度参与<strong>微信小程序</strong>后端服务开发与优化，使用 <strong>Java</strong> 和 <strong>Spring Boot</strong> 框架，负责核心业务模块的接口设计与实现，确保系统高并发和稳定性。</li><li>优化现有数据库查询逻辑，通过索引优化和SQL语句重构，使查询效率提升<strong>30%</strong>，显著降低系统响应时间。</li><li>协助团队进行<strong>单元测试</strong>和<strong>集成测试</strong>，完成<strong>95%</strong>的代码覆盖率，有效减少线上故障，提升软件质量。</li><li>参与新功能需求分析与技术评审，提出多项建设性意见，其中<strong>2项</strong>被采纳并成功上线，提升用户体验。</li><li>通过此次实习，进一步巩固了后端开发技能，熟悉了大型互联网公司的开发流程与协作模式。</li></ul>",
+        "organization": "腾讯科技 (深圳) 有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智能推荐系统设计与实现",
+        "endDate": "2023-01",
+        "startDate": "2022-07",
+        "description": "<ul><li><strong>项目背景</strong>：针对现有内容平台用户粘性不足的问题，设计并开发一套基于用户行为的智能推荐系统，提升用户体验和内容消费效率。</li><li><strong>个人角色</strong>：项目负责人兼核心开发，负责系统架构设计、算法选型与实现，以及前后端数据交互。</li><li><strong>执行过程</strong>：<ul><li>采用<strong>Python</strong>语言，结合<strong>协同过滤</strong>和<strong>基于内容的推荐算法</strong>，构建推荐模型，并利用<strong>TensorFlow</strong>进行模型训练与优化。</li><li>收集并清洗<strong>10万+</strong>用户行为数据（浏览、点赞、收藏等），构建用户画像和物品特征向量。</li><li>设计并实现了基于<strong>Flask</strong>的后端API接口，提供个性化推荐服务，前端采用<strong>Vue.js</strong>进行可视化展示。</li></ul></li><li><strong>项目成果</strong>：<ul><li>系统上线后，用户点击率提升<strong>25%</strong>，用户停留时间增加<strong>15%</strong>，显著提升了内容消费效率。</li><li>通过A/B测试验证，推荐准确率达到<strong>80%</strong>，提升了用户对推荐内容的满意度。</li><li>项目被评为校级“<strong>优秀创新项目</strong>”，为后续学术研究提供了宝贵经验。</li></ul></li></ul>",
+        "organization": "（个人项目）"
+      },
+      {
+        "type": "organization",
+        "title": "技术部部长",
+        "endDate": "2022-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责组织和策划<strong>5场</strong>大型技术分享会和编程竞赛，吸引超过<strong>500名</strong>学生参与，有效提升了校园技术氛围。</li><li>组建并指导<strong>3个</strong>学生项目小组，提供技术指导和资源支持，其中<strong>1个项目</strong>在省级大学生创新创业大赛中获奖。</li><li>搭建并维护科协官方网站和内部技术论坛，用户活跃度提升<strong>40%</strong>，促进了技术交流与知识共享。</li><li>管理技术部日常运营，协调部门成员工作，确保各项活动顺利进行，提升团队协作效率。</li></ul>",
+        "organization": "校科协"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-05",
+        "name": "全国计算机技术与软件专业技术资格（水平）考试 软件设计师",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "获得软件设计师中级资格证书，证明具备软件工程和项目管理能力。"
+      }
+    ]
+  }
+}

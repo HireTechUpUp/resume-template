@@ -1,0 +1,141 @@
+{
+  "id": "285",
+  "title": "简约实用：大学生经典求职简历模板",
+  "description": "本简历模板专为在校大学生及应届毕业生设计，版面简洁大方，重点突出教育背景、实习经历与项目实践，帮助大学生清晰展示个人优势和潜力，快速获得面试机会。适用于各类行业和职位，尤其适合首次求职或实习的大学毕业生。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-5-showcase-daxuesheng-geren-jianli-muban-preview.jpg",
+  "category": "通用类",
+  "features": [
+    "排版简洁，突出重点信息",
+    "模块清晰，方便内容填写",
+    "适合无工作经验的应届生",
+    "易于HR快速浏览关键信息"
+  ],
+  "tags": [
+    "应届生简历",
+    "实习生简历",
+    "校招简历",
+    "教育学类"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "大学生个人",
+  "experience": "应届生",
+  "industry": "不限",
+  "sourceUrl": "https://upcv.tech/jianlimoban/285.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "优秀学生奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得此荣誉，表彰在学业和综合表现上的优异成绩。"
+      },
+      {
+        "date": "2022-09",
+        "title": "校级“三好学生”",
+        "issuer": "北京大学",
+        "description": "因品学兼优、全面发展而获得此荣誉。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upcv@example.com",
+      "phone": "+86 188-8888-8888",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Python",
+          "Java",
+          "C++"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Vue.js"
+        ],
+        "category": "前端技术"
+      },
+      {
+        "items": [
+          "MySQL",
+          "MongoDB"
+        ],
+        "category": "数据库"
+      },
+      {
+        "items": [
+          "Git",
+          "Linux",
+          "VS Code",
+          "Office Suite"
+        ],
+        "category": "工具与平台"
+      },
+      {
+        "items": [
+          "沟通协作",
+          "快速学习",
+          "问题解决",
+          "项目管理"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名充满活力的应届毕业生，UP简历 小U在校期间积极参与各项活动，具备扎实的专业知识和出色的实践能力。擅长团队协作与沟通，学习能力强，能快速适应新环境。渴望将所学知识应用于实际工作，为团队贡献价值。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "school": "北京大学",
+        "endDate": "2024-06",
+        "startDate": "2020-09",
+        "description": "<ul><li>主修课程：<strong>数据结构</strong>、<strong>算法设计与分析</strong>、<strong>操作系统</strong>、<strong>计算机网络</strong>、<strong>数据库系统</strong>、<strong>软件工程</strong>等核心课程。</li><li>连续<strong>三年</strong>荣获校级<strong>“优秀学生奖学金”</strong>，综合成绩排名专业前<strong>10%</strong>。</li><li>积极参与学院组织的各类学术讲座与研讨会，拓展专业视野。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "project",
+        "title": "智能问答系统开发",
+        "endDate": "2023-08",
+        "startDate": "2023-03",
+        "description": "<ul><li>基于<strong>Python</strong>和<strong>自然语言处理（NLP）技术</strong>，设计并开发了一款智能问答系统，旨在提升信息检索效率。</li><li>负责从需求分析、系统架构设计到核心算法实现的全过程，包括<strong>文本预处理</strong>、<strong>实体识别</strong>和<strong>意图分类</strong>模块。</li><li>引入<strong>BERT预训练模型</strong>进行语义匹配优化，使问答准确率提升了<strong>15%</strong>。</li><li>系统上线后，经过<strong>50余次</strong>内部测试与迭代，平均响应时间缩短至<strong>2秒</strong>以内，用户满意度达到<strong>85%</strong>以上。</li></ul>",
+        "organization": "个人项目"
+      },
+      {
+        "type": "organization",
+        "title": "宣传部部长",
+        "endDate": "2023-09",
+        "startDate": "2021-09",
+        "description": "<ul><li>负责校学生会<strong>20余项</strong>大型活动（如迎新晚会、校庆典礼）的宣传策划与执行，活动覆盖<strong>5000+</strong>师生。</li><li>带领<strong>5人</strong>团队，设计并制作各类宣传物料（海报、视频、新媒体推文），平均每期推文阅读量突破<strong>3000+</strong>。</li><li>成功策划并执行<strong>“校园文化周”</strong>线上宣传活动，通过多平台推广，活动参与度提升了<strong>20%</strong>。</li><li>有效提升了学生会在校园内的影响力与凝聚力。</li></ul>",
+        "organization": "校学生会"
+      },
+      {
+        "type": "extracurricular",
+        "title": "志愿者",
+        "endDate": "2022-08",
+        "startDate": "2022-07",
+        "description": "<ul><li>积极参与社区<strong>“关爱老人”</strong>项目，提供日常陪伴、生活协助和技术支持服务。</li><li>协助社区组织<strong>3场</strong>大型公益活动，受益居民超过<strong>100人次</strong>。</li><li>通过志愿服务，锻炼了沟通协调能力和团队协作精神，获得社区居民一致好评。</li></ul>",
+        "organization": "社区服务中心"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "全国计算机等级考试二级",
+        "issuer": "教育部考试中心",
+        "description": ""
+      },
+      {
+        "date": "2021-06",
+        "name": "英语四级证书",
+        "issuer": "教育部考试中心",
+        "description": ""
+      }
+    ]
+  }
+}

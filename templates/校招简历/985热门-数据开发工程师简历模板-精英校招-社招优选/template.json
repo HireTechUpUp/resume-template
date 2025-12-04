@@ -1,0 +1,172 @@
+{
+  "id": "2192",
+  "title": "985热门-数据开发工程师简历模板：精英校招/社招优选",
+  "description": "专为985/双一流高校数据开发工程师量身定制的简历模板。突出技术栈、项目经验与数据分析能力，简洁高效的设计风格，助您在众多求职者中脱颖而出，斩获心仪的互联网大厂或高科技企业offer，无论是校招还是社招都适用。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-985-shuju-kaifa-gongchengshi-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "针对985/双一流高校背景优化",
+    "突出数据开发核心技能与项目经验",
+    "简洁专业的设计，易于HR快速筛选",
+    "支持个性化定制，适应不同求职场景",
+    "契合互联网大厂及高科技企业招聘偏好"
+  ],
+  "tags": [
+    "程序员简历",
+    "数据分析师",
+    "校招简历",
+    "社招简历"
+  ],
+  "primaryTag": "校招简历",
+  "position": "数据开发工程师",
+  "experience": "不限",
+  "industry": "互联网",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2192.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2019-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "奖励在学业成绩和综合素质方面表现突出的研究生"
+      },
+      {
+        "date": "2021-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在校期间表现优异，为学校做出贡献的毕业生"
+      },
+      {
+        "date": "2017-06",
+        "title": "校级优秀学生干部",
+        "issuer": "北京航空航天大学",
+        "description": "奖励在学生工作中表现突出，积极服务师生的学生干部"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "Hadoop",
+          "Spark",
+          "Flink",
+          "Hive",
+          "Kafka",
+          "HBase",
+          "ClickHouse"
+        ],
+        "category": "大数据技术"
+      },
+      {
+        "items": [
+          "Java",
+          "Scala",
+          "Python",
+          "SQL"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "数据建模",
+          "ETL开发",
+          "数据治理",
+          "数据质量",
+          "OLAP"
+        ],
+        "category": "数据仓库"
+      },
+      {
+        "items": [
+          "AWS",
+          "阿里云",
+          "Docker",
+          "Kubernetes"
+        ],
+        "category": "云计算平台"
+      },
+      {
+        "items": [
+          "Git",
+          "Maven",
+          "Jira",
+          "Airflow",
+          "Zeppelin"
+        ],
+        "category": "工具与框架"
+      },
+      {
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "Oracle"
+        ],
+        "category": "数据库"
+      }
+    ],
+    "summary": "资深数据开发工程师，拥有丰富的全栈数据平台开发经验，精通大数据技术栈（Hadoop, Spark, Flink），擅长数据仓库建模、ETL开发与性能优化。具备卓越的问题解决能力和团队协作���神，致力于通过数据驱动业务增长和效率提升。期望在数据开发领域持续深耕，迎接更大的技术挑战。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2021-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修课程：大数据技术、分布式系统、数据结构与算法、机器学习、数据库原理</li><li>参与多项校级科研项目，在数据处理与分析方向积累了扎实理论基础与实践经验</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong></li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京航空航天大学",
+        "endDate": "2018-07",
+        "startDate": "2014-09",
+        "description": "<ul><li>主修课程：软件工程、操作系统、计算机网络、C++/Java编程</li><li>积极参与学院社团活动，担任学生会技术部部长</li><li>获得<strong>“校级优秀学生干部”</strong>称号</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级数据开发工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责核心业务线数据仓库的整体设计、开发与维护，支撑<strong>亿级用户</strong>数据分析需求。主导了数据模型重构项目，将数据冗余率降低了<strong>20%</strong>，查询效率提升了<strong>30%</strong>。</li><li>基于<strong>Kafka、Flink、Spark Streaming</strong>构建实时数据处理管道，实现了数据延迟从分钟级降至秒级，支撑业务实时监控与决策。日均处理数据量达<strong>5TB+</strong>。</li><li>开发并优化<strong>ETL</strong>流程，使用<strong>Hive、Spark SQL</strong>处理离线数据，优化<strong>SQL</strong>脚本<strong>500+</strong>条，使平均执行时间缩短了<strong>25%</strong>。</li><li>参与数据治理和质量体系建设，设计并实现了数据血缘追踪系统，提升数据质量和可信度，数据准确率达到<strong>99.5%</strong>。</li><li>与产品、算法团队紧密协作，提供数据支持和解决方案，支撑了<strong>3个</strong>新产品的数据指标体系搭建。</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "大数据推荐系统优化项目",
+        "endDate": "2023-08",
+        "startDate": "2023-01",
+        "description": "<ul><li>项目背景：为提升推荐系统精准度与用户体验，需对现有数据处理链路与特征工程进行优化。</li><li>个人角色：核心数据开发工程师，负责推荐系统数据管道的重构与优化。</li><li>项目价值：通过数据链路优化，提升了推荐系统的数据处理效率与特征丰富度。</li><li>技术与方法：<br/><ul><li>基于<strong>Flink</strong>重构实时用户行为日志处理链路，将特征生成延迟从<strong>5分钟</strong>缩短至<strong>10秒</strong>以内。</li><li>设计并实现了基于<strong>Spark MLlib</strong>的离线特征工程平台，支持<strong>百亿级</strong>数据量的特征计算与存储，特征覆盖率提升了<strong>15%</strong>。</li><li>优化了<strong>Hive</strong>数仓中推荐相关表的存储与查询，通过分区、索引优化，使数据查询性能提升了<strong>40%</strong>。</li><li>项目上线后，推荐系统的点击率（CTR）提升了<strong>2%</strong>，用户停留时长增加了<strong>5%</strong>。</li></ul></li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "分布式文件存储系统（HDFS）性能优化",
+        "endDate": "2021-05",
+        "startDate": "2020-03",
+        "description": "<ul><li>项目背景：针对HDFS在小文件存储和高并发读写场景下的性能瓶颈进行研究与优化。</li><li>个人角色：项目负责人，独立完成系统设计、开发与测试。</li><li>项目价值：探索并实现了HDFS在特定场景下的性能提升方案，为大数据存储提供了优化思路。</li><li>技术与方法：<br/><ul><li>深入研究HDFS NameNode和DataNode的工作原理，识别性能瓶颈。</li><li>设计并实现了一种基于内存缓存与元数据预加载的优化策略，有效减少了NameNode的I/O压力。</li><li>开发了自定义的HDFS客户端，引入批量读写和异步提交机制，提升小文件操作效率。</li><li>通过基准测试，系统在小文件读写场景下吞吐量提升了<strong>25%</strong>，平均响应时间缩短了<strong>18%</strong>。</li><li>论文被评为“<strong>校级优秀毕业设计</strong>”。</li></ul></li></ul>",
+        "organization": "清华大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-03",
+        "name": "大数据工程师认证（CDP）",
+        "issuer": "中国计算机学会",
+        "description": "证明在大数据领域具备专业知识和实践技能"
+      },
+      {
+        "date": "2018-12",
+        "name": "Oracle Certified Professional (OCP)",
+        "issuer": "Oracle",
+        "description": "证明在Oracle数据库管理方面的专业能力"
+      }
+    ]
+  }
+}

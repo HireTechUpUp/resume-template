@@ -1,0 +1,155 @@
+{
+  "id": "942",
+  "title": "【高阶】机器人软件工程师简历模板：AI时代智能制造求职优选",
+  "description": "本模板专为机器人软件工程师量身定制，突出AI、自动化和智能制造领域的专业技能与项目经验。简洁现代的设计风格，帮助求职者高效展示技术实力和解决复杂问题的能力，是您在人工智能与机器人行业中脱颖而出的理想选择。适用于有相关经验的工程师，助您精准匹配高薪职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-13-showcase-gaojie-jiqiren-ruanjian-gongchengshi-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "突出机器人操作系统（ROS）和相关框架经验",
+    "强化人工智能（AI）和机器学习（ML）应用能力",
+    "优化项目经验展示，强调技术挑战和成果",
+    "适配自动化、智能制造等前沿行业",
+    "简洁专业设计，提升简历阅读效率"
+  ],
+  "tags": [
+    "AI人工智能",
+    "技术开发",
+    "程序员简历",
+    "1-3年经验",
+    "科技行业"
+  ],
+  "primaryTag": "科技行业",
+  "position": "机器人软件工程师",
+  "experience": "1-3年, 3-5年",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/942.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "优秀员工奖",
+        "issuer": "优必选科技",
+        "description": "表彰在ROS平台优化和新产品开发中的杰出贡献"
+      },
+      {
+        "date": "2020-08",
+        "title": "技术创新奖",
+        "issuer": "大疆创新",
+        "description": "表彰在无人机姿态解算模块优化中的创新性工作"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138 0000 0000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "C++",
+          "Python",
+          "Lua",
+          "MATLAB"
+        ],
+        "category": "编程语言"
+      },
+      {
+        "items": [
+          "ROS (Robot Operating System)",
+          "ROS2",
+          "MoveIt!",
+          "Gazebo"
+        ],
+        "category": "机器人框架"
+      },
+      {
+        "items": [
+          "运动控制",
+          "路径规划",
+          "SLAM",
+          "机器学习",
+          "深度学习"
+        ],
+        "category": "算法与理论"
+      },
+      {
+        "items": [
+          "OpenCV",
+          "PCL (Point Cloud Library)",
+          "图像处理"
+        ],
+        "category": "计算机视觉"
+      },
+      {
+        "items": [
+          "Linux",
+          "STM32",
+          "树莓派",
+          "传感器集成"
+        ],
+        "category": "嵌入式与硬件"
+      },
+      {
+        "items": [
+          "Git",
+          "CMake",
+          "Docker",
+          "Jira"
+        ],
+        "category": "开发工具"
+      }
+    ],
+    "summary": "资深机器人软件工程师，在机器人操作系统（ROS）、运动控制、路径规划和嵌入式系统开发方面拥有<strong>5年</strong>以上丰富经验。精通C++、Python，具备深厚的算法基础和系统集成能力。致力于通过创新技术解决复杂工程问题，提升机器人系统性能和智能化水平。寻求在机器人领域持续深耕，迎接技术挑战。",
+    "education": [
+      {
+        "major": "控制科学与工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修机器人学、自动控制原理、模式识别、机器学习等课程，以<strong>优异成绩</strong>毕业。</li><li>参与多项机器人相关科研项目，在<strong>路径规划</strong>和<strong>多机器人协作</strong>领域积累了扎实理论基础与实践经验。</li><li>硕士论文《基于深度强化学习的机器人运动控制优化》获得<strong>优秀论文</strong>称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级机器人软件工程师",
+        "endDate": "2024-06",
+        "startDate": "2021-07",
+        "description": "<ul><li>主导服务机器人ROS平台核心模块开发与优化，包括<strong>导航、运动控制、感知</strong>等，使系统稳定性提升<strong>25%</strong>，响应时间缩短<strong>15%</strong>。</li><li>负责机器人<strong>路径规划算法</strong>（如A*, DWA, TEB）的选型、优化与集成，在复杂环境中将机器人避障成功率提高至<strong>98%</strong>，规划效率提升<strong>20%</strong>。</li><li>参与多款机器人产品从概念到量产的全生命周期开发，与硬件团队紧密协作，成功交付<strong>3款</strong>核心产品，累计出货量超过<strong>5000台</strong>。</li><li>设计并实现了模块化的机器人软件架构，有效降低了新功能开发的复杂度，团队开发效率提升<strong>30%</strong>。</li><li>指导并培训初级工程师，协助团队成员解决技术难题，推动团队整体技术水平提升。</li></ul>",
+        "organization": "优必选科技"
+      },
+      {
+        "type": "work",
+        "title": "机器人软件工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>参与无人机飞行控制系统软件开发，负责<strong>传感器数据融合</strong>和<strong>姿态解算模块</strong>的实现与优化，提升飞行精度<strong>10%</strong>。</li><li>独立完成机器人视觉定位模块的开发，采用<strong>OpenCV</strong>和<strong>PCL</strong>库实现三维点云处理和目标识别，将识别准确率提升至<strong>95%</strong>。</li><li>协助团队进行机器人仿真环境（Gazebo）搭建与测试，有效验证新算法和新功能，缩短了<strong>20%</strong>的硬件测试周期。</li><li>负责ROS节点间通信优化和消息队列管理，确保多传感器数据同步和处理效率，降低系统延迟<strong>15ms</strong>。</li><li>撰写并维护<strong>技术文档</strong>和<strong>开发规范</strong>，确保代码质量和可维护性。</li></ul>",
+        "organization": "大疆创新"
+      },
+      {
+        "type": "project",
+        "title": "多机器人协同搬运系统",
+        "endDate": "2019-05",
+        "startDate": "2018-03",
+        "description": "<ul><li>负责项目整体软件架构设计，基于<strong>ROS</strong>实现多机器人（<strong>3台</strong>）之间的通信与任务分配。</li><li>开发了基于强化学习的<strong>自适应路径规划算法</strong>，有效解决了动态障碍物避障和任务冲突问题，搬运效率提升<strong>18%</strong>。</li><li>实现了机器人视觉识别与抓取模块，利用深度相机识别目标物体并引导机械臂完成精准抓取，抓取成功率达到<strong>97%</strong>。</li><li>在Gazebo仿真环境和实际机器人平台上进行了大量测试，系统稳定性达到<strong>工业级标准</strong>。</li></ul>",
+        "organization": "上海交通大学（硕士期间）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2019-10",
+        "name": "ROS开发工程师认证",
+        "issuer": "机器人学会",
+        "description": null
+      },
+      {
+        "date": "2018-05",
+        "name": "高级C++程序设计",
+        "issuer": "Coursera",
+        "description": null
+      }
+    ]
+  }
+}

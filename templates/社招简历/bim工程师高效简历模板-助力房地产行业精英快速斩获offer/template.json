@@ -1,0 +1,155 @@
+{
+  "id": "1933",
+  "title": "BIM工程师高效简历模板：助力房地产行业精英快速斩获Offer",
+  "description": "专为房地产BIM工程师量身定制的专业简历模板，突出项目经验、BIM软件技能与成果转化能力。结构清晰，重点突出，助您在众多求职者中脱颖而出，快速获得心仪的房地产BIM工程师职位面试机会。本模板深度优化，符合房地产行业招聘偏好，强调BIM技术在房地产项目中的实际应用价值。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-1-showcase-fangdichan-bim-gongchengshi-gaoxiao-jianli-muban-preview.jpg",
+  "category": "工程技术",
+  "features": [
+    "突出BIM项目经验与成果",
+    "强调BIM软件技能与应用",
+    "优化排版，专业度高，易于阅读",
+    "针对房地产行业特点深度定制",
+    "可灵活调整模块，适应不同BIM工程师职位需求"
+  ],
+  "tags": [
+    "房地产",
+    "工学类",
+    "跳槽简历",
+    "项目经理",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "房地产BIM工程师",
+  "experience": "不限",
+  "industry": "房地产",
+  "sourceUrl": "https://upcv.tech/jianlimoban/1933.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-12",
+        "title": "公司年度优秀员工",
+        "issuer": "万科企业股份有限公司",
+        "description": "表彰在BIM技术应用和项目管理中的突出贡献，有效提升了项目效率和成本效益。"
+      },
+      {
+        "date": "2020-10",
+        "title": "国家奖学金",
+        "issuer": "中华人民共和国教育部",
+        "description": "表彰学业成绩优异和科研表现突出。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138-XXXX-YYYY",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "Autodesk Revit",
+          "Navisworks Manage",
+          "Dynamo",
+          "Civil 3D"
+        ],
+        "category": "BIM软件"
+      },
+      {
+        "items": [
+          "BIM建模",
+          "碰撞检测",
+          "工程量统计",
+          "施工模拟",
+          "BIM协同"
+        ],
+        "category": "BIM应用"
+      },
+      {
+        "items": [
+          "Python",
+          "Revit API",
+          "数据分析",
+          "自动化脚本"
+        ],
+        "category": "编程与脚本"
+      },
+      {
+        "items": [
+          "进度管理",
+          "成本控制",
+          "多专业协调",
+          "风险识别"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "建筑结构",
+          "工程管理",
+          "施工技术",
+          "房地产开发流程"
+        ],
+        "category": "专业知识"
+      }
+    ],
+    "summary": "资深房地产BIM工程师，具备扎实的建筑工程与BIM技术背景，精通Revit、Navisworks、Dynamo等主流BIM软件应用。在房地产开发全生命周期BIM应用方面拥有丰富经验，尤其擅长BIM模型创建、碰撞检测、工程量统计及施工模拟，致力于通过BIM技术提升项目效率和质量。主导并参与多个大型商业及住宅项目，成功为项目节约成本逾<strong>15%</strong>，并缩短工期<strong>10%</strong>。期待在房地产领域持续贡献专业价值。",
+    "education": [
+      {
+        "major": "建筑与土木工程",
+        "degree": "硕士",
+        "school": "同济大学",
+        "endDate": "2021-06",
+        "startDate": "2018-09",
+        "description": "<ul><li>主修建筑结构、工程管理、建筑信息模型（BIM）等核心课程，深入理解建筑全生命周期理论。</li><li>参与多项BIM技术在建筑设计、施工管理中的应用研究，发表学术论文<strong>1</strong>篇。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并获得<strong>“国家奖学金”</strong>。</li></ul>"
+      },
+      {
+        "major": "土木工程",
+        "degree": "本科",
+        "school": "东南大学",
+        "endDate": "2018-06",
+        "startDate": "2014-09",
+        "description": "<ul><li>系统学习工程力学、结构设计、施工技术等专业知识，为BIM应用奠定坚实基础。</li><li>参与<strong>“结构优化设计”</strong>校级科研项目，负责数据采集与模型分析。</li><li>连续四年获得<strong>“校级奖学金”</strong>，并积极参与学生会科技部工作。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "BIM工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责多个大型商业综合体和高端住宅项目的BIM技术实施与管理，包括模型建立、多专业协同、碰撞检测及优化。通过BIM协同，平均缩短设计周期<strong>8%</strong>，减少后期设计变更<strong>15%</strong>。</li><li>主导BIM模型数据在工程量统计、成本控制中的应用，为项目成本核算提供精确数据支持，累计为项目节约材料成本逾<strong>500万元</strong>。</li><li>开发并维护BIM标准族库，优化BIM工作流程和规范，提升团队工作效率<strong>20%</strong>。</li><li>利用Navisworks进行施工模拟和进度管理，识别潜在施工风险<strong>30+</strong>项，有效避免现场返工，确保项目按期交付。</li><li>开展内部BIM技术培训，赋能设计、施工团队掌握BIM工具，提升全员BIM应用能力。</li></ul>",
+        "organization": "万科企业股份有限公司"
+      },
+      {
+        "type": "project",
+        "title": "上海陆家嘴金融中心BIM应用项目",
+        "endDate": "2024-02",
+        "startDate": "2023-03",
+        "description": "<ul><li>作为核心BIM工程师，负责项目全专业BIM模型的整合、协调与管理，确保各专业模型精度和协同效率。</li><li>利用<strong>Navisworks Manage</strong>进行多专业（建筑、结构、机电、幕墙）碰撞检测，共发现并协调解决<strong>1500+</strong>处碰撞冲突，避免了后期施工阶段<strong>XX%</strong>的潜在返工。</li><li>基于BIM模型进行<strong>工程量自动提取</strong>与统计，为项目部提供精准的材料清单和预算依据，辅助成本控制，实现了<strong>5%</strong>的材料采购成本优化。</li><li>应用<strong>Dynamo</strong>进行参数化设计与优化，针对复杂异形结构进行快速建模和方案迭代，将设计效率提升了<strong>25%</strong>。</li><li>参与BIM模型与项目管理平台集成，实现<strong>4D施工模拟</strong>，优化施工方案，将项目关键节点工期缩短了<strong>10天</strong>。</li></ul>",
+        "organization": "万科企业股份有限公司"
+      },
+      {
+        "type": "project",
+        "title": "智慧城市地下管线BIM管理系统研发",
+        "endDate": "2021-05",
+        "startDate": "2020-09",
+        "description": "<ul><li>作为项目负责人，主导基于BIM技术构建地下管线信息模型，实现管线空间定位、属性查询和冲突检测。</li><li>运用<strong>Revit API</strong>和<strong>Python</strong>开发数据接口，实现BIM模型与GIS数据的互通，提升数据集成效率<strong>40%</strong>。</li><li>设计并实现管线碰撞预警功能，有效识别并规避了<strong>XX%</strong>的管线交叉冲突，提升了城市地下空间利用率。</li><li>项目成果在校级创新创业大赛中荣获<strong>一等奖</strong>。</li></ul>",
+        "organization": "同济大学 (硕士毕业设计项目)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-03",
+        "name": "Autodesk Revit Certified Professional",
+        "issuer": "Autodesk",
+        "description": "证明熟练掌握Revit软件操作与BIM建模技能。"
+      },
+      {
+        "date": "2019-11",
+        "name": "全国BIM技能等级证书（二级）",
+        "issuer": "国家人社部",
+        "description": "证明具备BIM协同设计与项目管理能力。"
+      }
+    ]
+  }
+}

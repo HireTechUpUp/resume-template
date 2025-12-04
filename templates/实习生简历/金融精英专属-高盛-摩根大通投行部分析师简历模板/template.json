@@ -1,0 +1,133 @@
+{
+  "id": "2351",
+  "title": "金融精英专属：高盛/摩根大通投行部分析师简历模板",
+  "description": "本模板专为志向高盛、摩根大通等顶级投行部的分析师量身定制。设计简洁专业，突出量化分析能力、项目经验与金融建模技能。适用于有志于进入投资银行部门（IBD）的应届生或1-3年经验的金融专业人士，助您在竞争激烈的金融行业脱颖而出，获得心仪的分析师职位。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-41-showcase-tou-hang-bu-fen-xi-shi-jin-rong-jing-ying-mo-ban-preview.jpg",
+  "category": "金融类",
+  "features": [
+    "金融行业定制化排版，符合投行审美",
+    "突出量化分析、财务建模等核心技能",
+    "项目经验模块优化，强调Deal参与度",
+    "简洁专业，易于HR和招聘经理快速筛选",
+    "适配高压、快节奏的投行工作环境"
+  ],
+  "tags": [
+    "实习生简历",
+    "金融行业",
+    "经济学类",
+    "1-3年经验",
+    "校招简历"
+  ],
+  "primaryTag": "实习生简历",
+  "position": "投行部分析师",
+  "experience": "应届生/1-3年",
+  "industry": "金融行业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2351.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2020-07",
+        "title": "校级优秀毕业生",
+        "issuer": "清华大学",
+        "description": "表彰在学业成绩、社会实践和综合素质方面的突出表现。"
+      },
+      {
+        "date": "2018-11",
+        "title": "金融案例分析大赛一等奖",
+        "issuer": "清华大学金融学院",
+        "description": "在团队竞赛中，对复杂金融案例进行深入分析并提出创新解决方案。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.resume@example.com",
+      "phone": "+86 138 0013 8000",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "DCF估值",
+          "LBO模型",
+          "并购模型",
+          "财务预测",
+          "敏感性分析"
+        ],
+        "category": "财务建模与分析"
+      },
+      {
+        "items": [
+          "股权融资 (IPO/再融资)",
+          "债务融资",
+          "并购重组",
+          "尽职调查",
+          "交易结构设计"
+        ],
+        "category": "投资银行核心业务"
+      },
+      {
+        "items": [
+          "Bloomberg",
+          "Wind",
+          "Excel (高级)",
+          "PowerPoint",
+          "VBA"
+        ],
+        "category": "金融工具与软件"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (流利)",
+          "商业谈判",
+          "报告撰写",
+          "跨部门协作"
+        ],
+        "category": "语言与沟通"
+      }
+    ],
+    "summary": "资深投行部分析师，拥有<strong>4年+</strong>投资银行和财务顾问经验，专注于<strong>股权融资、债务融资和并购交易</strong>。精通财务建模、估值分析及尽职调查，累计完成<strong>超过50亿元人民币</strong>的交易项目。具备卓越的沟通协调能力和高度的抗压性，致力于为客户提供高质量的金融解决方案，实现卓越的交易成果。",
+    "education": [
+      {
+        "major": "金融学",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2020-07",
+        "startDate": "2017-09",
+        "description": "<ul><li>主修投资银行、公司金融、金融市场与机构、量化金融等课程。</li><li>荣获<strong>“优秀毕业生”</strong>称号，并多次获得<strong>“校级奖学金”</strong>。</li><li>积极参与金融案例分析大赛，获得<strong>一等奖</strong>，提升了实战分析能力。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "投行部分析师",
+        "endDate": "2024-06",
+        "startDate": "2020-07",
+        "description": "<ul><li>深度参与<strong>5个</strong>大型股权融资项目，总融资额超过<strong>30亿元人民币</strong>，包括A股IPO和再融资，负责项目初期评估、财务模型搭建、估值分析及募投可研报告撰写，协助客户成功完成路演。</li><li>主导<strong>3个</strong>并购交易项目的财务尽职调查与交易结构设计，成功协助客户完成战略性收购，交易总额达<strong>20亿元人民币</strong>，实现了<strong>15%</strong>的协同效应。</li><li>精通<strong>财务建模和估值方法</strong>（DCF、可比公司、可比交易），独立完成多个行业分析报告，为投资决策提供有力支持。</li><li>负责与监管机构（证监会、交易所）的沟通协调，确保项目流程符合法规要求，顺利通过审核，平均缩短项目周期<strong>10%</strong>。</li><li>协助团队负责人进行客户关系维护与业务拓展，成功开拓<strong>2家</strong>战略性客户，提升了部门业绩<strong>8%</strong>。</li></ul>",
+        "organization": "中金公司"
+      },
+      {
+        "type": "internship",
+        "title": "投资银行部实习生",
+        "endDate": "2019-09",
+        "startDate": "2019-03",
+        "description": "<ul><li>协助分析师进行<strong>行业研究和公司基本面分析</strong>，参与<strong>2个</strong>IPO项目的招股说明书撰写与数据核对工作。</li><li>参与财务模型搭建和估值分析，协助完成<strong>1份</strong>上市公司的并购可行性研究报告。</li><li>整理和分析市场数据，制作<strong>每周市场回顾报告</strong>，为团队提供及时信息支持。</li><li>参与尽职调查现场工作，协助收集和整理财务、法律文件，提升了对<strong>尽职调查流程</strong>的理解。</li></ul>",
+        "organization": "中国国际金融股份有限公司 (CICC)"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-12",
+        "name": "CPA (中国注册会计师)",
+        "issuer": "中国注册会计师协会",
+        "description": "通过全部科目考试，证明具备扎实的会计和审计专业知识。"
+      },
+      {
+        "date": "2023-06",
+        "name": "CFA Level III Candidate",
+        "issuer": "CFA Institute",
+        "description": "已通过CFA二级考试，正在准备三级考试，持续深化投资管理专业知识。"
+      }
+    ]
+  }
+}

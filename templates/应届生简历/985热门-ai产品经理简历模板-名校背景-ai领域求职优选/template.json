@@ -1,0 +1,170 @@
+{
+  "id": "2214",
+  "title": "985热门-AI产品经理简历模板：名校背景，AI领域求职优选",
+  "description": "本模板专为985高校背景、志向AI产品经理职位的求职者量身定制。设计风格专业严谨，突出名校教育背景和AI领域项目经验，强化产品思维和技术理解力。适用于应届生及1-3年经验的AI产品经理，助您在激烈的AI赛道中脱颖而出。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-34-showcase-985-remen-ai-chanpin-jingli-jianli-muban-preview.jpg",
+  "category": "热门",
+  "features": [
+    "突出985名校教育背景，强化学术优势",
+    "侧重AI项目经验展示，体现技术理解力",
+    "优化产品思维与商业洞察力表达",
+    "简洁专业设计，符合科技行业审美",
+    "模块化设计，易于根据个人经历调整"
+  ],
+  "tags": [
+    "AI人工智能",
+    "AI产品经理",
+    "应届生简历",
+    "产品经理简历"
+  ],
+  "primaryTag": "应届生简历",
+  "position": "AI产品经理",
+  "experience": "不限",
+  "industry": "AI人工智能",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2214.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-10",
+        "title": "优秀研究生奖学金",
+        "issuer": "清华大学",
+        "description": "基于学业成绩和科研表现获得"
+      },
+      {
+        "date": "2019-09",
+        "title": "校级奖学金",
+        "issuer": "北京大学",
+        "description": "连续三年获得，表彰卓越的学业表现"
+      },
+      {
+        "date": "2024-02",
+        "title": "优秀项目奖",
+        "issuer": "清华大学",
+        "description": "智能客服系统项目荣获"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou@example.com",
+      "phone": "13800138000",
+      "location": "北京"
+    },
+    "skills": [
+      {
+        "items": [
+          "机器学习",
+          "深度学习",
+          "自然语言处理",
+          "计算机视觉",
+          "大模型（LLM）"
+        ],
+        "category": "AI/ML技术"
+      },
+      {
+        "items": [
+          "产品生命周期管理",
+          "用户研究",
+          "竞品分析",
+          "需求文档（PRD）",
+          "数据分析",
+          "A/B测试"
+        ],
+        "category": "产品管理"
+      },
+      {
+        "items": [
+          "Figma",
+          "Axure",
+          "SQL",
+          "Python",
+          "Jira",
+          "Confluence"
+        ],
+        "category": "工具"
+      },
+      {
+        "items": [
+          "敏捷开发",
+          "Scrum",
+          "跨团队协作",
+          "风险管理"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "沟通协调",
+          "解决问题",
+          "逻辑思维",
+          "学习能力"
+        ],
+        "category": "软技能"
+      }
+    ],
+    "summary": "作为一名具备深厚AI产品经理潜力的985院校毕业生，我致力于将前沿技术转化为有价值的产品。精通AI产品全生命周期管理，擅长用户调研、数据分析和需求定义。在多个项目中展现出卓越的跨团队协作能力和问题解决能力，渴望在AI领域持续深耕，通过创新产品赋能业务增长。",
+    "education": [
+      {
+        "major": "计算机科学与技术",
+        "degree": "硕士",
+        "school": "清华大学",
+        "endDate": "2025-07",
+        "startDate": "2022-09",
+        "description": "<ul><li>主修课程：<strong>人工智能</strong>、<strong>机器学习</strong>、<strong>深度学习</strong>、<strong>自然语言处理</strong>、<strong>计算机视觉</strong>、<strong>数据结构与算法</strong>、<strong>软件工程</strong>、<strong>产品管理</strong></li><li>参与多项<strong>国家级科研项目</strong>，发表学术论文<strong>1篇</strong></li><li>荣获“<strong>优秀研究生奖学金</strong>”</li></ul>"
+      },
+      {
+        "major": "软件工程",
+        "degree": "学士",
+        "school": "北京大学",
+        "endDate": "2022-07",
+        "startDate": "2018-09",
+        "description": "<ul><li>GPA：<strong>3.8/4.0</strong>，连续三年获得<strong>校级奖学金</strong></li><li>主修课程：<strong>程序设计</strong>、<strong>操作系统</strong>、<strong>数据库系统</strong>、<strong>计算机网络</strong>、<strong>算法设计与分析</strong></li><li>担任<strong>学生会科技部部长</strong>，组织多场技术分享会，覆盖<strong>500余名</strong>学生</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "internship",
+        "title": "AI产品经理实习生",
+        "endDate": "2024-08",
+        "startDate": "2024-03",
+        "description": "<ul><li>深度参与<strong>亿级日活</strong>核心产品的<strong>AI推荐系统优化</strong>，通过<strong>A/B测试</strong>迭代推荐策略，实现用户点击率提升<strong>8%</strong>，人均停留时长增加<strong>5%</strong></li><li>负责<strong>用户行为数据分析</strong>与<strong>竞品调研</strong>，撰写<strong>产品需求文档（PRD）10余份</strong>，明确AI功能边界与技术可行性，并通过跨部门沟通协调，推动<strong>3个核心功能</strong>顺利上线</li><li>协助构建<strong>AI产品数据监控体系</strong>，定义关键指标并定期输出分析报告，为产品决策提供数据支持，有效识别并解决了<strong>2个</strong>潜在风险点</li><li>参与<strong>大模型（LLM）应用场景探索</strong>，设计并验证<strong>2个</strong>创新型AI功能原型，为产品未来发展提供方向</li></ul>",
+        "organization": "字节跳动"
+      },
+      {
+        "type": "project",
+        "title": "智能客服系统（基于大模型）",
+        "endDate": "2024-02",
+        "startDate": "2023-09",
+        "description": "<ul><li>担任<strong>核心产品设计者</strong>，主导基于<strong>GPT-3.5</strong>大模型的智能客服系统设计与开发，旨在提升用户服务效率和满意度</li><li>负责<strong>需求分析</strong>、<strong>功能规划</strong>、<strong>对话流程设计</strong>，并协同团队完成模型训练与部署，实现系统问答准确率达到<strong>90%</strong>以上</li><li>设计并实施了<strong>用户反馈收集机制</strong>，通过持续迭代优化，将客服响应时间缩短<strong>30%</strong>，用户满意度提升<strong>15%</strong></li><li>撰写项目报告<strong>1份</strong>，并在校级学术会议上进行展示，获得<strong>优秀项目奖</strong></li></ul>",
+        "organization": "清华大学（科研项目）"
+      },
+      {
+        "type": "organization",
+        "title": "产品协会核心成员",
+        "endDate": "2023-09",
+        "startDate": "2022-09",
+        "description": "<ul><li>参与组织<strong>10余场</strong>产品经理主题分享会和工作坊，邀请<strong>行业专家</strong>进行交流，累计吸引<strong>800余人次</strong>参与</li><li>协助策划并执行<strong>产品设计大赛</strong>，指导<strong>5支</strong>学生团队完成产品原型设计与路演，提升团队协作和产品思维能力</li><li>负责协会<strong>新媒体运营</strong>，通过内容创作和活动推广，使协会公众号粉丝增长<strong>20%</strong></li></ul>",
+        "organization": "清华大学产品协会"
+      },
+      {
+        "type": "project",
+        "title": "AI健康管理小程序",
+        "endDate": "2021-06",
+        "startDate": "2021-03",
+        "description": "<ul><li>作为<strong>项目负责人</strong>，主导开发了一款基于<strong>机器学习算法</strong>的AI健康管理小程序，旨在为用户提供个性化健康建议</li><li>负责<strong>产品原型设计</strong>、<strong>用户界面（UI）设计</strong>，并利用Python和TensorFlow实现核心算法逻辑</li><li>组织<strong>用户测试</strong>，收集并分析反馈意见，迭代优化产品功能，最终获得课程<strong>A+</strong>评价</li><li>该小程序在校内小范围推广，获得<strong>100余名</strong>用户试用，用户留存率达到<strong>40%</strong></li></ul>",
+        "organization": "北京大学（课程设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2023-01",
+        "name": "产品经理认证（NPDP）",
+        "issuer": "产品开发与管理协会"
+      },
+      {
+        "date": "2022-06",
+        "name": "Scrum Master认证",
+        "issuer": "Scrum.org"
+      }
+    ]
+  }
+}

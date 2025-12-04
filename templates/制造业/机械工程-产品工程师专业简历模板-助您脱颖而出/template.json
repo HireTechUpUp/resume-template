@@ -1,0 +1,158 @@
+{
+  "id": "2621",
+  "title": "【机械工程】产品工程师专业简历模板：助您脱颖而出！",
+  "description": "这款产品工程师简历模板专为机械类岗位设计，突出项目经验、技术能力和解决问题能力。版面简洁大气，逻辑清晰，适用于1-5年经验的产品工程师、研发工程师、机械工程师等，助您精准匹配目标职位，快速获得面试机会。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-4-showcase-chanpin-gongchengshi-jixie-jianli-muban-preview.jpg",
+  "category": "产品类",
+  "features": [
+    "针对机械类岗位优化，突出专业技能",
+    "项目经验模块强化，展现实战能力",
+    "版面简洁专业，易于HR快速阅读",
+    "关键词优化，提高简历筛选通过率",
+    "支持个性化定制，满足不同求职需求"
+  ],
+  "tags": [
+    "机械类",
+    "产品经理简历",
+    "制造业",
+    "1-3年经验",
+    "3-5年经验"
+  ],
+  "primaryTag": "制造业",
+  "position": "产品工程师",
+  "experience": "1-5年",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2621.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2016-06",
+        "title": "优秀硕士毕业生",
+        "issuer": "上海交通大学",
+        "description": "表彰在学术研究和综合表现方面取得的突出成就。"
+      },
+      {
+        "date": "2015-08",
+        "title": "全国大学生机械创新设计大赛一等奖",
+        "issuer": "教育部高等学校机械学科教学指导委员会",
+        "description": "表彰在机械创新设计方面的卓越表现和团队协作能力。"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.upresume@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海, 中国"
+    },
+    "skills": [
+      {
+        "items": [
+          "SolidWorks",
+          "AutoCAD",
+          "Creo Parametric",
+          "UG NX",
+          "ANSYS Workbench"
+        ],
+        "category": "机械设计与分析"
+      },
+      {
+        "items": [
+          "机械原理",
+          "材料力学",
+          "有限元分析(FEA)",
+          "DFM/DFA",
+          "GD&T"
+        ],
+        "category": "工程原理与制造"
+      },
+      {
+        "items": [
+          "项目管理",
+          "跨部门协作",
+          "风险评估",
+          "供应商管理",
+          "敏捷开发"
+        ],
+        "category": "项目管理与协作"
+      },
+      {
+        "items": [
+          "MATLAB",
+          "Python (基础)",
+          "运动仿真",
+          "数据分析"
+        ],
+        "category": "编程与仿真"
+      },
+      {
+        "items": [
+          "ISO 9001",
+          "ISO 26262",
+          "车规级设计",
+          "IP防护等级",
+          "EMC/EMI"
+        ],
+        "category": "行业标准与规范"
+      }
+    ],
+    "summary": "资深机械工程师，在产品设计、研发和项目管理方面拥有<strong>8年</strong>丰富经验。精通SolidWorks、AutoCAD等主流设计软件，熟悉机械原理、材料力学及制造工艺，能独立完成从概念到量产的全流程产品开发。具备出色的问题解决能力和跨部门协作能力，致力于通过技术创新驱动产品卓越性能和市场竞争力。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2016-06",
+        "startDate": "2013-09",
+        "description": "<ul><li>主修机械设计、机械制造及其自动化、工程力学等核心课程，成绩优异。</li><li>参与多项国家级科研项目，在精密机械传动与控制领域发表<strong>2篇</strong>核心期刊论文。</li><li>荣获“优秀硕士毕业生”称号，并在“全国大学生机械创新设计大赛”中获得<strong>一等奖</strong>。</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2013-06",
+        "startDate": "2009-09",
+        "description": "<ul><li>系统学习机械工程基础理论与实践，奠定扎实专业基础。</li><li>积极参与学院科研项目，负责实验数据采集与分析，提升科研实践能力。</li><li>担任班级学习委员，协助组织多场学术交流活动，荣获“<strong>校级优秀学生干部</strong>”称号。</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级机械工程师",
+        "endDate": "2024-05",
+        "startDate": "2020-07",
+        "description": "<ul><li>负责智能驾驶域控制器（MDC）的结构设计与优化，主导散热、防水、防震等关键机械性能的攻关，成功将产品可靠性提升<strong>15%</strong>，满足车规级严苛要求。</li><li>牵头完成多款传感器（如毫米波雷达、激光雷达）的集成安装方案设计，与光学、电子团队紧密协作，确保光学窗口清洁度和信号传输稳定性，项目交付周期缩短<strong>20%</strong>。</li><li>应用<strong>DFM/DFA</strong>理念，优化零部件结构与装配工艺，降低生产成本<strong>8%</strong>，并大幅提升产线效率。</li><li>指导并培养<strong>3名</strong>初级工程师，建立标准化的设计流程与规范，提升团队整体设计水平。</li><li>参与制定智能汽车机械系统测试标准与验证流程，确保产品符合ISO 26262功能安全标准，累计完成<strong>50+</strong>项测试验证。</li></ul>",
+        "organization": "华为技术有限公司（智能汽车解决方案BU）"
+      },
+      {
+        "type": "work",
+        "title": "机械设计工程师",
+        "endDate": "2020-06",
+        "startDate": "2016-07",
+        "description": "<ul><li>参与消费级无人机飞行平台和云台的机械结构设计，完成<strong>3款</strong>新产品的从概念到量产的全流程开发，其中<strong>1款</strong>产品上市后销量突破<strong>百万台</strong>。</li><li>负责零部件选型、材料评估及供应商技术对接，确保设计方案的可行性与成本效益，有效控制项目BOM成本在预算内。</li><li>进行有限元分析（FEA）和运动仿真，对产品结构进行强度、刚度、疲劳等性能验证，优化设计方案，减少迭代周期<strong>25%</strong>。</li><li>主导解决多项生产中的机械结构问题，通过设计改进和工艺优化，将产品良品率提升<strong>10%</strong>。</li><li>撰写详细的设计文档、BOM清单及测试报告，确保产品开发过程的标准化与可追溯性。</li></ul>",
+        "organization": "大疆创新科技有限公司"
+      },
+      {
+        "type": "project",
+        "title": "多自由度机器人末端执行器设计与优化",
+        "endDate": "2016-06",
+        "startDate": "2015-09",
+        "description": "<ul><li>负责<strong>多自由度机器人末端执行器</strong>的结构创新设计与运动学分析，旨在提升抓取精度与柔性。</li><li>采用模块化设计理念，利用<strong>SolidWorks</strong>进行三维建模与装配，并进行干涉检查与公差分析。</li><li>通过<strong>MATLAB</strong>进行运动学和动力学仿真，优化执行器构型，使其抓取成功率提升<strong>12%</strong>。</li><li>设计并搭建实验平台，完成末端执行器的原型制造与性能测试，验证设计方案的有效性。</li><li>项目成果在“<strong>全国机器人大赛</strong>”中获得“<strong>最佳创新奖</strong>”。</li></ul>",
+        "organization": "上海交通大学（硕士毕业设计）"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2021-11",
+        "name": "高级机械工程师专业技术资格证书",
+        "issuer": "工业和信息化部教育与考试中心",
+        "description": "国家级专业技术认证，证明在机械工程领域具备高级专业能力。"
+      },
+      {
+        "date": "2017-03",
+        "name": "SolidWorks认证专家（CSWP）",
+        "issuer": "Dassault Systèmes",
+        "description": "证明精通SolidWorks高级建模、装配、曲面、焊件等功能。"
+      }
+    ]
+  }
+}

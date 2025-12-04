@@ -1,0 +1,159 @@
+{
+  "id": "2708",
+  "title": "SDE供应商开发工程师简历模板：机械背景求职优选",
+  "description": "本模板专为供应商开发工程师（SDE）设计，尤其适合具备机械工程背景的求职者。模板结构清晰，重点突出技术能力、项目经验和供应链管理能力，旨在帮助您在激烈的SDE职位竞争中脱颖而出。无论您是寻求社招还是跳槽，此模板都能助您打造一份专业且高效的简历。",
+  "previewImage": "https://oss.upcv.tech/resume/preview/system/template-14-showcase-gongyingshang-kaifa-gongchengshi-sde-jianli-muban-preview.jpg",
+  "category": "技术类",
+  "features": [
+    "针对SDE岗位优化：重点突出技术、供应链与协同能力",
+    "机械背景友好：预留空间展示机械专业知识与项目",
+    "项目经验模块：强调项目成果和量化数据",
+    "技能清单：清晰罗列编程语言、工具和专业技能",
+    "社招/跳槽适用：结构灵活，可适应不同经验级别"
+  ],
+  "tags": [
+    "技术开发",
+    "机械类",
+    "程序员简历",
+    "制造业",
+    "社招简历"
+  ],
+  "primaryTag": "社招简历",
+  "position": "供应商开发工程师",
+  "experience": "不限",
+  "industry": "制造业",
+  "sourceUrl": "https://upcv.tech/jianlimoban/2708.html",
+  "sampleResumeData": {
+    "awards": [
+      {
+        "date": "2023-01",
+        "title": "优秀员工奖",
+        "issuer": "某全球领先工业设备制造商",
+        "description": "表彰在供应链优化项目中做出的杰出贡献"
+      },
+      {
+        "date": "2022-06",
+        "title": "创新项目奖",
+        "issuer": "某全球领先工业设备制造商",
+        "description": "因成功引入新型材料供应商并实现成本节约而获奖"
+      }
+    ],
+    "basics": {
+      "name": "UP简历 小U",
+      "email": "xiaou.up@example.com",
+      "phone": "+86 138-XXXX-XXXX",
+      "location": "上海"
+    },
+    "skills": [
+      {
+        "items": [
+          "供应商评估与开发",
+          "供应链优化",
+          "成本控制",
+          "谈判技巧",
+          "风险管理"
+        ],
+        "category": "供应商管理"
+      },
+      {
+        "items": [
+          "APQP",
+          "PPAP",
+          "FMEA",
+          "SPC",
+          "8D报告",
+          "IATF 16949"
+        ],
+        "category": "质量管理"
+      },
+      {
+        "items": [
+          "项目规划",
+          "进度控制",
+          "团队协调",
+          "PMP方法论"
+        ],
+        "category": "项目管理"
+      },
+      {
+        "items": [
+          "机械设计",
+          "制造工艺",
+          "材料科学",
+          "CAD/CAM"
+        ],
+        "category": "技术能力"
+      },
+      {
+        "items": [
+          "SAP",
+          "Microsoft Office Suite",
+          "AutoCAD",
+          "SolidWorks"
+        ],
+        "category": "软件工具"
+      },
+      {
+        "items": [
+          "中文 (母语)",
+          "英文 (商务流利)"
+        ],
+        "category": "语言能力"
+      }
+    ],
+    "summary": "资深供应商开发工程师（SDE），在机械制造和供应链管理领域拥有超过5年的丰富经验。精通供应商评估、开发与管理，擅长运用精益生产和质量管理工具优化供应链效率，并成功实现成本节约和质量提升。致力于通过卓越的供应商管理，推动产品创新与交付。",
+    "education": [
+      {
+        "major": "机械工程",
+        "degree": "硕士",
+        "school": "上海交通大学",
+        "endDate": "2019-06",
+        "startDate": "2016-09",
+        "description": "<ul><li>主修课程：机械设计、材料科学、制造工艺、质量管理、供应链管理</li><li>参与多项科研项目，重点研究智能制造与工业自动化</li><li>获得“优秀硕士毕业生”称号</li></ul>"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "degree": "学士",
+        "school": "华中科技大学",
+        "endDate": "2016-06",
+        "startDate": "2012-09",
+        "description": "<ul><li>主修课程：机械原理、机械设计、工程力学、数控技术、CAD/CAM</li><li>校级“优秀学生干部”</li></ul>"
+      }
+    ],
+    "experiences": [
+      {
+        "type": "work",
+        "title": "高级供应商开发工程师",
+        "endDate": "2024-05",
+        "startDate": "2021-07",
+        "description": "<ul><li>负责战略关键零部件的供应商开发与管理，主导<strong>20+</strong>家新供应商的评估、认证与导入，确保供应链稳定与多样性。</li><li>成功推动<strong>5</strong>个核心产品线的供应链优化项目，通过引入<strong>3</strong>家新供应商，使物料成本平均降低<strong>8%</strong>，节约采购成本约<strong>150万元/年</strong>。</li><li>应用<strong>APQP、PPAP、FMEA、SPC</strong>等质量工具，指导供应商建立并完善质量管理体系，将关键零部件的来料不良率从<strong>1.5%</strong>降低至<strong>0.3%</strong>。</li><li>主导供应商技术评审与工艺审核，识别并解决潜在制造风险，确保新产品从设计到量产的顺利切换，平均缩短新产品上市周期<strong>10%</strong>。</li><li>建立并维护供应商绩效评估体系，定期进行月度、季度评审，通过持续改进，将核心供应商的交付准时率提升至<strong>98%</strong>以上。</li></ul>",
+        "organization": "某全球领先工业设备制造商"
+      },
+      {
+        "type": "work",
+        "title": "供应商质量工程师",
+        "endDate": "2021-06",
+        "startDate": "2019-07",
+        "description": "<ul><li>负责对<strong>50+</strong>家供应商进行日常质量监控和异常处理，通过根本原因分析和<strong>8D报告</strong>，解决<strong>100+</strong>起质量问题，有效降低生产线停工风险。</li><li>参与新供应商的资质审核与现场评估，协助采购部门筛选出<strong>10</strong>家符合公司质量标准的新供应商。</li><li>主导对关键供应商的年度质量审计，识别并推动供应商改进<strong>20+</strong>项不符合项，确保其符合<strong>IATF 16949</strong>标准。</li><li>通过实施供应商培训计划，提升供应商的质量意识和过程控制能力，有效降低了关键零部件的返工率<strong>15%</strong>。</li><li>协助研发部门进行新材料和新工艺的供应商验证，确保新项目在前期即具备可靠的供应链支持。</li></ul>",
+        "organization": "某知名汽车零部件供应商"
+      }
+    ],
+    "certificates": [
+      {
+        "date": "2022-09",
+        "name": "PMP (项目管理专业人士认证)",
+        "issuer": "PMI"
+      },
+      {
+        "date": "2020-03",
+        "name": "IATF 16949 内审员认证",
+        "issuer": "国家注册审核员培训机构"
+      },
+      {
+        "date": "2019-11",
+        "name": "六西格玛绿带认证",
+        "issuer": "某知名咨询机构"
+      }
+    ]
+  }
+}
